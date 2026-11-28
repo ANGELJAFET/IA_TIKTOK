@@ -68,7 +68,7 @@ def agrupar(raiz: Path) -> dict:
         if r["id"] in asign_fb or not r.get("duracion"):
             continue
         cand = [(abs((v.get("duracion") or 0) - r["duracion"]), v) for v in vids
-                if v["id"] in asign_tt and v["id"] not in usados and abs((v.get("duracion") or 0) - r["duracion"]) < 1.5]
+                if v["id"] in asign_tt and v["id"] not in usados and abs((v.get("duracion") or 0) - r["duracion"]) < 0.8]
         if cand:
             v = min(cand, key=lambda c: (c[0], -c[1].get("fecha", 0)))[1]
             usados.add(v["id"]); asign_fb[r["id"]] = asign_tt[v["id"]]
@@ -87,8 +87,18 @@ def agrupar(raiz: Path) -> dict:
             s, p = asign_fb[r["id"]]; f = fila(s)
             f["videos_fb"] += 1; f["vistas_fb"] += r.get("vistas") or 0; f["likes_fb"] += r.get("likes") or 0
             if p: f["partes"].add(p)
-    sin_tt = sum(v.get("vistas") or 0 for v in vids if v["id"] not in asign_tt)
-    sin_fb = sum(r.get("vistas") or 0 for r in reels if r["id"] not in asign_fb)
+    # Todo lo que no generamos nosotros va junto a una carpeta aparte
+    EXT = "Videos externos (no generados)"
+    categorias.setdefault(EXT, "📥 Externos")
+    for v in vids:
+        if v["id"] not in asign_tt:
+            asign_tt[v["id"]] = (EXT, None); f = fila(EXT)
+            f["videos_tt"] += 1; f["vistas_tt"] += v.get("vistas") or 0; f["likes_tt"] += v.get("likes") or 0
+    for r in reels:
+        if r["id"] not in asign_fb:
+            asign_fb[r["id"]] = (EXT, None); f = fila(EXT)
+            f["videos_fb"] += 1; f["vistas_fb"] += r.get("vistas") or 0; f["likes_fb"] += r.get("likes") or 0
+    sin_tt = sin_fb = 0
     lista = []
     for f in series.values():
         f["partes"] = sorted(f["partes"]); f["vistas"] = f["vistas_tt"] + f["vistas_fb"]

@@ -326,7 +326,7 @@ function seguidores(seg){
 function asignarNombres(reels,ser){
   // Usa la misma asignación que las series (catálogo + emparejado automático)
   const m=ser?.reels||{};
-  return reels.map(r=>{ const a=m[r.id]; return r.titulo || (a? `${a[0]} · Parte ${a[1]}` : 'Reel sin identificar'); });
+  return reels.map(r=>{ const a=m[r.id]; return r.titulo || (a? (a[1]?`${a[0]} · Parte ${a[1]}`:a[0]) : 'Reel sin identificar'); });
 }
 
 function facebook(fb, cfg, ser){
@@ -447,7 +447,7 @@ function seriesCat(ser){
       ${ss.map(s=>`<div class="ser">
         <div class="sern"><span>${esc(s.serie)}</span><b>${nf.format(s.vistas)}</b></div>
         <div class="barra"><i style="width:${(s.vistas/max*100).toFixed(1)}%"></i></div>
-        <div class="muted">${s.partes.length?(s.partes.length===1?`Parte ${s.partes[0]} · `:`Partes ${s.partes[0]}–${s.partes[s.partes.length-1]} · `):''}TikTok ${nf.format(s.vistas_tt)} · Face ${nf.format(s.vistas_fb)} · ❤ ${nf.format(s.likes_tt+s.likes_fb)}</div>
+        <div class="muted">${s.categoria==="📥 Externos"?`${s.videos_tt+s.videos_fb} videos · `:""}${s.partes.length?(s.partes.length===1?`Parte ${s.partes[0]} · `:`Partes ${s.partes[0]}–${s.partes[s.partes.length-1]} · `):''}TikTok ${nf.format(s.vistas_tt)} · Face ${nf.format(s.vistas_fb)} · ❤ ${nf.format(s.likes_tt+s.likes_fb)}</div>
       </div>`).join('')}
     </div>`).join('');
 }
