@@ -89,6 +89,7 @@ section{margin-bottom:16px}
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{flex:none;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);padding:8px 14px;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer}
 .tabs button.on{background:var(--series-1);border-color:var(--series-1);color:#fff}
+.det{margin-top:12px}.det summary{cursor:pointer;color:var(--series-1);font-size:.9rem;padding:6px 0}
 .tab{display:none}.tab.on{display:block}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--surface-1)}
 .stat{padding:12px 14px;box-shadow:0 0 0 .5px var(--border)}
@@ -140,13 +141,13 @@ section{margin-bottom:16px}
       <p class="note" id="nota-ingresos"></p>
     </section>
     <section class="card">
-      <h2>👥 Seguidores</h2>
-      <div id="seguidores"></div>
-    </section>
-    <section class="card">
       <h2>Vistas por video</h2>
       <div id="chart"><div class="tip" id="tip"></div></div>
       <div class="note">Cada barra es un video, en orden de publicación. Tócala para ver el detalle.</div>
+    </section>
+    <section class="card">
+      <h2>👥 Seguidores</h2>
+      <div id="seguidores"></div>
     </section>
     <section class="card">
       <h2>🏆 Series que más gustan</h2>
@@ -266,9 +267,9 @@ function cobro(videos, hist, cfg){
   el.innerHTML = `
     <div class="aviso"><div class="ic">${ic}</div><div><b>${titulo}</b><span class="muted">${texto}</span></div></div>
     ${cfg.rpm?`<div class="muted">Progreso hacia el mínimo de retiro</div><div class="barra"><i style="width:${prog}%"></i></div>`:""}
-    ${filas?`<table class="apilar" style="margin-top:12px"><thead><tr><th>Video</th><th class="n">Vistas</th><th class="n">Ganancia est.</th><th>Estado</th></tr></thead><tbody>${filas}</tbody></table>`
+    ${filas?`<details class="det"><summary>Ver ganancia por video</summary><table class="apilar" style="margin-top:8px"><thead><tr><th>Video</th><th class="n">Vistas</th><th class="n">Ganancia est.</th><th>Estado</th></tr></thead><tbody>${filas}</tbody></table></details>`
            :'<div class="empty">Aquí aparecerá cada video de más de 1 minuto con lo que lleva ganado y si ya llegó a su pico.</div>'}
-    <p class="note">Estimado con las vistas: TikTok no da el saldo real por su API. Para cobrar necesitas estar en su programa de recompensas (pide seguidores y vistas mínimas) y los videos deben durar más de 1 minuto.</p>`;
+`;
 }
 
 function seguidores(seg){
