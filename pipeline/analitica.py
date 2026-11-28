@@ -144,3 +144,29 @@ def guardar_panel(token: str, historial: list[dict], destino: Path) -> list[dict
                        encoding="utf-8")
     print(f"  panel: {len(salida)} videos guardados")
     return salida
+
+
+def guardar_seguidores(token: str, destino: Path) -> dict | None:
+    """Seguidores, siguiendo y likes totales de la cuenta (requiere el permiso user.info.stats).
+    Guarda un histórico en data/seguidores.json. Si falta el permiso, no hace nada."""
+    r = requests.get(f"{API}/user/info/", timeout=30,
+                     params={"fields": "display_name,follower_count,following_count,likes_count,video_count"},
+                     headers={"Authorization": f"Bearer {token}"})
+    d = r.json()
+    if d.get("error", {}).get("code") not in (None, "", "ok"):
+        print(f"  (seguidores no disponibles: {d['error'].get('code')})")
+        return None
+    u = d.get("data", {}).get("user", {})
+    if "follower_count" not in u:
+        return None
+    ahora = int(datetime.now(timezone.utc).timestamp())
+    hist = json.loads(destino.read_text(encoding="utf-8")) if destino.exists() else {"puntos": []}
+    pts = hist["puntos"]
+    actual = [ahora, u.get("follower_count", 0), u.get("likes_count", 0), u.get("video_count", 0)]
+    if not pts or pts[-1][1:] != actual[1:] or ahora - pts[-1][0] > 3600:
+        pts.append(actual)
+        del pts[:-2000]
+    hist.update(actualizado=ahora, seguidores=u.get("follower_count", 0), siguiendo=u.get("following_count", 0),
+                likes=u.get("likes_count", 0), videos=u.get("video_count", 0), nombre=u.get("display_name", ""))
+    destino.write_text(json.dumps(hist, separators=(",", ":")), encoding="utf-8")
+    return hist

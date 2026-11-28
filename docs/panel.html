@@ -97,6 +97,11 @@ section{margin-bottom:16px}
 
   <div class="kpis" id="kpis"></div>
 
+  <section class="card" id="seg-card">
+    <h2>👥 Seguidores</h2>
+    <div id="seguidores"></div>
+  </section>
+
   <section class="card" id="cobro-card">
     <h2>💰 ¿Cuándo cobrar?</h2>
     <div id="cobro"></div>
@@ -214,6 +219,47 @@ function cobro(videos, hist, cfg){
     <p class="note">Estimado con las vistas: TikTok no da el saldo real por su API. Para cobrar necesitas estar en su programa de recompensas (pide seguidores y vistas mínimas) y los videos deben durar más de 1 minuto.</p>`;
 }
 
+function seguidores(seg){
+  const el=document.getElementById("seguidores");
+  if(!seg || seg.seguidores===undefined){
+    el.innerHTML='<div class="empty">Falta activar el permiso <b>user.info.stats</b> en tu app de TikTok y volver a conectar la cuenta. En cuanto lo hagas, aquí verás tus seguidores y cuánto crecen.</div>';
+    return;
+  }
+  const pts=seg.puntos||[], ahora=Date.now()/1000;
+  const hace=(h)=>{let r=null;for(const p of pts){ if(p[0]<=ahora-h*3600) r=p; } return r;};
+  const dif=(p)=>p? seg.seguidores-p[1] : null;
+  const f=(d)=>d===null?'—':(d>0?'+':'')+nf.format(d);
+  const d24=dif(hace(24)), d7=dif(hace(24*7)), d1=dif(hace(1));
+  const meta=[100,500,1000,5000,10000,50000,100000].find(m=>m>seg.seguidores)||seg.seguidores*2;
+  const prog=Math.min(100,seg.seguidores/meta*100);
+  el.innerHTML=`
+    <div class="kpis" style="margin-bottom:10px">
+      <div class="card kpi"><div class="label">Seguidores</div><div class="value">${nf.format(seg.seguidores)}</div><div class="sub">Siguiendo: ${nf.format(seg.siguiendo||0)}</div></div>
+      <div class="card kpi"><div class="label">Última hora</div><div class="value">${f(d1)}</div></div>
+      <div class="card kpi"><div class="label">Últimas 24 h</div><div class="value">${f(d24)}</div></div>
+      <div class="card kpi"><div class="label">Últimos 7 días</div><div class="value">${f(d7)}</div></div>
+      <div class="card kpi"><div class="label">Likes totales</div><div class="value">${nf.format(seg.likes||0)}</div></div>
+    </div>
+    <div class="muted">Próxima meta: ${nf.format(meta)} seguidores${meta===10000?' (requisito común para monetizar)':''}</div>
+    <div class="barra"><i style="width:${prog}%"></i></div>
+    <div id="seg-chart" style="margin-top:10px"></div>`;
+  if(pts.length<2) return;
+  const box=document.getElementById("seg-chart"), movil=box.clientWidth<520;
+  const W=movil?360:700,H=160,P={l:40,r:8,t:8,b:22};
+  const xs=pts.map(p=>p[0]), ys=pts.map(p=>p[1]);
+  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys,y0+1);
+  const X=t=>P.l+(t-x0)/Math.max(x1-x0,1)*(W-P.l-P.r), Y=v=>P.t+(1-(v-y0)/(y1-y0))*(H-P.t-P.b);
+  const d=pts.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ');
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto" role="img" aria-label="Seguidores en el tiempo">
+    <line x1="${P.l}" x2="${W-P.r}" y1="${Y(y0)}" y2="${Y(y0)}" stroke="var(--grid)"/>
+    <line x1="${P.l}" x2="${W-P.r}" y1="${Y(y1)}" y2="${Y(y1)}" stroke="var(--grid)"/>
+    <text x="${P.l-6}" y="${Y(y1)+4}" text-anchor="end" font-size="11" fill="var(--text-secondary)">${nf.format(y1)}</text>
+    <text x="${P.l-6}" y="${Y(y0)+4}" text-anchor="end" font-size="11" fill="var(--text-secondary)">${nf.format(y0)}</text>
+    <path d="${d}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round"/>
+    <text x="${P.l}" y="${H-6}" font-size="11" fill="var(--text-secondary)">${fecha(x0)}</text>
+    <text x="${W-P.r}" y="${H-6}" text-anchor="end" font-size="11" fill="var(--text-secondary)">${fecha(x1)}</text></svg>`;
+}
+
 function chart(videos){
   const box = document.getElementById("chart"), tip = document.getElementById("tip");
   const data = [...videos].sort((a,b)=>a.fecha-b.fecha);
@@ -288,13 +334,13 @@ function ejecuciones(hist){
 async function cargar(){
   document.querySelectorAll("#chart svg").forEach(e=>e.remove());
   document.querySelectorAll("#chart .empty").forEach(e=>e.remove());
-  const [vid, hist, rend, cfg, histV] = await Promise.all([
+  const [vid, hist, rend, cfg, histV, seg] = await Promise.all([
     getJSON("data/videos.json",{videos:[],actualizado:0}), getJSON("data/historial.json",[]),
-    getJSON("data/rendimiento.json",[]), getConfig(), getJSON("data/historico_vistas.json",{})]);
+    getJSON("data/rendimiento.json",[]), getConfig(), getJSON("data/historico_vistas.json",{}), getJSON("data/seguidores.json",null)]);
   const videos = vid.videos||[];
   document.getElementById("actualizado").textContent = vid.actualizado
     ? "Datos de TikTok: "+new Date(vid.actualizado*1000).toLocaleString("es-HN",{dateStyle:"short",timeStyle:"short"})+" · se actualiza solo" : "Estadísticas: aún sin datos de TikTok";
-  kpis(videos, hist, cfg); cobro(videos, histV, cfg); chart(videos); ranking(rend); galeria(videos); ejecuciones(hist);
+  kpis(videos, hist, cfg); seguidores(seg); cobro(videos, histV, cfg); chart(videos); ranking(rend); galeria(videos); ejecuciones(hist);
 }
 cargar();
 setInterval(cargar, 30000);  // se refresca solo cada 30 segundos

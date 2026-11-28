@@ -54,6 +54,7 @@ def estadisticas_en_bucle(token: str, historial: list[dict], minutos: int, cada:
         _t.sleep(cada)
         try:
             analitica.guardar_panel(token, historial, RAIZ / "data" / "videos.json")
+            analitica.guardar_seguidores(token, RAIZ / "data" / "seguidores.json")
         except Exception as e:
             print(f"  (TikTok no respondió: {e})")
             continue
@@ -140,6 +141,7 @@ def main():
         try:
             print("▶ Actualizando estadísticas del panel")
             analitica.guardar_panel(tok["access_token"], historial, RAIZ / "data" / "videos.json")
+            analitica.guardar_seguidores(tok["access_token"], RAIZ / "data" / "seguidores.json")
             analitica.actualizar(tok["access_token"], historial, RAIZ / "data" / "rendimiento.json")
         except Exception as e:
             print(f"  (sin estadísticas: {e})")
