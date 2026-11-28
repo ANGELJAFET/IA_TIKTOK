@@ -85,10 +85,22 @@ section{margin-bottom:16px}
   table.apilar td[data-l]::before{content:attr(data-l) ": ";color:var(--text-secondary)}
   table.apilar td:first-child{font-weight:600}
 }
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 0;margin:0 0 14px;background:var(--bg)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);padding:8px 14px;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer}
+.tabs button.on{background:var(--series-1);border-color:var(--series-1);color:#fff}
+.tab{display:none}.tab.on{display:block}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--surface-1)}
+.stat{padding:12px 14px;box-shadow:0 0 0 .5px var(--border)}
+.stat .label{color:var(--text-secondary);font-size:.78rem}
+.stat .value{font-size:1.45rem;font-weight:650;margin-top:2px;font-variant-numeric:tabular-nums}
+.stat .sub{color:var(--text-secondary);font-size:.74rem;margin-top:2px}
+.meta{margin-top:14px}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}.stat{padding:10px}.stat .value{font-size:1.2rem}.tabs button{padding:7px 12px;font-size:.85rem}}
 .fbl{display:flex;flex-direction:column;gap:8px}
 .fbr{display:flex;gap:10px;align-items:center;padding:8px;border:1px solid var(--grid);border-radius:10px;color:inherit;text-decoration:none}
 .fbr img,.fbr .ph{width:54px;height:96px;object-fit:cover;border-radius:6px;flex:none;display:flex;align-items:center;justify-content:center;background:var(--grid)}
-.fbi{flex:1;min-width:0}.fbi .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fbi{flex:1;min-width:0}.fbi .t{font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.25}
 .fbi .s{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;margin-top:4px}
 </style>
 </head>
@@ -100,46 +112,75 @@ section{margin-bottom:16px}
     <div class="muted" id="actualizado">Cargando…</div>
   </header>
 
-  <div class="kpis" id="kpis"></div>
+  <nav class="tabs" id="tabs">
+    <button data-t="resumen">📊 Resumen</button>
+    <button data-t="tiktok">🎵 TikTok</button>
+    <button data-t="facebook">📘 Facebook</button>
+    <button data-t="videos">🎬 Videos</button>
+    <button data-t="sistema">⚙️ Sistema</button>
+  </nav>
 
-  <section class="card" id="seg-card">
-    <h2>👥 Seguidores</h2>
-    <div id="seguidores"></div>
-  </section>
-
-  <section class="card" id="fb-card">
-    <h2>📘 Facebook</h2>
-    <div id="facebook"></div>
-  </section>
-
-  <section class="card" id="cobro-card">
-    <h2>💰 ¿Cuándo cobrar?</h2>
-    <div id="cobro"></div>
-  </section>
-
-  <div class="grid2">
-    <div class="card">
-      <h2>Vistas por video</h2>
-      <div id="chart"><div class="tip" id="tip"></div></div>
-      <div class="note">Cada barra es un video, en orden de publicación. Toca o pasa el cursor sobre una barra para ver el detalle.</div>
-    </div>
-    <div class="card">
-      <h2>Series que más gustan</h2>
-      <div id="ranking"></div>
-    </div>
+  <!-- RESUMEN -->
+  <div class="tab" id="t-resumen">
+    <section class="card">
+      <h2>Totales (TikTok + Facebook)</h2>
+      <div class="stats" id="resumen"></div>
+    </section>
+    <section class="card">
+      <h2>💰 ¿Cuándo cobrar?</h2>
+      <div id="cobro"></div>
+    </section>
   </div>
 
-  <section class="card">
-    <h2>Videos publicados</h2>
-    <div class="videos" id="videos"></div>
-  </section>
+  <!-- TIKTOK -->
+  <div class="tab" id="t-tiktok">
+    <section class="card">
+      <h2>Cuenta de TikTok</h2>
+      <div class="stats" id="kpis"></div>
+      <p class="note" id="nota-ingresos"></p>
+    </section>
+    <section class="card">
+      <h2>👥 Seguidores</h2>
+      <div id="seguidores"></div>
+    </section>
+    <section class="card">
+      <h2>Vistas por video</h2>
+      <div id="chart"><div class="tip" id="tip"></div></div>
+      <div class="note">Cada barra es un video, en orden de publicación. Tócala para ver el detalle.</div>
+    </section>
+    <section class="card">
+      <h2>🏆 Series que más gustan</h2>
+      <div id="ranking"></div>
+    </section>
+  </div>
 
-  <section class="card">
-    <h2>Últimas ejecuciones</h2>
-    <div id="ejecuciones"></div>
-  </section>
+  <!-- FACEBOOK -->
+  <div class="tab" id="t-facebook">
+    <section class="card">
+      <h2>Página de Facebook</h2>
+      <div id="facebook-stats"></div>
+    </section>
+    <section class="card">
+      <h2>Reels (de más a menos vistas)</h2>
+      <div id="facebook"></div>
+    </section>
+  </div>
 
-  <p class="note" id="nota-ingresos"></p>
+  <!-- VIDEOS -->
+  <div class="tab" id="t-videos">
+    <section class="card">
+      <h2>Videos publicados en TikTok</h2>
+      <div class="videos" id="videos"></div>
+    </section>
+  </div>
+
+  <!-- SISTEMA -->
+  <div class="tab" id="t-sistema">
+    <section class="card">
+      <h2>Últimas ejecuciones</h2>
+      <div id="ejecuciones"></div>
+    </section>
+  </div>
 </div>
 </div>
 
@@ -149,6 +190,8 @@ const nf = new Intl.NumberFormat("es-HN");
 const usd = new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",minimumFractionDigits:2});
 const fecha = ts => new Date(ts*1000).toLocaleDateString("es-HN",{day:"numeric",month:"short"});
 const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const stat=(l,v,sub="")=>`<div class="stat"><div class="label">${l}</div><div class="value">${v}</div>${sub?`<div class="sub">${sub}</div>`:""}</div>`;
 
 async function getJSON(path, def){
   try{ const r = await fetch(RAW+path+"?t="+Date.now()); if(!r.ok) return def; return await r.json(); }catch{ return def; }
@@ -177,10 +220,9 @@ function kpis(videos, historial, cfg){
     ["Ingresos estimados", cfg.rpm? usd.format(ingresos) : "—", cfg.rpm? `a ${usd.format(cfg.rpm)} por 1000 vistas` : "sin programa de pago"],
     ["Gasto en IA", usd.format(gasto), `≈ ${usd.format(cfg.costo)} por video`],
   ];
-  document.getElementById("kpis").innerHTML = items.map(([l,v,s])=>
-    `<div class="card kpi"><div class="label">${l}</div><div class="value">${v}</div><div class="sub">${s}</div></div>`).join("");
+  document.getElementById("kpis").innerHTML = items.map(([l,v,s])=>stat(l,v,s)).join("");
   document.getElementById("nota-ingresos").textContent =
-    "Los ingresos son un estimado: TikTok no comparte los pagos reales por su API. Ajusta el valor en config.yaml → panel.usd_por_1000_vistas. Los programas de pago de TikTok exigen videos de más de 1 minuto y un mínimo de seguidores.";
+    "Ingresos estimados: TikTok no comparte los pagos reales. Para cobrar, los videos deben durar más de 1 minuto y necesitas un mínimo de seguidores.";
 }
 
 function estadoVideo(v, hist, cfg){
@@ -217,7 +259,7 @@ function cobro(videos, hist, cfg){
     ic="📈"; titulo=`Ya puedes retirar ${usd.format(saldo)}, pero tus videos siguen creciendo`;
     texto=`Solo el ${Math.round(pctPico)}% de lo ganado está en videos que ya tocaron su pico. Si esperas unos días el saldo puede subir más.`;
   }
-  const filas = est.filter(e=>e.elegible).sort((a,b)=>b.ganancia-a.ganancia).slice(0,8).map(e=>`
+  const filas = est.filter(e=>e.elegible).sort((a,b)=>b.ganancia-a.ganancia).slice(0,5).map(e=>`
     <tr><td>${esc((e.v.titulo||"").slice(0,60))}</td><td class="n" data-l="Vistas">${nf.format(e.v.vistas)}</td>
     <td class="n" data-l="Ganancia">${usd.format(e.ganancia)}</td>
     <td>${e.edadDias<3?'<span class="badge pend">• Muy nuevo</span>':e.crec===null?'<span class="badge pend">• Midiendo</span>':e.pico?'<span class="badge ok">✔ En su pico</span>':`<span class="badge">📈 +${e.crec.toFixed(0)}% en 48 h</span>`}</td></tr>`).join("");
@@ -243,14 +285,12 @@ function seguidores(seg){
   const meta=[100,500,1000,5000,10000,50000,100000].find(m=>m>seg.seguidores)||seg.seguidores*2;
   const prog=Math.min(100,seg.seguidores/meta*100);
   el.innerHTML=`
-    <div class="kpis" style="margin-bottom:10px">
-      <div class="card kpi"><div class="label">Seguidores</div><div class="value">${nf.format(seg.seguidores)}</div><div class="sub">Siguiendo: ${nf.format(seg.siguiendo||0)}</div></div>
-      <div class="card kpi"><div class="label">Última hora</div><div class="value">${f(d1)}</div></div>
-      <div class="card kpi"><div class="label">Últimas 24 h</div><div class="value">${f(d24)}</div></div>
-      <div class="card kpi"><div class="label">Últimos 7 días</div><div class="value">${f(d7)}</div></div>
-      <div class="card kpi"><div class="label">Likes totales</div><div class="value">${nf.format(seg.likes||0)}</div></div>
+    <div class="stats">
+      ${stat("Seguidores",nf.format(seg.seguidores),"Siguiendo: "+nf.format(seg.siguiendo||0))}
+      ${stat("Última hora",f(d1))}${stat("Últimas 24 h",f(d24))}${stat("Últimos 7 días",f(d7))}
+      ${stat("Likes totales",nf.format(seg.likes||0))}
     </div>
-    <div class="muted">Próxima meta: ${nf.format(meta)} seguidores${meta===10000?' (requisito común para monetizar)':''}</div>
+    <div class="muted meta">Próxima meta: ${nf.format(meta)} seguidores${meta===10000?' (requisito común para monetizar)':''}</div>
     <div class="barra"><i style="width:${prog}%"></i></div>
     <div id="seg-chart" style="margin-top:10px"></div>`;
   const box=document.getElementById("seg-chart");
@@ -289,25 +329,25 @@ function asignarNombres(reels,hist){
 
 function facebook(fb, cfg, hist){
   const el=document.getElementById("facebook");
-  if(!fb || fb.seguidores===undefined){ el.innerHTML='<div class="empty">Conectando tu página de Facebook… los datos aparecen en menos de una hora.</div>'; return; }
+  if(!fb || fb.seguidores===undefined){ document.getElementById("facebook-stats").innerHTML=""; el.innerHTML='<div class="empty">Conectando tu página de Facebook… los datos aparecen en menos de una hora.</div>'; return; }
   const pts=fb.puntos||[], ahora=Date.now()/1000;
   const hace=h=>{let r=null;for(const p of pts){ if(p[0]<=ahora-h*3600) r=p; } return r;};
   const f=d=>d===null?'—':(d>0?'+':'')+nf.format(d);
   const p24=hace(24), p7=hace(168);
   const reels=(fb.reels||[]).slice().sort((a,b)=>(b.vistas||0)-(a.vistas||0)); const nombres=asignarNombres(reels,hist);
-  el.innerHTML=`
-    <div class="kpis" style="margin-bottom:10px">
-      <div class="card kpi"><div class="label">Seguidores</div><div class="value">${nf.format(fb.seguidores)}</div><div class="sub">24 h: ${f(p24?fb.seguidores-p24[1]:null)} · 7 d: ${f(p7?fb.seguidores-p7[1]:null)}</div></div>
-      <div class="card kpi"><div class="label">Vistas en Reels</div><div class="value">${nf.format(fb.vistas||0)}</div><div class="sub">24 h: ${f(p24?(fb.vistas||0)-p24[2]:null)}</div></div>
-      <div class="card kpi"><div class="label">Ganancia estimada</div><div class="value">${usd.format((fb.vistas||0)/1000*cfg.fbrpm)}</div><div class="sub">24 h: ${p24?usd.format(((fb.vistas||0)-p24[2])/1000*cfg.fbrpm):'—'} · ${usd.format(cfg.fbrpm)} por 1000 vistas</div></div>
-      <div class="card kpi"><div class="label">Reels</div><div class="value">${reels.length}</div></div>
+  document.getElementById("facebook-stats").innerHTML=`<div class="stats">
+      ${stat("Seguidores",nf.format(fb.seguidores),`24 h: ${f(p24?fb.seguidores-p24[1]:null)} · 7 d: ${f(p7?fb.seguidores-p7[1]:null)}`)}
+      ${stat("Vistas en Reels",nf.format(fb.vistas||0),`24 h: ${f(p24?(fb.vistas||0)-p24[2]:null)}`)}
+      ${stat("Ganancia estimada",usd.format((fb.vistas||0)/1000*cfg.fbrpm),`24 h: ${p24?usd.format(((fb.vistas||0)-p24[2])/1000*cfg.fbrpm):'—'}`)}
+      ${stat("Reels",nf.format(reels.length))}
     </div>
-    <div class="muted" style="margin-bottom:8px">Estimado: Meta no comparte los pagos reales por esta API. Solo cobras si tu página está aprobada en el programa de monetización de Facebook. Ajusta el valor en config.yaml → panel.facebook_rpm_usd.</div>
+    <p class="note">Ganancia estimada a ${usd.format(cfg.fbrpm)} por 1000 vistas. Solo cobras si la página está en el programa de monetización de Facebook.</p>`;
+  el.innerHTML=`
     ${reels.length?`<div class="fbl">${reels.slice(0,20).map((r,i)=>{
         const n=nombres[i], max=Math.max(1,...reels.map(x=>x.vistas||0)), pct=((r.vistas||0)/max*100).toFixed(1);
         const dur=r.duracion?Math.floor(r.duracion/60)+':'+String(Math.round(r.duracion%60)).padStart(2,'0'):'';
         return `<a class="fbr" href="${esc(r.url||'#')}" target="_blank" rel="noopener">
-          ${r.miniatura?`<img loading="lazy" src="${esc(r.miniatura)}" alt="">`:'<div class="ph">🎬</div>'}
+          ${r.miniatura?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(r.miniatura)}" alt="" onerror="this.outerHTML='<div class=ph>🎬</div>'">`:'<div class="ph">🎬</div>'}
           <div class="fbi"><div class="t">${esc(n)}</div>
             <div class="muted">${r.fecha?fecha(Date.parse(r.fecha)/1000):''}${dur?' · '+dur:''}</div>
             <div class="barra"><i style="width:${pct}%"></i></div>
@@ -386,17 +426,47 @@ function ejecuciones(hist){
     }).join("")+`</tbody></table>`;
 }
 
+function resumen(videos, seg, fb, cfg, hist){
+  const vTT=videos.reduce((a,v)=>a+(v.vistas||0),0), vFB=fb?.vistas||0;
+  const sTT=seg?.seguidores||0, sFB=fb?.seguidores||0;
+  const gTT=vTT/1000*cfg.rpm, gFB=vFB/1000*cfg.fbrpm;
+  const generados=hist.filter(h=>h.estado&&h.estado!=="error").length;
+  document.getElementById("resumen").innerHTML=
+    stat("Seguidores",nf.format(sTT+sFB),`TikTok ${nf.format(sTT)} · Face ${nf.format(sFB)}`)+
+    stat("Vistas",nf.format(vTT+vFB),`TikTok ${nf.format(vTT)} · Face ${nf.format(vFB)}`)+
+    stat("Ganancia estimada",usd.format(gTT+gFB),`TikTok ${usd.format(gTT)} · Face ${usd.format(gFB)}`)+
+    stat("Gasto en IA",usd.format(generados*cfg.costo),`${nf.format(generados)} videos generados`);
+}
+
+let ULT=null;
+function pintar(){
+  if(!ULT) return;
+  const {videos,hist,rend,cfg,histV,seg,fb}=ULT;
+  document.querySelectorAll("#chart svg, #chart .empty").forEach(e=>e.remove());
+  resumen(videos,seg,fb,cfg,hist); cobro(videos,histV,cfg);
+  kpis(videos,hist,cfg); seguidores(seg); chart(videos); ranking(rend);
+  facebook(fb,cfg,hist); galeria(videos); ejecuciones(hist);
+}
+function abrir(t){
+  if(!document.getElementById("t-"+t)) t="resumen";
+  document.querySelectorAll(".tab").forEach(e=>e.classList.toggle("on",e.id==="t-"+t));
+  document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===t));
+  if(location.hash!=="#"+t) history.replaceState(null,"","#"+t);
+  pintar();  // las gráficas se dibujan con el ancho de la pestaña visible
+}
+window.addEventListener("hashchange",()=>abrir(location.hash.slice(1)));
+document.getElementById("tabs").addEventListener("click",e=>{ const b=e.target.closest("button"); if(b) abrir(b.dataset.t); });
+
 async function cargar(){
-  document.querySelectorAll("#chart svg").forEach(e=>e.remove());
-  document.querySelectorAll("#chart .empty").forEach(e=>e.remove());
   const [vid, hist, rend, cfg, histV, seg, fb] = await Promise.all([
     getJSON("data/videos.json",{videos:[],actualizado:0}), getJSON("data/historial.json",[]),
     getJSON("data/rendimiento.json",[]), getConfig(), getJSON("data/historico_vistas.json",{}), getJSON("data/seguidores.json",null), getJSON("data/facebook.json",null)]);
   const videos = vid.videos||[];
   document.getElementById("actualizado").textContent = vid.actualizado
     ? "Datos de TikTok: "+new Date(vid.actualizado*1000).toLocaleString("es-HN",{dateStyle:"short",timeStyle:"short"})+" · se actualiza solo" : "Estadísticas: aún sin datos de TikTok";
-  kpis(videos, hist, cfg); seguidores(seg); facebook(fb, cfg, hist); cobro(videos, histV, cfg); chart(videos); ranking(rend); galeria(videos); ejecuciones(hist);
+  ULT={videos,hist,rend,cfg,histV,seg,fb}; pintar();
 }
+abrir(location.hash.slice(1)||"resumen");
 cargar();
 setInterval(cargar, 30000);  // se refresca solo cada 30 segundos
 document.addEventListener("visibilitychange", ()=>{ if(!document.hidden) cargar(); });
