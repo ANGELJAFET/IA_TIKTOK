@@ -106,4 +106,8 @@ panel:
   pico_crecimiento_pct: 5      # si un video crece menos de esto en 48 h, se considera en su punto máximo
   costo_por_video_usd: 0.21
   # Facebook (Reels / monetización de contenido): pago estimado por 1000 vistas. Estimado, ajústalo con lo que te muestre Meta.
-  facebook_rpm_usd: 0.3   # gasto aproximado en Gemini por video
+  facebook_rpm_usd: 0.3
+  # Meta pide 1,000,000 de vistas en publicaciones nuevas (desde el formulario) para invitar a Monetización de contenido
+  fb_meta_vistas: 1000000
+  fb_meta_desde: "2026-11-28T20:00:00Z"
+  fb_meta_limite: "2027-01-14"   # gasto aproximado en Gemini por video

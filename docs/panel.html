@@ -206,8 +206,8 @@ async function getConfig(){
     const t = await (await fetch(RAW+"config.yaml?t="+Date.now())).text();
     const num = k => { const m = t.match(new RegExp(k+":\\s*([0-9.]+)")); return m ? parseFloat(m[1]) : null; };
     return { rpm: num("usd_por_1000_vistas") ?? 0, costo: num("costo_por_video_usd") ?? 0.21,
-             minimo: num("minimo_retiro_usd") ?? 10, pico: num("pico_crecimiento_pct") ?? 5, fbrpm: num("facebook_rpm_usd") ?? 0.3 };
-  }catch{ return {rpm:0,costo:0.21,minimo:10,pico:5,fbrpm:0.3}; }
+             minimo: num("minimo_retiro_usd") ?? 10, pico: num("pico_crecimiento_pct") ?? 5, fbrpm: num("facebook_rpm_usd") ?? 0.3, fbmeta: num("fb_meta_vistas") ?? 1000000, fbdesde: (t.match(/fb_meta_desde:\s*"([^"]+)"/)||[])[1]||"2026-11-28T20:00:00Z", fblimite: (t.match(/fb_meta_limite:\s*"([^"]+)"/)||[])[1]||"2027-01-14" };
+  }catch{ return {rpm:0,costo:0.21,minimo:10,pico:5,fbrpm:0.3,fbmeta:1000000,fbdesde:"2026-11-28T20:00:00Z",fblimite:"2027-01-14"}; }
 }
 
 function kpis(videos, historial, cfg){
@@ -343,6 +343,12 @@ function facebook(fb, cfg, ser){
       ${stat("Ganancia estimada",usd.format((fb.vistas||0)/1000*cfg.fbrpm),`24 h: ${p24?usd.format(((fb.vistas||0)-p24[2])/1000*cfg.fbrpm):'—'}`)}
       ${stat("Reels",nf.format(reels.length))}
     </div>
+    ${(()=>{ const desde=Date.parse(cfg.fbdesde), nuevas=reels.filter(r=>Date.parse(r.fecha)>=desde).reduce((a,r)=>a+(r.vistas||0),0);
+      const dias=Math.max(1,Math.ceil((Date.parse(cfg.fblimite)-Date.now())/864e5)), falta=Math.max(0,cfg.fbmeta-nuevas);
+      return `<div class="meta"><b>🎯 Meta para la invitación a Monetización</b>
+        <div class="muted">${nf.format(nuevas)} de ${nf.format(cfg.fbmeta)} vistas en publicaciones nuevas · Meta revisa el ${cfg.fblimite.split("-").reverse().join("/")}</div>
+        <div class="barra"><i style="width:${Math.min(100,nuevas/cfg.fbmeta*100).toFixed(2)}%"></i></div>
+        <div class="muted">${falta?`Faltan ${nf.format(falta)} · unas ${nf.format(Math.ceil(falta/dias))} vistas por día durante ${dias} días`:'✅ Meta cumplida'}</div></div>`; })()}
     <p class="note">Ganancia estimada a ${usd.format(cfg.fbrpm)} por 1000 vistas. Solo cobras si la página está en el programa de monetización de Facebook.</p>`;
   el.innerHTML=`
     ${reels.length?`<div class="fbl">${reels.slice(0,20).map((r,i)=>{
