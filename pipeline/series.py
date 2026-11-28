@@ -91,6 +91,8 @@ def agrupar(raiz: Path) -> dict:
         lista.append(f)
     lista.sort(key=lambda f: -f["vistas"])
     out = {"actualizado": int(datetime.now(timezone.utc).timestamp()), "series": lista,
-           "sin_serie": {"vistas_tt": sin_tt, "vistas_fb": sin_fb}}
+           "sin_serie": {"vistas_tt": sin_tt, "vistas_fb": sin_fb},
+           "reels": {str(k): list(v) for k, v in asign_fb.items()},
+           "tiktok": {str(k): list(v) for k, v in asign_tt.items()}}
     (data / "series.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return out

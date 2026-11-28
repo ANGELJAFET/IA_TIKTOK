@@ -323,23 +323,20 @@ function seguidores(seg){
     <text x="${W-P.r}" y="${H-6}" text-anchor="end" font-size="11" fill="var(--text-secondary)">${fecha(x1)}</text></svg>`;
 }
 
-function asignarNombres(reels,hist){
-  // Empareja cada Reel con un video generado por duración (cada video se usa una sola vez)
-  const pares=[];
-  reels.forEach((r,i)=>(hist||[]).forEach((h,j)=>{ if(h.duracion!=null&&h.serie&&r.duracion){ const d=Math.abs(h.duracion-r.duracion); if(d<0.8) pares.push([d,i,j]); }}));
-  pares.sort((x,y)=>x[0]-y[0]); const usadoR=new Set(), usadoH=new Set(), nom={};
-  for(const [d,i,j] of pares){ if(usadoR.has(i)||usadoH.has(j)) continue; usadoR.add(i); usadoH.add(j); nom[i]=`${hist[j].serie} · Parte ${hist[j].parte}`; }
-  return reels.map((r,i)=>r.titulo||nom[i]||'Reel '+(r.fecha?fecha(Date.parse(r.fecha)/1000):''));
+function asignarNombres(reels,ser){
+  // Usa la misma asignación que las series (catálogo + emparejado automático)
+  const m=ser?.reels||{};
+  return reels.map(r=>{ const a=m[r.id]; return r.titulo || (a? `${a[0]} · Parte ${a[1]}` : 'Reel sin identificar'); });
 }
 
-function facebook(fb, cfg, hist){
+function facebook(fb, cfg, ser){
   const el=document.getElementById("facebook");
   if(!fb || fb.seguidores===undefined){ document.getElementById("facebook-stats").innerHTML=""; el.innerHTML='<div class="empty">Conectando tu página de Facebook… los datos aparecen en menos de una hora.</div>'; return; }
   const pts=fb.puntos||[], ahora=Date.now()/1000;
   const hace=h=>{let r=null;for(const p of pts){ if(p[0]<=ahora-h*3600) r=p; } return r;};
   const f=d=>d===null?'—':(d>0?'+':'')+nf.format(d);
   const p24=hace(24), p7=hace(168);
-  const reels=(fb.reels||[]).slice().sort((a,b)=>(b.vistas||0)-(a.vistas||0)); const nombres=asignarNombres(reels,hist);
+  const reels=(fb.reels||[]).slice().sort((a,b)=>(b.vistas||0)-(a.vistas||0)); const nombres=asignarNombres(reels,ser);
   document.getElementById("facebook-stats").innerHTML=`<div class="stats">
       ${stat("Seguidores",nf.format(fb.seguidores),`24 h: ${f(p24?fb.seguidores-p24[1]:null)} · 7 d: ${f(p7?fb.seguidores-p7[1]:null)}`)}
       ${stat("Vistas en Reels",nf.format(fb.vistas||0),`24 h: ${f(p24?(fb.vistas||0)-p24[2]:null)}`)}
@@ -468,7 +465,7 @@ function pintar(){
   document.querySelectorAll("#chart svg, #chart .empty").forEach(e=>e.remove());
   resumen(videos,seg,fb,cfg,hist); cobro(videos,histV,cfg);
   kpis(videos,hist,cfg); seguidores(seg); chart(videos); seriesCat(ser);
-  facebook(fb,cfg,hist); galeria(videos); ejecuciones(hist);
+  facebook(fb,cfg,ser); galeria(videos); ejecuciones(hist);
 }
 function abrir(t){
   if(!document.getElementById("t-"+t)) t="resumen";
