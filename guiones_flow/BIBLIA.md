@@ -11,7 +11,7 @@ Habla seco y burlón, como Don Maco, pero es otra voz: más ronca y más de ranc
 
 ## La rivalidad (siempre)
 - Cada escena le tira hate en broma a un personaje famoso de IA (empezando por Don Maco): tacaño, lento, debe dinero, no sabe bailar.
-- Menciones variadas: a veces directo ("don Maco"), a veces indirecto ("el mono ese", "el chihuahua ese" = Don Chuy). Al rival se le ve como mucho una pista (cola, sombra); nunca se recrea al personaje.
+- Menciones variadas: a veces directo ("don Maco"), a veces indirecto ("el mono", "el changuito", "el chihuahua" = Don Chuy). Nunca agregar "ese" después de mencionarlo. Al rival se le ve como mucho una pista (cola, sombra); nunca se recrea al personaje.
 - Chiste recurrente (en discusión): Don Lencho le tiene miedo a "Cocardo"; cada vez que ve un coco se asusta.
 - Burla de rivalidad, sin insultos pesados ni contra creadores reales.
 - Remate de cada parte: baila mejor que el rival y dice "Aprenda, don ___".
