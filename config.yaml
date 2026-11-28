@@ -104,4 +104,6 @@ panel:
   usd_por_1000_vistas: 0.5
   minimo_retiro_usd: 10        # TikTok exige un saldo mínimo para retirar; ajústalo si TikTok te muestra otro
   pico_crecimiento_pct: 5      # si un video crece menos de esto en 48 h, se considera en su punto máximo
-  costo_por_video_usd: 0.21   # gasto aproximado en Gemini por video
+  costo_por_video_usd: 0.21
+  # Facebook (Reels / monetización de contenido): pago estimado por 1000 vistas. Estimado, ajústalo con lo que te muestre Meta.
+  facebook_rpm_usd: 0.3   # gasto aproximado en Gemini por video

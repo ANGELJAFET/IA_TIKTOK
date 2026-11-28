@@ -153,8 +153,8 @@ async function getConfig(){
     const t = await (await fetch(RAW+"config.yaml?t="+Date.now())).text();
     const num = k => { const m = t.match(new RegExp(k+":\\s*([0-9.]+)")); return m ? parseFloat(m[1]) : null; };
     return { rpm: num("usd_por_1000_vistas") ?? 0, costo: num("costo_por_video_usd") ?? 0.21,
-             minimo: num("minimo_retiro_usd") ?? 10, pico: num("pico_crecimiento_pct") ?? 5 };
-  }catch{ return {rpm:0,costo:0.21,minimo:10,pico:5}; }
+             minimo: num("minimo_retiro_usd") ?? 10, pico: num("pico_crecimiento_pct") ?? 5, fbrpm: num("facebook_rpm_usd") ?? 0.3 };
+  }catch{ return {rpm:0,costo:0.21,minimo:10,pico:5,fbrpm:0.3}; }
 }
 
 function kpis(videos, historial, cfg){
@@ -265,7 +265,7 @@ function seguidores(seg){
     <text x="${W-P.r}" y="${H-6}" text-anchor="end" font-size="11" fill="var(--text-secondary)">${fecha(x1)}</text></svg>`;
 }
 
-function facebook(fb){
+function facebook(fb, cfg){
   const el=document.getElementById("facebook");
   if(!fb || fb.seguidores===undefined){ el.innerHTML='<div class="empty">Conectando tu página de Facebook… los datos aparecen en menos de una hora.</div>'; return; }
   const pts=fb.puntos||[], ahora=Date.now()/1000;
@@ -277,11 +277,13 @@ function facebook(fb){
     <div class="kpis" style="margin-bottom:10px">
       <div class="card kpi"><div class="label">Seguidores</div><div class="value">${nf.format(fb.seguidores)}</div><div class="sub">24 h: ${f(p24?fb.seguidores-p24[1]:null)} · 7 d: ${f(p7?fb.seguidores-p7[1]:null)}</div></div>
       <div class="card kpi"><div class="label">Vistas en Reels</div><div class="value">${nf.format(fb.vistas||0)}</div><div class="sub">24 h: ${f(p24?(fb.vistas||0)-p24[2]:null)}</div></div>
+      <div class="card kpi"><div class="label">Ganancia estimada</div><div class="value">${usd.format((fb.vistas||0)/1000*cfg.fbrpm)}</div><div class="sub">24 h: ${p24?usd.format(((fb.vistas||0)-p24[2])/1000*cfg.fbrpm):'—'} · ${usd.format(cfg.fbrpm)} por 1000 vistas</div></div>
       <div class="card kpi"><div class="label">Reels</div><div class="value">${reels.length}</div></div>
     </div>
-    ${reels.length?`<table class="apilar"><thead><tr><th>Reel</th><th>Vistas</th><th>Likes</th><th>Coment.</th></tr></thead><tbody>
+    <div class="muted" style="margin-bottom:8px">Estimado: Meta no comparte los pagos reales por esta API. Solo cobras si tu página está aprobada en el programa de monetización de Facebook. Ajusta el valor en config.yaml → panel.facebook_rpm_usd.</div>
+    ${reels.length?`<table class="apilar"><thead><tr><th>Reel</th><th>Vistas</th><th>Likes</th><th>Coment.</th><th>Est.</th></tr></thead><tbody>
       ${reels.slice(0,15).map(r=>`<tr><td data-l="Reel"><a href="${r.url||'#'}" target="_blank" rel="noopener">${(r.titulo||'(sin texto)').replace(/</g,'&lt;').slice(0,60)}</a></td>
-        <td data-l="Vistas">${r.vistas==null?'—':nf.format(r.vistas)}</td><td data-l="Likes">${nf.format(r.likes||0)}</td><td data-l="Coment.">${nf.format(r.comentarios||0)}</td></tr>`).join('')}
+        <td data-l="Vistas">${r.vistas==null?'—':nf.format(r.vistas)}</td><td data-l="Likes">${nf.format(r.likes||0)}</td><td data-l="Coment.">${nf.format(r.comentarios||0)}</td><td data-l="Est.">${r.vistas==null?'—':usd.format(r.vistas/1000*cfg.fbrpm)}</td></tr>`).join('')}
     </tbody></table>`:'<div class="empty">Aún no hay Reels en la página.</div>'}`;
 }
 
@@ -365,7 +367,7 @@ async function cargar(){
   const videos = vid.videos||[];
   document.getElementById("actualizado").textContent = vid.actualizado
     ? "Datos de TikTok: "+new Date(vid.actualizado*1000).toLocaleString("es-HN",{dateStyle:"short",timeStyle:"short"})+" · se actualiza solo" : "Estadísticas: aún sin datos de TikTok";
-  kpis(videos, hist, cfg); seguidores(seg); facebook(fb); cobro(videos, histV, cfg); chart(videos); ranking(rend); galeria(videos); ejecuciones(hist);
+  kpis(videos, hist, cfg); seguidores(seg); facebook(fb, cfg); cobro(videos, histV, cfg); chart(videos); ranking(rend); galeria(videos); ejecuciones(hist);
 }
 cargar();
 setInterval(cargar, 30000);  // se refresca solo cada 30 segundos
