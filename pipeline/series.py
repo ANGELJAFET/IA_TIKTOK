@@ -1,0 +1,96 @@
+"""Agrupa los videos de TikTok y los Reels de Facebook por serie y categoría (data/series.json)."""
+import json
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+
+PERFIL_CAT = {"principal": "⚔️ Murim", "frutas": "🍓 Frutinovelas"}
+
+
+def _leer(p: Path, defecto):
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return defecto
+
+
+def agrupar(raiz: Path) -> dict:
+    data = raiz / "data"
+    cat = _leer(data / "catalogo.json", {})
+    hist = _leer(data / "historial.json", [])
+    hist = hist if isinstance(hist, list) else hist.get("videos", [])
+    vids = _leer(data / "videos.json", {})
+    vids = vids if isinstance(vids, list) else vids.get("videos", [])
+    fb = _leer(data / "facebook.json", {}) or {}
+    categorias = dict(cat.get("categorias", {}))
+    # Categoría por perfil para series generadas que no estén en el catálogo
+    for h in hist:
+        s = h.get("serie")
+        if s and s not in categorias and h.get("perfil") in PERFIL_CAT:
+            categorias[s] = PERFIL_CAT[h["perfil"]]
+    nombres = sorted({h["serie"] for h in hist if h.get("serie")} | set(categorias), key=len, reverse=True)
+
+    def serie_de_titulo(t: str):
+        for n in nombres:
+            if n and n.lower() in t.lower():
+                return n
+        for palabra, s in cat.get("palabras", {}).items():
+            if palabra.lower() in t.lower():
+                return s
+        return None
+
+    def parte_de(t: str):
+        m = re.search(r"Part[e]?\s*(\d+)", t, re.I)
+        return int(m.group(1)) if m else None
+
+    asign_tt = {}
+    for v in vids:
+        fijo = cat.get("tiktok", {}).get(str(v["id"]))
+        if fijo:
+            asign_tt[v["id"]] = tuple(fijo)
+        else:
+            s = serie_de_titulo(v.get("titulo") or "")
+            if s:
+                asign_tt[v["id"]] = (s, parte_de(v.get("titulo") or ""))
+
+    # Reels: catálogo fijo; si no, el video de TikTok con duración más parecida (cada uno una sola vez)
+    asign_fb, usados = {}, set()
+    reels = fb.get("reels", [])
+    for r in reels:
+        fijo = cat.get("facebook", {}).get(str(r["id"]))
+        if fijo:
+            asign_fb[r["id"]] = tuple(fijo)
+    for r in sorted(reels, key=lambda r: r.get("fecha") or ""):
+        if r["id"] in asign_fb or not r.get("duracion"):
+            continue
+        cand = [(abs((v.get("duracion") or 0) - r["duracion"]), v) for v in vids
+                if v["id"] in asign_tt and v["id"] not in usados and abs((v.get("duracion") or 0) - r["duracion"]) < 1.5]
+        if cand:
+            v = min(cand, key=lambda c: (c[0], -c[1].get("fecha", 0)))[1]
+            usados.add(v["id"]); asign_fb[r["id"]] = asign_tt[v["id"]]
+
+    series = {}
+    def fila(s):
+        return series.setdefault(s, {"serie": s, "categoria": categorias.get(s, "📦 Otros"), "partes": set(),
+                                     "videos_tt": 0, "vistas_tt": 0, "likes_tt": 0, "videos_fb": 0, "vistas_fb": 0, "likes_fb": 0})
+    for v in vids:
+        if v["id"] in asign_tt:
+            s, p = asign_tt[v["id"]]; f = fila(s)
+            f["videos_tt"] += 1; f["vistas_tt"] += v.get("vistas") or 0; f["likes_tt"] += v.get("likes") or 0
+            if p: f["partes"].add(p)
+    for r in reels:
+        if r["id"] in asign_fb:
+            s, p = asign_fb[r["id"]]; f = fila(s)
+            f["videos_fb"] += 1; f["vistas_fb"] += r.get("vistas") or 0; f["likes_fb"] += r.get("likes") or 0
+            if p: f["partes"].add(p)
+    sin_tt = sum(v.get("vistas") or 0 for v in vids if v["id"] not in asign_tt)
+    sin_fb = sum(r.get("vistas") or 0 for r in reels if r["id"] not in asign_fb)
+    lista = []
+    for f in series.values():
+        f["partes"] = sorted(f["partes"]); f["vistas"] = f["vistas_tt"] + f["vistas_fb"]
+        lista.append(f)
+    lista.sort(key=lambda f: -f["vistas"])
+    out = {"actualizado": int(datetime.now(timezone.utc).timestamp()), "series": lista,
+           "sin_serie": {"vistas_tt": sin_tt, "vistas_fb": sin_fb}}
+    (data / "series.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return out

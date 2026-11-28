@@ -115,7 +115,7 @@ jobs:
           git config user.name "tiktok-bot"
           git config user.email "bot@users.noreply.github.com"
           # Las estadísticas (videos.json, historico_vistas.json) las guarda el workflow en vivo: no tocarlas aquí
-          git checkout -- data/videos.json data/historico_vistas.json data/seguidores.json data/facebook.json 2>/dev/null || true
+          git checkout -- data/videos.json data/historico_vistas.json data/seguidores.json data/facebook.json data/series.json 2>/dev/null || true
           git add data/historial.json data/temas.txt data/serie_*.json data/rendimiento.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Historial: video ${{ github.run_number }}"

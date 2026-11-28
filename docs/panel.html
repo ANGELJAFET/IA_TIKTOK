@@ -90,6 +90,10 @@ section{margin-bottom:16px}
 .tabs button{flex:none;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);padding:8px 14px;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer}
 .tabs button.on{background:var(--series-1);border-color:var(--series-1);color:#fff}
 .det{margin-top:12px}.det summary{cursor:pointer;color:var(--series-1);font-size:.9rem;padding:6px 0}
+.cat{border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-bottom:10px}
+.cath{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.ser{padding:8px 0;border-top:1px solid var(--border)}
+.sern{display:flex;justify-content:space-between;gap:10px;font-size:.92rem}.sern span{min-width:0}
 .tab{display:none}.tab.on{display:block}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--surface-1)}
 .stat{padding:12px 14px;box-shadow:0 0 0 .5px var(--border)}
@@ -128,6 +132,10 @@ section{margin-bottom:16px}
       <div class="stats" id="resumen"></div>
     </section>
     <section class="card">
+      <h2>📚 Series por categoría</h2>
+      <div id="series"></div>
+    </section>
+    <section class="card">
       <h2>💰 ¿Cuándo cobrar?</h2>
       <div id="cobro"></div>
     </section>
@@ -148,10 +156,6 @@ section{margin-bottom:16px}
     <section class="card">
       <h2>👥 Seguidores</h2>
       <div id="seguidores"></div>
-    </section>
-    <section class="card">
-      <h2>🏆 Series que más gustan</h2>
-      <div id="ranking"></div>
     </section>
   </div>
 
@@ -427,6 +431,24 @@ function ejecuciones(hist){
     }).join("")+`</tbody></table>`;
 }
 
+function seriesCat(ser){
+  const el=document.getElementById("series");
+  const lista=ser?.series||[];
+  if(!lista.length){ el.innerHTML='<div class="empty">Se llena en cuanto haya videos publicados.</div>'; return; }
+  const cats={}; lista.forEach(s=>(cats[s.categoria]=cats[s.categoria]||[]).push(s));
+  const orden=Object.entries(cats).map(([c,ss])=>[c,ss,ss.reduce((a,s)=>a+s.vistas,0)]).sort((a,b)=>b[2]-a[2]);
+  const max=Math.max(1,...lista.map(s=>s.vistas));
+  el.innerHTML=orden.map(([c,ss,tot])=>`
+    <div class="cat">
+      <div class="cath"><b>${esc(c)}</b><span class="muted">${ss.length} serie${ss.length>1?'s':''} · ${nf.format(tot)} vistas</span></div>
+      ${ss.map(s=>`<div class="ser">
+        <div class="sern"><span>${esc(s.serie)}</span><b>${nf.format(s.vistas)}</b></div>
+        <div class="barra"><i style="width:${(s.vistas/max*100).toFixed(1)}%"></i></div>
+        <div class="muted">${s.partes.length?(s.partes.length===1?`Parte ${s.partes[0]} · `:`Partes ${s.partes[0]}–${s.partes[s.partes.length-1]} · `):''}TikTok ${nf.format(s.vistas_tt)} · Face ${nf.format(s.vistas_fb)} · ❤ ${nf.format(s.likes_tt+s.likes_fb)}</div>
+      </div>`).join('')}
+    </div>`).join('');
+}
+
 function resumen(videos, seg, fb, cfg, hist){
   const vTT=videos.reduce((a,v)=>a+(v.vistas||0),0), vFB=fb?.vistas||0;
   const sTT=seg?.seguidores||0, sFB=fb?.seguidores||0;
@@ -442,10 +464,10 @@ function resumen(videos, seg, fb, cfg, hist){
 let ULT=null;
 function pintar(){
   if(!ULT) return;
-  const {videos,hist,rend,cfg,histV,seg,fb}=ULT;
+  const {videos,hist,rend,cfg,histV,seg,fb,ser}=ULT;
   document.querySelectorAll("#chart svg, #chart .empty").forEach(e=>e.remove());
   resumen(videos,seg,fb,cfg,hist); cobro(videos,histV,cfg);
-  kpis(videos,hist,cfg); seguidores(seg); chart(videos); ranking(rend);
+  kpis(videos,hist,cfg); seguidores(seg); chart(videos); seriesCat(ser);
   facebook(fb,cfg,hist); galeria(videos); ejecuciones(hist);
 }
 function abrir(t){
@@ -459,13 +481,13 @@ window.addEventListener("hashchange",()=>abrir(location.hash.slice(1)));
 document.getElementById("tabs").addEventListener("click",e=>{ const b=e.target.closest("button"); if(b) abrir(b.dataset.t); });
 
 async function cargar(){
-  const [vid, hist, rend, cfg, histV, seg, fb] = await Promise.all([
+  const [vid, hist, rend, cfg, histV, seg, fb, ser] = await Promise.all([
     getJSON("data/videos.json",{videos:[],actualizado:0}), getJSON("data/historial.json",[]),
-    getJSON("data/rendimiento.json",[]), getConfig(), getJSON("data/historico_vistas.json",{}), getJSON("data/seguidores.json",null), getJSON("data/facebook.json",null)]);
+    getJSON("data/rendimiento.json",[]), getConfig(), getJSON("data/historico_vistas.json",{}), getJSON("data/seguidores.json",null), getJSON("data/facebook.json",null), getJSON("data/series.json",null)]);
   const videos = vid.videos||[];
   document.getElementById("actualizado").textContent = vid.actualizado
     ? "Datos de TikTok: "+new Date(vid.actualizado*1000).toLocaleString("es-HN",{dateStyle:"short",timeStyle:"short"})+" · se actualiza solo" : "Estadísticas: aún sin datos de TikTok";
-  ULT={videos,hist,rend,cfg,histV,seg,fb}; pintar();
+  ULT={videos,hist,rend,cfg,histV,seg,fb,ser}; pintar();
 }
 abrir(location.hash.slice(1)||"resumen");
 cargar();
