@@ -60,6 +60,10 @@ def agrupar(raiz: Path) -> dict:
         fijo = cat.get("facebook", {}).get(str(r["id"]))
         if fijo:
             asign_fb[r["id"]] = tuple(fijo)
+        elif r.get("titulo"):
+            s = serie_de_titulo(r["titulo"])
+            if s:
+                asign_fb[r["id"]] = (s, parte_de(r["titulo"]))
     for r in sorted(reels, key=lambda r: r.get("fecha") or ""):
         if r["id"] in asign_fb or not r.get("duracion"):
             continue
