@@ -43,6 +43,29 @@ def agrupar(raiz: Path) -> dict:
         m = re.search(r"Part[e]?\s*(\d+)", t, re.I)
         return int(m.group(1)) if m else None
 
+    # Videos generados por nosotros (serie, parte, duración exacta, fecha de generación)
+    def _ts(f):
+        try:
+            if isinstance(f, (int, float)): return float(f)
+            if "-" in f and "T" not in f: return datetime.strptime(f, "%Y%m%d-%H%M%S").replace(tzinfo=timezone.utc).timestamp()
+            return datetime.fromisoformat(f.replace("+0000", "+00:00")).timestamp()
+        except Exception:
+            return 0.0
+    generados = [(h["serie"], h.get("parte"), float(h["duracion"]), _ts(h.get("fecha", "")))
+                 for h in hist if h.get("serie") and h.get("duracion") and h.get("estado") != "error" and not h.get("prueba")]
+
+    def por_historial(dur, subida, ocupados, entero):
+        """Video sin texto: busca el video generado con la misma duración (el más reciente generado antes de subirlo)."""
+        if not dur: return None
+        cand = []
+        for serie, parte, d, gen in generados:
+            if (serie, parte) in ocupados or (subida and gen and gen > subida + 600): continue
+            ok = (0 <= d - dur < 1.0) if entero else abs(d - dur) < 0.3
+            if ok: cand.append((gen, serie, parte))
+        if not cand: return None
+        _, serie, parte = max(cand)
+        return (serie, parte)
+
     asign_tt = {}
     for v in vids:
         fijo = cat.get("tiktok", {}).get(str(v["id"]))
@@ -52,6 +75,11 @@ def agrupar(raiz: Path) -> dict:
             s = serie_de_titulo(v.get("titulo") or "")
             if s:
                 asign_tt[v["id"]] = (s, parte_de(v.get("titulo") or ""))
+    ocup = set(asign_tt.values())
+    for v in sorted(vids, key=lambda v: v.get("fecha") or 0):
+        if v["id"] in asign_tt or (v.get("titulo") or "").strip(): continue
+        a = por_historial(v.get("duracion"), _ts(v.get("fecha") or 0), ocup, True)
+        if a: asign_tt[v["id"]] = a; ocup.add(a)
 
     # Reels: catálogo fijo; si no, el video de TikTok con duración más parecida (cada uno una sola vez)
     asign_fb, usados = {}, set()
@@ -64,8 +92,13 @@ def agrupar(raiz: Path) -> dict:
             s = serie_de_titulo(r["titulo"])
             if s:
                 asign_fb[r["id"]] = (s, parte_de(r["titulo"]))
+    ocup_fb = set(asign_fb.values())
     for r in sorted(reels, key=lambda r: r.get("fecha") or ""):
-        if r["id"] in asign_fb or not r.get("duracion"):
+        if r["id"] in asign_fb or (r.get("titulo") or "").strip(): continue
+        a = por_historial(r.get("duracion"), _ts(r.get("fecha") or ""), ocup_fb, False)
+        if a: asign_fb[r["id"]] = a; ocup_fb.add(a)
+    for r in sorted(reels, key=lambda r: r.get("fecha") or ""):
+        if r["id"] in asign_fb or not r.get("duracion") or (r.get("titulo") or "").strip():
             continue
         cand = [(abs((v.get("duracion") or 0) - r["duracion"]), v) for v in vids
                 if v["id"] in asign_tt and v["id"] not in usados and abs((v.get("duracion") or 0) - r["duracion"]) < 0.8]
