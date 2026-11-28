@@ -102,6 +102,11 @@ section{margin-bottom:16px}
     <div id="seguidores"></div>
   </section>
 
+  <section class="card" id="fb-card">
+    <h2>📘 Facebook</h2>
+    <div id="facebook"></div>
+  </section>
+
   <section class="card" id="cobro-card">
     <h2>💰 ¿Cuándo cobrar?</h2>
     <div id="cobro"></div>
@@ -260,6 +265,26 @@ function seguidores(seg){
     <text x="${W-P.r}" y="${H-6}" text-anchor="end" font-size="11" fill="var(--text-secondary)">${fecha(x1)}</text></svg>`;
 }
 
+function facebook(fb){
+  const el=document.getElementById("facebook");
+  if(!fb || fb.seguidores===undefined){ el.innerHTML='<div class="empty">Conectando tu página de Facebook… los datos aparecen en menos de una hora.</div>'; return; }
+  const pts=fb.puntos||[], ahora=Date.now()/1000;
+  const hace=h=>{let r=null;for(const p of pts){ if(p[0]<=ahora-h*3600) r=p; } return r;};
+  const f=d=>d===null?'—':(d>0?'+':'')+nf.format(d);
+  const p24=hace(24), p7=hace(168);
+  const reels=(fb.reels||[]).slice().sort((a,b)=>(b.vistas||0)-(a.vistas||0));
+  el.innerHTML=`
+    <div class="kpis" style="margin-bottom:10px">
+      <div class="card kpi"><div class="label">Seguidores</div><div class="value">${nf.format(fb.seguidores)}</div><div class="sub">24 h: ${f(p24?fb.seguidores-p24[1]:null)} · 7 d: ${f(p7?fb.seguidores-p7[1]:null)}</div></div>
+      <div class="card kpi"><div class="label">Vistas en Reels</div><div class="value">${nf.format(fb.vistas||0)}</div><div class="sub">24 h: ${f(p24?(fb.vistas||0)-p24[2]:null)}</div></div>
+      <div class="card kpi"><div class="label">Reels</div><div class="value">${reels.length}</div></div>
+    </div>
+    ${reels.length?`<table class="apilar"><thead><tr><th>Reel</th><th>Vistas</th><th>Likes</th><th>Coment.</th></tr></thead><tbody>
+      ${reels.slice(0,15).map(r=>`<tr><td data-l="Reel"><a href="${r.url||'#'}" target="_blank" rel="noopener">${(r.titulo||'(sin texto)').replace(/</g,'&lt;').slice(0,60)}</a></td>
+        <td data-l="Vistas">${r.vistas==null?'—':nf.format(r.vistas)}</td><td data-l="Likes">${nf.format(r.likes||0)}</td><td data-l="Coment.">${nf.format(r.comentarios||0)}</td></tr>`).join('')}
+    </tbody></table>`:'<div class="empty">Aún no hay Reels en la página.</div>'}`;
+}
+
 function chart(videos){
   const box = document.getElementById("chart"), tip = document.getElementById("tip");
   const data = [...videos].sort((a,b)=>a.fecha-b.fecha);
@@ -334,13 +359,13 @@ function ejecuciones(hist){
 async function cargar(){
   document.querySelectorAll("#chart svg").forEach(e=>e.remove());
   document.querySelectorAll("#chart .empty").forEach(e=>e.remove());
-  const [vid, hist, rend, cfg, histV, seg] = await Promise.all([
+  const [vid, hist, rend, cfg, histV, seg, fb] = await Promise.all([
     getJSON("data/videos.json",{videos:[],actualizado:0}), getJSON("data/historial.json",[]),
-    getJSON("data/rendimiento.json",[]), getConfig(), getJSON("data/historico_vistas.json",{}), getJSON("data/seguidores.json",null)]);
+    getJSON("data/rendimiento.json",[]), getConfig(), getJSON("data/historico_vistas.json",{}), getJSON("data/seguidores.json",null), getJSON("data/facebook.json",null)]);
   const videos = vid.videos||[];
   document.getElementById("actualizado").textContent = vid.actualizado
     ? "Datos de TikTok: "+new Date(vid.actualizado*1000).toLocaleString("es-HN",{dateStyle:"short",timeStyle:"short"})+" · se actualiza solo" : "Estadísticas: aún sin datos de TikTok";
-  kpis(videos, hist, cfg); seguidores(seg); cobro(videos, histV, cfg); chart(videos); ranking(rend); galeria(videos); ejecuciones(hist);
+  kpis(videos, hist, cfg); seguidores(seg); facebook(fb); cobro(videos, histV, cfg); chart(videos); ranking(rend); galeria(videos); ejecuciones(hist);
 }
 cargar();
 setInterval(cargar, 30000);  // se refresca solo cada 30 segundos

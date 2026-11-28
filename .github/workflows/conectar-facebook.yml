@@ -1,0 +1,54 @@
+name: Conectar Facebook
+
+# Uso: pega en "token" el token del Graph API Explorer (Get Page Access Token).
+# Lo cambia por un token de página que no se vence y lo guarda como FB_PAGE_TOKEN / FB_PAGE_ID.
+# Requiere los secretos FB_APP_ID, FB_APP_SECRET y GH_PAT. El token nunca se imprime.
+
+on:
+  workflow_dispatch:
+    inputs:
+      token:
+        description: "Token del Graph API Explorer"
+        required: true
+        type: string
+
+jobs:
+  conectar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener y guardar token de página
+        env:
+          APP_ID: ${{ secrets.FB_APP_ID }}
+          APP_SECRET: ${{ secrets.FB_APP_SECRET }}
+          CORTO: ${{ inputs.token }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          set -euo pipefail
+          echo "::add-mask::$CORTO"
+          if [ -z "$APP_ID" ] || [ -z "$APP_SECRET" ]; then echo "::error::Faltan los secretos FB_APP_ID / FB_APP_SECRET"; exit 1; fi
+          python3 - <<'PY'
+          import json, os, subprocess, urllib.parse, urllib.request
+          G = "https://graph.facebook.com/v21.0"
+          def get(path, **p):
+              url = f"{G}/{path}?" + urllib.parse.urlencode(p)
+              try:
+                  return json.load(urllib.request.urlopen(url, timeout=30))
+              except urllib.error.HTTPError as e:
+                  d = json.load(e); raise SystemExit(f"::error::Facebook: {d.get('error',{}).get('message')}")
+          largo = get("oauth/access_token", grant_type="fb_exchange_token", client_id=os.environ["APP_ID"],
+                      client_secret=os.environ["APP_SECRET"], fb_exchange_token=os.environ["CORTO"].strip())["access_token"]
+          print(f"::add-mask::{largo}")
+          paginas = get("me/accounts", access_token=largo, fields="id,name,access_token").get("data", [])
+          if not paginas:
+              # El token ya era de página: obtener su id con un token largo de usuario no aplica; usar /me
+              yo = get("me", access_token=largo, fields="id,name")
+              paginas = [{"id": yo["id"], "name": yo.get("name"), "access_token": largo}]
+          p = paginas[0]
+          print(f"::add-mask::{p['access_token']}")
+          repo = os.environ.get("GITHUB_REPOSITORY")
+          subprocess.run(["gh", "secret", "set", "FB_PAGE_TOKEN", "--repo", repo, "--body", p["access_token"]], check=True)
+          subprocess.run(["gh", "secret", "set", "FB_PAGE_ID", "--repo", repo, "--body", p["id"]], check=True)
+          info = get(p["id"], access_token=p["access_token"], fields="name,followers_count,fan_count")
+          msg = f"✅ Página conectada: {info.get('name')} — seguidores: {info.get('followers_count')}"
+          print(msg); open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(msg + "\n")
+          PY

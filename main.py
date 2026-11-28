@@ -14,6 +14,7 @@ from pathlib import Path
 import yaml
 from google import genai
 
+from pipeline import facebook
 from pipeline import analitica, animacion, guion, imagenes, montaje, pexels, tiktok, voz
 
 RAIZ = Path(__file__).parent
@@ -55,6 +56,7 @@ def estadisticas_en_bucle(token: str, historial: list[dict], minutos: int, cada:
         try:
             analitica.guardar_panel(token, historial, RAIZ / "data" / "videos.json")
             analitica.guardar_seguidores(token, RAIZ / "data" / "seguidores.json")
+            facebook.guardar(os.environ.get("FB_PAGE_TOKEN", ""), os.environ.get("FB_PAGE_ID", ""), RAIZ / "data" / "facebook.json")
         except Exception as e:
             print(f"  (TikTok no respondió: {e})")
             continue
@@ -142,6 +144,7 @@ def main():
             print("▶ Actualizando estadísticas del panel")
             analitica.guardar_panel(tok["access_token"], historial, RAIZ / "data" / "videos.json")
             analitica.guardar_seguidores(tok["access_token"], RAIZ / "data" / "seguidores.json")
+            facebook.guardar(os.environ.get("FB_PAGE_TOKEN", ""), os.environ.get("FB_PAGE_ID", ""), RAIZ / "data" / "facebook.json")
             analitica.actualizar(tok["access_token"], historial, RAIZ / "data" / "rendimiento.json")
         except Exception as e:
             print(f"  (sin estadísticas: {e})")
