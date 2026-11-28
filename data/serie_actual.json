@@ -1,88 +1,93 @@
 {
-  "serie": "La Espada de la Cumbre Olvidada: El Despertar de Seo-yeon",
+  "serie": "El Heredero de la Espada de Sombra",
   "elenco": [
     {
-      "nombre": "Seo-yeon",
+      "nombre": "Jin-woo",
+      "genero": "M",
+      "rol": "Protagonista / Heredero despreciado",
+      "personalidad": "Calculador, estoico y ambicioso",
+      "aspecto": "Cabello negro azabache alborotado, ojos color ámbar penetrantes, viste túnicas de seda gris desgastada con detalles en plata."
+    },
+    {
+      "nombre": "Seo-ah",
       "genero": "F",
-      "rol": "Protagonista / Heredera secreta",
-      "personalidad": "Serena, reservada y letal",
-      "aspecto": "Cabello negro azabache largo recogido en una coleta alta, túnicas blancas con bordados de loto plateado, ojos color ámbar profundo"
+      "rol": "Primera seguidora / Espadachina errante",
+      "personalidad": "Leal, feroz y silenciosa",
+      "aspecto": "Cabello blanco largo recogido en una coleta alta, viste armadura de cuero rojo profundo y porta una espada curva doble."
     },
     {
-      "nombre": "Do-hyun",
+      "nombre": "Gran Maestro Kang",
       "genero": "M",
-      "rol": "Antagonista arrogante",
-      "personalidad": "Narcisista y cruel",
-      "aspecto": "Cabello corto castaño, vestiduras de seda púrpura con detalles dorados, abanico de hierro con filo oculto"
+      "rol": "Abuelo del protagonista / Dios de la Espada",
+      "personalidad": "Arrogante pero justo",
+      "aspecto": "Barba blanca larga, túnica blanca impecable con bordados de dragones dorados, sostiene un abanico de hierro."
     },
     {
-      "nombre": "Maestro Kang",
+      "nombre": "Lord Hwan",
       "genero": "M",
-      "rol": "Mentor retirado",
-      "personalidad": "Sabio y bromista",
-      "aspecto": "Barba blanca larga, túnica café desaliñada, sombrero de paja tradicional, bastón de bambú nudoso"
+      "rol": "Antagonista / Líder de la Alianza Murim",
+      "personalidad": "Manipulador y paranoico",
+      "aspecto": "Túnicas azul medianoche oscuras, máscara parcial de plata, cabello negro largo perfectamente peinado."
     }
   ],
-  "estilo_visual": "Estilo artístico manhwa de alta fidelidad con sombreado dramático, paleta de colores vibrantes en las peleas y efectos de partículas de energía (aura) intensos. Korean manhwa webtoon illustration, murim martial arts fantasy, dramatic lighting, glowing qi energy effects, sharp detailed line art, cinematic composition, vertical 9:16 panel",
+  "estilo_visual": "Estilo manhwa de alta fidelidad con iluminación cinematográfica dramática, paleta de colores de alto contraste, y efectos de partículas de energía (aura) intensos. Korean manhwa webtoon illustration, murim martial arts fantasy, dramatic lighting, glowing qi energy effects, sharp detailed line art, cinematic composition, vertical 9:16 panel",
   "hashtags": [
     "#manhwa",
     "#murim",
-    "#historiascoreanas",
-    "#artesmarciales",
-    "#recapmanhwa"
+    "#recapmanhwa",
+    "#poderoculto",
+    "#animeedit"
   ],
   "partes": [
     {
-      "titulo": "El descenso de la montaña prohibida",
-      "enfoque": "Seo-yeon baja al mundo exterior tras 15 años de entrenamiento, buscando respuestas sobre su linaje mientras oculta sus habilidades bajo ropas humildes."
+      "titulo": "El Desprecio del Santo de la Espada",
+      "enfoque": "Jin-woo es humillado en el banquete familiar por su falta de qi, pero despierta el Sistema de Legión Sagrada al tocar una espada antigua."
     },
     {
-      "titulo": "Humillación en la posada del Dragón",
-      "enfoque": "Do-hyun intenta forzar a Seo-yeon a ser su prometida frente a todos; ella finge debilidad mientras él subestima su presencia."
+      "titulo": "La Primera Leal",
+      "enfoque": "Jin-woo recluta a Seo-ah, una guerrera marginada, otorgándole una habilidad de sistema que la vuelve invencible; juntos derrotan a los matones del clan."
     },
     {
-      "titulo": "La técnica prohibida de los Nueve Lotos",
-      "enfoque": "Seo-yeon esquiva los ataques de los guardaespaldas de Do-hyun con movimientos imperceptibles, revelando solo una fracción de su velocidad."
+      "titulo": "La Sombra de la Secta de Sangre",
+      "enfoque": "Un espía del Culto Sagrado intenta asesinar a Jin-woo, pero descubre demasiado tarde que el 'inútil' tiene técnicas de contraataque prohibidas."
     },
     {
-      "titulo": "El desafío del abanico sangriento",
-      "enfoque": "Do-hyun, humillado tras la pelea anterior, contrata a una secta oscura para emboscar a Seo-yeon en el mercado nocturno."
+      "titulo": "El Desafío al Abuelo",
+      "enfoque": "El Gran Maestro Kang pone a prueba a Jin-woo; al usar la 'Espada de las Nueve Nubes' recién desbloqueada, el chico deja a todos en shock al igualar la fuerza del Dios de la Espada."
     },
     {
-      "titulo": "El despertar del aura plateada",
-      "enfoque": "Rodeada de enemigos, Seo-yeon libera su verdadero poder, transformando el mercado con una técnica de espada que corta el acero como si fuera papel."
+      "titulo": "La Traición en las Sombras",
+      "enfoque": "Los rivales internos del clan conspiran con el Bosque Verde para eliminar a Jin-woo, pero él usa su sistema para atraerlos a una emboscada fatal."
     },
     {
-      "titulo": "La verdad sobre el linaje caído",
-      "enfoque": "Seo-yeon descubre una carta antigua que vincula al clan de Do-hyun con la traición que obligó a su maestro a exiliarse años atrás."
+      "titulo": "El Miedo del Líder de la Alianza",
+      "enfoque": "Lord Hwan observa el ascenso de Jin-woo y decide que es una amenaza mayor que la Secta del Demonio, planeando una purga pública."
     },
     {
-      "titulo": "Duelo final en la cumbre del Palacio",
-      "enfoque": "Seo-yeon se infiltra en la sede del clan de Do-hyun para confrontarlo, dejando claro que nadie puede ignorar a la hija del Gran Maestro."
+      "titulo": "El despertar del soberano",
+      "enfoque": "Jin-woo revela su ejército de élite ante la Alianza Murim, desafiando a Lord Hwan en un duelo de vida o muerte frente a todo el mundo marcial."
     }
   ],
   "voces": {
-    "Seo-yeon": [
-      "es-MX-DaliaNeural",
-      "+0Hz"
-    ],
-    "Do-hyun": [
+    "Jin-woo": [
       "es-CO-GonzaloNeural",
       "+0Hz"
     ],
-    "Maestro Kang": [
+    "Seo-ah": [
+      "es-MX-DaliaNeural",
+      "+0Hz"
+    ],
+    "Gran Maestro Kang": [
       "es-AR-TomasNeural",
+      "+0Hz"
+    ],
+    "Lord Hwan": [
+      "es-VE-SebastianNeural",
       "+0Hz"
     ]
   },
-  "parte_actual": 7,
+  "parte_actual": 1,
   "resumenes": [
-    "Seo-yeon abandona su entrenamiento de 15 años en la montaña para descubrir la verdad de su linaje.",
-    "Do-hyun intenta humillar a Seo-yeon en la posada, sin saber que está provocando a una maestra oculta.",
-    "Seo-yeon humilla a los guardaespaldas de Do-hyun usando la técnica prohibida de los Nueve Lotos.",
-    "Do-hyun organiza una emboscada traicionera contra Seo-yeon en el mercado nocturno usando a asesinos de una secta oscura.",
-    "Seo-yeon libera su aura plateada en el mercado nocturno, derrotando a los asesinos de la secta oscura mientras Do-hyun observa con terror.",
-    "Seo-yeon descubre una carta antigua que revela que el clan de Do-hyun fue quien traicionó a su maestro.",
-    "Seo-yeon enfrenta a Do-hyun en el Palacio, reclamando justicia por la traición de su clan."
+    "Jin-woo es humillado en el banquete de la secta, pero al tocar una espada antigua, activa el sistema prohibido."
   ]
 }
