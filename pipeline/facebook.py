@@ -40,10 +40,10 @@ def _guardar(token: str, page_id: str, destino: Path) -> dict | None:
         return None
     reels = []
     d = _get(f"{page_id}/video_reels", token, limit=50,
-             fields="id,description,created_time,permalink_url,length,likes.summary(true).limit(0),comments.summary(true).limit(0)")
+             fields="id,title,description,picture,created_time,permalink_url,length,likes.summary(true).limit(0),comments.summary(true).limit(0)")
     for v in d.get("data", []):
         reels.append({
-            "id": v["id"], "titulo": (v.get("description") or "")[:120], "fecha": v.get("created_time"),
+            "id": v["id"], "titulo": (v.get("title") or v.get("description") or "")[:120], "miniatura": v.get("picture"), "fecha": v.get("created_time"),
             "url": "https://www.facebook.com" + v["permalink_url"] if str(v.get("permalink_url", "")).startswith("/") else v.get("permalink_url"),
             "duracion": v.get("length"), "vistas": _plays(v["id"], token),
             "likes": v.get("likes", {}).get("summary", {}).get("total_count", 0),
