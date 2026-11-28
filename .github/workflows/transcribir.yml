@@ -1,0 +1,30 @@
+name: Transcribir audio de referencia
+
+# Transcribe audio.mp3 de la rama "entrada" con Gemini (para analizar videos de referencia).
+on:
+  workflow_dispatch:
+
+jobs:
+  transcribir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: entrada
+      - run: pip install -q google-genai
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os
+          from google import genai
+          from google.genai import types
+          c = genai.Client()
+          audio = open("audio.mp3", "rb").read()
+          r = c.models.generate_content(model="gemini-3.1-flash-lite", contents=[
+              types.Part.from_bytes(data=audio, mime_type="audio/mpeg"),
+              "Transcribe literalmente todo lo que se dice en este audio en español, con marcas de tiempo aproximadas [mm:ss]. "
+              "Indica quién habla si se distingue (voz principal, otras voces) y describe brevemente música o efectos entre corchetes."])
+          print(r.text)
+          open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(r.text)
+          PY
