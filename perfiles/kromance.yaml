@@ -1,0 +1,23 @@
+# Perfil "kromance": K-dramas románticos (amor de infancia, destino, reencuentros, bodas, triángulos).
+# Se usa con:  python main.py --perfil kromance
+canal:
+  nicho: "K-dramas románticos cortos: amores de infancia separados por el destino, reencuentros, compromisos y bodas a punto de celebrarse, secretos familiares y decisiones del corazón"
+  estilo_visual: "cinematic Korean romance drama still, photorealistic, soft warm lighting, Seoul and Korean countryside (school yards, cherry blossoms, rainy streets, bridal shops, wedding halls, hospitals, cafes), emotional close-ups, shallow depth of field, vertical 9:16"
+  hashtags_base: ["#kdrama", "#dramacoreano", "#romance", "#minidrama", "#amordeinfancia", "#novela", "#parati"]
+  reglas_serie: |
+    - Protagonista mujer. Historia en dos tiempos: recuerdos de la infancia/adolescencia (promesas, un objeto simbólico
+      como una pulsera o una carta) y el presente.
+    - Los separa el destino, no la falta de amor: una mudanza forzada, una enfermedad, una deuda familiar, un malentendido
+      provocado por un tercero. Al final se revela la verdad de por qué se separaron.
+    - Se reencuentran cuando ella (o ambos) está a punto de casarse. El prometido/a no es un villano caricaturesco:
+      tiene sus propias razones, y eso hace más difícil la decisión.
+    - Escalada emocional: reencuentro inesperado, celos, recuerdos, la verdad oculta, la boda en peligro, decisión final.
+    - Nombres coreanos (Yoon Ha-eun, Seo Jun-ho, Lee Da-in, Choi Min-woo...). Personas y empresas ficticias.
+  reglas_parte: |
+    - Casi todo es DIÁLOGO (80% o más). El narrador solo abre con una frase corta y cierra en suspenso.
+    - Diálogos emotivos y naturales: miradas, silencios, frases que duelen ("¿Por qué no volviste?").
+    - Cada capítulo alterna un recuerdo de la infancia con una escena del presente que lo conecta.
+    - Cierre de cada capítulo con un gancho emocional (una revelación, una llamada, alguien que los ve juntos).
+    - Sin groserías ni contenido sexual explícito.
+serie:
+  partes: 8
