@@ -1,0 +1,86 @@
+{
+  "serie": "Ecos de Sal y Azahar: La Promesa del Mar",
+  "elenco": [
+    {
+      "nombre": "Yoon Ha-eun",
+      "genero": "F",
+      "rol": "Protagonista, diseñadora de novias",
+      "personalidad": "Soñadora, melancólica, leal",
+      "aspecto": "Cabello castaño largo con ondas suaves, ojos almendrados color avellana, suele vestir tonos crema y perla con encajes delicados."
+    },
+    {
+      "nombre": "Seo Jun-ho",
+      "genero": "M",
+      "rol": "Inversionista, antiguo amor de infancia",
+      "personalidad": "Reservado, intenso, atormentado",
+      "aspecto": "Cabello negro azabache estilo coreano moderno, ojos profundos y oscuros, viste siempre trajes sastreados en colores gris marengo o azul medianoche."
+    },
+    {
+      "nombre": "Choi Min-woo",
+      "genero": "M",
+      "rol": "Prometido de Ha-eun",
+      "personalidad": "Amable, protector, pragmático",
+      "aspecto": "Cabello corto impecable, rostro de facciones suaves y sonrisa cálida, viste camisas de lino claro y colores tierra."
+    }
+  ],
+  "estilo_visual": "Estilo cinematográfico de K-drama con iluminación cálida, filtros de ensueño, desenfoque de fondo (bokeh) y una paleta de colores basada en tonos arena, azul marino y blanco roto. cinematic Korean romance drama still, photorealistic, soft warm lighting, Seoul and Korean countryside (school yards, cherry blossoms, rainy streets, bridal shops, wedding halls, hospitals, cafes), emotional close-ups, shallow depth of field, vertical 9:16",
+  "hashtags": [
+    "#kdramaenespañol",
+    "#romancecoreano",
+    "#historiasdeamor",
+    "#dramaromantico",
+    "#reencuentro"
+  ],
+  "partes": [
+    {
+      "titulo": "El pacto de la pulsera",
+      "enfoque": "Ha-eun recuerda la promesa en la playa bajo el atardecer, donde Jun-ho le entrega una pulsera de conchas antes de desaparecer sin rastro tras la quiebra de su familia."
+    },
+    {
+      "titulo": "La prueba del vestido",
+      "enfoque": "Quince años después, Ha-eun ajusta un vestido de novia frente al espejo cuando un nuevo inversionista entra a la tienda: es Jun-ho, quien no la reconoce o finge no hacerlo."
+    },
+    {
+      "titulo": "Un extraño en mi vida",
+      "enfoque": "Jun-ho comienza a frecuentar el taller de Ha-eun, despertando sospechas en Min-woo, quien empieza a notar la incomodidad y los nervios de su prometida."
+    },
+    {
+      "titulo": "El peso de los recuerdos",
+      "enfoque": "Jun-ho le devuelve a Ha-eun un objeto de su infancia que ella creía perdido, forzando una confrontación emocional donde la tensión del pasado estalla."
+    },
+    {
+      "titulo": "La sombra del pasado",
+      "enfoque": "Ha-eun descubre una carta antigua guardada por su madre y sospecha que la desaparición de Jun-ho hace años no fue una coincidencia, sino un acto deliberado."
+    },
+    {
+      "titulo": "Dilema frente al altar",
+      "enfoque": "A pocos días de la boda, Jun-ho revela la verdad: la madre de Ha-eun pagó a su familia para que se fueran, amenazándolos con destruir el futuro de la joven."
+    },
+    {
+      "titulo": "La lealtad en juego",
+      "enfoque": "Min-woo descubre la verdad y, lejos de ser un villano, le da a Ha-eun la libertad de elegir, demostrando que su amor también es puro pero quizás no es el que ella necesita."
+    },
+    {
+      "titulo": "La decisión del corazón",
+      "enfoque": "Ha-eun se encuentra frente a la puerta de la iglesia, debiendo decidir entre la seguridad de su vida actual o el amor inconcluso que la pulsera de conchas aún simboliza."
+    }
+  ],
+  "voces": {
+    "Yoon Ha-eun": [
+      "es-MX-DaliaNeural",
+      "+0Hz"
+    ],
+    "Seo Jun-ho": [
+      "es-CO-GonzaloNeural",
+      "+0Hz"
+    ],
+    "Choi Min-woo": [
+      "es-AR-TomasNeural",
+      "+0Hz"
+    ]
+  },
+  "parte_actual": 1,
+  "resumenes": [
+    "Ha-eun recuerda la promesa de infancia con Jun-ho en la playa justo cuando su presente comienza a desmoronarse."
+  ]
+}
