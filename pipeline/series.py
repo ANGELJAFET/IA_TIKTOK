@@ -107,15 +107,6 @@ def agrupar(raiz: Path) -> dict:
         if r["id"] in asign_fb or (r.get("titulo") or "").strip(): continue
         a = por_historial(r.get("duracion"), _ts(r.get("fecha") or ""), ocup_fb, False)
         if a: asign_fb[r["id"]] = a; ocup_fb.add(a)
-    for r in sorted(reels, key=lambda r: r.get("fecha") or ""):
-        if r["id"] in asign_fb or not r.get("duracion") or (r.get("titulo") or "").strip():
-            continue
-        cand = [(abs((v.get("duracion") or 0) - r["duracion"]), v) for v in vids
-                if v["id"] in asign_tt and v["id"] not in usados and abs((v.get("duracion") or 0) - r["duracion"]) < 0.8]
-        if cand:
-            v = min(cand, key=lambda c: (c[0], -c[1].get("fecha", 0)))[1]
-            usados.add(v["id"]); asign_fb[r["id"]] = asign_tt[v["id"]]
-
     series = {}
     def fila(s):
         return series.setdefault(s, {"serie": s, "categoria": categorias.get(s, "📦 Otros"), "partes": set(),
