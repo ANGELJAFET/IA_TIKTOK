@@ -38,17 +38,31 @@ def _guardar(token: str, page_id: str, destino: Path) -> dict | None:
     if "error" in info:
         print(f"  (Facebook no disponible: {info['error'].get('message')})")
         return None
-    reels = []
-    d = _get(f"{page_id}/video_reels", token, limit=50,
-             fields="id,title,description,picture,created_time,permalink_url,length,likes.summary(true).limit(0),comments.summary(true).limit(0)")
-    for v in d.get("data", []):
-        reels.append({
-            "id": v["id"], "titulo": (v.get("title") or v.get("description") or "")[:120], "miniatura": v.get("picture"), "fecha": v.get("created_time"),
-            "url": "https://www.facebook.com" + v["permalink_url"] if str(v.get("permalink_url", "")).startswith("/") else v.get("permalink_url"),
-            "duracion": v.get("length"), "vistas": _plays(v["id"], token),
-            "likes": v.get("likes", {}).get("summary", {}).get("total_count", 0),
-            "comentarios": v.get("comments", {}).get("summary", {}).get("total_count", 0),
-        })
+    reels, vistos = [], set()
+    campos = "id,title,description,picture,created_time,permalink_url,length,likes.summary(true).limit(0),comments.summary(true).limit(0)"
+    # Reels y también videos subidos como publicación normal; con paginación
+    for edge in ("video_reels", "videos"):
+        d = _get(f"{page_id}/{edge}", token, limit=50, fields=campos)
+        paginas = 0
+        while True:
+            for v in d.get("data", []):
+                if v["id"] in vistos:
+                    continue
+                vistos.add(v["id"])
+                reels.append({
+                    "id": v["id"], "titulo": (v.get("title") or v.get("description") or "")[:120], "miniatura": v.get("picture"), "fecha": v.get("created_time"),
+                    "url": "https://www.facebook.com" + v["permalink_url"] if str(v.get("permalink_url", "")).startswith("/") else v.get("permalink_url"),
+                    "duracion": v.get("length"), "vistas": _plays(v["id"], token), "tipo": "reel" if edge == "video_reels" else "video",
+                    "likes": v.get("likes", {}).get("summary", {}).get("total_count", 0),
+                    "comentarios": v.get("comments", {}).get("summary", {}).get("total_count", 0),
+                })
+            sig = d.get("paging", {}).get("next")
+            paginas += 1
+            if not sig or paginas >= 10:
+                break
+            d = requests.get(sig, timeout=30).json()
+        if "error" in d:
+            print(f"  (Facebook {edge}: {d['error'].get('message')})")
     ahora = int(datetime.now(timezone.utc).timestamp())
     hist = json.loads(destino.read_text(encoding="utf-8")) if destino.exists() else {"puntos": []}
     seg = info.get("followers_count") or info.get("fan_count") or 0
