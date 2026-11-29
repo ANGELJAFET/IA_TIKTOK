@@ -30,9 +30,19 @@ def agrupar(raiz: Path) -> dict:
             categorias[s] = PERFIL_CAT[h["perfil"]]
     nombres = sorted({h["serie"] for h in hist if h.get("serie")} | set(categorias), key=len, reverse=True)
 
+    # También se reconoce el nombre corto (lo que va antes de ":"), ej. "Ecos de Sal y Azahar"
+    cortos = {}
+    for n in nombres:
+        c = n.split(":")[0].strip()
+        if c != n and len(c) >= 10:
+            cortos.setdefault(c.lower(), n)
+
     def serie_de_titulo(t: str):
         for n in nombres:
             if n and n.lower() in t.lower():
+                return n
+        for c, n in sorted(cortos.items(), key=lambda x: -len(x[0])):
+            if c in t.lower():
                 return n
         for palabra, s in cat.get("palabras", {}).items():
             if palabra.lower() in t.lower():
