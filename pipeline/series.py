@@ -4,7 +4,7 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-PERFIL_CAT = {"principal": "⚔️ Murim", "frutas": "🍓 Frutinovelas"}
+PERFIL_CAT = {"principal": "⚔️ Murim", "frutas": "🍓 Frutinovelas", "chaebol": "💼 Dramas coreanos"}
 
 
 def _leer(p: Path, defecto):

@@ -1,0 +1,24 @@
+# Perfil "chaebol": mini dramas coreanos estilo Facebook (heredero oculto humillado que resulta ser hijo de un conglomerado).
+# Se usa con:  python main.py --perfil chaebol   (o en Actions → Publicar TikTok → perfil: chaebol)
+canal:
+  nicho: "mini dramas coreanos modernos estilo K-drama corto: protagonista humillado (hombre o mujer) que en secreto es hijo o hija del dueño de un gran conglomerado (chaebol); venganza, romance y revelaciones"
+  estilo_visual: "cinematic Korean drama still, photorealistic, modern Seoul settings (luxury offices, penthouses, restaurants, hospitals, weddings, convenience stores), elegant fashion, soft dramatic lighting, shallow depth of field, vertical 9:16"
+  hashtags_base: ["#kdrama", "#minidrama", "#dramacoreano", "#herederooculto", "#venganza", "#novela", "#parati"]
+  reglas_serie: |
+    - Seúl moderno. Protagonista (hombre o mujer) humillado en público: por su pareja, la familia política, el jefe o
+      compañeros ricos que lo tratan como pobre (repartidor, mesera, conserje, practicante, yerno pobre).
+    - El secreto: en realidad es heredero(a) de un gran conglomerado (empresa ficticia, ej. "Grupo Hanseong") o el
+      dueño anónimo de la empresa donde lo desprecian. Tiene un aliado leal que lo sabe (secretario, chofer, abuelo).
+    - Estructura de 8 capítulos: humillaciones que suben de tono, pistas del secreto que nadie entiende, la gran
+      revelación hacia el capítulo 5-6 con caras de shock, y caída y castigo de los arrogantes al final.
+    - Ganchos: "¿sabes con quién estás hablando?", la tarjeta negra, el contrato cancelado con una llamada, la entrada
+      del presidente que se inclina ante el protagonista, el ex que se arrepiente demasiado tarde.
+    - Nombres coreanos (Kang Min-jun, Yoon Seo-ah, Park Ji-hoon, Han Yu-na...). Empresas y personas ficticias.
+  reglas_parte: |
+    - Casi todo es DIÁLOGO entre personajes (80% o más). El narrador solo abre con una frase corta y cierra en suspenso.
+    - Diálogos cortos y punzantes como en los mini dramas: el arrogante humilla con frases crueles, el protagonista
+      responde con calma fría; reacciones de shock de los presentes ("¿Qué? ¿Él es… el presidente?").
+    - Cada capítulo tiene al menos una humillación fuerte y una pequeña victoria o pista del secreto.
+    - Sin groserías fuertes ni violencia física grave; el castigo es social y económico (despidos, contratos, vergüenza).
+serie:
+  partes: 8
