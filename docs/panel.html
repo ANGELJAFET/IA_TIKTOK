@@ -351,8 +351,10 @@ function facebook(fb, cfg, ser){
         <div class="muted">${falta?`Faltan ${nf.format(falta)} · unas ${nf.format(Math.ceil(falta/dias))} vistas por día durante ${dias} días`:'✅ Meta cumplida'}</div></div>`; })()}
     <p class="note">Ganancia estimada a ${usd.format(cfg.fbrpm)} por 1000 vistas. Solo cobras si la página está en el programa de monetización de Facebook.</p>`;
   el.innerHTML=`
-    ${reels.length?`<div class="fbl">${reels.slice(0,20).map((r,i)=>{
-        const n=nombres[i], max=Math.max(1,...reels.map(x=>x.vistas||0)), pct=((r.vistas||0)/max*100).toFixed(1);
+    ${(()=>{ if(!reels.length) return '<div class="empty">Aún no hay Reels en la página.</div>';
+      const max=Math.max(1,...reels.map(x=>x.vistas||0));
+      const tarjeta=(r,i)=>{
+        const n=nombres[i], pct=((r.vistas||0)/max*100).toFixed(1);
         const dur=r.duracion?Math.floor(r.duracion/60)+':'+String(Math.round(r.duracion%60)).padStart(2,'0'):'';
         return `<a class="fbr" href="${esc(r.url||'#')}" target="_blank" rel="noopener">
           ${r.miniatura?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(r.miniatura)}" alt="" onerror="this.outerHTML='<div class=ph>🎬</div>'">`:'<div class="ph">🎬</div>'}
@@ -360,7 +362,11 @@ function facebook(fb, cfg, ser){
             <div class="muted">${r.fecha?fecha(Date.parse(r.fecha)/1000):''}${dur?' · '+dur:''}</div>
             <div class="barra"><i style="width:${pct}%"></i></div>
             <div class="s"><span>👁 ${r.vistas==null?'—':nf.format(r.vistas)}</span><span>❤ ${nf.format(r.likes||0)}</span><span>💬 ${nf.format(r.comentarios||0)}</span><span>💵 ${r.vistas==null?'—':usd.format(r.vistas/1000*cfg.fbrpm)}</span></div>
-          </div></a>`;}).join('')}</div>`:'<div class="empty">Aún no hay Reels en la página.</div>'}`;
+          </div></a>`;};
+      const todas=reels.map(tarjeta), N=10;
+      return `<div class="muted" style="margin-bottom:8px">${reels.length} videos en la página</div><div class="fbl">${todas.slice(0,N).join('')}</div>`+
+        (todas.length>N?`<details class="det"><summary>Ver los otros ${todas.length-N}</summary><div class="fbl" style="margin-top:8px">${todas.slice(N).join('')}</div></details>`:'');
+    })()}`;
 }
 
 function chart(videos){
