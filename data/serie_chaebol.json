@@ -1,0 +1,97 @@
+{
+  "serie": "Bajo la Máscara de Repartidor: El Heredero de Hanseong",
+  "elenco": [
+    {
+      "nombre": "Kang Min-jun",
+      "genero": "M",
+      "rol": "Protagonista / Heredero encubierto",
+      "personalidad": "Humilde, paciente, estoico ante el desprecio.",
+      "aspecto": "Cabello negro lacio peinado hacia un lado, viste una chaqueta de repartidor desgastada color naranja, ojos intensos y profundos."
+    },
+    {
+      "nombre": "Yoon Seo-ah",
+      "genero": "F",
+      "rol": "Ex novia arrogante",
+      "personalidad": "Superficial, calculadora, obsesionada con el estatus.",
+      "aspecto": "Cabello largo castaño con ondas, viste siempre ropa de marca lujosa con colores pasteles, maquillaje perfecto, joyas ostentosas."
+    },
+    {
+      "nombre": "Secretario Choi",
+      "genero": "M",
+      "rol": "Aliado leal",
+      "personalidad": "Serio, impecable, siempre en las sombras.",
+      "aspecto": "Cabello engominado hacia atrás, usa siempre trajes de sastre color gris oscuro, anteojos de marco delgado."
+    },
+    {
+      "nombre": "Han Yu-na",
+      "genero": "F",
+      "rol": "Aliada bondadosa",
+      "personalidad": "Trabajadora, honesta, la única que lo valoró como pobre.",
+      "aspecto": "Cabello negro corto estilo bob, viste uniformes de trabajo sencillos, expresión dulce y mirada natural."
+    }
+  ],
+  "estilo_visual": "Estilo cinemático de K-drama de alto presupuesto, con iluminación urbana de neón, colores vibrantes y encuadres dramáticos en primer plano. cinematic Korean drama still, photorealistic, modern Seoul settings (luxury offices, penthouses, restaurants, hospitals, weddings, convenience stores), elegant fashion, soft dramatic lighting, shallow depth of field, vertical 9:16",
+  "hashtags": [
+    "#kdramareal",
+    "#venganza",
+    "#herederooculto",
+    "#minidrama",
+    "#seul"
+  ],
+  "partes": [
+    {
+      "titulo": "La humillación en la cena",
+      "enfoque": "Min-jun es humillado por Seo-ah y sus padres en un restaurante exclusivo, donde lo obligan a pagar una cuenta que no puede costear."
+    },
+    {
+      "titulo": "El repartidor no es bienvenido",
+      "enfoque": "Min-jun entrega un pedido en la empresa donde trabaja Seo-ah, donde es obligado a entrar por la puerta trasera y humillado por sus colegas."
+    },
+    {
+      "titulo": "La lealtad de la sombra",
+      "enfoque": "El Secretario Choi aparece en una calle oscura para entregarle a Min-jun un documento secreto, confirmando que la prueba de humildad está por terminar."
+    },
+    {
+      "titulo": "El desprecio en la gala",
+      "enfoque": "Seo-ah organiza una fiesta benéfica y expulsa a Min-jun frente a todos, pero Yu-na intenta defenderlo y es maltratada también."
+    },
+    {
+      "titulo": "La llamada que cambió todo",
+      "enfoque": "Min-jun recibe una llamada del presidente del Grupo Hanseong; en medio de la humillación, él responde con una calma aterradora."
+    },
+    {
+      "titulo": "La revelación de la tarjeta negra",
+      "enfoque": "Durante una reunión de negocios, Min-jun deja caer su billetera revelando la tarjeta negra ilimitada del Grupo Hanseong ante la mirada atónita de todos."
+    },
+    {
+      "titulo": "La caída de los arrogantes",
+      "enfoque": "El Secretario Choi llega al lugar con un equipo legal, cancelando todos los contratos de la familia de Seo-ah en tiempo real."
+    },
+    {
+      "titulo": "El precio de la soberbia",
+      "enfoque": "Seo-ah ruega perdón de rodillas mientras Min-jun se retira con Yu-na, dejando a los arrogantes en la ruina total."
+    }
+  ],
+  "voces": {
+    "Kang Min-jun": [
+      "es-CO-GonzaloNeural",
+      "+0Hz"
+    ],
+    "Yoon Seo-ah": [
+      "es-MX-DaliaNeural",
+      "+0Hz"
+    ],
+    "Secretario Choi": [
+      "es-AR-TomasNeural",
+      "+0Hz"
+    ],
+    "Han Yu-na": [
+      "es-CO-SalomeNeural",
+      "+2Hz"
+    ]
+  },
+  "parte_actual": 1,
+  "resumenes": [
+    "Kang Min-jun es humillado por su ex novia Yoon Seo-ah en una cena de alta sociedad, sin que ellos sospechen su verdadera identidad."
+  ]
+}
