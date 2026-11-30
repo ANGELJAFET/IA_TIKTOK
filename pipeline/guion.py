@@ -43,7 +43,7 @@ Partes anteriores (para continuidad, no las repitas): {anteriores}
 Adelanto de la siguiente parte: {siguiente}
 
 Reglas:
-- Exactamente {escenas} escenas. Narración total de AL MENOS {palabras} palabras (el video debe durar más de 1 minuto), unas 30 palabras por escena.
+- Exactamente {escenas} escenas. Narración total de AL MENOS {palabras} palabras (el video debe durar más de 1 minuto), unas {por_escena} palabras por escena. Cuenta las palabras: no te quedes corto.
 {reglas_lineas}
   Usa en "quien" exactamente "Narrador" o el "nombre" de un personaje del elenco.
 {reglas_parte}
@@ -162,13 +162,14 @@ def generar_parte(client: genai.Client, cfg: dict, plan: dict) -> dict:
         anteriores=" | ".join(plan["resumenes"]) or "ninguna (esta es la primera parte)",
         siguiente="ninguna — este es el final" if ultima else plan["partes"][n]["titulo"],
         escenas=v["escenas"], palabras=v["palabras_objetivo"], estilo=plan["estilo_visual"],
+        por_escena=max(30, v["palabras_objetivo"] // max(1, v["escenas"])),
         reglas_lineas=_reglas_lineas(cfg, n),
         elenco=json.dumps(plan.get("elenco", []), ensure_ascii=False),
         nicho=cfg["canal"]["nicho"],
         reglas_parte=cfg["canal"].get("reglas_parte", "").rstrip(),
         cierre=_cierre(cfg, n, ultima),
     )
-    minimo = int(v["palabras_objetivo"] * 0.9)
+    minimo = int(v["palabras_objetivo"] * (0.9 if v["palabras_objetivo"] <= 250 else 0.75))
     palabras = lambda d: sum(len((e.get("narracion") or " ".join(l.get("texto", "") for l in e.get("lineas", []))).split())
                              for e in d.get("escenas", []))
     g = _pedir_json(client, cfg["modelos"]["texto"], prompt,
