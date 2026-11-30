@@ -36,6 +36,9 @@ serie:
 
 # ===== Llamado a la acción al final de cada video =====
 cta:
+  # Anuncio en todos los videos: a la mitad y al final
+  mitad: "Deja tu like y comenta qué harías tú"
+  final: "Like · Comenta · Sigue la página"
   comentar_parte: true   # pide comentar "PARTE N"   # "Comenta PARTE 2 si la quieres" -> más comentarios = más alcance
   # Cuando tengas Ko-fi/Buy Me a Coffee en tu bio (TikTok pide 1,000 seguidores para poner enlaces),
   # escribe aquí la frase, p. ej.: "Want more series? Support the channel, link in bio."

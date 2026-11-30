@@ -146,8 +146,14 @@ def montar(trabajo: Path, escenas: list[dict], cfg: dict, carpeta_musica: Path,
     textos = []
     if texto_inicio:
         textos.append((0, 2.8, texto_inicio))
+    # Anuncio fijo: a la mitad y al final (pedir like, seguir y comentar)
+    cta = cfg.get("cta", {})
+    mitad = cta.get("mitad", "Deja tu like y comenta qué harías tú")
+    if mitad and total > 40:
+        textos.append((total * 0.5, total * 0.5 + 4.0, mitad))
     if texto_final:
-        textos.append((max(0, total - 3.5), total, texto_final))
+        extra = cta.get("final", "Like · Comenta · Sigue la página")
+        textos.append((max(0, total - 4.5), total, texto_final + (r"\N" + extra if extra else "")))
     subtitulos_ass(palabras, trabajo / "subs.ass", v["ancho"], v["alto"], textos=textos)
 
     musicas = sorted(carpeta_musica.glob("*.mp3")) if carpeta_musica.exists() else []

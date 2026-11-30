@@ -258,7 +258,7 @@ def main():
     n, tot = g.get("parte", 1), g.get("total", 7)
     final = montaje.montar(trabajo, escenas, cfg, RAIZ / "assets" / "musica",
                            texto_inicio=f"Parte {n}" if sin_narrador else "",
-                           texto_final=(f"Sígueme para la parte {n + 1}" if n < tot else "Sígueme para la próxima")
+                           texto_final=(f"Sigue la página para la parte {n + 1}" if n < tot else "Sigue la página para la próxima")
                            if sin_narrador else "")
     dur = montaje.duracion(final)
     print(f"  video listo: {final} ({dur:.1f}s)")
