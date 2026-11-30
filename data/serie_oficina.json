@@ -1,0 +1,97 @@
+{
+  "serie": "El Heredero en el Piso 3: Sombras de Daemyung",
+  "elenco": [
+    {
+      "nombre": "Lee Do-hyun (Kim Do-hyun)",
+      "genero": "M",
+      "rol": "Protagonista / Heredero encubierto",
+      "personalidad": "Estoico, analítico, paciente pero implacable ante la injusticia",
+      "aspecto": "Cabello negro azabache ligeramente despeinado, viste camisas blancas básicas mal ajustadas, ojos profundos, mirada fría y calculadora."
+    },
+    {
+      "nombre": "Han Ji-woo",
+      "genero": "F",
+      "rol": "Interés romántico / Empleada de confianza",
+      "personalidad": "Empática, trabajadora, observadora y honesta",
+      "aspecto": "Cabello largo castaño recogido en una coleta baja, blusa azul pastel, lentes de marco fino, siempre carga un cuaderno de notas."
+    },
+    {
+      "nombre": "Park Sang-chul",
+      "genero": "M",
+      "rol": "Antagonista / Jefe de departamento corrupto",
+      "personalidad": "Arrogante, abusivo y codicioso",
+      "aspecto": "Cabello engominado con raya al lado, traje gris oscuro de corte barato, rostro rojizo, siempre usa un reloj dorado llamativo."
+    },
+    {
+      "nombre": "Choi Tae-min",
+      "genero": "M",
+      "rol": "Antagonista secundario / Compañero arrogante",
+      "personalidad": "Narcisista, clasista y manipulador",
+      "aspecto": "Cabello rubio cenizo estilizado, viste ropa de marca muy visible, siempre lleva el celular en la mano, sonrisa burlona permanente."
+    }
+  ],
+  "estilo_visual": "Cinematografía estilo dorama coreano con iluminación de alto contraste, tonos fríos en oficina y cálidos en momentos de romance, con grano de película sutil. cinematic Korean drama still, photorealistic, modern Seoul settings (luxury offices, penthouses, restaurants, hospitals, weddings, convenience stores), elegant fashion, soft dramatic lighting, shallow depth of field, vertical 9:16",
+  "hashtags": [
+    "#DoramaViral",
+    "#HerederoOculto",
+    "#VidaDeOficina",
+    "#LeeDoHyun",
+    "#DramaCoreano"
+  ],
+  "partes": [
+    {
+      "titulo": "Parte 1: El nuevo del servicio",
+      "enfoque": "Do-hyun entra como empleado básico, es humillado por Park y Tae-min, pero Ji-woo le ofrece ayuda mientras descubre facturas sospechosas."
+    },
+    {
+      "titulo": "Parte 2: El error provocado",
+      "enfoque": "Park intenta culpar a Do-hyun por una pérdida de archivos vitales, pero Do-hyun logra rastrear la huella digital del sabotaje."
+    },
+    {
+      "titulo": "Parte 3: La sospecha de Ji-woo",
+      "enfoque": "Ji-woo descubre a Do-hyun con una tarjeta de acceso negra y él debe inventar una excusa desesperada mientras ella empieza a dudar."
+    },
+    {
+      "titulo": "Parte 4: El secretario traicionado",
+      "enfoque": "El secretario Yoon se acerca demasiado a Do-hyun en la cafetería, obligando a Do-hyun a usar un tono de autoridad que deja a todos en shock."
+    },
+    {
+      "titulo": "Parte 5: La trampa de Tae-min",
+      "enfoque": "Tae-min organiza una fiesta privada para impresionar al 'futuro heredero' sin saber que el heredero real lo está observando desde un rincón."
+    },
+    {
+      "titulo": "Parte 6: Auditoría relámpago",
+      "enfoque": "El presidente llega de sorpresa. Park intenta ocultar las pruebas, pero Do-hyun filtra los documentos al sistema central frente a todos."
+    },
+    {
+      "titulo": "Parte 7: La caída del jefe",
+      "enfoque": "La corrupción de Park queda expuesta. Do-hyun toma control del departamento por un minuto, revelando su mirada de hielo ante los que lo humillaron."
+    },
+    {
+      "titulo": "Parte 8: El heredero se revela",
+      "enfoque": "Do-hyun se quita la fachada frente a Ji-woo y el resto de la oficina, reclamando su lugar en Daemyung mientras los culpables son arrestados."
+    }
+  ],
+  "voces": {
+    "Lee Do-hyun (Kim Do-hyun)": [
+      "es-CO-GonzaloNeural",
+      "+0Hz"
+    ],
+    "Han Ji-woo": [
+      "es-MX-DaliaNeural",
+      "+0Hz"
+    ],
+    "Park Sang-chul": [
+      "es-AR-TomasNeural",
+      "+0Hz"
+    ],
+    "Choi Tae-min": [
+      "es-VE-SebastianNeural",
+      "+0Hz"
+    ]
+  },
+  "parte_actual": 1,
+  "resumenes": [
+    "Do-hyun comienza su infiltración en Daemyung, enfrentando el abuso de sus jefes mientras Ji-woo descubre secretos financieros ocultos."
+  ]
+}
