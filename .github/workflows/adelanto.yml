@@ -1,0 +1,52 @@
+name: Generar adelanto
+# Genera imagen + voz del adelanto de una parte (para agregarlo a un video ya hecho). Resultado en la rama "entrega".
+on:
+  workflow_dispatch:
+    inputs:
+      perfil:
+        description: "perfil (vacío = principal)"
+        required: false
+      parte:
+        description: "número de la parte a anunciar (ej. 3)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  adelanto:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          PERFIL: ${{ inputs.perfil }}
+          PARTE: ${{ inputs.parte }}
+        run: |
+          mkdir -p out
+          python3 - <<'PY'
+          import json, os, yaml
+          from pathlib import Path
+          from google import genai
+          from pipeline import imagenes, voz
+          cfg = yaml.safe_load(open("config.yaml"))
+          perfil = os.environ.get("PERFIL") or ""
+          if perfil:
+              extra = yaml.safe_load(open(f"perfiles/{perfil}.yaml"))
+              for k, v in extra.items():
+                  cfg[k] = {**cfg[k], **v} if isinstance(v, dict) and isinstance(cfg.get(k), dict) else v
+          plan = json.load(open(f"data/serie_{perfil}.json" if perfil else "data/serie_actual.json"))
+          sig = plan["partes"][int(os.environ["PARTE"]) - 1]
+          c = genai.Client()
+          imagenes.generar_imagen(c, cfg["modelos"]["imagen"],
+              f"{plan.get('estilo_visual', '')}. Dramatic teaser shot for the next episode: {sig.get('enfoque', sig['titulo'])}. No text.", Path("out/img_avance"))
+          linea = f"En la próxima parte: {sig['titulo']}. Dale like, comenta y sigue la página para no perdértela."
+          pal = voz.narrar_escena([{"quien": "Narrador", "texto": linea}], plan.get("voces") or {}, cfg["voz"]["nombre"], cfg["voz"]["velocidad"], Path("out/voz_avance.mp3"))
+          json.dump({"titulo": sig["titulo"], "palabras": pal}, open("out/avance.json", "w"), ensure_ascii=False)
+          PY
+          cd out && git init -q && git checkout -q -b entrega
+          git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Adelanto" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" entrega
