@@ -1,3 +1,4 @@
+import re
 """Pipeline completo: serie de 7 partes → guion → imágenes → voz → montaje → TikTok.
 
     python main.py                 # genera y publica
@@ -278,7 +279,8 @@ def main():
             linea = f"En la próxima parte: {sig['titulo']}. Dale like, comenta y sigue la página para no perdértela."
             pal = voz.narrar_escena([{"quien": "Narrador", "texto": linea}], plan["voces"], cfg["voz"]["nombre"],
                                     cfg["voz"]["velocidad"], mp3)
-            escenas.append({"imagen": img, "tipo": tipo, "audio": mp3, "palabras": pal, "avance": sig["titulo"]})
+            escenas.append({"imagen": img, "tipo": tipo, "audio": mp3, "palabras": pal,
+                            "avance": re.sub(r"^\s*Parte\s*\d+\s*[:.\-—]\s*", "", sig["titulo"])})
         except Exception as err:
             print(f"  adelanto omitido: {err}")
 
