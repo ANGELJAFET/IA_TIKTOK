@@ -118,6 +118,7 @@ def montar(trabajo: Path, escenas: list[dict], cfg: dict, carpeta_musica: Path,
     """escenas: [{'imagen': Path, 'audio': Path, 'palabras': [...]}, ...]"""
     v = cfg["video"]
     segmentos, palabras, t = [], [], 0.0
+    avance = None  # (inicio, fin, título) del adelanto de la siguiente parte
     for i, e in enumerate(escenas):
         seg = trabajo / f"seg_{i:02d}.mp4"
         if e.get("tipo") == "video":
@@ -125,6 +126,8 @@ def montar(trabajo: Path, escenas: list[dict], cfg: dict, carpeta_musica: Path,
         else:
             dur = segmento(e["imagen"], e["audio"], seg, v, i)
         palabras += [(a + t, b + t, txt) for a, b, txt in e["palabras"]]
+        if e.get("avance"):
+            avance = (t, t + dur, e["avance"])
         t += dur
         segmentos.append(seg)
 
@@ -151,8 +154,11 @@ def montar(trabajo: Path, escenas: list[dict], cfg: dict, carpeta_musica: Path,
     mitad = cta.get("mitad", "Deja tu like y comenta qué harías tú")
     if mitad and total > 40:
         textos.append((total * 0.5, total * 0.5 + 4.0, mitad))
-    if texto_final:
-        extra = cta.get("final", "Like · Comenta · Sigue la página")
+    extra = cta.get("final", "Like · Comenta · Sigue la página")
+    if avance:
+        ini, fin, titulo = avance
+        textos.append((ini, total, "Próxima parte:" + r"\N" + titulo + (r"\N" + extra if extra else "")))
+    elif texto_final:
         textos.append((max(0, total - 4.5), total, texto_final + (r"\N" + extra if extra else "")))
     subtitulos_ass(palabras, trabajo / "subs.ass", v["ancho"], v["alto"], textos=textos)
 
