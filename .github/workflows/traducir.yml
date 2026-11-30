@@ -1,0 +1,47 @@
+name: Traducir al inglés
+# Crea la versión en inglés de partes ya generadas (por ID de ejecución). Resultado en la rama "entrega".
+on:
+  workflow_dispatch:
+    inputs:
+      run_ids:
+        description: "IDs de ejecuciones de Publicar TikTok, separados por espacio"
+        required: true
+      perfil:
+        description: "perfil (vacío = principal)"
+        required: false
+permissions:
+  contents: write
+  actions: read
+jobs:
+  traducir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+      - run: pip install -q -r requirements.txt
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p guiones
+          i=0
+          for RID in ${{ inputs.run_ids }}; do
+            gh run download "$RID" -R "${{ github.repository }}" -D "dl$i"
+            cp "$(find dl$i -name guion.json | head -1)" "guiones/g$i.json"; i=$((i+1))
+          done
+          ls guiones
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          PERFIL="${{ inputs.perfil }}"
+          python tools/traducir.py ${PERFIL:+--perfil $PERFIL} --guiones guiones/*.json
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out && cp salida_en/*.mp4 salida_en/*.json out/
+          cd out && git init -q && git checkout -q -b entrega
+          git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Versión en inglés" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" entrega

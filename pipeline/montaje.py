@@ -157,7 +157,7 @@ def montar(trabajo: Path, escenas: list[dict], cfg: dict, carpeta_musica: Path,
     extra = cta.get("final", "Like · Comenta · Sigue la página")
     if avance:
         ini, fin, titulo = avance
-        textos.append((ini, total, "Próxima parte:" + r"\N" + titulo + (r"\N{\fs60}" + extra if extra else "")))
+        textos.append((ini, total, cta.get("proxima", "Próxima parte:") + r"\N" + titulo + (r"\N{\fs60}" + extra if extra else "")))
     elif texto_final:
         textos.append((max(0, total - 4.5), total, texto_final + (r"\N" + extra if extra else "")))
     subtitulos_ass(palabras, trabajo / "subs.ass", v["ancho"], v["alto"], textos=textos)
