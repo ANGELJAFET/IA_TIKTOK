@@ -105,6 +105,7 @@ def main():
     ap.add_argument("--tema")
     ap.add_argument("--solo-estadisticas", action="store_true", help="solo actualiza los datos del panel")
     ap.add_argument("--perfil", default="", help="perfil de perfiles/<nombre>.yaml (ej. frutas)")
+    ap.add_argument("--nota", default=os.environ.get("NOTA", ""), help="indicación extra solo para esta parte (ej. dónde debe empezar)")
     ap.add_argument("--bucle", type=int, default=0, help="con --solo-estadisticas: repite cada 60 s durante N minutos")
     ap.add_argument("--resubir", help="carpeta con final.mp4 y guion.json de un intento anterior: lo sube sin generar")
     args = ap.parse_args()
@@ -208,6 +209,10 @@ def main():
         plan = guion.planear_serie(client, cfg, tema, series_previas, aprendizaje)
         print(f"  serie: {plan['serie']} ({len(plan['partes'])} partes)")
     print(f"▶ Guion parte {plan['parte_actual'] + 1}/{len(plan['partes'])}")
+    if args.nota.strip():
+        print(f"  nota para esta parte: {args.nota.strip()}")
+        cfg["canal"]["reglas_parte"] = (cfg["canal"].get("reglas_parte", "").rstrip() +
+                                        "\n- INDICACIÓN ESPECIAL PARA ESTA PARTE (obligatoria): " + args.nota.strip())
     g = guion.generar_parte(client, cfg, plan)
     (trabajo / "guion.json").write_text(json.dumps(g, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"  {g['tema']}")

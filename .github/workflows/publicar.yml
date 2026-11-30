@@ -19,6 +19,9 @@ on:
         description: "Perfil (vacío = manhwa; 'frutas' = novelas de frutas con acentos)"
         type: string
         required: false
+      nota:
+        description: "Indicación extra solo para esta parte (opcional)"
+        required: false
       resubir_ultimo:
         description: "Resubir el último video generado (sin generar uno nuevo)"
         type: boolean
@@ -72,6 +75,7 @@ jobs:
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           TEMA: ${{ inputs.tema }}
           PERFIL: ${{ inputs.perfil }}
+          NOTA: ${{ inputs.nota }}
         run: |
           ARGS=""
           if [ -n "$PERFIL" ]; then ARGS="--perfil $PERFIL"; fi
