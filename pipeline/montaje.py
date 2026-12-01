@@ -1,3 +1,4 @@
+import re
 """Arma el video final con FFmpeg: imágenes con movimiento (Ken Burns),
 narración, subtítulos estilo TikTok y música de fondo opcional."""
 import random
@@ -109,7 +110,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         texto = " ".join(p[2] for p in grupo).upper().replace("{", "").replace("}", "")
         lineas.append(f"Dialogue: 0,{_ts(ini)},{_ts(fin)},TT,,0,0,0,,{{\\fad(60,0)}}{texto}")
     for ini, fin, txt in textos or []:
-        lineas.append(f"Dialogue: 1,{_ts(ini)},{_ts(fin)},TOP,,0,0,0,,{{\\fad(150,150)}}{txt.upper()}")
+        lineas.append(f"Dialogue: 1,{_ts(ini)},{_ts(fin)},TOP,,0,0,0,,{{\\fad(150,150)}}{re.sub(r'\{\\\\FS(\d+)\}', r'{\\\\fs\1}', txt.upper())}")
     destino.write_text(cab + "\n".join(lineas) + "\n", encoding="utf-8")
 
 
