@@ -1,71 +1,64 @@
 {
-  "serie": "El Heredero de la Espada de Sombra",
+  "serie": "El Mesero de la Posada del Loto Negro",
   "elenco": [
     {
       "nombre": "Jin-woo",
       "genero": "M",
-      "rol": "Protagonista / Heredero despreciado",
-      "personalidad": "Calculador, estoico y ambicioso",
-      "aspecto": "Cabello negro azabache alborotado, ojos color ámbar penetrantes, viste túnicas de seda gris desgastada con detalles en plata."
+      "rol": "Protagonista oculto",
+      "personalidad": "Humilde, estoico, calculador",
+      "aspecto": "Cabello negro desordenado, ojos color obsidiana, viste harapos de lino gris y un delantal de cuero desgastado que oculta una túnica de seda negra"
     },
     {
       "nombre": "Seo-ah",
       "genero": "F",
-      "rol": "Primera seguidora / Espadachina errante",
-      "personalidad": "Leal, feroz y silenciosa",
-      "aspecto": "Cabello blanco largo recogido en una coleta alta, viste armadura de cuero rojo profundo y porta una espada curva doble."
+      "rol": "Hija del dueño de la posada",
+      "personalidad": "Amable pero ingenua",
+      "aspecto": "Cabello largo castaño recogido con una cinta azul, kimono de aldeana en tonos tierra, mirada brillante"
     },
     {
-      "nombre": "Gran Maestro Kang",
+      "nombre": "Kang-dae",
       "genero": "M",
-      "rol": "Abuelo del protagonista / Dios de la Espada",
-      "personalidad": "Arrogante pero justo",
-      "aspecto": "Barba blanca larga, túnica blanca impecable con bordados de dragones dorados, sostiene un abanico de hierro."
-    },
-    {
-      "nombre": "Lord Hwan",
-      "genero": "M",
-      "rol": "Antagonista / Líder de la Alianza Murim",
-      "personalidad": "Manipulador y paranoico",
-      "aspecto": "Túnicas azul medianoche oscuras, máscara parcial de plata, cabello negro largo perfectamente peinado."
+      "rol": "Antagonista arrogante",
+      "personalidad": "Cruel, soberbio, impulsivo",
+      "aspecto": "Cabello blanco peinado hacia atrás, vestimenta de seda carmesí con bordados dorados, una espada con empuñadura de jade al cinto"
     }
   ],
-  "estilo_visual": "Estilo manhwa de alta fidelidad con iluminación cinematográfica dramática, paleta de colores de alto contraste, y efectos de partículas de energía (aura) intensos. Korean manhwa webtoon illustration, murim martial arts fantasy, dramatic lighting, glowing qi energy effects, sharp detailed line art, cinematic composition, vertical 9:16 panel",
+  "estilo_visual": "Estilo manhwa coreano con líneas de contorno definidas, paleta de colores dramática de alto contraste, efectos de partículas de luz (chi) y atmósfera cinematográfica sombría. Korean manhwa webtoon illustration, murim martial arts fantasy, dramatic lighting, glowing qi energy effects, sharp detailed line art, cinematic composition, vertical 9:16 panel",
   "hashtags": [
     "#manhwa",
     "#murim",
-    "#recapmanhwa",
-    "#poderoculto",
-    "#animeedit"
+    "#historiascoreanas",
+    "#webtoonrecap",
+    "#poderoculto"
   ],
   "partes": [
     {
-      "titulo": "El Desprecio del Santo de la Espada",
-      "enfoque": "Jin-woo es humillado en el banquete familiar por su falta de qi, pero despierta el Sistema de Legión Sagrada al tocar una espada antigua."
+      "titulo": "El sirviente que nadie nota",
+      "enfoque": "Jin-woo limpia el suelo mientras es humillado por Kang-dae frente a todos, pero una técnica secreta de limpieza revela su inmenso poder espiritual."
     },
     {
-      "titulo": "La Primera Leal",
-      "enfoque": "Jin-woo recluta a Seo-ah, una guerrera marginada, otorgándole una habilidad de sistema que la vuelve invencible; juntos derrotan a los matones del clan."
+      "titulo": "La espada rota del mercado",
+      "enfoque": "Un grupo de asesinos ataca la posada; Jin-woo detiene una hoja mortal usando solo un palillo de madera, dejando a los atacantes en shock."
     },
     {
-      "titulo": "La Sombra de la Secta de Sangre",
-      "enfoque": "Un espía del Culto Sagrado intenta asesinar a Jin-woo, pero descubre demasiado tarde que el 'inútil' tiene técnicas de contraataque prohibidas."
+      "titulo": "La herencia de la Secta del Vacío",
+      "enfoque": "Seo-ah descubre accidentalmente un pergamino antiguo en la habitación de Jin-woo que revela su linaje prohibido como el último Gran Maestro."
     },
     {
-      "titulo": "El Desafío al Abuelo",
-      "enfoque": "El Gran Maestro Kang pone a prueba a Jin-woo; al usar la 'Espada de las Nueve Nubes' recién desbloqueada, el chico deja a todos en shock al igualar la fuerza del Dios de la Espada."
+      "titulo": "Duelo ante la Secta Carmesí",
+      "enfoque": "Kang-dae desafía a Jin-woo a un duelo público; Jin-woo libera el 1% de su aura, fracturando el suelo bajo sus pies y silenciando a la audiencia."
     },
     {
-      "titulo": "La Traición en las Sombras",
-      "enfoque": "Los rivales internos del clan conspiran con el Bosque Verde para eliminar a Jin-woo, pero él usa su sistema para atraerlos a una emboscada fatal."
+      "titulo": "La traición del posadero",
+      "enfoque": "El padre de Seo-ah revela que ha estado vendiendo información sobre Jin-woo a sus enemigos mortales a cambio de protección."
     },
     {
-      "titulo": "El Miedo del Líder de la Alianza",
-      "enfoque": "Lord Hwan observa el ascenso de Jin-woo y decide que es una amenaza mayor que la Secta del Demonio, planeando una purga pública."
+      "titulo": "La Técnica de la Luna Estelar",
+      "enfoque": "Jin-woo invoca la 'Espada de la Luna Estelar' para proteger a Seo-ah de una emboscada, revelando su identidad ante los líderes de los clanes más poderosos."
     },
     {
       "titulo": "El despertar del soberano",
-      "enfoque": "Jin-woo revela su ejército de élite ante la Alianza Murim, desafiando a Lord Hwan en un duelo de vida o muerte frente a todo el mundo marcial."
+      "enfoque": "Jin-woo abandona la posada y asume su trono, dejando a sus enemigos aterrorizados mientras el cielo se tiñe de negro por su aura absoluta."
     }
   ],
   "voces": {
@@ -77,23 +70,13 @@
       "es-MX-DaliaNeural",
       "+0Hz"
     ],
-    "Gran Maestro Kang": [
+    "Kang-dae": [
       "es-AR-TomasNeural",
-      "+0Hz"
-    ],
-    "Lord Hwan": [
-      "es-VE-SebastianNeural",
       "+0Hz"
     ]
   },
-  "parte_actual": 7,
+  "parte_actual": 1,
   "resumenes": [
-    "Jin-woo es humillado en el banquete de la secta, pero al tocar una espada antigua, activa el sistema prohibido.",
-    "Jin-woo recluta a la poderosa Seo-ah y juntos derrotan a los matones de la secta usando el sistema prohibido.",
-    "Jin-woo neutraliza a un asesino infiltrado utilizando una técnica prohibida que nadie esperaba ver.",
-    "Jin-woo se enfrenta al Gran Maestro Kang y sorprende a todos al igualar su nivel de poder con la Espada de las Nueve Nubes.",
-    "Jin-woo utiliza su sistema prohibido para tender una emboscada mortal a los conspiradores del clan y del Bosque Verde.",
-    "Lord Hwan decide eliminar a Jin-woo al verlo como una amenaza mayor que la Secta del Demonio.",
-    "Jin-woo revela su ejército y derrota a Lord Hwan en un duelo final que cambia el destino del mundo marcial."
+    "Jin-woo humilla a Kang-dae revelando una técnica espiritual oculta mientras limpia la posada."
   ]
 }
