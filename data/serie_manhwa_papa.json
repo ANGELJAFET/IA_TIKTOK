@@ -1,0 +1,97 @@
+{
+  "serie": "Arquitecto de Sombras: La Promesa de Kang",
+  "elenco": [
+    {
+      "nombre": "Kang Tae-joon",
+      "genero": "M",
+      "rol": "Protagonista",
+      "personalidad": "Resiliente, estoico, brillante pero humilde",
+      "aspecto": "32 años, cabello negro azabache ligeramente despeinado, ojos profundos color café, viste suéteres de punto gris y camisas impecables, silla de ruedas de diseño minimalista negro mate"
+    },
+    {
+      "nombre": "Kang Seo-ah",
+      "genero": "F",
+      "rol": "Hija",
+      "personalidad": "Valiente, protectora, alegre",
+      "aspecto": "6 años, cabello corto con un flequillo recto, ojos grandes y brillantes, siempre usa vestidos de colores pastel y una mochila pequeña con forma de gatito"
+    },
+    {
+      "nombre": "Han Yu-na",
+      "genero": "F",
+      "rol": "Maestra de kínder",
+      "personalidad": "Empática, dulce, valiente",
+      "aspecto": "26 años, cabello castaño largo y ondulado recogido con una cinta, lentes de marco fino, viste uniformes de maestra en tonos crema y beige"
+    },
+    {
+      "nombre": "Choi Min-seok",
+      "genero": "M",
+      "rol": "Antagonista",
+      "personalidad": "Arrogante, calculador, cruel",
+      "aspecto": "35 años, cabello peinado hacia atrás con gel, viste trajes de marca caros en colores oscuros, mirada fría y siempre una sonrisa cínica"
+    }
+  ],
+  "estilo_visual": "Estilo manhwa coreano de alta calidad con iluminación dramática estilo cinematográfico, paleta de colores fría en escenas de traición y cálida en momentos con su hija. Korean webtoon manhwa digital illustration, soft cel shading, clean elegant line art, warm pastel lighting, emotional expressive faces, beautiful detailed backgrounds of modern Seoul, vertical 9:16, original characters, no text",
+  "hashtags": [
+    "#manhwadrama",
+    "#historiasanimadas",
+    "#padrehija",
+    "#venganza",
+    "#arquitecto"
+  ],
+  "partes": [
+    {
+      "titulo": "El papá de la silla",
+      "enfoque": "Tae-joon es humillado en el festival escolar por su silla, pero Seo-ah lo defiende con valentía, mientras él encuentra una pista oculta en sus viejos planos."
+    },
+    {
+      "titulo": "La firma del traidor",
+      "enfoque": "Tae-joon descifra el código en los planos que demuestra que su accidente fue un sabotaje técnico provocado por Choi Min-seok."
+    },
+    {
+      "titulo": "El refugio de Yu-na",
+      "enfoque": "Tras un incidente donde casi pierden su casa, la maestra Yu-na ayuda a Tae-joon a ocultar documentos cruciales, iniciando un vínculo afectivo profundo."
+    },
+    {
+      "titulo": "La oferta venenosa",
+      "enfoque": "Min-seok reaparece ofreciendo dinero a cambio de los derechos de autor de Tae-joon, amenazando con usar sus influencias para quitarle la custodia de Seo-ah."
+    },
+    {
+      "titulo": "El regreso de la sombra",
+      "enfoque": "La exesposa de Tae-joon vuelve buscando la custodia de Seo-ah, instigada por Min-seok para destruir la paz del padre."
+    },
+    {
+      "titulo": "El plano que rompió el cristal",
+      "enfoque": "Tae-joon entra a un concurso nacional de arquitectura de forma anónima, dejando a la industria en shock con un diseño superior al de su exsocio."
+    },
+    {
+      "titulo": "Máscaras rotas",
+      "enfoque": "Durante la gala de premiación, Tae-joon expone las pruebas del sabotaje frente a los inversores, desenmascarando a Min-seok ante todos."
+    },
+    {
+      "titulo": "Un nuevo cimiento",
+      "enfoque": "Min-seok pierde todo y es arrestado, permitiendo que Tae-joon y Seo-ah comiencen una nueva vida con dignidad, junto a Yu-na."
+    }
+  ],
+  "voces": {
+    "Kang Tae-joon": [
+      "es-CO-GonzaloNeural",
+      "+0Hz"
+    ],
+    "Kang Seo-ah": [
+      "es-MX-DaliaNeural",
+      "+0Hz"
+    ],
+    "Han Yu-na": [
+      "es-CO-SalomeNeural",
+      "+2Hz"
+    ],
+    "Choi Min-seok": [
+      "es-AR-TomasNeural",
+      "+0Hz"
+    ]
+  },
+  "parte_actual": 1,
+  "resumenes": [
+    "Tae-joon es humillado por Min-seok en el festival escolar, pero Seo-ah lo defiende mientras él descubre una traición en sus planos."
+  ]
+}
