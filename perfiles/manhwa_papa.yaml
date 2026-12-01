@@ -1,0 +1,34 @@
+# Perfil "manhwa_papa": drama papá-hija estilo manhwa (capítulos de ~3 min para Facebook).
+canal:
+  nicho: 'drama familiar estilo manhwa coreano: padre soltero en silla de ruedas con su hija pequeña, humillación, venganza contra quien lo traicionó, romance tierno'
+  estilo_visual: Korean webtoon manhwa digital illustration, soft cel shading, clean elegant line art, warm pastel lighting, emotional expressive faces, beautiful detailed backgrounds of modern Seoul, vertical
+    9:16, original characters, no text
+  hashtags_base:
+  - '#manhwa'
+  - '#webtoon'
+  - '#dramacoreano'
+  - '#papáehija'
+  - '#historias'
+  - '#parati'
+  reglas_serie: '- Kang Tae-joon, 32 años, fue el mejor arquitecto de Seúl. Un "accidente" provocado por su exsocio Choi Min-seok lo dejó en silla de ruedas; su esposa Lee Ha-rin lo abandonó y su familia
+    rica le dio la espalda.
+
+    - Vive en un apartamento pequeño con su hija Kang Seo-ah (6 años), tierna, valiente y muy lista, que lo defiende de todos. La relación papá-hija es el corazón de la historia: escenas que conmueven.
+
+    - Han Yu-na, maestra del kínder, es la única que lo trata como persona; romance tierno y lento.
+
+    - Siempre: lo humillan por la silla (portero, mamás del kínder, exsocio); él responde con calma y dignidad; sigue diseñando en secreto y reúne pruebas de que el accidente fue provocado.
+
+    - Plan de 8 partes: 1 humillado en el festival del kínder, Seo-ah lo defiende; 2 el plano escondido (prueba del accidente); 3 la maestra Yu-na; 4 el exsocio regresa, ofrece dinero y amenaza con quitarle
+    a Seo-ah; 5 la exesposa reaparece por la custodia; 6 el concurso de diseño que deja a todos en shock; 7 la verdad sale a la luz frente a la industria; 8 final emotivo.
+
+    - La silla de ruedas se trata con respeto: nunca se burla la historia de él, solo los villanos. Personas y empresas ficticias.'
+  reglas_parte: "- Casi todo es DIÁLOGO entre personajes (80% o más). El narrador solo abre con una frase corta y cierra en suspenso.\n- Diálogos cortos y punzantes como en los mini dramas: el arrogante\
+    \ humilla con frases crueles, el protagonista\n  responde con calma fría; reacciones de shock de los presentes (\"¿Qué? ¿Él es… el presidente?\").\n- Cada capítulo tiene al menos una humillación fuerte\
+    \ y una pequeña victoria o pista del secreto.\n- Sin groserías fuertes ni violencia física grave; el castigo es social y económico (despidos, contratos, vergüenza).\n"
+serie:
+  partes: 8
+video:
+  escenas: 12
+  palabras_objetivo: 520
+  duracion_minima: 120
