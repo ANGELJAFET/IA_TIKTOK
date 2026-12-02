@@ -17,6 +17,7 @@ from google import genai
 
 from pipeline import facebook
 from pipeline import series as series_mod
+from pipeline import bandeja
 from pipeline import analitica, animacion, guion, imagenes, montaje, pexels, tiktok, voz
 
 RAIZ = Path(__file__).parent
@@ -63,6 +64,10 @@ def estadisticas_en_bucle(token: str, historial: list[dict], minutos: int, cada:
                 series_mod.agrupar(RAIZ)
             except Exception as e:
                 print(f"  (series: {e})")
+            try:
+                bandeja.actualizar(os.environ.get("FB_PAGE_TOKEN", ""), os.environ.get("FB_PAGE_ID", ""), RAIZ)
+            except Exception as e:
+                print(f"  (bandeja: {e})")
         except Exception as e:
             print(f"  (TikTok no respondió: {e})")
             continue
@@ -156,6 +161,10 @@ def main():
                 series_mod.agrupar(RAIZ)
             except Exception as e:
                 print(f"  (series: {e})")
+            try:
+                bandeja.actualizar(os.environ.get("FB_PAGE_TOKEN", ""), os.environ.get("FB_PAGE_ID", ""), RAIZ)
+            except Exception as e:
+                print(f"  (bandeja: {e})")
             analitica.actualizar(tok["access_token"], historial, RAIZ / "data" / "rendimiento.json")
         except Exception as e:
             print(f"  (sin estadísticas: {e})")

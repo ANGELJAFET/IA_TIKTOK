@@ -94,6 +94,15 @@ section{margin-bottom:16px}
 .cath{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
 .ser{padding:8px 0;border-top:1px solid var(--border)}
 .sern{display:flex;justify-content:space-between;gap:10px;font-size:.92rem}.sern span{min-width:0}
+.bq{display:none;background:#FE2C55;color:#fff;border-radius:999px;font-size:.72rem;padding:1px 7px;margin-left:4px}
+.filtros{display:flex;gap:6px;margin:12px 0}.filtros button{border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);padding:6px 12px;border-radius:999px;font:inherit;font-size:.85rem;cursor:pointer}
+.filtros button.on{background:var(--series-1);border-color:var(--series-1);color:#fff}
+.cm{display:flex;gap:10px;padding:10px;border:1px solid var(--border);border-radius:10px;margin-bottom:8px}
+.cm img,.cm .ph{width:44px;height:78px;object-fit:cover;border-radius:6px;flex:none;background:var(--grid);display:flex;align-items:center;justify-content:center}
+.cm .cb{flex:1;min-width:0}.cm .tx{margin:4px 0 8px;white-space:pre-wrap;word-break:break-word}
+.cm .sg{background:var(--surface-2,rgba(127,127,127,.12));border-radius:8px;padding:8px;font-size:.9rem}
+.cm .ac{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}.cm .ac button,.cm .ac a{font:inherit;font-size:.82rem;padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);text-decoration:none;cursor:pointer}
+.ok{color:#2ea043;font-size:.8rem}
 .tab{display:none}.tab.on{display:block}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--surface-1)}
 .stat{padding:12px 14px;box-shadow:0 0 0 .5px var(--border)}
@@ -126,6 +135,7 @@ section{margin-bottom:16px}
     <button data-t="resumen">📊 Resumen</button>
     <button data-t="tiktok">🎵 TikTok</button>
     <button data-t="facebook">📘 Facebook</button>
+    <button data-t="bandeja">💬 Bandeja <span id="bq" class="bq"></span></button>
     <button data-t="videos">🎬 Videos</button>
     <button data-t="sistema">⚙️ Sistema</button>
   </nav>
@@ -173,6 +183,19 @@ section{margin-bottom:16px}
     <section class="card">
       <h2>Reels (de más a menos vistas)</h2>
       <div id="facebook"></div>
+    </section>
+  </div>
+
+  <!-- BANDEJA -->
+  <div class="tab" id="t-bandeja">
+    <section class="card">
+      <h2>💬 Comentarios de Facebook</h2>
+      <div class="stats" id="bandeja-stats"></div>
+      <div class="filtros" id="bandeja-filtros">
+        <button data-f="pend" class="on">Sin responder</button><button data-f="resp">Respondidos</button><button data-f="todos">Todos</button>
+      </div>
+      <div id="bandeja"></div>
+      <p class="note">La IA sugiere una respuesta para cada comentario. Cópiala, ábrelo en Facebook y pégala. Por privacidad no se guardan nombres de quien comenta.</p>
     </section>
   </div>
 
@@ -463,6 +486,31 @@ function seriesCat(ser){
     </div>`).join('');
 }
 
+let FILTRO_B="pend";
+function bandejaUI(b){
+  const el=document.getElementById("bandeja"), bq=document.getElementById("bq");
+  const lista=(b&&b.comentarios)||[];
+  const pend=lista.filter(c=>!c.respondido).length;
+  bq.textContent=pend; bq.style.display=pend?"inline-block":"none";
+  document.getElementById("bandeja-stats").innerHTML=stat("Sin responder",nf.format(pend))+stat("Respondidos",nf.format(lista.length-pend))+stat("Total",nf.format(lista.length));
+  if(!b){ el.innerHTML='<div class="empty">La bandeja se llena en la próxima actualización del panel.</div>'; return; }
+  const ver=lista.filter(c=>FILTRO_B==="todos"||(FILTRO_B==="pend"?!c.respondido:c.respondido));
+  if(!ver.length){ el.innerHTML='<div class="empty">'+(FILTRO_B==="pend"?"¡Todo respondido! 🎉":"No hay comentarios aquí.")+'</div>'; return; }
+  el.innerHTML=ver.map((c,i)=>`<div class="cm">
+    ${c.miniatura?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(c.miniatura)}" alt="" onerror="this.outerHTML='<div class=ph>🎬</div>'">`:'<div class="ph">🎬</div>'}
+    <div class="cb"><div class="muted">${esc(c.serie||'Video')}${c.parte?` · Parte ${c.parte}`:''} · ${c.fecha?fecha(Date.parse(c.fecha)/1000):''} ${c.respondido?'<span class="ok">✓ respondido</span>':''}</div>
+      <div class="tx">“${esc(c.texto)}”</div>
+      ${!c.respondido&&c.sugerencia&&c.sugerencia!=="(no responder)"?`<div class="sg">🤖 ${esc(c.sugerencia)}</div>`:''}
+      ${c.sugerencia==="(no responder)"?'<div class="muted">🤖 Parece spam: mejor no responder.</div>':''}
+      <div class="ac">${!c.respondido&&c.sugerencia&&c.sugerencia!=="(no responder)"?`<button data-copiar="${i}">📋 Copiar respuesta</button>`:''}<a href="${esc(c.url||'#')}" target="_blank" rel="noopener">↗ Abrir en Facebook</a></div>
+    </div></div>`).join('');
+  el.querySelectorAll("[data-copiar]").forEach(btn=>btn.onclick=async()=>{
+    const t=ver[+btn.dataset.copiar].sugerencia;
+    try{ await navigator.clipboard.writeText(t); btn.textContent="✅ Copiada"; }catch(e){ prompt("Copia la respuesta:",t); }
+  });
+}
+document.getElementById("bandeja-filtros").addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; FILTRO_B=b.dataset.f; document.querySelectorAll("#bandeja-filtros button").forEach(x=>x.classList.toggle("on",x===b)); if(ULT) bandejaUI(ULT.band);});
+
 function resumen(videos, seg, fb, cfg, hist){
   const vTT=videos.reduce((a,v)=>a+(v.vistas||0),0), vFB=fb?.vistas||0;
   const sTT=seg?.seguidores||0, sFB=fb?.seguidores||0;
@@ -478,11 +526,11 @@ function resumen(videos, seg, fb, cfg, hist){
 let ULT=null;
 function pintar(){
   if(!ULT) return;
-  const {videos,hist,rend,cfg,histV,seg,fb,ser}=ULT;
+  const {videos,hist,rend,cfg,histV,seg,fb,ser,band}=ULT;
   document.querySelectorAll("#chart svg, #chart .empty").forEach(e=>e.remove());
   resumen(videos,seg,fb,cfg,hist); cobro(videos,histV,cfg);
   kpis(videos,hist,cfg); seguidores(seg); chart(videos); seriesCat(ser);
-  facebook(fb,cfg,ser); galeria(videos); ejecuciones(hist);
+  facebook(fb,cfg,ser); bandejaUI(band); galeria(videos); ejecuciones(hist);
 }
 function abrir(t){
   if(!document.getElementById("t-"+t)) t="resumen";
@@ -495,13 +543,13 @@ window.addEventListener("hashchange",()=>abrir(location.hash.slice(1)));
 document.getElementById("tabs").addEventListener("click",e=>{ const b=e.target.closest("button"); if(b) abrir(b.dataset.t); });
 
 async function cargar(){
-  const [vid, hist, rend, cfg, histV, seg, fb, ser] = await Promise.all([
+  const [vid, hist, rend, cfg, histV, seg, fb, ser, band] = await Promise.all([
     getJSON("data/videos.json",{videos:[],actualizado:0}), getJSON("data/historial.json",[]),
-    getJSON("data/rendimiento.json",[]), getConfig(), getJSON("data/historico_vistas.json",{}), getJSON("data/seguidores.json",null), getJSON("data/facebook.json",null), getJSON("data/series.json",null)]);
+    getJSON("data/rendimiento.json",[]), getConfig(), getJSON("data/historico_vistas.json",{}), getJSON("data/seguidores.json",null), getJSON("data/facebook.json",null), getJSON("data/series.json",null), getJSON("data/bandeja.json",null)]);
   const videos = vid.videos||[];
   document.getElementById("actualizado").textContent = vid.actualizado
     ? "Datos de TikTok: "+new Date(vid.actualizado*1000).toLocaleString("es-HN",{dateStyle:"short",timeStyle:"short"})+" · se actualiza solo" : "Estadísticas: aún sin datos de TikTok";
-  ULT={videos,hist,rend,cfg,histV,seg,fb,ser}; pintar();
+  ULT={videos,hist,rend,cfg,histV,seg,fb,ser,band}; pintar();
 }
 abrir(location.hash.slice(1)||"resumen");
 cargar();
