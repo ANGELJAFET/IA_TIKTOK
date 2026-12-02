@@ -53,6 +53,9 @@ def actualizar(token: str, page_id: str, raiz: Path) -> dict | None:
         d = _get(f"{r['id']}/comments", token, limit=50, order="reverse_chronological",
                  fields="id,message,created_time,permalink_url,from{id},comments.limit(10){from{id}}")
         if "error" in d:
+            if not comentarios and not globals().get("_avisado"):
+                print(f"  (bandeja: Facebook dijo: {d['error'].get('message', '')[:160]})")
+                globals()["_avisado"] = True
             continue
         asig = (ser.get("reels") or {}).get(str(r["id"])) or [None, None]
         for c in d.get("data", []):
