@@ -48,14 +48,12 @@ def actualizar(token: str, page_id: str, raiz: Path) -> dict | None:
     fb = _leer(data / "facebook.json", {}) or {}
     ser = _leer(data / "series.json", {}) or {}
     previo = {c["id"]: c for c in _leer(destino, {}).get("comentarios", [])}
-    comentarios = []
+    comentarios, errores = [], []
     for r in fb.get("reels", []):
         d = _get(f"{r['id']}/comments", token, limit=50, order="reverse_chronological",
                  fields="id,message,created_time,permalink_url,from{id},comments.limit(10){from{id}}")
         if "error" in d:
-            if not comentarios and not globals().get("_avisado"):
-                print(f"  (bandeja: Facebook dijo: {d['error'].get('message', '')[:160]})")
-                globals()["_avisado"] = True
+            errores.append(d["error"].get("message", "")[:200])
             continue
         asig = (ser.get("reels") or {}).get(str(r["id"])) or [None, None]
         for c in d.get("data", []):
@@ -87,7 +85,7 @@ def actualizar(token: str, page_id: str, raiz: Path) -> dict | None:
     out = {"actualizado": int(datetime.now(timezone.utc).timestamp()),
            "pendientes": sum(1 for c in comentarios if not c["respondido"]),
            "respondidos": sum(1 for c in comentarios if c["respondido"]),
-           "comentarios": comentarios[:300]}
+           "comentarios": comentarios[:300], "error": errores[0] if errores and not comentarios else ""}
     destino.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"  bandeja: {len(comentarios)} comentarios, {out['pendientes']} sin responder")
     return out
