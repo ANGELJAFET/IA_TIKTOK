@@ -55,6 +55,8 @@ def actualizar(token: str, page_id: str, raiz: Path) -> dict | None:
         if "error" in d:
             errores.append(d["error"].get("message", "")[:200])
             continue
+        if r.get("comentarios") and "debug" not in locals():
+            debug = {"video": r["id"], "n": len(d.get("data", [])), "claves": sorted({k for c in d.get("data", []) for k in c})}
         asig = (ser.get("reels") or {}).get(str(r["id"])) or [None, None]
         for c in d.get("data", []):
             if (c.get("from") or {}).get("id") == page_id or not (c.get("message") or "").strip():
@@ -85,7 +87,7 @@ def actualizar(token: str, page_id: str, raiz: Path) -> dict | None:
     out = {"actualizado": int(datetime.now(timezone.utc).timestamp()),
            "pendientes": sum(1 for c in comentarios if not c["respondido"]),
            "respondidos": sum(1 for c in comentarios if c["respondido"]),
-           "comentarios": comentarios[:300], "error": errores[0] if errores and not comentarios else ""}
+           "comentarios": comentarios[:300], "error": errores[0] if errores and not comentarios else "", "debug": locals().get("debug")}
     destino.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"  bandeja: {len(comentarios)} comentarios, {out['pendientes']} sin responder")
     return out
