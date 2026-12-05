@@ -337,6 +337,9 @@ def main():
         plan["resumenes"].append(g.get("resumen", ""))
         SERIE.write_text(json.dumps(plan, indent=2, ensure_ascii=False), encoding="utf-8")
         quitar_de_cola(tema_de_cola)
+    elif not SERIE.exists() or json.loads(SERIE.read_text(encoding="utf-8")).get("serie") != plan["serie"]:
+        # serie nueva en modo prueba: guarda el plan (sin avanzar) para que las partes siguientes lo usen
+        SERIE.write_text(json.dumps(plan, indent=2, ensure_ascii=False), encoding="utf-8")
 
     historial.append(registro)
     HISTORIAL.write_text(json.dumps(historial, indent=2, ensure_ascii=False), encoding="utf-8")
