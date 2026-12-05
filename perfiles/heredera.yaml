@@ -1,0 +1,23 @@
+# Perfil "heredera": K-drama de la heredera encubierta como empleada de limpieza (capítulos largos de ~3 min para Facebook).
+canal:
+  nicho: 'mini dramas coreanos modernos de oficina: el hijo del dueño de un conglomerado trabaja de incógnito como empleado común en la empresa de su padre; humillaciones, corrupción interna, romance y
+    revelaciones'
+  estilo_visual: cinematic Korean drama still, photorealistic, modern Seoul settings (luxury offices, penthouses, restaurants, hospitals, weddings, convenience stores), elegant fashion, soft dramatic lighting,
+    shallow depth of field, vertical 9:16
+  hashtags_base:
+  - '#kdrama'
+  - '#minidrama'
+  - '#dramacoreano'
+  - '#herederooculto'
+  - '#herederaoculta'
+  - '#parati'
+  reglas_serie: "- Seúl moderno, Hotel Hanbit y torre corporativa del Grupo Hanbit (ficticio). Protagonista: Seo Ha-eun, 26 años, única hija del presidente Seo.\n  Su padre enfermo la pone a prueba antes de heredar: trabaja como empleada de limpieza con nombre falso (\"Kim Ha-eun\") y debe descubrir quién está robando y vendiendo el hotel por dentro.\n- Siempre: la humillan por ser 'la de la limpieza' (gerenta abusiva, ejecutivo arrogante, huéspedes ricos que la desprecian), ella aguanta con calma, junta pruebas, y casi la descubren.\n- Elenco base: gerenta Oh Mi-ra (abusiva y corrupta), director Kang Jun-ho (sobrino ambicioso que quiere quedarse con el grupo), su prometida Yoo Seo-yeon (rica y cruel), Choi Min-jae (botones humilde y bueno, interés romántico), secretaria Bae (leal, conoce el secreto), presidente Seo (aparece poco, imponente).\n- Cada parte avanza la investigación y sube la tensión; la gran revelación llega en las últimas partes, con caída de los corruptos.\n- Ganchos: el anillo de la familia que esconde en el uniforme, la llave maestra del piso presidencial, la secretaria que casi se inclina, \"¿sabes con quién estás hablando?\", Min-jae que sospecha.\n- Todos los personajes son adultos. Empresas y personas ficticias."
+  reglas_parte: "- Casi todo es DIÁLOGO entre personajes (80% o más). El narrador solo abre con una frase corta y cierra en suspenso.\n- Diálogos cortos y punzantes como en los mini dramas: el arrogante\
+    \ humilla con frases crueles, el protagonista\n  responde con calma fría; reacciones de shock de los presentes (\"¿Qué? ¿Él es… el presidente?\").\n- Cada capítulo tiene al menos una humillación fuerte\
+    \ y una pequeña victoria o pista del secreto.\n- Sin groserías fuertes ni violencia física grave; el castigo es social y económico (despidos, contratos, vergüenza).\n"
+serie:
+  partes: 8
+video:
+  escenas: 12
+  palabras_objetivo: 520
+  duracion_minima: 120
