@@ -1,0 +1,95 @@
+{
+  "serie": "La Limpiadora del Piso 99: El Secreto del Grupo Hanbit",
+  "elenco": [
+    {
+      "nombre": "Seo Ha-eun",
+      "genero": "F",
+      "rol": "Protagonista / Limpiadora",
+      "personalidad": "Resiliente, analítica y astuta.",
+      "aspecto": "Cabello negro lacio hasta los hombros, uniforme gris de limpieza, lleva un anillo de sello con un dragón dorado oculto bajo su guante."
+    },
+    {
+      "nombre": "Kang Jun-ho",
+      "genero": "M",
+      "rol": "Antagonista / Director",
+      "personalidad": "Arrogante, calculador y despiadado.",
+      "aspecto": "Traje azul marino de diseñador, cabello peinado con gel hacia atrás, lentes de montura metálica delgada, mirada fría."
+    },
+    {
+      "nombre": "Oh Mi-ra",
+      "genero": "F",
+      "rol": "Antagonista / Gerenta",
+      "personalidad": "Abusiva, superficial y codiciosa.",
+      "aspecto": "Cabello teñido de rubio platinado en corte bob, labios rojos intensos, usa siempre un pañuelo de seda de marca al cuello, tacones altos que resuenan."
+    },
+    {
+      "nombre": "Choi Min-jae",
+      "genero": "M",
+      "rol": "Botones / Interés romántico",
+      "personalidad": "Humilde, observador y de buen corazón.",
+      "aspecto": "Cabello castaño ligeramente despeinado, uniforme de botones color vino, sonrisa amable, siempre lleva un reloj de pulsera barato pero limpio."
+    }
+  ],
+  "estilo_visual": "Estética de K-Drama moderno con iluminación cinemática de alto contraste, tonos fríos en las oficinas y colores vibrantes en las escenas de poder. cinematic Korean drama still, photorealistic, modern Seoul settings (luxury offices, penthouses, restaurants, hospitals, weddings, convenience stores), elegant fashion, soft dramatic lighting, shallow depth of field, vertical 9:16",
+  "hashtags": [
+    "#kdrama",
+    "#secreto",
+    "#venganza",
+    "#oficina",
+    "#manhwa"
+  ],
+  "partes": [
+    {
+      "titulo": "La sombra entre los pasillos",
+      "enfoque": "Ha-eun comienza su primer día como limpiadora mientras la gerenta Oh Mi-ra la humilla frente a todos los empleados por un supuesto error."
+    },
+    {
+      "titulo": "El anillo delator",
+      "enfoque": "Ha-eun encuentra documentos confidenciales en la oficina del director Kang; él casi descubre el anillo real de su familia bajo su guante."
+    },
+    {
+      "titulo": "Trampa en la torre",
+      "enfoque": "La prometida del director intenta culpar a Ha-eun del robo de una joya de un huésped, pero Min-jae interviene y encuentra una pista que incrimina a la gerenta."
+    },
+    {
+      "titulo": "El infiltrado en las sombras",
+      "enfoque": "Ha-eun descubre que el director Kang está vendiendo planos del hotel a la competencia; Min-jae empieza a notar comportamientos extraños que no encajan con una simple limpiadora."
+    },
+    {
+      "titulo": "La llave maestra del abismo",
+      "enfoque": "Ha-eun usa la llave maestra prohibida para entrar al piso presidencial de noche, solo para encontrarse cara a cara con la secretaria Bae."
+    },
+    {
+      "titulo": "Lealtades divididas",
+      "enfoque": "La secretaria Bae casi se inclina ante Ha-eun en un momento de debilidad, lo que despierta las sospechas de Kang sobre la identidad de la limpiadora."
+    },
+    {
+      "titulo": "La caída de los soberbios",
+      "enfoque": "Durante una reunión de accionistas, Ha-eun se infiltra con las pruebas recolectadas; Kang y Mi-ra intentan despedirla antes de que pueda hablar."
+    },
+    {
+      "titulo": "El trono de Hanbit",
+      "enfoque": "Ha-eun revela su verdadera identidad ante la junta directiva y el presidente; el director Kang es arrestado mientras ella toma su lugar legítimo."
+    }
+  ],
+  "voces": {
+    "Seo Ha-eun": [
+      "es-MX-DaliaNeural",
+      "+0Hz"
+    ],
+    "Kang Jun-ho": [
+      "es-CO-GonzaloNeural",
+      "+0Hz"
+    ],
+    "Oh Mi-ra": [
+      "es-CO-SalomeNeural",
+      "+2Hz"
+    ],
+    "Choi Min-jae": [
+      "es-AR-TomasNeural",
+      "+0Hz"
+    ]
+  },
+  "parte_actual": 0,
+  "resumenes": []
+}
