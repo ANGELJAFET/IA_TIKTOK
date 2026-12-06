@@ -10,7 +10,7 @@
   color-scheme:light;
   --bg:#f6f5f8; --surface-1:#ffffff; --border:#e4e2e8;
   --text-primary:#191919; --text-secondary:#666666;
-  --series-1:#257de0; --grid:#ececec; --brand:#6a2bb3;
+  --series-1:#257de0; --series-2:#f47230; --series-3:#00b894; --grid:#ececec; --brand:#6a2bb3;
   --good:#0a7d24; --critical:#c62828; --warn:#a15c00;
 }
 @media (prefers-color-scheme: dark){
@@ -18,7 +18,7 @@
     color-scheme:dark;
     --bg:#111014; --surface-1:#191919; --border:#2c2a31;
     --text-primary:#efefef; --text-secondary:#9c9c9c;
-    --series-1:#338ced; --grid:#2a2a2a; --brand:#b98af0;
+    --series-1:#338ced; --series-2:#e76624; --series-3:#00a888; --grid:#2a2a2a; --brand:#b98af0;
     --good:#0aac23; --critical:#eb6263; --warn:#d28e05;
   }
 }
@@ -112,6 +112,13 @@ section{margin-bottom:16px}
 .meta{margin-top:14px}
 @media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}.stat{padding:10px}.stat .value{font-size:1.2rem}.tabs button{padding:7px 12px;font-size:.85rem}}
 .fbl{display:flex;flex-direction:column;gap:8px}
+.gfb{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:800px){.gfb{grid-template-columns:1fr}}
+.gfb>div{position:relative;min-width:0}
+.gfb svg{display:block;width:100%;height:auto}
+.gfb .tip{z-index:2}
+.ley{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.75rem;color:var(--text-secondary);margin:2px 0 6px}
+.ley i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
 .fbr{display:flex;gap:10px;align-items:center;padding:8px;border:1px solid var(--grid);border-radius:10px;color:inherit;text-decoration:none}
 .fbr img,.fbr .ph{width:54px;height:96px;object-fit:cover;border-radius:6px;flex:none;display:flex;align-items:center;justify-content:center;background:var(--grid)}
 .fbi{flex:1;min-width:0}.fbi .t{font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.25}
@@ -179,6 +186,10 @@ section{margin-bottom:16px}
     <section class="card">
       <h2>Página de Facebook</h2>
       <div id="facebook-stats"></div>
+    </section>
+    <section class="card">
+      <h2>Gráficos de la página</h2>
+      <div id="fb-graficos"></div>
     </section>
     <section class="card">
       <h2>Reels (de más a menos vistas)</h2>
@@ -367,6 +378,7 @@ function facebook(fb, cfg, ser){
   const reels=(fb.reels||[]).slice().sort((a,b)=>(b.vistas||0)-(a.vistas||0)); const nombres=asignarNombres(reels,ser);
   document.getElementById("facebook-stats").innerHTML=`<div class="stats">
       ${stat("Seguidores",nf.format(fb.seguidores),`24 h: ${f(p24?fb.seguidores-p24[1]:null)} · 7 d: ${f(p7?fb.seguidores-p7[1]:null)}`)}
+      ${(()=>{ const vd=fb.insights?.vistas_dia; return vd?.length? stat("Visualizaciones (28 días)",nf.format(vd.reduce((a,x)=>a+x[1],0)),"Todo el contenido, como en Facebook"):""; })()}
       ${stat("Vistas en Reels",nf.format(fb.vistas||0),`24 h: ${f(p24?(fb.vistas||0)-p24[2]:null)}`)}
       ${stat("Ganancia estimada",usd.format((fb.vistas||0)/1000*cfg.fbrpm),`24 h: ${p24?usd.format(((fb.vistas||0)-p24[2])/1000*cfg.fbrpm):'—'}`)}
       ${stat("Reels",nf.format(reels.length))}
@@ -395,6 +407,94 @@ function facebook(fb, cfg, ser){
       return `<div class="muted" style="margin-bottom:8px">${reels.length} videos en la página</div><div class="fbl">${todas.slice(0,N).join('')}</div>`+
         (todas.length>N?`<details class="det"><summary>Ver los otros ${todas.length-N}</summary><div class="fbl" style="margin-top:8px">${todas.slice(N).join('')}</div></details>`:'');
     })()}`;
+}
+
+
+// ---------- Gráficos de Facebook ----------
+function tipOn(box){ let tp=box.querySelector(".tip"); if(!tp){tp=document.createElement("div");tp.className="tip";box.appendChild(tp);} return tp; }
+function hover(box){
+  const tp=tipOn(box);
+  box.querySelectorAll("[data-tip]").forEach(n=>{
+    n.addEventListener("mousemove",e=>{ const r=box.getBoundingClientRect(); tp.innerHTML=n.dataset.tip; tp.style.display="block";
+      let x=e.clientX-r.left+12; if(x+tp.offsetWidth>r.width) x=e.clientX-r.left-tp.offsetWidth-12; tp.style.left=Math.max(0,x)+"px"; tp.style.top=(e.clientY-r.top-34)+"px"; });
+    n.addEventListener("mouseleave",()=>tp.style.display="none");
+    n.addEventListener("click",e=>n.dispatchEvent(new MouseEvent("mousemove",e)));
+  });
+}
+// Barras verticales: datos [[etiqueta, valor, tooltip]]
+function gBarras(datos,{color="var(--series-1)",cada=1,W=520,H=200}={}){
+  const P={l:42,r:8,t:10,b:26}, n=datos.length;
+  const max=Math.max(1,...datos.map(d=>d[1])), paso=(W-P.l-P.r)/n, bw=Math.max(2,paso-2);
+  const top=Math.ceil(max/ (max>10?5:1))*(max>10?5:1), Y=v=>P.t+(1-v/top)*(H-P.t-P.b);
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`;
+  [0,.5,1].forEach(k=>{const v=Math.round(top*k); s+=`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${P.l-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="var(--text-secondary)">${nf.format(v)}</text>`;});
+  datos.forEach((d,i)=>{ const x=P.l+i*paso+1, y=Y(d[1]), h=Math.max(0,Y(0)-y);
+    if(h>0){ const r=Math.min(4,bw/2,h); s+=`<path d="M${x},${Y(0)} V${y+r} Q${x},${y} ${x+r},${y} H${x+bw-r} Q${x+bw},${y} ${x+bw},${y+r} V${Y(0)} Z" fill="${color}"/>`; }
+    s+=`<rect x="${P.l+i*paso}" y="${P.t}" width="${paso}" height="${H-P.t-P.b}" fill="transparent" data-tip="${esc(d[2])}"/>`;
+    if(i%cada===0) s+=`<text x="${x+bw/2}" y="${H-8}" text-anchor="middle" font-size="10" fill="var(--text-secondary)">${esc(d[0])}</text>`; });
+  return s+`</svg>`;
+}
+// Barras horizontales: datos [[etiqueta, valor, tooltip]]
+function gHoriz(datos){
+  const fila=26,W=520,P={l:170,r:56}, H=datos.length*fila+6, max=Math.max(1,...datos.map(d=>d[1]));
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`;
+  datos.forEach((d,i)=>{ const y=i*fila+4, w=Math.max(2,(W-P.l-P.r)*d[1]/max), r=Math.min(4,w/2);
+    const et=d[0].length>26?d[0].slice(0,25)+"…":d[0];
+    s+=`<text x="${P.l-8}" y="${y+14}" text-anchor="end" font-size="11" fill="var(--text-primary)">${esc(et)}</text>
+      <path d="M${P.l},${y} H${P.l+w-r} Q${P.l+w},${y} ${P.l+w},${y+r} V${y+18-r} Q${P.l+w},${y+18} ${P.l+w-r},${y+18} H${P.l} Z" fill="var(--series-1)"/>
+      <text x="${P.l+w+6}" y="${y+14}" font-size="11" fill="var(--text-secondary)">${nf.format(d[1])}</text>
+      <rect x="0" y="${y-3}" width="${W}" height="${fila}" fill="transparent" data-tip="${esc(d[2])}"/>`; });
+  return s+`</svg>`;
+}
+// Líneas por parte: series [{nombre, color, pts:[[parte, vistas]]}]
+function gLineas(series){
+  const W=520,H=210,P={l:42,r:12,t:12,b:26};
+  const maxP=Math.max(2,...series.flatMap(s=>s.pts.map(p=>p[0]))), maxV=Math.max(1,...series.flatMap(s=>s.pts.map(p=>p[1])));
+  const top=Math.ceil(maxV/100)*100||100, X=p=>P.l+(p-1)/(maxP-1)*(W-P.l-P.r), Y=v=>P.t+(1-v/top)*(H-P.t-P.b);
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`;
+  [0,.5,1].forEach(k=>{const v=Math.round(top*k); s+=`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${P.l-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="var(--text-secondary)">${nf.format(v)}</text>`;});
+  for(let p=1;p<=maxP;p++) s+=`<text x="${X(p)}" y="${H-8}" text-anchor="middle" font-size="10" fill="var(--text-secondary)">P${p}</text>`;
+  series.forEach(se=>{ s+=`<path d="${se.pts.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ')}" fill="none" stroke="${se.color}" stroke-width="2" stroke-linejoin="round"/>`;
+    se.pts.forEach(p=>{ s+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="4" fill="${se.color}" stroke="var(--surface-1)" stroke-width="2"/><circle cx="${X(p[0])}" cy="${Y(p[1])}" r="12" fill="transparent" data-tip="${esc(se.nombre.split(':')[0]+' · Parte '+p[0]+': '+nf.format(p[1])+' vistas')}"/>`; }); });
+  return s+`</svg>`;
+}
+function diario(pts,idx){ // de los puntos guardados [ts,seg,vistas] saca el aumento por día (hora Honduras)
+  const dia=ts=>new Date((ts-6*3600)*1000).toISOString().slice(0,10), ult={};
+  pts.forEach(p=>{ ult[dia(p[0])]=p[idx]; });
+  const dias=Object.keys(ult).sort(), out=[];
+  for(let i=1;i<dias.length;i++) out.push([Date.parse(dias[i]+"T12:00:00Z")/1000, Math.max(0,ult[dias[i]]-ult[dias[i-1]])]);
+  return out.slice(-28);
+}
+function fbGraficos(fb,ser){
+  const el=document.getElementById("fb-graficos"); if(!el) return;
+  if(!fb||!fb.reels){ el.innerHTML='<div class="empty">Los gráficos aparecen cuando la página esté conectada.</div>'; return; }
+  const ins=fb.insights||{}, pts=fb.puntos||[];
+  const vd=ins.vistas_dia?.length? ins.vistas_dia : diario(pts,2), sd=ins.seguidores_dia?.length? ins.seguidores_dia : diario(pts,1);
+  const fuenteV=ins.vistas_dia?.length? "todo el contenido (dato de Facebook)" : "solo Reels (calculado por el panel)";
+  const dLabel=ts=>new Date(ts*1000).toLocaleDateString("es-HN",{day:"numeric",month:"numeric"});
+  const bar=(serie,u)=>serie.map(([ts,v])=>[dLabel(ts),v,`${fecha(ts)}: <b>${nf.format(v)}</b> ${u}`]);
+  // promedio por capítulo por serie
+  const prom=(ser?.series||[]).filter(s=>s.videos_fb>=2 && !/Externos/.test(s.categoria)).map(s=>[s.serie.split(':')[0],Math.round(s.vistas_fb/s.videos_fb),`${esc(s.serie)}<br>${nf.format(s.vistas_fb)} vistas en ${s.videos_fb} videos`]).sort((a,b)=>b[1]-a[1]).slice(0,8);
+  // vistas por parte (3 series con más vistas)
+  const porSerie={}; (fb.reels||[]).forEach(r=>{ const a=ser?.reels?.[r.id]; if(a&&a[1]){ const m=(porSerie[a[0]]=porSerie[a[0]]||{}); m[a[1]]=(m[a[1]]||0)+(r.vistas||0); } });
+  const cols=["var(--series-1)","var(--series-2)","var(--series-3)"];
+  const top=Object.entries(porSerie).filter(([,m])=>Object.keys(m).length>=3).sort((a,b)=>Object.values(b[1]).reduce((x,y)=>x+y,0)-Object.values(a[1]).reduce((x,y)=>x+y,0)).slice(0,3)
+    .map(([n,m],i)=>({nombre:n,color:cols[i],pts:Object.entries(m).map(([p,v])=>[+p,v]).sort((a,b)=>a[0]-b[0])}));
+  // mejor hora de subida (hora Honduras)
+  const hs=Array.from({length:24},()=>[0,0]); (fb.reels||[]).forEach(r=>{ if(r.fecha&&r.vistas!=null){ const h=(new Date(Date.parse(r.fecha)-6*3600e3)).getUTCHours(); hs[h][0]+=r.vistas; hs[h][1]++; } });
+  const hl=h=>(h%12||12)+(h<12?'a':'p');
+  const horas=hs.map(([v,n],h)=>[hl(h),n?Math.round(v/n):0,n?`${hl(h)}.m.: <b>${nf.format(Math.round(v/n))}</b> vistas promedio · ${n} video${n>1?'s':''}`:`${hl(h)}.m.: sin videos`]);
+  const mejor=horas.reduce((a,b,i)=>b[1]>horas[a][1]?i:a,0);
+  el.innerHTML=`<div class="gfb">
+    <div><div class="muted">Vistas por día — ${fuenteV}</div>${vd.length?gBarras(bar(vd,"vistas"),{cada:Math.ceil(vd.length/7)}):'<div class="empty">Juntando datos…</div>'}</div>
+    <div><div class="muted">Seguidores nuevos por día</div>${sd.length?gBarras(bar(sd,"seguidores"),{color:"var(--series-1)",cada:Math.ceil(sd.length/7)}):'<div class="empty">Juntando datos…</div>'}</div>
+    <div><div class="muted">Promedio de vistas por capítulo, por serie</div>${prom.length?gHoriz(prom):'<div class="empty">Aún no hay series con 2+ capítulos.</div>'}</div>
+    <div><div class="muted">Vistas por parte (si baja, la gente deja la serie)</div>
+      ${top.length?`<div class="ley">${top.map(s=>`<span><i style="background:${s.color}"></i>${esc(s.nombre.split(':')[0])}</span>`).join('')}</div>${gLineas(top)}`:'<div class="empty">Aparece con series de 3+ partes.</div>'}</div>
+    <div style="grid-column:1/-1"><div class="muted">Vistas promedio según la hora de subida (hora de Honduras)${horas[mejor][1]?` — mejor hasta ahora: <b>${horas[mejor][0]}.m.</b>`:''}</div>${gBarras(horas,{cada:innerWidth<800?3:2,W:innerWidth<800?520:1060,H:200})}</div>
+  </div>
+  ${ins.errores&&Object.keys(ins.errores).length&&!ins.vistas_dia?`<p class="note">Facebook aún no entrega la métrica de visualizaciones de la página; mientras tanto se calcula con los Reels.</p>`:''}`;
+  el.querySelectorAll(".gfb>div").forEach(hover);
 }
 
 function chart(videos){
@@ -530,7 +630,7 @@ function pintar(){
   document.querySelectorAll("#chart svg, #chart .empty").forEach(e=>e.remove());
   resumen(videos,seg,fb,cfg,hist); cobro(videos,histV,cfg);
   kpis(videos,hist,cfg); seguidores(seg); chart(videos); seriesCat(ser);
-  facebook(fb,cfg,ser); bandejaUI(band); galeria(videos); ejecuciones(hist);
+  facebook(fb,cfg,ser); fbGraficos(fb,ser); bandejaUI(band); galeria(videos); ejecuciones(hist);
 }
 function abrir(t){
   if(!document.getElementById("t-"+t)) t="resumen";

@@ -23,6 +23,41 @@ def _plays(video_id: str, token: str) -> int | None:
     return None
 
 
+# Métricas de la página por día (Meta cambia nombres; se prueba en orden y se usa la primera que responda)
+METRICAS = {
+    "vistas_dia": ("page_media_view", "page_impressions", "page_views_total"),
+    "seguidores_dia": ("page_daily_follows_unique", "page_daily_follows", "page_fan_adds_unique", "page_fan_adds"),
+    "interaccion_dia": ("page_post_engagements",),
+}
+
+
+def _insights(token: str, page_id: str) -> dict:
+    """Serie diaria de los últimos 28 días: {clave: [[ts, valor], ...], "usadas": {...}, "errores": {...}}"""
+    hasta = int(datetime.now(timezone.utc).timestamp())
+    desde = hasta - 28 * 86400
+    out, usadas, errores = {}, {}, {}
+    for clave, nombres in METRICAS.items():
+        for m in nombres:
+            d = _get(f"{page_id}/insights", token, metric=m, period="day", since=desde, until=hasta)
+            if "error" in d:
+                errores[m] = d["error"].get("message", "")[:150]
+                continue
+            vals = (d.get("data") or [{}])[0].get("values") or []
+            serie = []
+            for v in vals:
+                val = v.get("value")
+                if isinstance(val, dict):
+                    val = sum(x for x in val.values() if isinstance(x, (int, float)))
+                if isinstance(val, (int, float)) and v.get("end_time"):
+                    ts = int(datetime.fromisoformat(v["end_time"].replace("Z", "+00:00")).timestamp())
+                    serie.append([ts, int(val)])
+            if serie:
+                out[clave], usadas[clave] = serie, m
+                break
+    out.update(usadas=usadas, errores=errores)
+    return out
+
+
 def guardar(token: str, page_id: str, destino: Path) -> dict | None:
     try:
         return _guardar(token, page_id, destino)
@@ -70,6 +105,10 @@ def _guardar(token: str, page_id: str, destino: Path) -> dict | None:
     pts = hist["puntos"]
     if not pts or pts[-1][1:] != [seg, vistas] or ahora - pts[-1][0] > 3600:
         pts.append([ahora, seg, vistas]); del pts[:-2000]
+    try:
+        hist["insights"] = _insights(token, page_id)
+    except Exception as e:
+        hist["insights"] = {"errores": {"general": str(e)[:150]}}
     hist.update(actualizado=ahora, nombre=info.get("name", ""), link=info.get("link", ""),
                 seguidores=seg, vistas=vistas, reels=reels)
     destino.write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
