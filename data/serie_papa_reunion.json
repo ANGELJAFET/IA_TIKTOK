@@ -1,0 +1,79 @@
+{
+  "serie": "El Llavero de Taesan: El Presidente Incógnito",
+  "elenco": [
+    {
+      "nombre": "Yoon Jae-hyun",
+      "genero": "M",
+      "rol": "Padre soltero y Presidente del Grupo Taesan",
+      "personalidad": "Calmado, estoico, protector",
+      "aspecto": "34 años, cabello negro corto estilo coreano, viste camisas de lino arrugadas y pantalones beige básicos, usa lentes de pasta delgados."
+    },
+    {
+      "nombre": "Yoon Da-bin",
+      "genero": "F",
+      "rol": "Hija de Jae-hyun",
+      "personalidad": "Alegre, brillante, valiente",
+      "aspecto": "8 años, cabello negro con flequillo recto, siempre usa el uniforme escolar del Colegio Seorin impecable pero sencillo, lleva una mochila pequeña con un llavero de un pequeño oso dorado."
+    },
+    {
+      "nombre": "Choi Hye-jin",
+      "genero": "F",
+      "rol": "Presidenta del Comité de Padres",
+      "personalidad": "Arrogante, clasista, ostentosa",
+      "aspecto": "30 años, cabello castaño claro con ondas perfectas, viste trajes de diseñador con logos grandes, joyería de diamantes muy visible, labios rojos intensos."
+    },
+    {
+      "nombre": "Director Baek Sung-ho",
+      "genero": "M",
+      "rol": "Director del Colegio Seorin",
+      "personalidad": "Servil con el poder, despreciable con los humildes",
+      "aspecto": "50 años, calvicie incipiente, traje negro muy ajustado, siempre lleva una carpeta de cuero y una expresión de superioridad forzada."
+    }
+  ],
+  "estilo_visual": "Cinematografía estilo dorama coreano de lujo, con paleta de colores fría en interiores de mármol y luz dorada cálida resaltando los detalles de riqueza. cinematic Korean drama still, photorealistic, modern Seoul settings (luxury offices, penthouses, restaurants, hospitals, weddings, convenience stores), elegant fashion, soft dramatic lighting, shallow depth of field, vertical 9:16",
+  "hashtags": [
+    "#DoramaDeOficina",
+    "#PadreIncognito",
+    "#JusticiaPoetica",
+    "#SecretosDeClaseAlta",
+    "#VenganzaElegante"
+  ],
+  "partes": [
+    {
+      "titulo": "La humillación en la junta de padres",
+      "enfoque": "Choi Hye-jin intenta expulsar a Da-bin del comité de eventos por su 'baja clase', pero Jae-hyun menciona sutilmente que el colegio no sería nada sin los fondos de Taesan."
+    },
+    {
+      "titulo": "El festival deportivo de la discordia",
+      "enfoque": "Kang Dae-sik sabotea la carrera de Da-bin para humillar a Jae-hyun frente a todos, pero el Secretario Oh llega inesperadamente a entregar un documento urgente que paraliza a Dae-sik."
+    },
+    {
+      "titulo": "Cena benéfica y el error del Director",
+      "enfoque": "El Director Baek intenta prohibir la entrada de Jae-hyun a la gala de beneficencia, sin saber que el invitado de honor es el verdadero dueño del conglomerado que financia la institución."
+    },
+    {
+      "titulo": "La revelación final",
+      "enfoque": "Durante el discurso de aniversario, Jae-hyun sube al estrado al ser llamado por su cargo real, dejando a los padres arrogantes en shock absoluto mientras el Director intenta disculparse de rodillas."
+    }
+  ],
+  "voces": {
+    "Yoon Jae-hyun": [
+      "es-CO-GonzaloNeural",
+      "+0Hz"
+    ],
+    "Yoon Da-bin": [
+      "es-MX-DaliaNeural",
+      "+0Hz"
+    ],
+    "Choi Hye-jin": [
+      "es-CO-SalomeNeural",
+      "+2Hz"
+    ],
+    "Director Baek Sung-ho": [
+      "es-AR-TomasNeural",
+      "+0Hz"
+    ]
+  },
+  "parte_actual": 0,
+  "resumenes": []
+}
