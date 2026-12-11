@@ -1,0 +1,23 @@
+# Perfil "papa_reunion": K-drama del papá sencillo que en secreto es dueño del colegio de lujo (capítulos largos de ~3 min para Facebook).
+canal:
+  nicho: 'mini dramas coreanos modernos de oficina: el hijo del dueño de un conglomerado trabaja de incógnito como empleado común en la empresa de su padre; humillaciones, corrupción interna, romance y
+    revelaciones'
+  estilo_visual: cinematic Korean drama still, photorealistic, modern Seoul settings (luxury offices, penthouses, restaurants, hospitals, weddings, convenience stores), elegant fashion, soft dramatic lighting,
+    shallow depth of field, vertical 9:16
+  hashtags_base:
+  - '#kdrama'
+  - '#minidrama'
+  - '#dramacoreano'
+  - '#herederooculto'
+  - '#papáehija'
+  - '#parati'
+  reglas_serie: "- Seúl moderno, Colegio Internacional Seorin (de lujo, ficticio), propiedad del Grupo Taesan (ficticio). Protagonista: Yoon Jae-hyun, 34 años, papá viudo, ropa sencilla, maneja un carro viejo; en secreto es el presidente del Grupo Taesan.\n  Su hija Yoon Da-bin, 8 años, alegre y valiente, acaba de entrar al colegio. Él oculta quién es para que ella crezca con humildad.\n- Siempre: lo humillan por 'pobre' (mamás ricas del comité de padres, el director servil con los ricos, un papá millonario arrogante cuyo hijo molesta a Da-bin); él aguanta con calma, protege a su hija y en cada capítulo da un pequeño desquite elegante.\n- Elenco base: presidenta del comité de padres Choi Hye-jin (arrogante, ostentosa), director Baek Sung-ho (servil con los ricos, desprecia a los pobres), Kang Dae-sik (papá millonario prepotente, socio menor que depende de Taesan), maestra Han So-yeon (amable, defiende a Da-bin), secretario Oh (leal, aparece en momentos clave y casi revela el secreto).\n- Cada parte ocurre en un evento distinto del colegio (reunión de padres, festival deportivo, cena benéfica, ceremonia final), con humillación fuerte y desquite; la revelación total llega en la última parte.\n- Ganchos: el llavero con el logo de Taesan, el secretario que casi hace una reverencia, la llamada que cambia todo, \"¿sabes quién financia este colegio?\".\n- La niña nunca sufre daño físico: el conflicto con ella es solo de palabras y exclusión, y su papá siempre la protege. Personas y empresas ficticias."
+  reglas_parte: "- Casi todo es DIÁLOGO entre personajes (80% o más). El narrador solo abre con una frase corta y cierra en suspenso.\n- Diálogos cortos y punzantes como en los mini dramas: el arrogante\
+    \ humilla con frases crueles, el protagonista\n  responde con calma fría; reacciones de shock de los presentes (\"¿Qué? ¿Él es… el presidente?\").\n- Cada capítulo tiene al menos una humillación fuerte\
+    \ y una pequeña victoria o pista del secreto.\n- Sin groserías fuertes ni violencia física grave; el castigo es social y económico (despidos, contratos, vergüenza).\n"
+serie:
+  partes: 4
+video:
+  escenas: 12
+  palabras_objetivo: 520
+  duracion_minima: 120
