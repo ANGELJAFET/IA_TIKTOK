@@ -1,0 +1,79 @@
+{
+  "serie": "El Chofer del Grupo Hwaseong: Justicia en el Asfalto",
+  "elenco": [
+    {
+      "nombre": "Kang Seo-jun",
+      "genero": "M",
+      "rol": "Heredero encubierto / Chofer",
+      "personalidad": "Estoico, paciente, observador",
+      "aspecto": "Cabello negro peinado hacia atrás, traje de chofer gris marengo impecable, reloj de pulsera de edición limitada con esfera azul profundo, rasgos afilados."
+    },
+    {
+      "nombre": "Jang Tae-woo",
+      "genero": "M",
+      "rol": "Director corrupto",
+      "personalidad": "Arrogante, colérico, codicioso",
+      "aspecto": "Cabello engominado con raya a un lado, anteojos de marco grueso, traje italiano color vino, siempre sostiene un maletín de cuero caro."
+    },
+    {
+      "nombre": "Lee Ha-na",
+      "genero": "F",
+      "rol": "Asistente corporativa",
+      "personalidad": "Empática, inteligente, observadora",
+      "aspecto": "Cabello castaño en corte bob, lentes de montura fina, falda tubo negra y blusa blanca de seda, lleva siempre un cuaderno de notas."
+    },
+    {
+      "nombre": "Seo Mi-ran",
+      "genero": "F",
+      "rol": "Gerente cómplice",
+      "personalidad": "Cruel, calculadora, elegante",
+      "aspecto": "Cabello largo negro con ondas, labial rojo intenso, vestido midi ajustado color esmeralda, joyas de oro llamativas."
+    }
+  ],
+  "estilo_visual": "Estilo cinemático de dorama coreano con iluminación de alto contraste, tonos fríos en oficina y cálidos en interiores de lujo, con enfoque en detalles de accesorios de alta gama. cinematic Korean drama still, photorealistic, modern Seoul settings (luxury offices, penthouses, restaurants, hospitals, weddings, convenience stores), elegant fashion, soft dramatic lighting, shallow depth of field, vertical 9:16",
+  "hashtags": [
+    "#HwaseongGroup",
+    "#DoramaCoreano",
+    "#CEOencubierto",
+    "#JusticiaViral",
+    "#SecretosCorporativos"
+  ],
+  "partes": [
+    {
+      "titulo": "El café sobre el uniforme",
+      "enfoque": "Jang Tae-woo humilla a Seo-jun derramando café caliente sobre él bajo la lluvia; Seo-jun permanece en silencio mientras su grabadora oculta registra los planes de venta ilegal de activos."
+    },
+    {
+      "titulo": "La cena de las máscaras",
+      "enfoque": "Durante una cena de negocios, Mi-ran intenta despedir a Seo-jun por un error inexistente; Seo-jun responde con una reserva exclusiva que solo alguien de la familia Kang podría conseguir."
+    },
+    {
+      "titulo": "El error del campo de golf",
+      "enfoque": "Jang Tae-woo obliga a Seo-jun a cargar todo el equipo bajo el sol abrasador; el secretario Choi llega inesperadamente y Seo-jun apenas evita una reverencia accidental del secretario que delataría su identidad."
+    },
+    {
+      "titulo": "La caída del titán",
+      "enfoque": "En la junta de accionistas, Seo-jun entra en el salón principal, revela su verdadera identidad al mostrar su reloj familiar ante un aterrado Jang Tae-woo, mientras el presidente Kang observa todo desde la sombra."
+    }
+  ],
+  "voces": {
+    "Kang Seo-jun": [
+      "es-CO-GonzaloNeural",
+      "+0Hz"
+    ],
+    "Jang Tae-woo": [
+      "es-AR-TomasNeural",
+      "+0Hz"
+    ],
+    "Lee Ha-na": [
+      "es-MX-DaliaNeural",
+      "+0Hz"
+    ],
+    "Seo Mi-ran": [
+      "es-CO-SalomeNeural",
+      "+2Hz"
+    ]
+  },
+  "parte_actual": 0,
+  "resumenes": []
+}
