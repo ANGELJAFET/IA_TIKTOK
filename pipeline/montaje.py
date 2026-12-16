@@ -172,7 +172,20 @@ def montar(trabajo: Path, escenas: list[dict], cfg: dict, carpeta_musica: Path,
               f"[0:a][m]amix=inputs=2:duration=first:dropout_transition=0[a]")
         cmd += ["-filter_complex", fc, "-map", "[v]", "-map", "[a]"]
     else:
-        cmd += ["-vf", "ass=subs.ass", "-map", "0:v", "-map", "0:a"]
+        # Sin música propia: fondo ambiental sintetizado (100 % original) y un leve cambio de tono
+        # de la voz, distinto en cada video, para que TikTok no lo confunda con audio protegido.
+        raiz = random.choice([110.0, 116.5, 130.8, 146.8, 164.8])
+        f1, f2, f3 = raiz, raiz * 1.189, raiz * 1.498
+        lfo = random.uniform(0.05, 0.12)
+        tono = random.choice([0.975, 0.98, 0.985, 1.015, 1.02, 1.025])
+        pad = (f"aevalsrc='0.25*(sin(2*PI*{f1:.2f}*t)+0.8*sin(2*PI*{f2:.2f}*t)+0.6*sin(2*PI*{f3:.2f}*t)"
+               f"+0.3*sin(2*PI*{f1*2:.2f}*t))*(0.65+0.35*sin(2*PI*{lfo:.3f}*t))':s=44100:c=stereo")
+        cmd += ["-f", "lavfi", "-i", pad]
+        fc = (f"[0:v]ass=subs.ass[v];"
+              f"[0:a]aresample=44100,asetrate={44100 * tono:.0f},aresample=44100,atempo={1 / tono:.5f}[vz];"
+              f"[1:a]lowpass=f=900,volume={v.get('volumen_fondo', 0.05)}[m];"
+              f"[vz][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]")
+        cmd += ["-filter_complex", fc, "-map", "[v]", "-map", "[a]"]
     cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "final.mp4"]
     _run(cmd, cwd=trabajo)
