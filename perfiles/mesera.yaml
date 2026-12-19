@@ -1,0 +1,23 @@
+# Perfil "mesera": K-drama de la heredera que trabaja de mesera en el restaurante de lujo que acaba de comprar (capítulos largos de ~3 min para Facebook).
+canal:
+  nicho: 'mini dramas coreanos modernos de oficina: el hijo del dueño de un conglomerado trabaja de incógnito como empleado común en la empresa de su padre; humillaciones, corrupción interna, romance y
+    revelaciones'
+  estilo_visual: cinematic Korean drama still, photorealistic, modern Seoul settings (luxury offices, penthouses, restaurants, hospitals, weddings, convenience stores), elegant fashion, soft dramatic lighting,
+    shallow depth of field, vertical 9:16
+  hashtags_base:
+  - '#kdrama'
+  - '#minidrama'
+  - '#dramacoreano'
+  - '#herederooculto'
+  - '#herederaoculta'
+  - '#parati'
+  reglas_serie: "- Seúl moderno, restaurante de lujo \"Lumière\" (ficticio) en el piso 60 de una torre de Gangnam. Protagonista: Han Ji-woo, 27 años, hija única de la presidenta del Grupo Hanseol (ficticio); acaba de comprar en secreto el restaurante y entra a trabajar de mesera con nombre falso (\"Kim Ji-woo\") para descubrir por qué pierde dinero.\n- Siempre: la humillan por ser 'una simple mesera' (el gerente abusivo, clientes millonarios arrogantes, la jefa de sala envidiosa); ella aguanta con elegancia, descubre fraudes y en cada capítulo da un desquite.\n- Elenco base: gerente Moon Sang-chul (40 años, corrupto, roba de las cuentas y maltrata al personal), jefa de sala Yoo Bo-ra (cruel y envidiosa, cómplice del gerente), cliente VIP Choi Jun-ho (heredero mimado que la humilla en público), chef Lee Do-yoon (30 años, talentoso y noble, interés romántico), abogado Park (leal a su familia, casi la delata con una reverencia).\n- Cada parte ocurre en un evento distinto (la cena VIP, la boda de lujo, la visita del crítico gastronómico, la noche de la revelación), con humillación fuerte, desquite y gancho; la revelación total llega en la parte 4.\n- Ganchos: la tarjeta negra escondida en el delantal, el anillo de su madre, el abogado que casi se inclina, \"¿sabes quién es la dueña de este lugar?\".\n- Todos los personajes son adultos (no hay niños en esta historia). Personas y empresas ficticias."
+  reglas_parte: "- Casi todo es DIÁLOGO entre personajes (80% o más). El narrador solo abre con una frase corta y cierra en suspenso.\n- Diálogos cortos y punzantes como en los mini dramas: el arrogante\
+    \ humilla con frases crueles, el protagonista\n  responde con calma fría; reacciones de shock de los presentes (\"¿Qué? ¿Él es… el presidente?\").\n- Cada capítulo tiene al menos una humillación fuerte\
+    \ y una pequeña victoria o pista del secreto.\n- Sin groserías fuertes ni violencia física grave; el castigo es social y económico (despidos, contratos, vergüenza).\n"
+serie:
+  partes: 4
+video:
+  escenas: 12
+  palabras_objetivo: 450
+  duracion_minima: 120
