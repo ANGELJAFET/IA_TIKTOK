@@ -1,0 +1,90 @@
+{
+  "serie": "Lumière: La Venganza de la Heredera de Cristal",
+  "elenco": [
+    {
+      "nombre": "Han Ji-woo (Kim Ji-woo)",
+      "genero": "F",
+      "rol": "Protagonista / Dueña secreta",
+      "personalidad": "Calculadora, elegante, paciente pero implacable",
+      "aspecto": "Cabello negro azabache liso, piel de porcelana, uniforme de mesera impecable, ojos felinos con mirada fría, a menudo toca un anillo de zafiro oculto bajo el guante."
+    },
+    {
+      "nombre": "Moon Sang-chul",
+      "genero": "M",
+      "rol": "Gerente corrupto",
+      "personalidad": "Arrogante, codicioso, manipulador",
+      "aspecto": "Cabello engominado hacia atrás, traje gris de corte barato con corbata roja, bigote fino, siempre con una sonrisa cínica."
+    },
+    {
+      "nombre": "Yoo Bo-ra",
+      "genero": "F",
+      "rol": "Jefa de sala envidiosa",
+      "personalidad": "Cruel, superficial, clasista",
+      "aspecto": "Cabello rubio platino con ondas marcadas, labios rojo intenso, joyas llamativas y tacones de aguja extremadamente altos."
+    },
+    {
+      "nombre": "Lee Do-yoon",
+      "genero": "M",
+      "rol": "Chef ejecutivo",
+      "personalidad": "Noble, observador, protector",
+      "aspecto": "Cabello castaño desordenado con estilo coreano, uniforme de chef impecablemente blanco, manos fuertes, mirada cálida."
+    },
+    {
+      "nombre": "Abogado Park",
+      "genero": "M",
+      "rol": "Leal a la familia Han",
+      "personalidad": "Serio, formal, sumiso ante la heredera",
+      "aspecto": "Gafas de marco fino, traje azul marino hecho a medida, cabello corto y canoso en las sienes, postura siempre rígida."
+    }
+  ],
+  "estilo_visual": "Estilo cinematográfico de dorama coreano con iluminación de neón frío, contrastes dramáticos de sombras, ángulos de cámara cerrados en rostros y una paleta de colores azul medianoche y dorado opulento. cinematic Korean drama still, photorealistic, modern Seoul settings (luxury offices, penthouses, restaurants, hospitals, weddings, convenience stores), elegant fashion, soft dramatic lighting, shallow depth of field, vertical 9:16",
+  "hashtags": [
+    "#LumiereDorama",
+    "#VenganzaCoreana",
+    "#DramaDeOficina",
+    "#HerederaIncognita",
+    "#ManhwaEnVivo"
+  ],
+  "partes": [
+    {
+      "titulo": "La Cena de las Humillaciones",
+      "enfoque": "Ji-woo es obligada a limpiar el vino derramado por el heredero Choi Jun-ho, pero ella descubre discretamente que el gerente Moon está desviando fondos de la cena VIP."
+    },
+    {
+      "titulo": "El Velo de la Traición",
+      "enfoque": "Durante una boda de lujo, Yoo Bo-ra intenta despedir a Ji-woo frente a los invitados, pero esta última revela un error financiero que expone la incompetencia de Bo-ra ante todos."
+    },
+    {
+      "titulo": "El Veredicto del Crítico",
+      "enfoque": "El crítico gastronómico más temido visita el restaurante; el gerente intenta sabotear a Ji-woo, pero ella usa la técnica prohibida de su madre para salvar el servicio y dejar al crítico atónito."
+    },
+    {
+      "titulo": "La Caída del Imperio de Cristal",
+      "enfoque": "El abogado Park llega para una inspección sorpresa, se inclina ante Ji-woo frente a todo el personal, revelando su verdadera identidad y sentenciando el destino del gerente Moon."
+    }
+  ],
+  "voces": {
+    "Han Ji-woo (Kim Ji-woo)": [
+      "es-MX-DaliaNeural",
+      "+0Hz"
+    ],
+    "Moon Sang-chul": [
+      "es-CO-GonzaloNeural",
+      "+0Hz"
+    ],
+    "Yoo Bo-ra": [
+      "es-CO-SalomeNeural",
+      "+2Hz"
+    ],
+    "Lee Do-yoon": [
+      "es-AR-TomasNeural",
+      "+0Hz"
+    ],
+    "Abogado Park": [
+      "es-VE-SebastianNeural",
+      "+0Hz"
+    ]
+  },
+  "parte_actual": 0,
+  "resumenes": []
+}
