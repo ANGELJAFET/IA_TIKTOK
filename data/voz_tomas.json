@@ -3,16 +3,12 @@
  "estilo": "voz de un joven hondureño que le recomienda algo a un amigo, español latinoamericano, natural, cercano y con energía, ritmo ágil y sin pausas largas, nada de tono de locutor",
  "tomas": [
   {
-   "id": "g1",
-   "texto": "¿Tu clínica dental pierde citas por no contestar a tiempo? Con nuestro chatbot, tu paciente recibe respuesta al momento, escoge su horario y deja la cita agendada, aunque sea domingo en la noche. Lo creamos con Claude, de Antrópic, o con Gemini, de Google: entiende lo que le escriben y razona cada respuesta. Da tus horarios, tus servicios y tus precios, y le recuerda la cita a cada paciente. Habla con el nuestro por Instagram o Messenger, y pide el tuyo por WhatsApp."
+   "id": "n1",
+   "texto": "¿Cómo llevas el inventario de tu negocio? ¿En un cuaderno, en Excel, de memoria, o con un sistema? Respóndenos con tu opción, y te contamos cómo hacerlo más fácil.\n\nEste colegio de Choluteca ya responde las preguntas de matrícula, horarios y requisitos a cualquier hora, en su página y en WhatsApp. ¿Quieres uno así? Mira el caso en nuestro perfil.\n\n¡Feliz Navidad! Gracias por acompañarnos este año. Que la pases bonito con tu familia. Adaptamos el software a tu negocio, no tu negocio al software.\n\nPrueba el sistema de caja antes de decidir. Te lo enseñamos por videollamada, con productos como los tuyos, y sin compromiso. Lo instalamos de forma remota en todo Honduras. Escríbenos y pide tu demo."
   },
   {
-   "id": "g2",
-   "texto": "¿Tu clínica dental pierde citas por no contestar a tiempo? Con nuestro chatbot, tu paciente recibe respuesta al momento, escoge su horario y deja la cita agendada, aunque sea domingo en la noche. Lo creamos con Claude, de Antrópic, o con Gemini, de Google: entiende lo que le escriben y razona cada respuesta. Da tus horarios, tus servicios y tus precios, y le recuerda la cita a cada paciente. Habla con el nuestro por Instagram o Messenger, y pide el tuyo por WhatsApp."
-  },
-  {
-   "id": "g3",
-   "texto": "¿Tu clínica dental pierde citas por no contestar a tiempo? Con nuestro chatbot, tu paciente recibe respuesta al momento, escoge su horario y deja la cita agendada, aunque sea domingo en la noche. Lo creamos con Claude, de Antrópic, o con Gemini, de Google: entiende lo que le escriben y razona cada respuesta. Da tus horarios, tus servicios y tus precios, y le recuerda la cita a cada paciente. Habla con el nuestro por Instagram o Messenger, y pide el tuyo por WhatsApp."
+   "id": "n2",
+   "texto": "Así de fácil es trabajar con nosotros. Primero, platicamos sobre tu negocio. Después, te mostramos una demo. Luego, lo configuramos a tu medida. Y te acompañamos con dos meses de soporte. Un solo pago, sin mensualidad. Escríbenos.\n\nEs casi medianoche y tus clientes siguen escribiendo. ¿Quién les responde? Tu asistente con inteligencia artificial. Responde al instante, dice qué tallas hay y cuánto cuesta el envío, toma el pedido y cierra la venta, aunque tú estés dormido. Le da seguimiento a cada cliente, para que no se te olvide nadie. Sirve para cualquier negocio: una tienda, un restaurante, una abarrotería o una clínica. Y tú controlas todo desde tu panel: los chats, los pedidos y las ventas. Atiende y vende por ti las veinticuatro horas. Escríbenos y pide tu cotización."
   }
  ],
  "modelos": [
