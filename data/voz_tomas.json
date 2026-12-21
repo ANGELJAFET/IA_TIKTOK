@@ -4,16 +4,16 @@
  "estilo": "voz de un joven hondureño que le recomienda algo a un amigo, español latinoamericano, natural, cercano y con energía, ritmo ágil y sin pausas largas, nada de tono de locutor",
  "tomas": [
   {
-   "id": "d1",
-   "texto": "¿Tu clínica dental pierde citas por no contestar a tiempo? Con un chatbot, tu paciente recibe respuesta al momento, escoge su horario y deja la cita agendada, aunque sea domingo en la noche. También da tus horarios y precios, y le recuerda la cita. Pide el tuyo hoy, escríbenos por WhatsApp."
+   "id": "m1",
+   "texto": "¿Quieres ver cómo vende un chatbot? Escríbenos «demo tienda» por Instagram o por Messenger. Te saluda, te enseña el vestido con su precio y sus tallas, y te toma el pedido de prueba, ahí mismo en el chat. ¡Pruébalo ahora! Y mira cómo atendería a tus clientes."
   },
   {
-   "id": "d2",
-   "texto": "¿Tu clínica dental pierde citas por no contestar a tiempo? Con un chatbot, tu paciente recibe respuesta al momento, escoge su horario y deja la cita agendada, aunque sea domingo en la noche. También da tus horarios y precios, y le recuerda la cita. Pide el tuyo hoy, escríbenos por WhatsApp."
+   "id": "m2",
+   "texto": "¿Quieres ver cómo vende un chatbot? Escríbenos «demo tienda» por Instagram o por Messenger. Te saluda, te enseña el vestido con su precio y sus tallas, y te toma el pedido de prueba, ahí mismo en el chat. ¡Pruébalo ahora! Y mira cómo atendería a tus clientes."
   },
   {
-   "id": "d3",
-   "texto": "¿Tu clínica dental pierde citas por no contestar a tiempo? Con un chatbot, tu paciente recibe respuesta al momento, escoge su horario y deja la cita agendada, aunque sea domingo en la noche. También da tus horarios y precios, y le recuerda la cita. Pide el tuyo hoy, escríbenos por WhatsApp."
+   "id": "m3",
+   "texto": "¿Quieres ver cómo vende un chatbot? Escríbenos «demo tienda» por Instagram o por Messenger. Te saluda, te enseña el vestido con su precio y sus tallas, y te toma el pedido de prueba, ahí mismo en el chat. ¡Pruébalo ahora! Y mira cómo atendería a tus clientes."
   }
  ]
 }
