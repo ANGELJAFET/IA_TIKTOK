@@ -1,0 +1,22 @@
+name: Muestra de voz (solo clave gratuita)
+# La clave de pago NO se pasa a este workflow, así que no puede gastar saldo.
+on:
+  push:
+    branches: [voz-muestra]
+permissions:
+  contents: read
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
+        run: python3 tools/voz_gemini.py data/voz_muestra.json salida
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: voz
+          path: salida
+          retention-days: 1
