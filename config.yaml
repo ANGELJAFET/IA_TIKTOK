@@ -5,34 +5,39 @@ pausado: false
 # ===== Configuración del canal =====
 # Cambia el nicho aquí y el resto del pipeline se adapta.
 canal:
-  nicho: "historias de ficción coreana estilo manhwa/murim: artes marciales, poderes ocultos, sectas, venganza y romance, narradas como recap de manhwa"
-  idioma: "español latinoamericano neutro, narración dramática y épica"
-  publico: "Latinoamérica, 13-35 años, fans de anime, manhwa y doramas"
-  estilo_visual: "Korean manhwa webtoon illustration, murim martial arts fantasy, dramatic lighting, glowing qi energy effects, sharp detailed line art, cinematic composition, vertical 9:16 panel"
-  hashtags_base: ["#manhwa", "#murim", "#manhwarecap", "#webtoon", "#historias", "#parati"]
+  nicho: "mini dramas coreanos modernos de jefe o heredero escondido: el presidente de un conglomerado o su heredero trabaja de incógnito como empleado humilde (chofer, conserje, mesero, repartidor, pasante) y lo humillan sin saber quién es; secretos, corrupción interna, romance y revelaciones"
+  idioma: "español latinoamericano neutro, diálogos cortos y punzantes de mini drama"
+  publico: "Latinoamérica, 18-45 años, fans de doramas, k-dramas y mini dramas de venganza"
+  estilo_visual: "cinematic Korean drama still, photorealistic, modern Seoul settings (luxury offices, penthouses, restaurants, parking garages, hotels, weddings), elegant fashion, soft dramatic lighting, shallow depth of field, vertical 9:16"
+  hashtags_base: ["#kdrama", "#minidrama", "#dramacoreano", "#jefeoculto", "#herederooculto", "#parati"]
   # Reglas para planear cada serie (se le pasan a la IA)
   reglas_serie: |
-    - Mundo coreano de artes marciales (murim): sectas, clanes, montañas sagradas, posadas, mercados, palacios.
-    - Protagonista con PODER OCULTO que todos subestiman (ej. la hija de un maestro retirado que baja de la montaña;
-      el sirviente que en realidad es el mayor espadachín; el joven expulsado que regresa en el tiempo).
-    - Ganchos que enganchan: humillaciones públicas que terminan en revancha épica, pretendientes arrogantes,
-      herencias de técnicas secretas, traiciones de la propia secta, enemigos que descubren demasiado tarde quién es.
-    - Cada parte con al menos un momento de PODER revelado o una PELEA corta y épica, y un giro.
-    - Nombres coreanos (Seo-yeon, Ha-eun, Do-hyun, Jin-woo...), nombres de técnicas épicos ("Espada de las Nueve Nubes").
+    - Seúl moderno, con un conglomerado FICTICIO distinto en cada serie (torre corporativa, hotel, restaurante de lujo, estacionamiento VIP, gala).
+    - Protagonista: alguien MUY poderoso que se esconde: el presidente del grupo o su heredero trabaja de incógnito,
+      con nombre falso, en un puesto humilde dentro de su propia empresa para descubrir quién la está saqueando.
+    - Siempre: lo humilla alguien arrogante (le grita, le tira café, se burla de su ropa barata, lo despide en público);
+      él aguanta tranquilo, junta pruebas y da un desquite elegante en cada capítulo.
+    - Pistas del secreto que casi lo delatan: un reloj o llavero de la familia, un secretario que casi se inclina,
+      una llamada que contesta en voz baja, un empleado veterano que lo reconoce.
+    - Elenco: el protagonista escondido, el villano arrogante, su cómplice, un aliado amable (posible romance)
+      y alguien leal que sabe el secreto. Todos adultos. Personas y empresas ficticias.
+    - Exactamente 4 partes que suben de tensión: 1) humillación fuerte y la primera pista; 2) el villano sospecha o lo acorrala;
+      3) el secreto casi sale a la luz; 4) la revelación total y la caída del villano.
+    - Las partes 1, 2 y 3 terminan JUSTO ANTES de una revelación (alguien está a punto de decir quién es él, o de ver la prueba).
   # Reglas para escribir cada parte
   reglas_parte: |
-    - La historia avanza sobre todo con DIÁLOGOS: al menos el 70% de las líneas son de personajes.
-      El NARRADOR casi no interrumpe: solo una frase corta para abrir, transiciones breves y el cierre en suspenso
-      (máximo 1 línea de narrador por escena, de 15 palabras o menos).
-    - Los personajes hablan como en manhwa: el arrogante presume, el viejo maestro es sabio, la protagonista es fría y segura.
-    - Peleas descritas con impacto: movimientos, nombres de técnicas, la reacción de los testigos ("¡¿Qué?! ¡Imposible!").
-    - Sin groserías fuertes; violencia de artes marciales sin sangre explícita.
+    - Casi todo es DIÁLOGO entre personajes (80% o más). El narrador casi no habla: como mucho una frase corta
+      de transición de 12 palabras o menos, nunca para presentar personajes.
+    - Diálogos cortos y punzantes de mini drama: el arrogante humilla con frases crueles, el protagonista responde
+      con calma fría, los testigos reaccionan con shock ("¿Qué? ¿Él es… el presidente?").
+    - Cada capítulo tiene al menos una humillación fuerte y una pequeña victoria o pista del secreto.
+    - Sin groserías fuertes ni violencia física grave; el castigo es social y económico (despidos, contratos, vergüenza).
 
 # ===== Series =====
-# Cada tema se convierte en una serie de N partes (1 video por día).
-# Pon 1 si quieres videos sueltos.
+# Cada tema se convierte en una serie de N partes. Las series cortas de 4 partes son las que más vistas dan
+# ("El Llavero de Taesan" y "El Chofer del Grupo Hwaseong"); las de 7-8 partes bajan mucho.
 serie:
-  partes: 7
+  partes: 4
 
 # ===== Llamado a la acción al final de cada video =====
 cta:
@@ -40,6 +45,7 @@ cta:
   mitad: "Deja tu like y comenta qué harías tú"
   final: "Like · Comenta · Sigue la página"
   avance: true   # al final, adelanto de la siguiente parte (imagen + voz) con el anuncio
+  proxima: "Sigue para ver la"   # texto en pantalla al final, arriba de "PARTE N"
   comentar_parte: true   # pide comentar "PARTE N"   # "Comenta PARTE 2 si la quieres" -> más comentarios = más alcance
   # Cuando tengas Ko-fi/Buy Me a Coffee en tu bio (TikTok pide 1,000 seguidores para poner enlaces),
   # escribe aquí la frase, p. ej.: "Want more series? Support the channel, link in bio."

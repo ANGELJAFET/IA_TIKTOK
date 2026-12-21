@@ -1,0 +1,47 @@
+name: Probar guion (solo texto)
+
+# Solo se corre a mano. Escribe un guion de prueba sin imágenes, voz ni video (casi no gasta créditos)
+# y no cambia la serie ni el historial.
+on:
+  workflow_dispatch:
+    inputs:
+      perfil:
+        description: "Perfil (vacío = principal)"
+        type: string
+        required: false
+      tema:
+        description: "Tema (opcional)"
+        type: string
+        required: false
+      parte:
+        description: "Qué parte escribir (1-4)"
+        type: string
+        default: "1"
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Escribir guion de prueba
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PERFIL: ${{ inputs.perfil }}
+          TEMA: ${{ inputs.tema }}
+          PARTE: ${{ inputs.parte }}
+        run: python tools/probar_guion.py ${PERFIL:+--perfil "$PERFIL"} ${TEMA:+--tema "$TEMA"} --parte "${PARTE:-1}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: guion-prueba-${{ github.run_number }}
+          path: salida/prueba_guion/
+          if-no-files-found: ignore

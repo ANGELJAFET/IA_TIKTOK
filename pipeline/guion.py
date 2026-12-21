@@ -17,9 +17,13 @@ Tema de la serie: {tema}
 Reglas:
 {reglas_serie}
 - Historias 100% ORIGINALES: no copies personajes, nombres ni tramas de obras existentes.
-- Define un elenco fijo de 3 a 5 personajes, cada uno con "genero" ("M"/"F") y un "aspecto" físico MUY concreto
-  (cabello, ropa, colores, rasgos) para que se vean iguales en todas las imágenes.
+- Define un elenco fijo de 3 a 5 personajes, cada uno con "genero" ("M"/"F") y un "aspecto" EN INGLÉS, fijo para toda la serie:
+  edad, cara (forma, ojos, rasgos que lo distingan), cabello (corte y color) y UN solo vestuario con colores exactos
+  que lleva en todas las escenas y capítulos, más un detalle reconocible (reloj, lentes, cicatriz, llavero...).
+  Ejemplo: "Korean man, 29, slim oval face, sharp calm eyes, short black hair parted left, faded navy chauffeur suit, white shirt, thin silver watch".
 - Define UN estilo visual para todas las partes.
+- Ninguna parte termina resolviendo el secreto: las partes que no son la última se cortan JUSTO ANTES de una revelación.
+  Los títulos de las partes no revelan el secreto.
 
 No repitas estas series anteriores: {historial}
 {aprendizaje}
@@ -48,8 +52,9 @@ Reglas:
   Usa en "quien" exactamente "Narrador" o el "nombre" de un personaje del elenco.
 {reglas_parte}
 - {cierre}
-- Para cada escena escribe un prompt de imagen EN INGLÉS con este estilo: {estilo}. Describe a los personajes que aparecen
-  con su "aspecto" del elenco (siempre igual). Sin texto, letras, globos ni logos en la imagen. Nada sexual ni gore.
+- Para cada escena escribe un prompt de imagen EN INGLÉS con este estilo: {estilo}. Nombra a cada personaje que aparece
+  y copia su "aspecto" del elenco palabra por palabra (misma cara y misma ropa en todas las escenas). La imagen de la
+  escena 1 muestra el momento del gancho (la humillación o el secreto). Sin texto, letras, globos ni logos en la imagen. Nada sexual ni gore.
 - Para cada escena escribe también "busqueda": 2-4 palabras EN INGLÉS para buscar video de stock relacionado.
 
 Devuelve SOLO JSON:
@@ -119,35 +124,68 @@ def planear_serie(client: genai.Client, cfg: dict, tema: str | None, historial: 
     return plan
 
 
+GANCHO = ("- GANCHO (los primeros 2 segundos): la PRIMERA línea de la escena 1 la dice un personaje y muestra directo "
+          "la humillación o el secreto, en plena acción, en 12 palabras o menos (ej. \"¡Chofer inútil! Límpiame los zapatos... "
+          "con la lengua.\" o \"Si supieran que el conserje es el dueño de este edificio...\"). Nada de presentar personajes, "
+          "lugares ni contexto antes del golpe; el contexto se entiende después, con los diálogos.")
+
+
 def _reglas_lineas(cfg: dict, n: int) -> str:
-    recap = "" if n == 1 else " Puede conectar en pocas palabras con la parte anterior."
+    recap = "" if n == 1 else " Después del gancho puede conectar en pocas palabras con la parte anterior."
+    comun = (f"{GANCHO}{recap}\n"
+             '- No digas "Parte N" en voz: el número de parte se muestra como texto en pantalla.')
     if cfg["canal"].get("narrador", True):
-        return (f'- La escena 1 empieza con "Parte {n}." y luego un gancho que detenga el scroll en menos de 14 palabras.{recap}\n'
-                '- Cada escena tiene "lineas": DIÁLOGOS de los personajes en primera persona y, como mucho, UNA línea corta del NARRADOR.')
+        return (f"{comun}\n"
+                '- Cada escena tiene "lineas": DIÁLOGOS de los personajes en primera persona y, como mucho, UNA línea corta del NARRADOR '
+                "(nunca la primera línea del video).")
     return ('- SIN NARRADOR: la historia se cuenta SOLO con diálogos de los personajes. Nunca uses "Narrador" en "quien".\n'
-            f'- La primera línea de la escena 1 es un gancho dicho por un personaje que detenga el scroll (menos de 14 palabras).{recap}\n'
-            '- No digas "Parte N" en voz: el número de parte se muestra como texto en pantalla.')
+            f"{comun}")
+
+
+CORTE = ("La última escena se CORTA JUSTO ANTES DE LA REVELACIÓN: la última línea la dice un personaje en el instante "
+         "en que el secreto va a salir (\"Usted no sabe quién soy yo. Yo soy…\", \"Abra el sobre… ¿Qué? ¿Este es…?\") "
+         "y se queda a la mitad, sin decirlo. Después de esa línea no hay nada más: ni narrador, ni resumen, ni pedir que te sigan.")
 
 
 def _cierre(cfg: dict, n: int, ultima: bool) -> str:
+    cta = cfg.get("cta", {})
+    if not ultima and cta.get("avance", True):
+        # el "Parte N+1" en pantalla y el pedido de like/seguir van en el adelanto que se agrega después
+        return CORTE + (f" Termina con esta frase exacta: \"{cta['apoyo']}\"" if cta.get("apoyo") else "")
     if not cfg["canal"].get("narrador", True):
         if ultima:
             return "La última escena cierra la serie con un giro final inesperado dicho por un personaje que deja una pregunta abierta."
-        return ("La última escena termina en SUSPENSO MÁXIMO con la línea de un personaje: una revelación cortada a la mitad, "
-                "sin resolverla. No pidas que te sigan en voz: eso se muestra en pantalla.")
-    cta = cfg.get("cta", {})
+        return CORTE
     if ultima:
         txt = ("La última escena resuelve la serie PERO termina con un giro final inesperado que deja una pregunta "
                "abierta (ej. aparece alguien que nadie esperaba) y dice: \"Sígueme para la próxima novela.\"")
     else:
-        txt = (f"La última escena termina en SUSPENSO MÁXIMO: un giro impactante o una revelación cortada a la mitad "
-               f"(ej. \"y cuando abrió la puerta, no lo podía creer...\"), sin resolverlo, y dice: "
-               f"\"Sígueme para no perderte la parte {n + 1}.\"")
+        txt = CORTE.replace("Después de esa línea no hay nada más: ni narrador, ni resumen, ni pedir que te sigan.",
+                            f"Solo después, el narrador dice: \"Sígueme para no perderte la parte {n + 1}.\"")
         if cta.get("comentar_parte"):
             txt += f" También pide que comenten \"PARTE {n + 1}\" si la quieren."
     if cta.get("apoyo"):
         txt += f" Termina con esta frase exacta: \"{cta['apoyo']}\""
     return txt
+
+
+def fijar_personajes(prompt: str, lineas: list[dict], elenco: list[dict]) -> str:
+    """Agrega al prompt de imagen la descripción fija de cada personaje de la escena (misma cara y ropa siempre)."""
+    quienes = {(l.get("quien") or "").strip().lower() for l in lineas}
+    fichas = []
+    for p in elenco:
+        nombre, aspecto = (p.get("nombre") or "").strip(), (p.get("aspecto") or "").strip()
+        if not nombre or not aspecto:
+            continue
+        partes_nombre = [x for x in re.split(r"[\s\-]+", nombre.lower()) if len(x) > 2]
+        aparece = nombre.lower() in quienes or nombre.lower() in prompt.lower() or \
+            any(re.search(rf"\b{re.escape(x)}\b", prompt.lower()) for x in partes_nombre)
+        if aparece:
+            fichas.append(f"{nombre}: {aspecto}")
+    if not fichas:
+        return prompt
+    return (f"{prompt.rstrip('. ')}. Characters must look exactly like their reference, same face and same outfit as in every "
+            f"other scene and episode — " + "; ".join(fichas) + ".")
 
 
 def generar_parte(client: genai.Client, cfg: dict, plan: dict) -> dict:
@@ -177,6 +215,7 @@ def generar_parte(client: genai.Client, cfg: dict, plan: dict) -> dict:
     g["escenas"] = g["escenas"][: v["escenas"]]
     sin_narrador = not cfg["canal"].get("narrador", True)
     for e in g["escenas"]:
+        e["imagen"] = fijar_personajes(e.get("imagen", ""), e.get("lineas") or [], plan.get("elenco", []))
         if not e.get("lineas"):
             e["lineas"] = [{"quien": "Narrador", "texto": e.get("narracion", "")}]
         if sin_narrador:

@@ -1,0 +1,28 @@
+# Perfil "murim": historias de artes marciales coreanas (antes era el formato por defecto del canal).
+# Está en descanso desde el 21 dic 2026; úsalo con --perfil murim cuando quieras volver a ese estilo.
+canal:
+  nicho: "historias de ficción coreana estilo manhwa/murim: artes marciales, poderes ocultos, sectas, venganza y romance, narradas como recap de manhwa"
+  idioma: "español latinoamericano neutro, narración dramática y épica"
+  publico: "Latinoamérica, 13-35 años, fans de anime, manhwa y doramas"
+  estilo_visual: "Korean manhwa webtoon illustration, murim martial arts fantasy, dramatic lighting, glowing qi energy effects, sharp detailed line art, cinematic composition, vertical 9:16 panel"
+  hashtags_base: ["#manhwa", "#murim", "#manhwarecap", "#webtoon", "#historias", "#parati"]
+  # Reglas para planear cada serie (se le pasan a la IA)
+  reglas_serie: |
+    - Mundo coreano de artes marciales (murim): sectas, clanes, montañas sagradas, posadas, mercados, palacios.
+    - Protagonista con PODER OCULTO que todos subestiman (ej. la hija de un maestro retirado que baja de la montaña;
+      el sirviente que en realidad es el mayor espadachín; el joven expulsado que regresa en el tiempo).
+    - Ganchos que enganchan: humillaciones públicas que terminan en revancha épica, pretendientes arrogantes,
+      herencias de técnicas secretas, traiciones de la propia secta, enemigos que descubren demasiado tarde quién es.
+    - Cada parte con al menos un momento de PODER revelado o una PELEA corta y épica, y un giro.
+    - Nombres coreanos (Seo-yeon, Ha-eun, Do-hyun, Jin-woo...), nombres de técnicas épicos ("Espada de las Nueve Nubes").
+  # Reglas para escribir cada parte
+  reglas_parte: |
+    - La historia avanza sobre todo con DIÁLOGOS: al menos el 70% de las líneas son de personajes.
+      El NARRADOR casi no interrumpe: solo una frase corta para abrir, transiciones breves y el cierre en suspenso
+      (máximo 1 línea de narrador por escena, de 15 palabras o menos).
+    - Los personajes hablan como en manhwa: el arrogante presume, el viejo maestro es sabio, la protagonista es fría y segura.
+    - Peleas descritas con impacto: movimientos, nombres de técnicas, la reacción de los testigos ("¡¿Qué?! ¡Imposible!").
+    - Sin groserías fuertes; violencia de artes marciales sin sangre explícita.
+
+serie:
+  partes: 7

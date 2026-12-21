@@ -27,7 +27,7 @@ def cargar_cfg(perfil: str) -> dict:
         for k, v in extra.items():
             cfg[k] = {**cfg[k], **v} if isinstance(v, dict) and isinstance(cfg.get(k), dict) else v
     cfg["cta"] = {**cfg.get("cta", {}), "mitad": "Like and comment what you would do",
-                  "final": "Like · Comment · Follow the page", "proxima": "Next part:"}
+                  "final": "Like · Comment · Follow the page", "proxima": "Keep watching for"}
     return cfg
 
 
@@ -78,11 +78,11 @@ def main():
         if n < tot:
             sig = re.sub(r"^\s*Part\s*\d+\s*[:.\-—]\s*", "", titulos_en["partes"][n])
             sig_es = plan["partes"][n]
-            img = imagenes.generar_imagen(client, mi, f"{plan.get('estilo_visual', '')}. Dramatic teaser shot: {sig_es.get('enfoque', sig)}", trabajo / "img_avance")
+            img = imagenes.generar_imagen(client, mi, f"{plan.get('estilo_visual', '')}. Mysterious teaser shot, the secret is NOT revealed yet, faces half in shadow: {sig_es.get('enfoque', sig)}", trabajo / "img_avance")
             mp3 = trabajo / "voz_avance.mp3"
-            pal = voz.narrar_escena([{"quien": "Narrador", "texto": f"In the next part: {sig}. Like, comment and follow the page so you don't miss it."}], voces, NARRADOR, "+0%", mp3)
-            escenas.append({"imagen": img, "tipo": "imagen", "audio": mp3, "palabras": pal, "avance": sig})
-        final = montaje.montar(trabajo, escenas, cfg, RAIZ / "assets" / "musica",
+            pal = voz.narrar_escena([{"quien": "Narrador", "texto": f"Don't miss part {n + 1}. Like and follow the page."}], voces, NARRADOR, "+0%", mp3)
+            escenas.append({"imagen": img, "tipo": "imagen", "audio": mp3, "palabras": pal, "avance": f"PART {n + 1}"})
+        final = montaje.montar(trabajo, escenas, cfg, RAIZ / "assets" / "musica", texto_inicio=f"Part {n}",
                                texto_final=(f"Follow the page for part {n + 1}" if n < tot else "Follow the page for more"))
         destino = salida / f"{re.sub(r'[^A-Za-z0-9]+', '_', serie_en.split(':')[0]).strip('_')}_Part_{n}.mp4"
         Path(final).rename(destino)

@@ -4,7 +4,9 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-PERFIL_CAT = {"principal": "⚔️ Murim", "frutas": "🍓 Frutinovelas", "chaebol": "💼 Dramas coreanos", "kromance": "💼 Dramas coreanos", "oficina": "💼 Dramas coreanos", "heredera": "💼 Dramas coreanos", "papa_reunion": "💼 Dramas coreanos", "chofer": "💼 Dramas coreanos", "mesera": "💼 Dramas coreanos", "manhwa_papa": "🎨 Manhwa"}
+# Desde el 21 dic 2026 el perfil principal hace dramas coreanos; el murim quedó en el perfil "murim".
+# Las series murim viejas del perfil principal están fijadas en data/catalogo.json.
+PERFIL_CAT = {"principal": "💼 Dramas coreanos", "murim": "⚔️ Murim", "frutas": "🍓 Frutinovelas", "chaebol": "💼 Dramas coreanos", "kromance": "💼 Dramas coreanos", "oficina": "💼 Dramas coreanos", "heredera": "💼 Dramas coreanos", "papa_reunion": "💼 Dramas coreanos", "chofer": "💼 Dramas coreanos", "mesera": "💼 Dramas coreanos", "manhwa_papa": "🎨 Manhwa"}
 
 
 def _leer(p: Path, defecto):

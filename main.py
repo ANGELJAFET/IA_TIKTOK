@@ -279,24 +279,26 @@ def main():
             if fuente == "gemini":
                 try:
                     img = imagenes.generar_imagen(client, cfg["modelos"]["imagen"],
-                                                  f"{plan.get('estilo_visual', '')}. Dramatic teaser shot for the next episode: {sig.get('enfoque', sig['titulo'])}. No text.",
+                                                  f"{plan.get('estilo_visual', '')}. Mysterious teaser shot for the next episode, the secret is NOT revealed yet, faces half in shadow: {sig.get('enfoque', sig['titulo'])}. No text.",
                                                   trabajo / "img_avance")
                     tipo = "imagen"
                 except Exception as err:
                     print(f"  sin imagen nueva para el adelanto ({str(err)[:60]})")
             mp3 = trabajo / "voz_avance.mp3"
-            linea = f"En la próxima parte: {sig['titulo']}. Dale like, comenta y sigue la página para no perdértela."
+            # No se dice el título de la siguiente parte para no adelantar la revelación
+            pide = f" Comenta PARTE {n + 1} si la quieres." if cfg.get("cta", {}).get("comentar_parte") else ""
+            linea = f"No te pierdas la parte {n + 1}. Dale like y sigue la página.{pide}"
             pal = voz.narrar_escena([{"quien": "Narrador", "texto": linea}], plan["voces"], cfg["voz"]["nombre"],
                                     cfg["voz"]["velocidad"], mp3)
             escenas.append({"imagen": img, "tipo": tipo, "audio": mp3, "palabras": pal,
-                            "avance": re.sub(r"^\s*Parte\s*\d+\s*[:.\-—]\s*", "", sig["titulo"])})
+                            "avance": f"PARTE {n + 1}"})
         except Exception as err:
             print(f"  adelanto omitido: {err}")
 
     # 3. Montaje
     print("▶ Montaje")
     final = montaje.montar(trabajo, escenas, cfg, RAIZ / "assets" / "musica",
-                           texto_inicio=f"Parte {n}" if sin_narrador else "",
+                           texto_inicio=f"Parte {n}",   # siempre en pantalla (ya no se dice en voz)
                            texto_final=(f"Sigue la página para la parte {n + 1}" if n < tot else "Sigue la página para la próxima"))
     dur = montaje.duracion(final)
     print(f"  video listo: {final} ({dur:.1f}s)")
