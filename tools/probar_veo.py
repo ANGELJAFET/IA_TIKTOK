@@ -6,10 +6,10 @@ import yaml
 from google import genai
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from pipeline import animacion, imagenes  # noqa: E402
+from pipeline import animacion, gemini, imagenes  # noqa: E402
 
 cfg = yaml.safe_load(open("config.yaml", encoding="utf-8"))
-client = genai.Client()
+client = gemini.cliente()
 out = Path("prueba_veo"); out.mkdir(exist_ok=True)
 prompt = ("3D animated cartoon style like a Pixar movie, an anthropomorphic pineapple woman with big eyes "
           "arguing angrily with an anthropomorphic mango man in a colorful kitchen, vertical composition")

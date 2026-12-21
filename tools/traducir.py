@@ -13,7 +13,7 @@ from google import genai
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
-from pipeline import guion, imagenes, montaje, voz  # noqa: E402
+from pipeline import gemini, guion, imagenes, montaje, voz  # noqa: E402
 
 VOCES_EN = {"M": [("en-US-AndrewNeural", "+0Hz"), ("en-US-BrianNeural", "+0Hz"), ("en-US-GuyNeural", "+0Hz"), ("en-US-EricNeural", "+0Hz")],
             "F": [("en-US-AvaNeural", "+0Hz"), ("en-US-EmmaNeural", "+0Hz"), ("en-US-JennyNeural", "+0Hz"), ("en-US-MichelleNeural", "+0Hz")]}
@@ -52,7 +52,7 @@ def main():
     args = ap.parse_args()
     cfg = cargar_cfg(args.perfil)
     plan = json.load(open(RAIZ / "data" / (f"serie_{args.perfil}.json" if args.perfil else "serie_actual.json"), encoding="utf-8"))
-    client = genai.Client()
+    client = gemini.cliente()
     mt, mi = cfg["modelos"]["texto"], cfg["modelos"]["imagen"]
     # voces por personaje según su género
     voces, cont = {}, {"M": 0, "F": 0}

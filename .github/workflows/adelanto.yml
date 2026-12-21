@@ -23,6 +23,7 @@ jobs:
       - run: pip install -q -r requirements.txt
       - env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
           GH_TOKEN: ${{ github.token }}
           PERFIL: ${{ inputs.perfil }}
           PARTE: ${{ inputs.parte }}
@@ -32,7 +33,7 @@ jobs:
           import json, os, yaml
           from pathlib import Path
           from google import genai
-          from pipeline import imagenes, voz
+          from pipeline import gemini, imagenes, voz
           cfg = yaml.safe_load(open("config.yaml"))
           perfil = os.environ.get("PERFIL") or ""
           if perfil:
@@ -41,7 +42,7 @@ jobs:
                   cfg[k] = {**cfg[k], **v} if isinstance(v, dict) and isinstance(cfg.get(k), dict) else v
           plan = json.load(open(f"data/serie_{perfil}.json" if perfil else "data/serie_actual.json"))
           sig = plan["partes"][int(os.environ["PARTE"]) - 1]
-          c = genai.Client()
+          c = gemini.cliente()
           imagenes.generar_imagen(c, cfg["modelos"]["imagen"],
               f"{plan.get('estilo_visual', '')}. Dramatic teaser shot for the next episode: {sig.get('enfoque', sig['titulo'])}. No text.", Path("out/img_avance"))
           linea = f"En la próxima parte: {sig['titulo']}. Dale like, comenta y sigue la página para no perdértela."

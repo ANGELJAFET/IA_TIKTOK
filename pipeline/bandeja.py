@@ -71,9 +71,9 @@ def actualizar(token: str, page_id: str, raiz: Path) -> dict | None:
     pendientes = [c for c in comentarios if not c["respondido"] and not c["sugerencia"]]
     if pendientes:
         try:
-            from google import genai
+            from pipeline import gemini
             cfg = yaml.safe_load(open(raiz / "config.yaml", encoding="utf-8"))
-            client = genai.Client()
+            client = gemini.cliente()
             for c in pendientes[:MAX_SUGERENCIAS_POR_VUELTA]:
                 try:
                     c["sugerencia"] = _sugerir(client, cfg["modelos"]["texto"], c["serie"], c["parte"], c["texto"])

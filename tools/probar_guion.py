@@ -14,7 +14,7 @@ from google import genai
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
-from pipeline import guion  # noqa: E402
+from pipeline import gemini, guion  # noqa: E402
 
 
 def main():
@@ -28,7 +28,7 @@ def main():
         extra = yaml.safe_load((RAIZ / "perfiles" / f"{args.perfil}.yaml").read_text(encoding="utf-8"))
         for k, v in extra.items():
             cfg[k] = {**cfg[k], **v} if isinstance(v, dict) and isinstance(cfg.get(k), dict) else v
-    client = genai.Client()
+    client = gemini.cliente()
     hist = RAIZ / "data" / "historial.json"
     previas = list(dict.fromkeys(h.get("serie", "") for h in json.loads(hist.read_text(encoding="utf-8")))) if hist.exists() else []
     plan = guion.planear_serie(client, cfg, args.tema or None, previas)

@@ -18,7 +18,7 @@ from google import genai
 from pipeline import facebook
 from pipeline import series as series_mod
 from pipeline import bandeja
-from pipeline import analitica, animacion, guion, imagenes, montaje, pexels, tiktok, voz
+from pipeline import analitica, animacion, gemini, guion, imagenes, montaje, pexels, tiktok, voz
 
 RAIZ = Path(__file__).parent
 HISTORIAL = RAIZ / "data" / "historial.json"
@@ -129,7 +129,7 @@ def main():
         SERIE = RAIZ / "data" / f"serie_{perfil}.json"
         print(f"▶ Perfil: {perfil}")
     historial = json.loads(HISTORIAL.read_text(encoding="utf-8")) if HISTORIAL.exists() else []
-    client = genai.Client()  # lee GEMINI_API_KEY
+    client = gemini.cliente()  # gratuita primero (GEMINI_API_KEY_FREE), luego la de pago (GEMINI_API_KEY)
 
     sello = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
     trabajo = RAIZ / "salida" / sello
