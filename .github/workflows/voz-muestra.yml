@@ -1,30 +1,30 @@
-name: Muestra de musica (una sola pista)
+name: Tomas de voz con revision (solo clave gratuita)
 on:
   push:
     branches: [voz-muestra]
 permissions:
   contents: write
 jobs:
-  musica:
+  voz:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
-    if: github.run_attempt == 1
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
-        run: python3 tools/musica_gemini.py data/musica_muestra.json out
-      - if: always()
-        uses: actions/upload-artifact@v4
+      - uses: actions/setup-python@v5
         with:
-          name: musica
-          path: out
-          retention-days: 1
+          python-version: "3.12"
+      - run: |
+          (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg) >/dev/null &
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q transformers faster-whisper
+          wait
+      - env:
+          GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
+        run: python tools/voz_tomas.py data/voz_tomas.json out
+      - run: cp control/anterior.wav out/ && python tools/revisar_voz.py out out/revision.json
       - if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           cd out && git init -q && git checkout -q -b voz-muestra-salida
           git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
-          git add . && git commit -qm "Muestra de musica" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" voz-muestra-salida
+          git add . && git commit -qm "Tomas de voz" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" voz-muestra-salida

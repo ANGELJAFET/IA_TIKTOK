@@ -1,0 +1,23 @@
+{
+ "modelo": "gemini-3.8-flash-tts",
+ "voz": "Puck",
+ "estilo": "voz de un joven hondureño que le recomienda algo a un amigo, español latinoamericano, natural, cercano y con energía, ritmo ágil y sin pausas largas, nada de tono de locutor",
+ "tomas": [
+  {
+   "id": "t1",
+   "texto": "¿Quieres ver cómo vende un chatbot? Escríbenos «demo tienda» por Instagram. Te saluda, te enseña el vestido con su precio y sus tallas, y te toma el pedido de prueba, ahí mismo en el chat. ¡Pruébalo ahora! Y mira cómo atendería a tus clientes."
+  },
+  {
+   "id": "t2",
+   "texto": "¿Quieres ver cómo vende un chatbot? Escríbenos «demo tienda» por Instagram. Te saluda, te enseña el vestido con su precio y sus tallas, y te toma el pedido de prueba, ahí mismo en el chat. ¡Pruébalo ahora! Y mira cómo atendería a tus clientes."
+  },
+  {
+   "id": "t3",
+   "texto": "¿Quieres ver cómo vende un chatbot? Escríbenos «demo tienda» por Instagram. Te saluda, te enseña el vestido con su precio y sus tallas, y te toma el pedido de prueba, ahí mismo en el chat. ¡Pruébalo ahora! Y mira cómo atendería a tus clientes."
+  },
+  {
+   "id": "t4",
+   "texto": "¿Quieres ver cómo vende un chatbot? Escríbenos «demo tienda» por Instagram. Te saluda, te enseña el vestido con su precio y sus tallas, y te toma el pedido de prueba, ahí mismo en el chat. ¡Pruébalo ahora! Y mira cómo atendería a la gente que te escribe."
+  }
+ ]
+}
