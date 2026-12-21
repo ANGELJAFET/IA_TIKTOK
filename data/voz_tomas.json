@@ -3,20 +3,19 @@
  "estilo": "voz de un joven hondureño que le recomienda algo a un amigo, español latinoamericano, natural, cercano y con energía, ritmo ágil y sin pausas largas, nada de tono de locutor",
  "tomas": [
   {
-   "id": "e1",
-   "texto": "¿Tu clínica dental pierde citas por no contestar a tiempo? Con nuestro chatbot, tu paciente recibe respuesta al momento, escoge su horario y deja la cita agendada, aunque sea domingo en la noche. Funciona con Claude, la inteligencia artificial de Anthropic: entiende lo que le escriben y razona cada respuesta. Da tus horarios, tus servicios y tus precios, y le recuerda la cita a cada paciente. Habla con él por Instagram o Messenger, y pide el tuyo por WhatsApp."
+   "id": "g1",
+   "texto": "¿Tu clínica dental pierde citas por no contestar a tiempo? Con nuestro chatbot, tu paciente recibe respuesta al momento, escoge su horario y deja la cita agendada, aunque sea domingo en la noche. Lo creamos con Claude, de Antrópic, o con Gemini, de Google: entiende lo que le escriben y razona cada respuesta. Da tus horarios, tus servicios y tus precios, y le recuerda la cita a cada paciente. Habla con el nuestro por Instagram o Messenger, y pide el tuyo por WhatsApp."
   },
   {
-   "id": "e2",
-   "texto": "¿Tu clínica dental pierde citas por no contestar a tiempo? Con nuestro chatbot, tu paciente recibe respuesta al momento, escoge su horario y deja la cita agendada, aunque sea domingo en la noche. Funciona con Claude, la inteligencia artificial de Antrópic: entiende lo que le escriben y razona cada respuesta. Da tus horarios, tus servicios y tus precios, y le recuerda la cita a cada paciente. Habla con él por Instagram o Messenger, y pide el tuyo por WhatsApp."
+   "id": "g2",
+   "texto": "¿Tu clínica dental pierde citas por no contestar a tiempo? Con nuestro chatbot, tu paciente recibe respuesta al momento, escoge su horario y deja la cita agendada, aunque sea domingo en la noche. Lo creamos con Claude, de Antrópic, o con Gemini, de Google: entiende lo que le escriben y razona cada respuesta. Da tus horarios, tus servicios y tus precios, y le recuerda la cita a cada paciente. Habla con el nuestro por Instagram o Messenger, y pide el tuyo por WhatsApp."
   },
   {
-   "id": "e3",
-   "texto": "¿Tu clínica dental pierde citas por no contestar a tiempo? Con nuestro chatbot, tu paciente recibe respuesta al momento, escoge su horario y deja la cita agendada, aunque sea domingo en la noche. Funciona con Claude, la inteligencia artificial de Antrópic: entiende lo que le escriben y razona cada respuesta. Da tus horarios, tus servicios y tus precios, y le recuerda la cita a cada paciente. Habla con él por Instagram o Messenger, y pide el tuyo por WhatsApp."
+   "id": "g3",
+   "texto": "¿Tu clínica dental pierde citas por no contestar a tiempo? Con nuestro chatbot, tu paciente recibe respuesta al momento, escoge su horario y deja la cita agendada, aunque sea domingo en la noche. Lo creamos con Claude, de Antrópic, o con Gemini, de Google: entiende lo que le escriben y razona cada respuesta. Da tus horarios, tus servicios y tus precios, y le recuerda la cita a cada paciente. Habla con el nuestro por Instagram o Messenger, y pide el tuyo por WhatsApp."
   }
  ],
  "modelos": [
-  "gemini-3.8-flash-tts",
   "gemini-3.1-flash-tts-preview"
  ]
 }
