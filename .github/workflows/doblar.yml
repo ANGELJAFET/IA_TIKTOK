@@ -1,0 +1,38 @@
+name: Doblar al inglés (sin Gemini)
+# Versión en inglés reusando las imágenes del video en español: solo voces gratis y subtítulos nuevos. No gasta créditos.
+on:
+  workflow_dispatch:
+    inputs:
+      datos:
+        description: "JSON con la traducción (en data/)"
+        required: true
+        default: "data/doblaje_lumiere.json"
+permissions:
+  contents: write
+  actions: read
+jobs:
+  doblar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+      - run: pip install -q -r requirements.txt pillow
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for RID in $(python -c "import json;print(' '.join(p['run_id'] for p in json.load(open('${{ inputs.datos }}'))['partes']))"); do
+            gh run download "$RID" -R "${{ github.repository }}" -D "dl/$RID"
+          done
+          find dl -name final.mp4
+      - run: python tools/doblar.py --datos "${{ inputs.datos }}" --videos dl
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out && cp salida_en/*.mp4 salida_en/*.json out/
+          cd out && git init -q && git checkout -q -b entrega
+          git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Versión en inglés (doblaje)" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" entrega
