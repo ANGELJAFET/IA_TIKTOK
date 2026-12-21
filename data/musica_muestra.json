@@ -1,0 +1,6 @@
+{
+  "modelo": "lyria-3-clip-preview",
+  "musica": "Instrumental only, no vocals. Upbeat modern background music for a short friendly tech ad aimed at small shops in Latin America. Warm light electronic pop with a subtle Latin feel: bright plucked synth and marimba hook, soft finger snaps and claps, round clean bass, light shaker, gentle warm pads. 108 BPM, major key, optimistic, trustworthy and playful. Starts right away on the beat with the hook, steady energy, uncluttered midrange so a male voice-over sits clearly on top. No reggaeton or dembow beat, no big drops, no dramatic build-ups.",
+  "modelo_texto": "gemini-3.1-flash-lite",
+  "revision": "En español y en pocas líneas: ¿hay voces cantadas o habladas?, ¿qué instrumentos y ánimo tiene?, ¿empieza de inmediato o tarda?, ¿hay ruidos o cortes extraños?, ¿sirve de fondo para una locución masculina?"
+}

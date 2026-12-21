@@ -1,19 +1,30 @@
-name: Muestra de voz (entrega por rama)
+name: Muestra de musica (una sola pista)
 on:
   push:
     branches: [voz-muestra]
 permissions:
   contents: write
-  actions: read
 jobs:
-  voz:
+  musica:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
+    if: github.run_attempt == 1
     steps:
+      - uses: actions/checkout@v4
       - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
+        run: python3 tools/musica_gemini.py data/musica_muestra.json out
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: musica
+          path: out
+          retention-days: 1
+      - if: always()
+        env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh run download 50902992616 -R "${{ github.repository }}" -n voz -D out
           cd out && git init -q && git checkout -q -b voz-muestra-salida
           git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
-          git add . && git commit -qm "Muestra de voz" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" voz-muestra-salida
+          git add . && git commit -qm "Muestra de musica" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" voz-muestra-salida
