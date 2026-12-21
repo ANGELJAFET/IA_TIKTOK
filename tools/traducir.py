@@ -13,7 +13,7 @@ from google import genai
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
-from pipeline import imagenes, montaje, voz  # noqa: E402
+from pipeline import guion, imagenes, montaje, voz  # noqa: E402
 
 VOCES_EN = {"M": [("en-US-AndrewNeural", "+0Hz"), ("en-US-BrianNeural", "+0Hz"), ("en-US-GuyNeural", "+0Hz"), ("en-US-EricNeural", "+0Hz")],
             "F": [("en-US-AvaNeural", "+0Hz"), ("en-US-EmmaNeural", "+0Hz"), ("en-US-JennyNeural", "+0Hz"), ("en-US-MichelleNeural", "+0Hz")]}
@@ -71,7 +71,8 @@ def main():
         trabajo = salida / f"parte{n}"; trabajo.mkdir(exist_ok=True)
         escenas = []
         for i, (e, lineas) in enumerate(zip(g["escenas"], en["lineas"])):
-            img = imagenes.generar_imagen(client, mi, e["imagen"], trabajo / f"img{i:02d}")
+            prompt_img = guion.fijar_personajes(e["imagen"], e.get("lineas", []), plan.get("elenco", []))
+            img = imagenes.generar_imagen(client, mi, prompt_img, trabajo / f"img{i:02d}")
             mp3 = trabajo / f"voz{i:02d}.mp3"
             pal = voz.narrar_escena(lineas, voces, NARRADOR, "+0%", mp3)
             escenas.append({"imagen": img, "tipo": "imagen", "audio": mp3, "palabras": pal})
