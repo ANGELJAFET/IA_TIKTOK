@@ -29,7 +29,16 @@ jobs:
           print("Secreto GEMINI_API_KEY_FREE: encontrado")
           modelo = yaml.safe_load(open("config.yaml"))["modelos"]["texto"]
           c = ClienteGemini(clave_pago="")  # solo la gratuita
-          r = c.models.generate_content(model=modelo, contents="Responde solo con la palabra: listo")
+          import time
+          for i in range(5):  # el modelo a veces está saturado (503): esperar y reintentar, siempre con la gratuita
+              try:
+                  r = c.models.generate_content(model=modelo, contents="Responde solo con la palabra: listo")
+                  break
+              except Exception as e:
+                  if i == 4 or "503" not in str(e):
+                      raise
+                  print(f"Modelo saturado, reintento en {20 * (i + 1)} s")
+                  time.sleep(20 * (i + 1))
           txt = (r.text or "").strip()
           print(f"Modelo {modelo} respondió con la clave gratuita: {txt[:40]}")
           open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(f"Clave gratuita OK. Modelo {modelo}: {txt[:40]}\n")
