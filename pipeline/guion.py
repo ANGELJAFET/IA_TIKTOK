@@ -49,7 +49,8 @@ Adelanto de la siguiente parte: {siguiente}
 Reglas:
 - Exactamente {escenas} escenas. Narración total de AL MENOS {palabras} palabras (el video debe durar más de 1 minuto), unas {por_escena} palabras por escena. Cuenta las palabras: no te quedes corto.
 {reglas_lineas}
-  Usa en "quien" exactamente "Narrador" o el "nombre" de un personaje del elenco.
+  Usa en "quien" exactamente "Narrador" o el "nombre" de un personaje del elenco. En "texto" va solo lo que se dice en voz,
+  sin acotaciones entre paréntesis.
 {reglas_parte}
 - {cierre}
 - Para cada escena escribe un prompt de imagen EN INGLÉS con este estilo: {estilo}. Nombra a cada personaje que aparece
@@ -180,8 +181,9 @@ def fijar_personajes(prompt: str, lineas: list[dict], elenco: list[dict]) -> str
         partes_nombre = [x for x in re.split(r"[\s\-]+", nombre.lower()) if len(x) > 2]
         aparece = nombre.lower() in quienes or nombre.lower() in prompt.lower() or \
             any(re.search(rf"\b{re.escape(x)}\b", prompt.lower()) for x in partes_nombre)
-        if aparece:
-            fichas.append(f"{nombre}: {aspecto}")
+        ya_copiado = aspecto[:40].lower() in prompt.lower()
+        if aparece and not ya_copiado:
+            fichas.append(f"{nombre}: {aspecto.rstrip('. ')}")
     if not fichas:
         return prompt
     return (f"{prompt.rstrip('. ')}. Characters must look exactly like their reference, same face and same outfit as in every "
@@ -215,6 +217,8 @@ def generar_parte(client: genai.Client, cfg: dict, plan: dict) -> dict:
     g["escenas"] = g["escenas"][: v["escenas"]]
     sin_narrador = not cfg["canal"].get("narrador", True)
     for e in g["escenas"]:
+        for l in e.get("lineas") or []:  # sin acotaciones entre paréntesis: la voz las leería en voz alta
+            l["texto"] = re.sub(r"\s*\([^)]*\)\s*", " ", l.get("texto", "")).strip()
         e["imagen"] = fijar_personajes(e.get("imagen", ""), e.get("lineas") or [], plan.get("elenco", []))
         if not e.get("lineas"):
             e["lineas"] = [{"quien": "Narrador", "texto": e.get("narracion", "")}]
