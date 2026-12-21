@@ -27,6 +27,9 @@ jobs:
           if not os.environ.get("GEMINI_API_KEY_FREE", "").strip():
               raise SystemExit("El secreto GEMINI_API_KEY_FREE no llegó al workflow (vacío o con otro nombre)")
           print("Secreto GEMINI_API_KEY_FREE: encontrado")
+          from google import genai
+          n = sum(1 for _ in genai.Client(api_key=os.environ["GEMINI_API_KEY_FREE"]).models.list())
+          print(f"Google aceptó la clave gratuita: ve {n} modelos")
           modelo = yaml.safe_load(open("config.yaml"))["modelos"]["texto"]
           c = ClienteGemini(clave_pago="")  # solo la gratuita
           import time

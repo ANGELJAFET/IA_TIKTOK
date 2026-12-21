@@ -4,7 +4,8 @@
 - GEMINI_API_KEY: clave con prepago (respaldo).
 
 Si la gratuita responde que no tiene cupo (429, cuota, modelo no disponible en el plan gratis),
-esa llamada se repite con la de pago y la gratuita queda en pausa solo para ese modelo:
+esa llamada se repite con la de pago y la gratuita queda en pausa solo para ese modelo
+(si solo está saturada, 503, la pausa es de 30 s):
 unos segundos si fue el límite por minuto, o el resto de la corrida si fue el límite diario
 o si el modelo no existe en el plan gratis. Cada corrida nueva vuelve a empezar por la gratuita,
 así que cuando Google renueva el cupo gratis se vuelve a usar solo.
@@ -29,6 +30,11 @@ _PAUSA_DIA = 6 * 3600  # una corrida dura mucho menos; la próxima corrida inten
 def _sin_cupo(e: Exception) -> bool:
     t = str(e).lower()
     return any(k in t for k in _SIN_CUPO)
+
+
+def _saturado(e: Exception) -> bool:
+    t = str(e).lower()
+    return any(k in t for k in ("503", "unavailable", "overloaded", "high demand", "500 internal"))
 
 
 def _pausa(e: Exception) -> float:
@@ -79,6 +85,12 @@ class ClienteGemini:
                 self._log_una_vez("ok:" + modelo, f"  Gemini: {modelo} con la clave gratuita")
                 return r
             except Exception as e:
+                if self._pago and _saturado(e):
+                    # el modelo gratis está saturado: esta llamada va con la de pago,
+                    # y la gratuita se vuelve a probar en 30 s para gastar lo menos posible
+                    self._pausada_hasta[modelo] = time.time() + 30
+                    print(f"  Gemini: {modelo} saturado con la clave gratuita (503); esta llamada va con la de pago")
+                    return self._pago.models.generate_content(*args, **kw)
                 if not self._pago or not _sin_cupo(e):
                     raise
                 espera = _pausa(e)
