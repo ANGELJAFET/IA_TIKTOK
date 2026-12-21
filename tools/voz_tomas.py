@@ -1,5 +1,5 @@
 """Graba varias tomas con Gemini TTS (SOLO clave gratuita). Uso: python tools/voz_tomas.py tomas.json salida/"""
-import base64, json, os, sys, time, urllib.error, urllib.request
+import base64, json, os, sys, urllib.error, urllib.request, wave
 from pathlib import Path
 
 CLAVE = os.environ["GEMINI_API_KEY_FREE"].strip()
@@ -19,17 +19,45 @@ def audio(o):
                 return r
 
 
+URL = "https://generativelanguage.googleapis.com/v1beta/"
+
+
+def pedir(modelo, texto):
+    if modelo.startswith("gemini-3.8"):
+        ruta, cuerpo = "interactions", {"model": modelo, "input": [{"type": "user_input", "content": [{"type": "text", "text": texto,
+            "annotations": [{"type": "speech_metadata", "style": g["estilo"]}]}]}],
+            "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": g["voz"]}]}}
+    else:
+        ruta, cuerpo = f"models/{modelo}:generateContent", {"contents": [{"parts": [{"text": f"Lee en voz alta con este estilo: {g['estilo']}.\n\n{texto}"}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": g["voz"]}}}}}
+    req = urllib.request.Request(URL + ruta, json.dumps(cuerpo).encode(), {"Content-Type": "application/json", "x-goog-api-key": CLAVE})
+    b = audio(json.load(urllib.request.urlopen(req, timeout=100)))
+    if not b:
+        raise RuntimeError("sin audio")
+    return b
+
+
+def guardar(b, f):
+    if b[:4] == b"RIFF":
+        f.write_bytes(b)
+        return
+    with wave.open(str(f), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(b)
+
+
 n = 0
+modelos = list(g["modelos"])  # todos con la clave gratuita; el cupo diario es por modelo
 for t in g["tomas"]:
-    cuerpo = {"model": g["modelo"], "input": [{"type": "user_input", "content": [{"type": "text", "text": t["texto"],
-              "annotations": [{"type": "speech_metadata", "style": g["estilo"]}]}]}],
-              "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": g["voz"]}]}}
-    for i in range(3):
+    for modelo in list(modelos):
         try:
-            req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", json.dumps(cuerpo).encode(),
-                                         {"Content-Type": "application/json", "x-goog-api-key": CLAVE})
-            b = audio(json.load(urllib.request.urlopen(req, timeout=100)))
-            (sal / f"{t['id']}.wav").write_bytes(b); n += 1; print(t["id"], "OK"); break
+            guardar(pedir(modelo, t["texto"]), sal / f"{t['id']}.wav")
+            n += 1; print(t["id"], "OK", modelo, flush=True)
+            break
         except urllib.error.HTTPError as e:
-            print(t["id"], e.code, e.read().decode(errors="replace")[:250]); time.sleep(22)
+            m = e.read().decode(errors="replace")
+            print(t["id"], modelo, e.code, m[:250], flush=True)
+            if e.code == 429 and "per day" in m:
+                modelos.remove(modelo)  # cupo del día agotado: no insistir
+        except Exception as e:
+            print(t["id"], modelo, str(e)[:200], flush=True)
 sys.exit(0 if n else 1)
