@@ -1,22 +1,19 @@
-name: Muestra de voz (solo clave gratuita)
-# La clave de pago NO se pasa a este workflow, así que no puede gastar saldo.
+name: Muestra de voz (entrega por rama)
 on:
   push:
     branches: [voz-muestra]
 permissions:
-  contents: read
+  contents: write
+  actions: read
 jobs:
   voz:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
       - env:
-          GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
-        run: python3 tools/voz_gemini.py data/voz_muestra.json salida
-      - if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: voz
-          path: salida
-          retention-days: 1
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 50902992616 -R "${{ github.repository }}" -n voz -D out
+          cd out && git init -q && git checkout -q -b voz-muestra-salida
+          git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Muestra de voz" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" voz-muestra-salida
