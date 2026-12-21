@@ -1,0 +1,36 @@
+name: Probar clave gratuita (no gasta la de pago)
+
+# Solo se corre a mano. Hace UNA llamada corta de texto usando únicamente GEMINI_API_KEY_FREE.
+# La clave de pago NO se pasa a este workflow, así que no puede gastar saldo.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q google-genai pyyaml
+      - env:
+          GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
+        run: |
+          python3 - <<'PY'
+          import os, yaml
+          from pipeline.gemini import ClienteGemini
+          if not os.environ.get("GEMINI_API_KEY_FREE", "").strip():
+              raise SystemExit("El secreto GEMINI_API_KEY_FREE no llegó al workflow (vacío o con otro nombre)")
+          print("Secreto GEMINI_API_KEY_FREE: encontrado")
+          modelo = yaml.safe_load(open("config.yaml"))["modelos"]["texto"]
+          c = ClienteGemini(clave_pago="")  # solo la gratuita
+          r = c.models.generate_content(model=modelo, contents="Responde solo con la palabra: listo")
+          txt = (r.text or "").strip()
+          print(f"Modelo {modelo} respondió con la clave gratuita: {txt[:40]}")
+          open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(f"Clave gratuita OK. Modelo {modelo}: {txt[:40]}\n")
+          PY
