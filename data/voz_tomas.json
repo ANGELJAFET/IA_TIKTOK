@@ -1,13 +1,46 @@
 {
- "voz": "Puck",
- "estilo": "voz de un joven hondureño que le recomienda algo a un amigo, español latinoamericano, natural, cercano y con energía, ritmo ágil y sin pausas largas, nada de tono de locutor",
+ "voz": "Leda",
+ "estilo": "voz de un personaje animado pequeño, tierno y travieso, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
  "tomas": [
   {
-   "id": "n5",
-   "texto": "Sirve para cualquier negocio: una tienda, un restaurante, una abarrotería, o una clínica.\n\nY tú controlas todo desde tu panel: cada chat, cada pedido y cada venta.\n\n¿Cómo llevas el inventario de tu negocio?\n\nSirve para cualquier negocio: una tienda, un restaurante, un minisúper, o una clínica.\n\nY tú controlas todo desde tu panel: cada chat, cada pedido y cada venta."
+   "id": "c1a",
+   "voz": "Leda",
+   "estilo": "voz de un personaje animado pequeño, tierno y travieso, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "¡Shh, doña Lupe! Que estoy atendiendo. Usted cerró la tienda; la señora del vestido rojo, no. Ah, y este mensaje sí le toca a usted: es su mamá. Pregunta si ya cenó."
+  },
+  {
+   "id": "c2a",
+   "voz": "Zephyr",
+   "estilo": "voz de un personaje animado alegre, chispeante y muy vivo, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "¡Shh, doña Lupe! Que estoy atendiendo. Usted cerró la tienda; la señora del vestido rojo, no. Ah, y este mensaje sí le toca a usted: es su mamá. Pregunta si ya cenó."
+  },
+  {
+   "id": "c3a",
+   "voz": "Sulafat",
+   "estilo": "voz de un personaje animado cálido, calmado y pícaro, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "¡Shh, doña Lupe! Que estoy atendiendo. Usted cerró la tienda; la señora del vestido rojo, no. Ah, y este mensaje sí le toca a usted: es su mamá. Pregunta si ya cenó."
+  },
+  {
+   "id": "c1b",
+   "voz": "Leda",
+   "estilo": "voz de un personaje animado pequeño, tierno y travieso, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "¡Shh, doña Lupe! Que estoy atendiendo. Usted cerró la tienda; la señora del vestido rojo, no. Ah, y este mensaje sí le toca a usted: es su mamá. Pregunta si ya cenó."
+  },
+  {
+   "id": "c2b",
+   "voz": "Zephyr",
+   "estilo": "voz de un personaje animado alegre, chispeante y muy vivo, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "¡Shh, doña Lupe! Que estoy atendiendo. Usted cerró la tienda; la señora del vestido rojo, no. Ah, y este mensaje sí le toca a usted: es su mamá. Pregunta si ya cenó."
+  },
+  {
+   "id": "c3b",
+   "voz": "Sulafat",
+   "estilo": "voz de un personaje animado cálido, calmado y pícaro, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "¡Shh, doña Lupe! Que estoy atendiendo. Usted cerró la tienda; la señora del vestido rojo, no. Ah, y este mensaje sí le toca a usted: es su mamá. Pregunta si ya cenó."
   }
  ],
  "modelos": [
+  "gemini-3.8-flash-tts",
   "gemini-3.1-flash-tts-preview"
  ]
 }

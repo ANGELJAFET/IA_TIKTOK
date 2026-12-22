@@ -22,14 +22,14 @@ def audio(o):
 URL = "https://generativelanguage.googleapis.com/v1beta/"
 
 
-def pedir(modelo, texto):
+def pedir(modelo, texto, voz, estilo):
     if modelo.startswith("gemini-3.8"):
         ruta, cuerpo = "interactions", {"model": modelo, "input": [{"type": "user_input", "content": [{"type": "text", "text": texto,
-            "annotations": [{"type": "speech_metadata", "style": g["estilo"]}]}]}],
-            "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": g["voz"]}]}}
+            "annotations": [{"type": "speech_metadata", "style": estilo}]}]}],
+            "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": voz}]}}
     else:
-        ruta, cuerpo = f"models/{modelo}:generateContent", {"contents": [{"parts": [{"text": f"Lee en voz alta con este estilo: {g['estilo']}.\n\n{texto}"}]}],
-            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": g["voz"]}}}}}
+        ruta, cuerpo = f"models/{modelo}:generateContent", {"contents": [{"parts": [{"text": f"Lee en voz alta con este estilo: {estilo}.\n\n{texto}"}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz}}}}}
     req = urllib.request.Request(URL + ruta, json.dumps(cuerpo).encode(), {"Content-Type": "application/json", "x-goog-api-key": CLAVE})
     b = audio(json.load(urllib.request.urlopen(req, timeout=100)))
     if not b:
@@ -50,7 +50,7 @@ modelos = list(g["modelos"])  # todos con la clave gratuita; el cupo diario es p
 for t in g["tomas"]:
     for modelo in list(modelos):
         try:
-            guardar(pedir(modelo, t["texto"]), sal / f"{t['id']}.wav")
+            guardar(pedir(modelo, t["texto"], t.get("voz", g["voz"]), t.get("estilo", g["estilo"])), sal / f"{t['id']}.wav")
             n += 1; print(t["id"], "OK", modelo, flush=True)
             break
         except urllib.error.HTTPError as e:
