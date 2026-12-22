@@ -1,0 +1,399 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Historia completa",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "La niña de la beca",
+ "titulo": "Echaron a la niña de la beca… sin saber quién construyó el colegio.",
+ "texto_final": "¿Lo dejabas? SÍ o NO",
+ "voces": {
+  "Ji-ho": [
+   "es-CL-LorenzoNeural",
+   "+0Hz"
+  ],
+  "Soo-ah": [
+   "es-CO-SalomeNeural",
+   "+38Hz"
+  ],
+  "Señora Choi": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Maestra Kim": [
+   "es-PE-CamilaNeural",
+   "+0Hz"
+  ],
+  "Secretaria Yoon": [
+   "es-CL-CatalinaNeural",
+   "+0Hz"
+  ],
+  "Director Baek": [
+   "es-AR-TomasNeural",
+   "-10Hz"
+  ]
+ },
+ "figuras": {
+  "papa-p2/00.jpg": [
+   [
+    0,
+    0.28,
+    0.42,
+    1
+   ],
+   [
+    0.29,
+    0.5,
+    0.56,
+    1
+   ],
+   [
+    0.66,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "papa-p1/04.jpg": [
+   [
+    0.06,
+    0.35,
+    0.46,
+    1
+   ],
+   [
+    0.56,
+    0.18,
+    0.92,
+    1
+   ]
+  ],
+  "papa-p1/09.jpg": [
+   [
+    0,
+    0.27,
+    0.45,
+    0.97
+   ],
+   [
+    0.58,
+    0.39,
+    0.86,
+    0.9
+   ]
+  ],
+  "papa-p2/06.jpg": [
+   [
+    0.28,
+    0.3,
+    0.94,
+    0.84
+   ],
+   [
+    0.02,
+    0.27,
+    0.28,
+    0.7
+   ]
+  ],
+  "papa-p2/08.jpg": [
+   [
+    0.24,
+    0.28,
+    0.52,
+    0.9
+   ]
+  ],
+  "papa-p4/06.jpg": [
+   [
+    0.08,
+    0.43,
+    0.6,
+    0.83
+   ],
+   [
+    0.64,
+    0.14,
+    0.97,
+    0.86
+   ]
+  ],
+  "papa-p1/01.jpg": [
+   [
+    0.22,
+    0.34,
+    0.53,
+    0.96
+   ],
+   [
+    0.45,
+    0.09,
+    0.85,
+    0.96
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "papa-p2/00.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Señora Choi",
+     "¡Los pobres no estudian aquí! ¡Llévese a su hija!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/00.jpg",
+   "foco": [
+    0.83,
+    0.36,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ji-ho",
+     "Mi hija se ganó una beca, señora. Tiene las mejores notas."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/04.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Señora Choi",
+     "Mira esta cartera, niña. Vale más que tu casa. ¿Y la tuya?"
+    ],
+    [
+     "Soo-ah",
+     "La mía me la cosió mi papá."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/04.jpg",
+   "foco": [
+    0.72,
+    0.34,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señora Choi",
+     "Mañana le digo al director que te saque."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/09.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Maestra Kim",
+     "¡Soo-ah, tú no corres hoy! La señora Choi no te quiere al lado de su hijo."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/06.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Narrador",
+     "Soo-ah corrió de todos modos. Iba ganando, y alguien la empujó."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/00.jpg",
+   "foco": [
+    0.43,
+    0.62,
+    2.4
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Soo-ah",
+     "Perdón, papá. Por mi culpa nos van a echar."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/00.jpg",
+   "foco": [
+    0.83,
+    0.34,
+    2.3
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ji-ho",
+     "No, mi amor. Hoy me quedé callado por ti. Y por ti voy a hablar."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/08.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Narrador",
+     "En ese momento, un carro negro se detuvo en la entrada."
+    ],
+    [
+     "Secretaria Yoon",
+     "Presidente, la junta del colegio ya lo está esperando."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/00.jpg",
+   "foco": [
+    0.22,
+    0.36,
+    2.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Señora Choi",
+     "¿Presidente? ¿Presidente de qué?"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/06.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Director Baek",
+     "¡Perdóneme, señor! ¡Usted construyó este colegio, y nosotros humillamos a su hija!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/06.jpg",
+   "foco": [
+    0.8,
+    0.32,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ji-ho",
+     "Lo construí para que ningún niño se sintiera menos. Y hoy mi hija lloró aquí."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/06.jpg",
+   "foco": [
+    0.55,
+    0.5,
+    1.35
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Ji-ho",
+     "Desde mañana, la mitad de los cupos son becas. Y usted mismo va a recibir a cada niño en la puerta."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/01.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Soo-ah",
+     "Papá, ¿por qué no les dijiste quién eras?"
+    ],
+    [
+     "Ji-ho",
+     "Quería saber quién te trataba bien cuando no lo sabían."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/01.jpg",
+   "foco": [
+    0.38,
+    0.5,
+    2.2
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Soo-ah",
+     "Entonces ya sé a quién invitar a mi cumpleaños. Al señor que barre. Él me levantó cuando me caí."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/06.jpg",
+   "foco": [
+    0.45,
+    0.45,
+    1.35
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "El hijo de la señora Choi fue quien la empujó. ¿Tú lo dejabas en el colegio? Comenta SÍ o NO, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}

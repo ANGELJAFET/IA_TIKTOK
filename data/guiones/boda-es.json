@@ -1,0 +1,466 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Historia completa",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "Detengan la boda",
+ "titulo": "Pararon la boda para llamarla ladrona… y el abuelo ya había dejado todo escrito.",
+ "texto_final": "¿Le dabas la silla? SÍ o NO",
+ "voces": {
+  "Ha-rin": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Mi-ran": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Jae-min": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Dong-su": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ],
+  "Abogado Park": [
+   "es-CL-LorenzoNeural",
+   "-8Hz"
+  ],
+  "Invitada": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Señor Han": [
+   "es-GT-AndresNeural",
+   "-8Hz"
+  ],
+  "Oficial": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "mesera-p2/05.jpg": [
+   [
+    0.03,
+    0.32,
+    0.56,
+    1
+   ],
+   [
+    0.44,
+    0.31,
+    0.97,
+    1
+   ]
+  ],
+  "mesera-p2/00.jpg": [
+   [
+    0.2,
+    0.34,
+    0.6,
+    0.9
+   ],
+   [
+    0.56,
+    0.3,
+    0.88,
+    0.92
+   ],
+   [
+    0,
+    0.34,
+    0.22,
+    0.75
+   ]
+  ],
+  "mesera-p2/01.jpg": [
+   [
+    0.08,
+    0.26,
+    0.5,
+    1
+   ],
+   [
+    0.6,
+    0.27,
+    0.98,
+    1
+   ]
+  ],
+  "mesera-p2/07.jpg": [
+   [
+    0,
+    0.3,
+    0.6,
+    1
+   ],
+   [
+    0.48,
+    0.17,
+    1,
+    1
+   ]
+  ],
+  "mesera-p2/06.jpg": [
+   [
+    0.02,
+    0.19,
+    0.45,
+    0.85
+   ],
+   [
+    0.66,
+    0.25,
+    1,
+    0.95
+   ]
+  ],
+  "mesera-p2/08.jpg": [
+   [
+    0.15,
+    0.34,
+    0.55,
+    0.9
+   ],
+   [
+    0.6,
+    0.28,
+    0.92,
+    0.95
+   ]
+  ],
+  "mesera-p2/10.jpg": [
+   [
+    0,
+    0.25,
+    0.42,
+    0.97
+   ],
+   [
+    0.53,
+    0.31,
+    0.76,
+    0.8
+   ],
+   [
+    0.7,
+    0.25,
+    1,
+    0.97
+   ]
+  ],
+  "mesera-p2/09.jpg": [
+   [
+    0,
+    0.02,
+    0.6,
+    1
+   ],
+   [
+    0.55,
+    0.02,
+    1,
+    0.7
+   ]
+  ],
+  "mesera-p1/12.jpg": [
+   [
+    0,
+    0.26,
+    0.45,
+    1
+   ],
+   [
+    0.67,
+    0.25,
+    1,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "mesera-p2/05.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Mi-ran",
+     "¡Detengan la boda! ¡Esa mujer es una ladrona!"
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/05.jpg",
+   "foco": [
+    0.76,
+    0.42,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ha-rin",
+     "¿Ladrona? Dilo completo, Mi-ran. ¿Qué robé?"
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/05.jpg",
+   "foco": [
+    0.3,
+    0.44,
+    1.9
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Mi-ran",
+     "¡La herencia de mi abuelo! ¡Tú solo eras su enfermera!"
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/00.jpg",
+   "foco": [
+    0.32,
+    0.42,
+    1.7
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Invitada",
+     "¡Qué vergüenza! ¡Y nosotros le trajimos regalo!"
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/01.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Dong-su",
+     "Te lo advertí, primo. Te casas con una pobre, y te vacía la casa."
+    ],
+    [
+     "Jae-min",
+     "Ha-rin nunca me ha pedido ni un vaso de agua."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/07.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Mi-ran",
+     "¡Jae-min, escúchame! ¡Ella solo quiere el dinero! ¡Yo sí te quiero!"
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/07.jpg",
+   "foco": [
+    0.74,
+    0.3,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Jae-min",
+     "Entonces repítelo mañana, delante del juez."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/06.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Abogado Park",
+     "Señorita, usted tenía el testamento. ¿Por qué no lo mostró antes?"
+    ],
+    [
+     "Ha-rin",
+     "Porque el abuelo me pidió que no avergonzara a su nieta."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/08.jpg",
+   "foco": [
+    0.45,
+    0.5,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Abogado Park",
+     "Y aquí dice: todo para Ha-rin, la única que vino a verme sin preguntar cuánto me quedaba."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/10.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Mi-ran",
+     "¡No es justo! ¡Tanto que me costó falsificar esa firma!"
+    ],
+    [
+     "Oficial",
+     "Señorita Ha-rin, perdone que la acusaran."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/10.jpg",
+   "foco": [
+    0.64,
+    0.45,
+    2.3
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Oficial",
+     "Y usted, Mi-ran, venga conmigo."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/09.jpg",
+   "foco": [
+    0.3,
+    0.34,
+    1.7
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señor Han",
+     "Mi hija hizo eso por mi culpa. Yo le enseñé que el dinero era todo."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/09.jpg",
+   "foco": [
+    0.86,
+    0.27,
+    2.0
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Entonces enséñele otra cosa. Todavía hay tiempo."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/05.jpg",
+   "foco": [
+    0.84,
+    0.44,
+    2.0
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Narrador",
+     "Un mes después, la boda sí terminó."
+    ],
+    [
+     "Ha-rin",
+     "Con la herencia abrimos un asilo. Ahí nadie se queda esperando una visita."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/12.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Mi-ran",
+     "¿Por qué me invitaste, después de todo lo que hice?"
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/12.jpg",
+   "foco": [
+    0.84,
+    0.42,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Porque tu abuelo siempre guardaba una silla para ti."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/12.jpg",
+   "foco": [
+    0.26,
+    0.42,
+    1.9
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú le dabas esa silla a Mi-ran? Comenta SÍ o NO, y sigue la página para la próxima historia."
+    ]
+   ]
+  }
+ ]
+}
