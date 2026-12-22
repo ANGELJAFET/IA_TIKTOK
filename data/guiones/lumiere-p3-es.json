@@ -1,0 +1,267 @@
+{
+ "serie": "Lumière: La Venganza de la Heredera de Cristal",
+ "perfil": "mesera",
+ "parte": 3,
+ "total": 4,
+ "max_nuevas": 7,
+ "titulo": "El crítico más temido probó el plato de la mesera… y se le llenaron los ojos de lágrimas.",
+ "estilo": "cinematic Korean drama still, photorealistic, modern Seoul luxury restaurant, cold midnight blue and opulent gold palette, soft dramatic lighting, shallow depth of field",
+ "nota_ref": "Use the reference photos only for the faces of the characters: keep exactly the same faces, but follow the outfits, the place and the action described here.",
+ "texto_inicio": "Parte 3",
+ "texto_final": "",
+ "video": {
+  "duracion_minima": 62
+ },
+ "voces": {
+  "Han Ji-woo": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Moon Sang-chul": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Yoo Bo-ra": [
+   "es-CO-SalomeNeural",
+   "+2Hz"
+  ],
+  "Lee Do-yoon": [
+   "es-AR-TomasNeural",
+   "+0Hz"
+  ],
+  "Presidente Han": [
+   "es-PE-AlexNeural",
+   "-10Hz"
+  ],
+  "Choi Jun-ho": [
+   "es-CL-LorenzoNeural",
+   "+4Hz"
+  ],
+  "Crítico Seo": [
+   "es-ES-AlvaroNeural",
+   "-8Hz"
+  ]
+ },
+ "escenas": [
+  {
+   "nueva": "presidente",
+   "prompt": "Private corridor of a luxury restaurant on the 60th floor at night, blue city lights behind tall windows. The chairman: Korean man, 62, white swept-back hair, noble stern face, black three-piece suit, grips the arm of his daughter and warns her in a low voice. Han Ji-woo: Korean woman, 27, jet-black straight hair in a low ponytail, porcelain skin, sharp calm cat-like eyes, waitress uniform with white shirt, black vest, black bow tie and black apron, sapphire ring on her right hand. She looks at him surprised. Both faces clearly visible, medium shot",
+   "ref": [
+    "mesera-p2/11.jpg"
+   ],
+   "lineas": [
+    [
+     "Presidente Han",
+     "Si dices tu verdadero nombre esta noche, lo perdemos todo."
+    ],
+    [
+     "Han Ji-woo",
+     "Papá, ya los tengo. Moon y Bo-ra están acabados."
+    ]
+   ]
+  },
+  {
+   "nueva": "presidente",
+   "lineas": [
+    [
+     "Presidente Han",
+     "Ellos son simples peones, hija. Alguien está comprando las deudas del Lumière para quitártelo. Y viene hoy."
+    ]
+   ]
+  },
+  {
+   "nueva": "choi",
+   "prompt": "Three arrogant people walk into a luxury restaurant dining hall at night, seen from the front. In the center Choi Jun-ho: Korean man, 30, handsome and spoiled, side-parted black hair, burgundy velvet suit, black shirt, gold watch, holding up a signed document with one hand. On the left Manager Moon: Korean man, 42, thin moustache, slicked-back black hair, cheap light grey suit, bright red tie, cynical smile. On the right Bo-ra: Korean woman, 32, platinum blonde wavy hair, intense red lipstick, black dress, flashy jewels, laughing. Guests in the background stare in shock",
+   "lineas": [
+    [
+     "Choi Jun-ho",
+     "¡Buenas noches a todos! Desde hoy, la deuda de este restaurante es mía. Y el gerente Moon se queda."
+    ]
+   ]
+  },
+  {
+   "nueva": "choi",
+   "lineas": [
+    [
+     "Moon Sang-chul",
+     "¿Me extrañaste, mesera? Ponte el delantal. Hoy lavas platos hasta que amanezca."
+    ],
+    [
+     "Yoo Bo-ra",
+     "Y el piso también. De rodillas, que así te ves mejor."
+    ]
+   ]
+  },
+  {
+   "nueva": "jiwoo",
+   "prompt": "Medium close-up portrait. Han Ji-woo: Korean woman, 27, jet-black straight hair in a low ponytail, porcelain skin, sharp calm cat-like eyes, waitress uniform with white shirt, black vest, black bow tie and black apron, sapphire ring on her right hand. She stands in a luxury restaurant dining hall at night tying her black apron, looking straight ahead with a cold calm gaze and a barely visible smile",
+   "ref": [
+    "mesera-p2/11.jpg"
+   ],
+   "lineas": [
+    [
+     "Han Ji-woo",
+     "Disfrute su puesto, gerente. Las cosas prestadas siempre se devuelven."
+    ]
+   ]
+  },
+  {
+   "nueva": "choi",
+   "lineas": [
+    [
+     "Choi Jun-ho",
+     "Esta noche cena aquí el crítico Seo, el más temido de Corea. Una mala reseña, y me quedo con este lugar por nada."
+    ],
+    [
+     "Moon Sang-chul",
+     "Ya me encargué de la cocina, señor. No va a salir ni un solo plato."
+    ]
+   ]
+  },
+  {
+   "nueva": "cocina",
+   "prompt": "Professional restaurant kitchen at night, an open cold room with completely empty shelves behind them. Chef Lee Do-yoon: Korean man, 30, tousled dark brown hair, clean white chef jacket, desperate, one hand on his head. Next to him Han Ji-woo: Korean woman, 27, jet-black straight hair in a low ponytail, porcelain skin, sharp calm cat-like eyes, waitress uniform with white shirt, black vest, black bow tie and black apron, sapphire ring on her right hand, calm, holding a small bowl of rice and one egg",
+   "ref": [
+    "mesera-p2/03.jpg",
+    "jiwoo"
+   ],
+   "lineas": [
+    [
+     "Lee Do-yoon",
+     "¡Ji-woo! Vaciaron la cámara fría. No quedó nada. Y el crítico ya está sentado."
+    ],
+    [
+     "Han Ji-woo",
+     "Queda arroz, caldo y un huevo. Con eso me basta."
+    ]
+   ]
+  },
+  {
+   "nueva": "cocina",
+   "lineas": [
+    [
+     "Lee Do-yoon",
+     "¿Arroz? ¡Ese hombre ha cerrado doce restaurantes!"
+    ],
+    [
+     "Han Ji-woo",
+     "Mi mamá decía que un plato humilde nunca miente."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/12.jpg",
+   "lineas": [
+    [
+     "Lee Do-yoon",
+     "Esa forma de cocinar… hace veinte años que nadie la usa. ¿Quién te enseñó?"
+    ],
+    [
+     "Han Ji-woo",
+     "Chef, si salgo de esta, le cuento todo."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/12.jpg",
+   "lineas": [
+    [
+     "Moon Sang-chul",
+     "¿Una mesera cocinando para el crítico? Perfecto. Sírvelo tú misma. Así te hundes sola."
+    ]
+   ]
+  },
+  {
+   "nueva": "mesa",
+   "prompt": "Elegant round table in a luxury restaurant at night. Critic Seo: Korean man, 64, short grey hair, thin-framed glasses, dark navy suit, seated, looks down at a simple steaming bowl of rice porridge with an egg. Beside him stands Han Ji-woo: Korean woman, 27, jet-black straight hair in a low ponytail, porcelain skin, sharp calm cat-like eyes, waitress uniform with white shirt, black vest, black bow tie and black apron, sapphire ring on her right hand, hands folded, calm. Behind them Manager Moon: Korean man, 42, thin moustache, slicked-back black hair, cheap light grey suit, bright red tie, cynical smile and Bo-ra: Korean woman, 32, platinum blonde wavy hair, intense red lipstick, black dress, flashy jewels sneer at her",
+   "ref": [
+    "mesera-p2/12.jpg",
+    "jiwoo",
+    "choi"
+   ],
+   "lineas": [
+    [
+     "Yoo Bo-ra",
+     "Señor Seo, mil disculpas. Esta sirvienta insistió en cocinar. Si no le gusta, la echamos ahora mismo."
+    ],
+    [
+     "Crítico Seo",
+     "Silencio. Yo juzgo platos, no uniformes."
+    ]
+   ]
+  },
+  {
+   "nueva": "mesa",
+   "lineas": [
+    [
+     "Choi Jun-ho",
+     "Pruébelo, señor. Y escriba exactamente lo que merece este lugar."
+    ]
+   ]
+  },
+  {
+   "nueva": "probar",
+   "prompt": "Dramatic close-up. Critic Seo: Korean man, 64, short grey hair, thin-framed glasses, dark navy suit, holding a spoon halfway to his mouth, frozen in shock, eyes wide and wet with tears, a steaming simple bowl of rice porridge in front of him, luxury restaurant at night",
+   "ref": [
+    "mesera-p2/12.jpg",
+    "mesa"
+   ],
+   "lineas": [
+    [
+     "Crítico Seo",
+     "Este sabor… No. No puede ser."
+    ],
+    [
+     "Moon Sang-chul",
+     "¡Lo sabía! Está horrible. ¡Seguridad, saquen a la mesera!"
+    ]
+   ]
+  },
+  {
+   "nueva": "probar",
+   "lineas": [
+    [
+     "Crítico Seo",
+     "¡No la toque! Es el plato con el que nació el Lumière. Solo una mujer en el mundo sabía hacerlo. Y murió sin darle la receta a nadie."
+    ]
+   ]
+  },
+  {
+   "nueva": "anillo",
+   "prompt": "Critic Seo: Korean man, 64, short grey hair, thin-framed glasses, dark navy suit, standing up from his table, gently holds the right hand of the waitress and stares in shock at her blue sapphire ring. Han Ji-woo: Korean woman, 27, jet-black straight hair in a low ponytail, porcelain skin, sharp calm cat-like eyes, waitress uniform with white shirt, black vest, black bow tie and black apron, sapphire ring on her right hand. She looks at him calmly. The ring is in the center of the image. Behind them guests open their mouths in surprise. Luxury restaurant at night",
+   "ref": [
+    "mesa",
+    "jiwoo"
+   ],
+   "lineas": [
+    [
+     "Crítico Seo",
+     "Muchacha… enséñeme esa mano. Ese anillo…"
+    ],
+    [
+     "Yoo Bo-ra",
+     "¡Es robado! ¡Seguro que es robado!"
+    ]
+   ]
+  },
+  {
+   "nueva": "anillo",
+   "lineas": [
+    [
+     "Crítico Seo",
+     "Ese anillo solo lo hereda una persona en este país. Entonces usted es…"
+    ]
+   ]
+  },
+  {
+   "nueva": "jiwoo",
+   "avance": "PARTE 4",
+   "lineas": [
+    [
+     "Narrador",
+     "No te pierdas la parte 4, el final. Dale like y sigue la página. Comenta PARTE 4 si la quieres."
+    ]
+   ]
+  }
+ ]
+}

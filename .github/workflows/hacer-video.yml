@@ -1,0 +1,61 @@
+name: Hacer video desde guion
+# Arma videos con guiones de data/guiones/. Reutiliza imágenes de la rama "banco" y solo genera las nuevas que falten
+# (primero la clave gratuita). Las imágenes nuevas se guardan antes de montar: repetir no las vuelve a cobrar.
+# El resultado queda en la rama "listos" para revisarlo. No publica nada.
+on:
+  workflow_dispatch:
+    inputs:
+      guiones:
+        description: "Nombres en data/guiones/ sin .json, separados por espacio"
+        required: true
+      permitir_nuevas:
+        description: "Permitir generar imágenes nuevas (puede usar la clave de pago)"
+        type: boolean
+        default: false
+      solo_imagenes:
+        description: "Solo generar las imágenes, sin montar (para revisarlas antes)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: hacer-video
+jobs:
+  hacer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GUIONES: ${{ inputs.guiones }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core && pip install -q -r requirements.txt pillow
+      - run: |
+          git clone -q --depth 1 -b banco "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" banco
+          git config --global user.name tiktok-bot && git config --global user.email bot@users.noreply.github.com
+      - name: Imágenes nuevas
+        if: ${{ inputs.permitir_nuevas }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
+        run: |
+          for G in $GUIONES; do python tools/hacer_video.py --guion "data/guiones/$G.json" --banco banco --fase imagenes; done
+      - name: Guardar imágenes en el banco
+        if: ${{ always() && inputs.permitir_nuevas }}
+        run: |
+          cd banco && git add . && { git diff --cached --quiet || { git commit -qm "Imágenes nuevas" && git pull -q --rebase && git push -q; }; }
+      - name: Voces y montaje
+        if: ${{ !inputs.solo_imagenes }}
+        run: |
+          for G in $GUIONES; do python tools/hacer_video.py --guion "data/guiones/$G.json" --banco banco --fase video & P="$P $!"; done
+          for p in $P; do wait $p; done
+      - name: Dejar en la rama listos
+        if: ${{ !inputs.solo_imagenes }}
+        run: |
+          mkdir out && cp salida_video/*.mp4 out/ && cd out && git init -q && git checkout -q -b listos
+          git add . && git commit -qm "Videos por revisar: $GUIONES"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" listos
