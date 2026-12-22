@@ -3,25 +3,20 @@
  "estilo": "voz de un personaje animado pequeño, tierno y travieso, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
  "tomas": [
   {
-   "id": "d1",
-   "voz": "Leda",
-   "estilo": "voz de un personaje animado pequeño, tierno y travieso, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
-   "texto": "¡Shh! Ay, doña Lupe, estoy atendiendo. Usted cerró la tienda; la señora del vestido rojo, no. Ah, y este mensaje sí le toca a usted: es su mamá. Pregunta si ya comió."
+   "id": "lupe",
+   "voz": "Gacrux",
+   "estilo": "voz de una señora de unos cincuenta y cinco años, dueña de una tienda de barrio, de voz grave y expresiva: primero asustada, luego extrañada, luego curiosa y al final resignada, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "¿Quién anda ahí?\n\n¿A esta hora? ¡Si ya cerramos!\n\n¿Y qué le dijiste?\n\n¿Y yo qué hago?"
   },
   {
-   "id": "d2",
-   "voz": "Zephyr",
-   "estilo": "voz de un personaje animado alegre, chispeante y muy vivo, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
-   "texto": "¡Shh! Ay, doña Lupe, estoy atendiendo. Usted cerró la tienda; la señora del vestido rojo, no. Ah, y este mensaje sí le toca a usted: es su mamá. Pregunta si ya comió."
-  },
-  {
-   "id": "d3",
+   "id": "cici",
    "voz": "Sulafat",
    "estilo": "voz de un personaje animado cálido, calmado y pícaro, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
-   "texto": "¡Shh! Ay, doña Lupe, estoy atendiendo. Usted cerró la tienda; la señora del vestido rojo, no. Ah, y este mensaje sí le toca a usted: es su mamá. Pregunta si ya comió."
+   "texto": "Que queda uno. Ya lo pidió.\n\nDormir.\n\nQue queda uno. Ya lo pidió.\n\nDormir."
   }
  ],
  "modelos": [
-  "gemini-3.8-flash-tts"
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
  ]
 }
