@@ -3,16 +3,22 @@
  "estilo": "voz de un personaje animado pequeño, tierno y travieso, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
  "tomas": [
   {
-   "id": "lupe",
-   "voz": "Gacrux",
-   "estilo": "voz de una señora de unos cincuenta y cinco años, dueña de una tienda de barrio, de voz grave y expresiva: primero asustada, luego extrañada, luego curiosa y al final resignada, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
-   "texto": "¿Quién anda ahí?\n\n¿A esta hora? ¡Si ya cerramos!\n\n¿Y qué le dijiste?\n\n¿Y yo qué hago?"
-  },
-  {
-   "id": "cici",
+   "id": "fa",
    "voz": "Sulafat",
    "estilo": "voz de un personaje animado cálido, calmado y pícaro, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
-   "texto": "Que queda uno. Ya lo pidió.\n\nDormir.\n\nQue queda uno. Ya lo pidió.\n\nDormir."
+   "texto": "Por cierto: soy Cici, el chatbot de esta tienda.\n\nContesto por WhatsApp, Instagram y Messenger, de día y de noche.\n\nDigo qué tallas quedan y tomo el pedido.\n\nYo no duermo."
+  },
+  {
+   "id": "fb",
+   "voz": "Sulafat",
+   "estilo": "voz de un personaje animado cálido, calmado y pícaro, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "Por cierto: soy Cici, el chatbot de esta tienda.\n\nContesto por WhatsApp, Instagram y Messenger, de día y de noche.\n\nDigo qué tallas quedan y tomo el pedido.\n\nYo no duermo."
+  },
+  {
+   "id": "fl",
+   "voz": "Gacrux",
+   "estilo": "voz de una señora de unos cincuenta y cinco años, dueña de una tienda de barrio, de voz grave y expresiva: primero asustada, luego extrañada, luego curiosa y al final resignada, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "¡Cici, ya duérmase!\n\n¡Ay, Cici, ya duérmase!"
   }
  ],
  "modelos": [

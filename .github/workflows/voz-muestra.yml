@@ -17,7 +17,10 @@ jobs:
           (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg) >/dev/null &
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q transformers faster-whisper
           wait
-      - run: mkdir -p out && cp control/*.wav out/ && python tools/revisar_voz.py out out/revision.json
+      - env:
+          GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
+        run: python tools/voz_tomas.py data/voz_tomas.json out
+      - run: python tools/revisar_voz.py out out/revision.json
       - if: always()
         env:
           GH_TOKEN: ${{ github.token }}
