@@ -9,6 +9,7 @@ repetir la corrida NO las vuelve a pagar. Voces gratis (edge-tts).
 
 Escena: {"usar": "mesera-p2/11.jpg" | "nueva": "pasillo", "prompt": "...", "ref": ["mesera-p2/11.jpg"],
          "foco": [cx, cy, zoom]  (encuadre: centro en fracción de la imagen y cuánto acercar), "lineas": [["Quien", "texto"]]}
+Opcional en el guion: "borrar": {"imagen": [[x0, y0, x1, y1], ...]} difumina letreros con letras.
 """
 import argparse
 import json
@@ -18,7 +19,7 @@ import time
 from pathlib import Path
 
 import yaml
-from PIL import Image
+from PIL import Image, ImageFilter
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
@@ -86,8 +87,12 @@ def fase_imagenes(g: dict, cfg: dict, banco: Path):
     f.write_text(json.dumps(prev + [gasto], indent=1))
 
 
-def encuadrar(origen: Path, foco, destino: Path) -> Path:
+def encuadrar(origen: Path, foco, destino: Path, borrar=()) -> Path:
     im = Image.open(origen).convert("RGB"); W, H = im.size
+    for x0, y0, x1, y1 in borrar or ():  # letreros con letras: se difuminan (rectángulos en fracción de la imagen)
+        c = tuple(round(v) for v in (x0 * W, y0 * H, x1 * W, y1 * H)); t = (c[2] - c[0], c[3] - c[1])
+        parche = im.crop(c).filter(ImageFilter.MedianFilter(15)).filter(ImageFilter.GaussianBlur(14))
+        m = Image.new("L", t, 0); m.paste(255, (12, 12, t[0] - 12, t[1] - 12)); im.paste(parche, c[:2], m.filter(ImageFilter.GaussianBlur(6)))
     cx, cy, z = foco or (.5, .5, 1)
     w = min(W, H * 9 / 16) / z; h = w * 16 / 9
     x = min(max(cx * W - w / 2, 0), W - w); y = min(max(cy * H - h / 2, 0), H - h)
@@ -114,7 +119,7 @@ def fase_video(g: dict, cfg: dict, banco: Path, salida: Path):
     narr, vel = g.get("narrador", cfg["voz"]["nombre"]), g.get("velocidad", cfg["voz"]["velocidad"])
     escenas = []
     for i, e in enumerate(g["escenas"]):
-        img = encuadrar(ruta(banco, g["id"], e), e.get("foco"), t / f"img{i:02d}.jpg")
+        img = encuadrar(ruta(banco, g["id"], e), e.get("foco"), t / f"img{i:02d}.jpg", g.get("borrar", {}).get(e.get("usar") or e.get("nueva")))
         mp3 = t / f"voz{i:02d}.mp3"
         for q, _ in e["lineas"]:
             if q != "Narrador" and q not in g["voces"]:

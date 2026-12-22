@@ -1,0 +1,283 @@
+{
+ "serie": "La libreta de la asistente",
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "titulo": "Se burlaban de la asistente por anotarlo todo en su libreta… hasta que supieron quién era.",
+ "texto_inicio": "Historia completa",
+ "texto_final": "¿Despedida o café?",
+ "estilo": "",
+ "video": {
+  "duracion_minima": 63
+ },
+ "voces": {
+  "Na-ri": [
+   "es-PE-CamilaNeural",
+   "+0Hz"
+  ],
+  "Directora Cha": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Señor Gu": [
+   "es-GT-AndresNeural",
+   "-10Hz"
+  ],
+  "Secretario Yoon": [
+   "es-CL-LorenzoNeural",
+   "+0Hz"
+  ]
+ },
+ "borrar": {
+  "chofer-p4/02.jpg": [
+   [
+    0.73,
+    0.598,
+    0.93,
+    0.643
+   ]
+  ],
+  "chofer-p4/07.jpg": [
+   [
+    0.275,
+    0.812,
+    0.765,
+    0.905
+   ]
+  ],
+  "heredera-p8/06.jpg": [
+   [
+    -0.03,
+    0.445,
+    0.212,
+    0.492
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "chofer-p4/02.jpg",
+   "foco": [
+    0.5,
+    0.42,
+    1.12
+   ],
+   "lineas": [
+    [
+     "Directora Cha",
+     "¡Asistente inútil! ¿Qué tanto escribes en esa libreta?"
+    ],
+    [
+     "Na-ri",
+     "Todo, directora. Yo lo escribo todo."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/02.jpg",
+   "foco": [
+    0.72,
+    0.4,
+    1.45
+   ],
+   "lineas": [
+    [
+     "Directora Cha",
+     "Llevas tres días aquí y ya me das pena. Tráeme un café. Y si llega frío, te lo descuento del sueldo."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/02.jpg",
+   "foco": [
+    0.3,
+    0.42,
+    1.4
+   ],
+   "lineas": [
+    [
+     "Na-ri",
+     "¿Con azúcar, directora?"
+    ],
+    [
+     "Directora Cha",
+     "Sin hablar. Aquí las asistentes no hablan."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/07.jpg",
+   "foco": [
+    0.68,
+    0.55,
+    1.35
+   ],
+   "lineas": [
+    [
+     "Señor Gu",
+     "Me despidió hoy, señorita. Treinta años en esta empresa, y me faltaban dos meses para jubilarme."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/07.jpg",
+   "foco": [
+    0.35,
+    0.38,
+    1.4
+   ],
+   "lineas": [
+    [
+     "Na-ri",
+     "¿Cómo se llama usted?"
+    ],
+    [
+     "Señor Gu",
+     "Gu. ¿Por qué lo anota?"
+    ],
+    [
+     "Na-ri",
+     "Porque el lunes lo voy a necesitar."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/08.jpg",
+   "foco": [
+    0.62,
+    0.5,
+    1.25
+   ],
+   "lineas": [
+    [
+     "Secretario Yoon",
+     "Buenas noches, señora. ¿Ya reúno a la junta?"
+    ],
+    [
+     "Na-ri",
+     "Todavía no. Me falta un nombre en la lista."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/09.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.15
+   ],
+   "lineas": [
+    [
+     "Directora Cha",
+     "¿Qué haces tú en la cena de los socios? ¡Este lugar no es para asistentes!"
+    ],
+    [
+     "Na-ri",
+     "Vine a escuchar, directora. Usted habla muy alto."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/09.jpg",
+   "foco": [
+    0.27,
+    0.4,
+    1.7
+   ],
+   "lineas": [
+    [
+     "Directora Cha",
+     "Mañana recoges tus cosas. Y esa libreta va a la basura."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/10.jpg",
+   "lineas": [
+    [
+     "Secretario Yoon",
+     "Señores de la junta, les presento a la nueva presidenta del grupo: la señorita Kang Na-ri."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/10.jpg",
+   "foco": [
+    0.5,
+    0.42,
+    1.7
+   ],
+   "lineas": [
+    [
+     "Na-ri",
+     "Buenos días. Algunos ya me conocen. Yo les servía el café."
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/06.jpg",
+   "foco": [
+    0.5,
+    0.42,
+    1.25
+   ],
+   "lineas": [
+    [
+     "Directora Cha",
+     "¡Perdóneme! ¡Yo no sabía que usted era la presidenta!"
+    ],
+    [
+     "Na-ri",
+     "Ese es el problema, directora. Usted solo respeta cuando sabe."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/02.jpg",
+   "foco": [
+    0.78,
+    0.5,
+    1.7
+   ],
+   "lineas": [
+    [
+     "Na-ri",
+     "En esta libreta hay dos listas. Los que se quedan, y los que se van. El señor Gu vuelve el lunes, con aumento."
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/06.jpg",
+   "foco": [
+    0.25,
+    0.55,
+    1.6
+   ],
+   "lineas": [
+    [
+     "Directora Cha",
+     "¿Y yo? Por favor… ¿en cuál lista estoy?"
+    ],
+    [
+     "Na-ri",
+     "Su nombre todavía está en blanco."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/10.jpg",
+   "foco": [
+    0.5,
+    0.4,
+    1.35
+   ],
+   "lineas": [
+    [
+     "Narrador",
+     "Tú decides. ¿La despide, o la deja una semana sirviendo el café? Comenta DESPEDIDA o CAFÉ, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}

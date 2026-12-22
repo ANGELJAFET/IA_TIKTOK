@@ -58,6 +58,11 @@
      "Han Ji-woo",
      "Papá, ya los tengo. Moon y Bo-ra están acabados."
     ]
+   ],
+   "foco": [
+    0.5,
+    0.45,
+    1.05
    ]
   },
   {
@@ -67,6 +72,11 @@
      "Presidente Han",
      "Ellos son simples peones, hija. Alguien está comprando las deudas del Lumière para quitártelo. Y viene hoy."
     ]
+   ],
+   "foco": [
+    0.7,
+    0.4,
+    1.55
    ]
   },
   {
@@ -90,6 +100,11 @@
      "Yoo Bo-ra",
      "Y el piso también. De rodillas, que así te ves mejor."
     ]
+   ],
+   "foco": [
+    0.5,
+    0.42,
+    1.5
    ]
   },
   {
@@ -103,6 +118,11 @@
      "Han Ji-woo",
      "Disfrute su puesto, gerente. Las cosas prestadas siempre se devuelven."
     ]
+   ],
+   "foco": [
+    0.5,
+    0.34,
+    1.25
    ]
   },
   {
@@ -116,6 +136,11 @@
      "Moon Sang-chul",
      "Ya me encargué de la cocina, señor. No va a salir ni un solo plato."
     ]
+   ],
+   "foco": [
+    0.45,
+    0.42,
+    1.8
    ]
   },
   {
@@ -134,6 +159,11 @@
      "Han Ji-woo",
      "Queda arroz, caldo y un huevo. Con eso me basta."
     ]
+   ],
+   "foco": [
+    0.5,
+    0.45,
+    1.08
    ]
   },
   {
@@ -147,6 +177,11 @@
      "Han Ji-woo",
      "Mi mamá decía que un plato humilde nunca miente."
     ]
+   ],
+   "foco": [
+    0.68,
+    0.5,
+    1.5
    ]
   },
   {
@@ -169,6 +204,11 @@
      "Moon Sang-chul",
      "¿Una mesera cocinando para el crítico? Perfecto. Sírvelo tú misma. Así te hundes sola."
     ]
+   ],
+   "foco": [
+    0.24,
+    0.32,
+    1.7
    ]
   },
   {
@@ -191,12 +231,17 @@
    ]
   },
   {
-   "nueva": "mesa",
    "lineas": [
     [
      "Choi Jun-ho",
      "Pruébelo, señor. Y escriba exactamente lo que merece este lugar."
     ]
+   ],
+   "nueva": "choi",
+   "foco": [
+    0.5,
+    0.4,
+    1.75
    ]
   },
   {
@@ -224,6 +269,11 @@
      "Crítico Seo",
      "¡No la toque! Es el plato con el que nació el Lumière. Solo una mujer en el mundo sabía hacerlo. Y murió sin darle la receta a nadie."
     ]
+   ],
+   "foco": [
+    0.5,
+    0.38,
+    1.35
    ]
   },
   {
@@ -251,6 +301,11 @@
      "Crítico Seo",
      "Ese anillo solo lo hereda una persona en este país. Entonces usted es…"
     ]
+   ],
+   "foco": [
+    0.45,
+    0.42,
+    1.55
    ]
   },
   {

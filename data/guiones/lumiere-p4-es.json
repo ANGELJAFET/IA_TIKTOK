@@ -1,0 +1,246 @@
+{
+ "serie": "Lumière: La Venganza de la Heredera de Cristal",
+ "perfil": "mesera",
+ "parte": 4,
+ "total": 4,
+ "max_nuevas": 5,
+ "titulo": "Todos se burlaban de la mesera… hasta que el abogado se inclinó y la llamó presidenta.",
+ "estilo": "cinematic Korean drama still, photorealistic, modern Seoul luxury restaurant, cold midnight blue and opulent gold palette, soft dramatic lighting, shallow depth of field",
+ "nota_ref": "Use the reference photos only for the faces of the characters: keep exactly the same faces, but follow the outfits, the place and the action described here.",
+ "texto_inicio": "Parte 4 · Final",
+ "texto_final": "Sigue la página para la próxima",
+ "video": {
+  "duracion_minima": 62
+ },
+ "voces": {
+  "Han Ji-woo": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Moon Sang-chul": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Yoo Bo-ra": [
+   "es-CO-SalomeNeural",
+   "+2Hz"
+  ],
+  "Lee Do-yoon": [
+   "es-AR-TomasNeural",
+   "+0Hz"
+  ],
+  "Presidente Han": [
+   "es-PE-AlexNeural",
+   "-10Hz"
+  ],
+  "Choi Jun-ho": [
+   "es-CL-LorenzoNeural",
+   "+4Hz"
+  ],
+  "Crítico Seo": [
+   "es-ES-AlvaroNeural",
+   "-8Hz"
+  ],
+  "Abogado Park": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "lumiere-p3-es/anillo.jpg",
+   "lineas": [
+    [
+     "Moon Sang-chul",
+     "¡Quítele ese anillo! ¡Una mesera no puede ser nadie!"
+    ],
+    [
+     "Crítico Seo",
+     "Cállese. Usted no sabe delante de quién está parado."
+    ]
+   ]
+  },
+  {
+   "usar": "lumiere-p3-es/choi.jpg",
+   "lineas": [
+    [
+     "Choi Jun-ho",
+     "Se acabó el teatro. La deuda es mía, el restaurante es mío. Y esta mujer se va a la calle."
+    ]
+   ]
+  },
+  {
+   "nueva": "reverencia",
+   "prompt": "Attorney Park: Korean man, 55, thin-framed glasses, short hair greying at the temples, tailored navy blue suit, rigid posture, bows deeply at ninety degrees in front of a waitress, holding a black folder. Han Ji-woo: Korean woman, 27, jet-black straight hair in a low ponytail, porcelain skin, sharp calm cat-like eyes, waitress uniform with white shirt, black vest, black bow tie and black apron, sapphire ring on her right hand, stands upright and calm, receiving the bow. All the restaurant staff and guests around them stare in shock. Luxury restaurant dining hall at night, wide shot",
+   "ref": [
+    "lumiere-p3-es/jiwoo.jpg",
+    "mesera-p2/06.jpg"
+   ],
+   "lineas": [
+    [
+     "Abogado Park",
+     "Perdón por la demora… presidenta Han."
+    ],
+    [
+     "Yoo Bo-ra",
+     "¿Presidenta? ¿A quién le dice presidenta?"
+    ]
+   ]
+  },
+  {
+   "nueva": "reverencia",
+   "lineas": [
+    [
+     "Abogado Park",
+     "Han Ji-woo. Única heredera del Grupo Hanseol y dueña del Lumière desde hace tres meses."
+    ]
+   ]
+  },
+  {
+   "usar": "lumiere-p3-es/jiwoo.jpg",
+   "lineas": [
+    [
+     "Han Ji-woo",
+     "Gerente Moon, usted me preguntó quién me creía yo. Ya tiene la respuesta."
+    ]
+   ]
+  },
+  {
+   "nueva": "caida",
+   "prompt": "Manager Moon: Korean man, 42, thin moustache, slicked-back black hair, cheap light grey suit, bright red tie, cynical smile, on his knees on the marble floor of a luxury restaurant, hands together begging, pale and sweating. Next to him Bo-ra: Korean woman, 32, platinum blonde wavy hair, intense red lipstick, black dress, flashy jewels, crying, makeup running. Seen from the front, dramatic light",
+   "ref": [
+    "lumiere-p3-es/choi.jpg"
+   ],
+   "lineas": [
+    [
+     "Moon Sang-chul",
+     "No… Señorita, yo no sabía. ¡Fue una broma! ¡Todo era una broma!"
+    ],
+    [
+     "Yoo Bo-ra",
+     "¡Él me obligó! ¡Yo solo seguía órdenes!"
+    ]
+   ]
+  },
+  {
+   "nueva": "caida",
+   "lineas": [
+    [
+     "Han Ji-woo",
+     "Tres años robando el sueldo de los cocineros. Mañana devuelven cada moneda. Hoy, entregan el uniforme."
+    ]
+   ]
+  },
+  {
+   "usar": "lumiere-p3-es/choi.jpg",
+   "lineas": [
+    [
+     "Choi Jun-ho",
+     "Muy bonito. Pero la deuda sigue siendo mía. Me pagas esta noche, o te quito todo."
+    ]
+   ]
+  },
+  {
+   "nueva": "tarjeta",
+   "prompt": "Han Ji-woo: Korean woman, 27, jet-black straight hair in a low ponytail, porcelain skin, sharp calm cat-like eyes, waitress uniform with white shirt, black vest, black bow tie and black apron, sapphire ring on her right hand, holds up a plain black metal card between two fingers toward the camera, cold elegant smile. In the blurred background Choi Jun-ho: Korean man, 30, handsome and spoiled, side-parted black hair, burgundy velvet suit, black shirt, gold watch, mouth open in shock. Luxury restaurant at night",
+   "ref": [
+    "lumiere-p3-es/jiwoo.jpg",
+    "lumiere-p3-es/choi.jpg"
+   ],
+   "lineas": [
+    [
+     "Han Ji-woo",
+     "Abogado, cóbrele al señor Choi. Con esta."
+    ],
+    [
+     "Abogado Park",
+     "Pagado, señor. Hasta el último centavo. Usted ya no tiene nada aquí."
+    ]
+   ]
+  },
+  {
+   "nueva": "tarjeta",
+   "lineas": [
+    [
+     "Choi Jun-ho",
+     "¡Mi papá se va a enterar de esto!"
+    ],
+    [
+     "Han Ji-woo",
+     "Ya se enteró. Acaba de venderme sus acciones."
+    ]
+   ]
+  },
+  {
+   "usar": "lumiere-p3-es/probar.jpg",
+   "lineas": [
+    [
+     "Crítico Seo",
+     "He cerrado doce restaurantes. Hoy, por primera vez, voy a escribir que uno merece vivir."
+    ]
+   ]
+  },
+  {
+   "nueva": "chef",
+   "prompt": "Chef Lee Do-yoon: Korean man, 30, tousled dark brown hair, clean white chef jacket, and Han Ji-woo: Korean woman, 27, jet-black straight hair in a low ponytail, porcelain skin, sharp calm cat-like eyes, waitress uniform with white shirt, black vest, black bow tie and black apron, sapphire ring on her right hand, look at each other with a warm smile in an elegant empty restaurant after closing time, city lights behind the windows, romantic soft light, medium shot",
+   "ref": [
+    "mesera-p2/03.jpg",
+    "lumiere-p3-es/jiwoo.jpg"
+   ],
+   "lineas": [
+    [
+     "Lee Do-yoon",
+     "Entonces… ¿la mesera a la que yo defendía era mi jefa?"
+    ],
+    [
+     "Han Ji-woo",
+     "No, chef. Era la única persona a la que usted trató igual que a todos. Desde hoy, la cocina es suya."
+    ]
+   ]
+  },
+  {
+   "usar": "lumiere-p3-es/presidente.jpg",
+   "lineas": [
+    [
+     "Presidente Han",
+     "Tu madre estaría orgullosa, hija."
+    ],
+    [
+     "Abogado Park",
+     "Señorita… llegó esto para usted. Sin remitente."
+    ]
+   ]
+  },
+  {
+   "nueva": "carta",
+   "prompt": "Close-up. Han Ji-woo: Korean woman, 27, jet-black straight hair in a low ponytail, porcelain skin, sharp calm cat-like eyes, waitress uniform with white shirt, black vest, black bow tie and black apron, sapphire ring on her right hand, opens an old cream envelope with trembling hands, her eyes wide with fear, warm lamp light, dark elegant office at night. The paper is seen from behind, blank",
+   "ref": [
+    "lumiere-p3-es/jiwoo.jpg"
+   ],
+   "lineas": [
+    [
+     "Han Ji-woo",
+     "Es la letra de mi mamá. Pero… tiene fecha de hoy."
+    ]
+   ]
+  },
+  {
+   "nueva": "carta",
+   "lineas": [
+    [
+     "Han Ji-woo",
+     "“Hija, si lees esto, no confíes en tu padre.”"
+    ]
+   ]
+  },
+  {
+   "usar": "lumiere-p3-es/jiwoo.jpg",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú le creerías a la carta o al papá? Comenta. Y sigue la página para la próxima novela."
+    ]
+   ]
+  }
+ ]
+}
