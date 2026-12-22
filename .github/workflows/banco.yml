@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       videos:
-        description: 'Lista JSON: [{"nombre":"mesera-p2","run":"50712541594"}]'
+        description: 'Lista JSON: [{"nombre":"mesera-p2","run":"50712541594"}] o con "fb":"id del Reel" si la ejecución ya venció'
         required: true
 permissions:
   contents: write
@@ -25,15 +25,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q numpy opencv-python-headless
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q numpy opencv-python-headless requests
       - env:
           GH_TOKEN: ${{ github.token }}
           RUN: ${{ matrix.v.run }}
           NOMBRE: ${{ matrix.v.nombre }}
+          FB: ${{ matrix.v.fb }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: |
-          gh run download "$RUN" -R "$GITHUB_REPOSITORY" -D dl
+          if [ -n "$FB" ]; then mkdir -p dl && python tools/bajar_reel.py "$FB" dl/final.mp4 && ffprobe -v error -show_entries stream=width,height,r_frame_rate -of csv=p=0 dl/final.mp4
+          else gh run download "$RUN" -R "$GITHUB_REPOSITORY" -D dl; fi
           python tools/banco.py --video "$(find dl -name final.mp4 | head -1)" --nombre "$NOMBRE" --salida banco --hilos 4
-          cp "$(find dl -name guion.json | head -1)" "banco/$NOMBRE/guion.json"
+          G="$(find dl -name guion.json | head -1)"; [ -z "$G" ] || cp "$G" "banco/$NOMBRE/guion.json"
       - uses: actions/upload-artifact@v4
         with:
           name: banco-${{ matrix.v.nombre }}

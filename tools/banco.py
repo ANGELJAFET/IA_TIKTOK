@@ -63,10 +63,12 @@ def limpiar(video: Path, ini: float, fin: float, idx: int, ignorar=()) -> np.nda
             break
         if k % paso == 0 and k >= 2:
             ok, c = cap.retrieve(); guardado = k
-            c = c if ok else None
+            c = cv2.resize(c, (W, H), interpolation=cv2.INTER_CUBIC) if ok and c.shape[:2] != (H, W) else c if ok else None
         if c is None or k != guardado + 3:  # los subtítulos entran con un fundido: 3 cuadros después ya se ven enteros
             continue
         ok, c2 = cap.retrieve()
+        if ok and c2.shape[:2] != (H, W):
+            c2 = cv2.resize(c2, (W, H), interpolation=cv2.INTER_CUBIC)
         m = letras(c) | (letras(c2) if ok else 0)
         m = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (23, 23)))
         cuadro, c = c, None
