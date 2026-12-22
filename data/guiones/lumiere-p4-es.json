@@ -8,7 +8,10 @@
  "estilo": "cinematic Korean drama still, photorealistic, modern Seoul luxury restaurant, cold midnight blue and opulent gold palette, soft dramatic lighting, shallow depth of field",
  "nota_ref": "Use the reference photos only for the faces of the characters: keep exactly the same faces, but follow the outfits, the place and the action described here.",
  "texto_inicio": "Parte 4 · Final",
- "texto_final": "Sigue la página para la próxima",
+ "texto_final": "¿Carta o papá?",
+ "cta": {
+  "final": "Sigue la página"
+ },
  "video": {
   "duracion_minima": 62
  },
