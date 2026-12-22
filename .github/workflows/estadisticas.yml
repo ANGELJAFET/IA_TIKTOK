@@ -22,6 +22,8 @@ jobs:
     timeout-minutes: 358
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # siempre lo último: una corrida que esperó en cola traería datos viejos y chocaría al guardar
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
