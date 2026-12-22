@@ -59,13 +59,15 @@ def estadisticas_en_bucle(token: str, historial: list[dict], minutos: int, cada:
         try:
             analitica.guardar_panel(token, historial, RAIZ / "data" / "videos.json")
             analitica.guardar_seguidores(token, RAIZ / "data" / "seguidores.json")
-            facebook.guardar(os.environ.get("FB_PAGE_TOKEN", ""), os.environ.get("FB_PAGE_ID", ""), RAIZ / "data" / "facebook.json")
+            leer_fb = facebook.toca(RAIZ / "data" / "facebook.json") and facebook.guardar(
+                os.environ.get("FB_PAGE_TOKEN", ""), os.environ.get("FB_PAGE_ID", ""), RAIZ / "data" / "facebook.json")
             try:
                 series_mod.agrupar(RAIZ)
             except Exception as e:
                 print(f"  (series: {e})")
             try:
-                bandeja.actualizar(os.environ.get("FB_PAGE_TOKEN", ""), os.environ.get("FB_PAGE_ID", ""), RAIZ)
+                if leer_fb:
+                    bandeja.actualizar(os.environ.get("FB_PAGE_TOKEN", ""), os.environ.get("FB_PAGE_ID", ""), RAIZ)
             except Exception as e:
                 print(f"  (bandeja: {e})")
         except Exception as e:
@@ -156,13 +158,15 @@ def main():
             print("▶ Actualizando estadísticas del panel")
             analitica.guardar_panel(tok["access_token"], historial, RAIZ / "data" / "videos.json")
             analitica.guardar_seguidores(tok["access_token"], RAIZ / "data" / "seguidores.json")
-            facebook.guardar(os.environ.get("FB_PAGE_TOKEN", ""), os.environ.get("FB_PAGE_ID", ""), RAIZ / "data" / "facebook.json")
+            leer_fb = facebook.toca(RAIZ / "data" / "facebook.json") and facebook.guardar(
+                os.environ.get("FB_PAGE_TOKEN", ""), os.environ.get("FB_PAGE_ID", ""), RAIZ / "data" / "facebook.json")
             try:
                 series_mod.agrupar(RAIZ)
             except Exception as e:
                 print(f"  (series: {e})")
             try:
-                bandeja.actualizar(os.environ.get("FB_PAGE_TOKEN", ""), os.environ.get("FB_PAGE_ID", ""), RAIZ)
+                if leer_fb:
+                    bandeja.actualizar(os.environ.get("FB_PAGE_TOKEN", ""), os.environ.get("FB_PAGE_ID", ""), RAIZ)
             except Exception as e:
                 print(f"  (bandeja: {e})")
             analitica.actualizar(tok["access_token"], historial, RAIZ / "data" / "rendimiento.json")

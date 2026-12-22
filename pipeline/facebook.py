@@ -8,6 +8,25 @@ import requests
 G = "https://graph.facebook.com/v21.0"
 
 
+CADA_HORAS = 6       # Facebook limita la página si se le consulta mucho: 4 lecturas al día bastan
+REINTENTO_HORAS = 1  # si una lectura falla (por ejemplo, por ese límite), no se insiste antes de esto
+_ultimo_intento = 0.0
+
+
+def toca(destino: Path) -> bool:
+    """¿Ya toca volver a leer Facebook? Mira la hora guardada en facebook.json y el último intento de esta corrida."""
+    global _ultimo_intento
+    ahora = datetime.now(timezone.utc).timestamp()
+    try:
+        leido = json.loads(destino.read_text(encoding="utf-8")).get("actualizado", 0)
+    except (OSError, ValueError):
+        leido = 0
+    if ahora - leido < CADA_HORAS * 3600 or ahora - _ultimo_intento < REINTENTO_HORAS * 3600:
+        return False
+    _ultimo_intento = ahora
+    return True
+
+
 def _get(path: str, token: str, **params) -> dict:
     r = requests.get(f"{G}/{path}", params={**params, "access_token": token}, timeout=30)
     return r.json()
