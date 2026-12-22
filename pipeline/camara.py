@@ -37,6 +37,8 @@ def mascara(im: np.ndarray, figuras) -> np.ndarray:
         cx, rx = (x0 + x1) / 2, (x1 - x0) * .2
         m[int(max(y0 + (y1 - y0) * .12, 0) * h):int(min(y1, 1) * h), int(max(cx - rx, 0) * w):int(min(cx + rx, 1) * w)] = cv2.GC_FGD
     a, b = np.zeros((1, 65)), np.zeros((1, 65))
+    if not ((m == cv2.GC_BGD).any() and (m == cv2.GC_FGD).any()):
+        return mascara(im, None)  # un rostro que llena todo el cuadro: no hay fondo que separar
     cv2.setRNGSeed(7); cv2.grabCut(p, m, None, a, b, 5, cv2.GC_INIT_WITH_MASK)
     f = np.isin(m, (cv2.GC_FGD, cv2.GC_PR_FGD)).astype(np.uint8)
     f = cv2.morphologyEx(cv2.morphologyEx(f, cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8)), cv2.MORPH_OPEN, np.ones((7, 7), np.uint8))
