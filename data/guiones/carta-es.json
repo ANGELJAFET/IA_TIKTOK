@@ -1,0 +1,447 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Historia completa",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "heredera-p8/05.jpg": [
+   [
+    0.0,
+    0.585,
+    0.16,
+    0.64
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "La carta en la basura",
+ "titulo": "Limpió ese edificio ocho años… hasta que encontró una carta en la basura.",
+ "texto_final": "¿PERDÓN o FUERA?",
+ "voces": {
+  "Eun-bi": [
+   "es-PE-CamilaNeural",
+   "+0Hz"
+  ],
+  "Mamá": [
+   "es-MX-DaliaNeural",
+   "-8Hz"
+  ],
+  "Director Kang": [
+   "es-AR-TomasNeural",
+   "-4Hz"
+  ],
+  "Secretaria Bae": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Oficial": [
+   "es-GT-AndresNeural",
+   "-6Hz"
+  ],
+  "Empleado": [
+   "es-CL-LorenzoNeural",
+   "+4Hz"
+  ]
+ },
+ "figuras": {
+  "heredera-p8/10.jpg": [
+   [
+    0.15,
+    0.17,
+    1,
+    0.95
+   ]
+  ],
+  "heredera-p8/11.jpg": [
+   [
+    0.15,
+    0.18,
+    0.85,
+    0.8
+   ]
+  ],
+  "heredera-p8/09.jpg": [
+   [
+    0.5,
+    0.34,
+    0.8,
+    0.92
+   ]
+  ],
+  "heredera-p8/00.jpg": [
+   [
+    0.08,
+    0.3,
+    0.36,
+    1
+   ],
+   [
+    0.55,
+    0.25,
+    0.97,
+    1
+   ]
+  ],
+  "heredera-p8/01.jpg": [
+   [
+    0.38,
+    0.28,
+    0.85,
+    0.95
+   ]
+  ],
+  "heredera-p8/04.jpg": [
+   [
+    0.12,
+    0.26,
+    0.4,
+    1
+   ],
+   [
+    0.62,
+    0.24,
+    0.92,
+    1
+   ]
+  ],
+  "heredera-p8/05.jpg": [
+   [
+    0.2,
+    0.42,
+    0.55,
+    0.63
+   ],
+   [
+    0.55,
+    0.29,
+    0.86,
+    0.84
+   ]
+  ],
+  "heredera-p8/03.jpg": [
+   [
+    0.03,
+    0.11,
+    0.88,
+    1
+   ]
+  ],
+  "heredera-p8/08.jpg": [
+   [
+    0.08,
+    0.2,
+    0.42,
+    0.95
+   ],
+   [
+    0.48,
+    0.36,
+    0.95,
+    0.95
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "heredera-p8/10.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Mamá",
+     "Hija, el edificio que limpias cada noche es tuyo."
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/10.jpg",
+   "foco": [
+    0.58,
+    0.34,
+    1.8
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Eun-bi",
+     "¿Mamá? Esta es tu letra. ¿Qué hacía esta carta en la basura del director?"
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/11.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.25
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Eun-bi",
+     "Y esta foto. Eres tú, con el fundador de la empresa. Mi papá."
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/09.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Narrador",
+     "Ocho años limpiando ese piso. Y nadie le preguntó nunca su nombre."
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/00.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Director Kang",
+     "¿Tú no eres la que limpia? ¿Ese traje también lo sacaste de la basura?"
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/00.jpg",
+   "foco": [
+    0.25,
+    0.4,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Eun-bi",
+     "¿También, director? ¿Qué más hay en su basura?"
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/00.jpg",
+   "foco": [
+    0.74,
+    0.36,
+    1.9
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Director Kang",
+     "Nada que te importe. Mañana vendo esta empresa, y tú te vas con tus trapos."
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/01.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Secretaria Bae",
+     "El testamento original. Alguien lo borró hace ocho años. ¡Fue el director!"
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/01.jpg",
+   "foco": [
+    0.56,
+    0.38,
+    1.9
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Secretaria Bae",
+     "Y la heredera es… ¡la muchacha de la limpieza!"
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/04.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.08
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Secretaria Bae",
+     "Perdóname, Eun-bi. Yo sabía de la carta, y me callé por miedo."
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/04.jpg",
+   "foco": [
+    0.77,
+    0.38,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Eun-bi",
+     "Señores de la junta, vine a limpiar. Y hoy voy a empezar por esa silla."
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/05.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Director Kang",
+     "¡Saquen a esta mujer! ¡Esa carta no existe!"
+    ],
+    [
+     "Oficial",
+     "¿Cuál carta, señor?"
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/05.jpg",
+   "foco": [
+    0.38,
+    0.5,
+    2.2
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Director Kang",
+     "¡La que yo mismo tiré a la basura!"
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/05.jpg",
+   "foco": [
+    0.68,
+    0.42,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Oficial",
+     "Gracias, director. Eso era lo único que nos faltaba. Queda detenido."
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/03.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Eun-bi",
+     "El sello de la familia. Lo cosiste en mi primer uniforme, mamá. Ya lo encontré."
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/08.jpg",
+   "foco": [
+    0.45,
+    0.5,
+    1.1
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Narrador",
+     "A la mañana siguiente, la nueva presidenta saludó escritorio por escritorio."
+    ],
+    [
+     "Eun-bi",
+     "Buenos días. ¿Cómo te llamas?"
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/08.jpg",
+   "foco": [
+    0.7,
+    0.48,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Empleado",
+     "En seis años, nadie me lo había preguntado."
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/08.jpg",
+   "foco": [
+    0.28,
+    0.36,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Eun-bi",
+     "A mí tampoco. Por eso pregunto."
+    ]
+   ]
+  },
+  {
+   "usar": "heredera-p8/04.jpg",
+   "foco": [
+    0.28,
+    0.38,
+    1.9
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "La secretaria calló ocho años. ¿Tú qué le das? Comenta PERDÓN o FUERA, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}

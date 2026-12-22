@@ -1,0 +1,460 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Historia completa",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "papa-p3/12.jpg": [
+   [
+    0.51,
+    0.37,
+    0.67,
+    0.425
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "El del suéter viejo",
+ "titulo": "Lo quisieron sacar de la gala por su suéter viejo… y él era el presidente.",
+ "texto_final": "¿La perdonabas? SÍ o NO",
+ "voces": {
+  "Señora Han": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Min-ho": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Director Oh": [
+   "es-VE-SebastianNeural",
+   "-6Hz"
+  ],
+  "Señor Bae": [
+   "es-GT-AndresNeural",
+   "-8Hz"
+  ],
+  "Directora Yoon": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Da-bin": [
+   "es-CO-SalomeNeural",
+   "+38Hz"
+  ],
+  "Secretaria Kim": [
+   "es-CL-CatalinaNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "papa-p4/00.jpg": [
+   [
+    0.07,
+    0.27,
+    0.36,
+    0.88
+   ],
+   [
+    0.33,
+    0.28,
+    0.56,
+    0.88
+   ],
+   [
+    0.52,
+    0.26,
+    0.86,
+    0.9
+   ]
+  ],
+  "papa-p3/03.jpg": [
+   [
+    0,
+    0.27,
+    0.6,
+    1
+   ],
+   [
+    0.5,
+    0.3,
+    0.95,
+    1
+   ]
+  ],
+  "papa-p3/01.jpg": [
+   [
+    0.2,
+    0.33,
+    0.52,
+    0.96
+   ],
+   [
+    0.45,
+    0.16,
+    0.83,
+    0.97
+   ]
+  ],
+  "papa-p3/00.jpg": [
+   [
+    0.3,
+    0.3,
+    0.55,
+    0.92
+   ],
+   [
+    0.6,
+    0.28,
+    0.82,
+    0.94
+   ]
+  ],
+  "papa-p4/03.jpg": [
+   [
+    0.4,
+    0.12,
+    0.86,
+    1
+   ]
+  ],
+  "papa-p2/10.jpg": [
+   [
+    0.1,
+    0.34,
+    0.66,
+    1
+   ],
+   [
+    0.68,
+    0.15,
+    0.98,
+    0.97
+   ]
+  ],
+  "papa-p3/12.jpg": [
+   [
+    0.75,
+    0.2,
+    1,
+    0.65
+   ],
+   [
+    0.18,
+    0.56,
+    0.62,
+    0.94
+   ]
+  ],
+  "papa-p3/08.jpg": [
+   [
+    0.1,
+    0.3,
+    0.42,
+    1
+   ],
+   [
+    0.44,
+    0.2,
+    0.95,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "papa-p4/00.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Señora Han",
+     "¿Quién dejó entrar a este muerto de hambre?"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/00.jpg",
+   "foco": [
+    0.46,
+    0.42,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Min-ho",
+     "Buenas noches, señora. Aquí traigo mi invitación."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/00.jpg",
+   "foco": [
+    0.66,
+    0.42,
+    1.9
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Señora Han",
+     "¿Con ese suéter viejo? ¡Aquí una copa cuesta más que tu sueldo de un año!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/03.jpg",
+   "foco": [
+    0.48,
+    0.5,
+    1.12
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Señora Han",
+     "Amor, saca a ese hombre. Nos va a dar vergüenza."
+    ],
+    [
+     "Director Oh",
+     "Rápido. El presidente del grupo está por llegar, y esta noche me nombra director general."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/01.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.15
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Da-bin",
+     "Directora, ese señor está solito. ¿Le puedo regalar mi postre?"
+    ],
+    [
+     "Directora Yoon",
+     "Claro que sí, mi amor. Donde comemos nosotras, come él."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/00.jpg",
+   "foco": [
+    0.52,
+    0.52,
+    1.3
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señor Bae",
+     "Señor, me ordenaron sacarlo. Déjeme revisar su nombre en la lista."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/00.jpg",
+   "foco": [
+    0.42,
+    0.42,
+    2.3
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Señor Bae",
+     "No puede ser. ¡Usted es el presidente!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/00.jpg",
+   "foco": [
+    0.7,
+    0.4,
+    2.3
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Min-ho",
+     "Baje la voz, señor Bae. Todavía quiero ver quién es quién."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/03.jpg",
+   "foco": [
+    0.6,
+    0.4,
+    1.25
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Señora Han",
+     "¿Sigue aquí? ¡Llamen a la policía! ¡Ese hombre huele a pobre!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/10.jpg",
+   "foco": [
+    0.6,
+    0.45,
+    1.15
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Narrador",
+     "Diez minutos después, el del suéter se cambió de ropa."
+    ],
+    [
+     "Secretaria Kim",
+     "Señor presidente, el escenario está listo. Todos lo esperan."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/12.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "Y cuando subió, a la señora Han se le borró la sonrisa."
+    ],
+    [
+     "Min-ho",
+     "Buenas noches. Algunos ya me conocieron hace un rato, con otra ropa."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/12.jpg",
+   "foco": [
+    0.4,
+    0.72,
+    1.9
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Director Oh",
+     "¡Presidente, perdónenos! ¡Mi esposa no sabía quién era usted!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/12.jpg",
+   "foco": [
+    0.84,
+    0.36,
+    2.3
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Min-ho",
+     "Ese suéter lo tejió mi madre. Ella limpió este salón durante veinte años."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/08.jpg",
+   "foco": [
+    0.28,
+    0.42,
+    2.0
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Señora Han",
+     "¿El hijo de la señora que limpiaba? Yo también la humillé a ella."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/12.jpg",
+   "foco": [
+    0.8,
+    0.4,
+    1.7
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Min-ho",
+     "Señor Oh, el puesto ya no es suyo. Y la gala de hoy es para los niños del hogar de la directora Yoon."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/01.jpg",
+   "foco": [
+    0.55,
+    0.42,
+    1.3
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Directora Yoon",
+     "¿Oíste, Da-bin? Ya nunca nos va a faltar la comida."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/01.jpg",
+   "foco": [
+    0.38,
+    0.45,
+    2.2
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Da-bin",
+     "¿Entonces también le puedo dar postre a la señora que grita?"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/03.jpg",
+   "foco": [
+    0.6,
+    0.3,
+    1.7
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú perdonabas a la señora Han? Comenta SÍ o NO, y sigue la página para la próxima historia."
+    ]
+   ]
+  }
+ ]
+}
