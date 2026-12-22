@@ -9,7 +9,11 @@ on:
         description: "Nombres en data/guiones/ sin .json, separados por espacio"
         required: true
       permitir_nuevas:
-        description: "Permitir generar imágenes nuevas (puede usar la clave de pago)"
+        description: "Generar imágenes nuevas que falten, solo con la clave gratuita"
+        type: boolean
+        default: false
+      permitir_pago:
+        description: "Dejar que las imágenes nuevas usen la clave de PAGO si la gratuita no tiene cupo"
         type: boolean
         default: false
       solo_imagenes:
@@ -40,7 +44,7 @@ jobs:
       - name: Imágenes nuevas
         if: ${{ inputs.permitir_nuevas }}
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ inputs.permitir_pago && secrets.GEMINI_API_KEY || '' }}
           GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
         run: |
           for G in $GUIONES; do python tools/hacer_video.py --guion "data/guiones/$G.json" --banco banco --fase imagenes; done

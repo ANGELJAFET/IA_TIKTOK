@@ -84,7 +84,11 @@ def fase_imagenes(g: dict, cfg: dict, banco: Path):
     print("▶ Gasto:", gasto)
     f = banco / g["id"] / "gasto.json"
     prev = json.loads(f.read_text()) if f.exists() else []
+    f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(prev + [gasto], indent=1))
+    sin = [r.name for r, _ in faltan if not r.exists()]
+    if sin:
+        sys.exit(f"Faltan imágenes: {sin}. Sin cupo gratis: cambia esas escenas a imágenes del banco (\"usar\").")
 
 
 def encuadrar(origen: Path, foco, destino: Path, borrar=()) -> Path:

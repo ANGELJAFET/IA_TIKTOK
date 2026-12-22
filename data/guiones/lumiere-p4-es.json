@@ -58,6 +58,11 @@
      "Crítico Seo",
      "Cállese. Usted no sabe delante de quién está parado."
     ]
+   ],
+   "foco": [
+    0.47,
+    0.42,
+    1.2
    ]
   },
   {
@@ -67,6 +72,11 @@
      "Choi Jun-ho",
      "Se acabó el teatro. La deuda es mía, el restaurante es mío. Y esta mujer se va a la calle."
     ]
+   ],
+   "foco": [
+    0.5,
+    0.4,
+    1.6
    ]
   },
   {
@@ -94,6 +104,11 @@
      "Abogado Park",
      "Han Ji-woo. Única heredera del Grupo Hanseol y dueña del Lumière desde hace tres meses."
     ]
+   ],
+   "foco": [
+    0.6,
+    0.42,
+    1.6
    ]
   },
   {
@@ -103,6 +118,11 @@
      "Han Ji-woo",
      "Gerente Moon, usted me preguntó quién me creía yo. Ya tiene la respuesta."
     ]
+   ],
+   "foco": [
+    0.5,
+    0.34,
+    1.3
    ]
   },
   {
@@ -120,6 +140,11 @@
      "Yoo Bo-ra",
      "¡Él me obligó! ¡Yo solo seguía órdenes!"
     ]
+   ],
+   "foco": [
+    0.5,
+    0.5,
+    1.2
    ]
   },
   {
@@ -129,6 +154,11 @@
      "Han Ji-woo",
      "Tres años robando el sueldo de los cocineros. Mañana devuelven cada moneda. Hoy, entregan el uniforme."
     ]
+   ],
+   "foco": [
+    0.5,
+    0.45,
+    1.5
    ]
   },
   {
@@ -138,6 +168,11 @@
      "Choi Jun-ho",
      "Muy bonito. Pero la deuda sigue siendo mía. Me pagas esta noche, o te quito todo."
     ]
+   ],
+   "foco": [
+    0.5,
+    0.42,
+    1.9
    ]
   },
   {
@@ -169,6 +204,11 @@
      "Han Ji-woo",
      "Ya se enteró. Acaba de venderme sus acciones."
     ]
+   ],
+   "foco": [
+    0.75,
+    0.35,
+    1.7
    ]
   },
   {
@@ -178,6 +218,11 @@
      "Crítico Seo",
      "He cerrado doce restaurantes. Hoy, por primera vez, voy a escribir que uno merece vivir."
     ]
+   ],
+   "foco": [
+    0.5,
+    0.42,
+    1.12
    ]
   },
   {
@@ -209,6 +254,11 @@
      "Abogado Park",
      "Señorita… llegó esto para usted. Sin remitente."
     ]
+   ],
+   "foco": [
+    0.6,
+    0.42,
+    1.25
    ]
   },
   {
@@ -231,10 +281,15 @@
      "Han Ji-woo",
      "“Hija, si lees esto, no confíes en tu padre.”"
     ]
+   ],
+   "foco": [
+    0.5,
+    0.27,
+    1.7
    ]
   },
   {
-   "usar": "lumiere-p3-es/jiwoo.jpg",
+   "usar": "lumiere-p3-es/presidente.jpg",
    "lineas": [
     [
      "Narrador",
