@@ -113,7 +113,7 @@ def fase_video(g: dict, cfg: dict, banco: Path, salida: Path):
                 print(f"  voz {v}: {err}")
         raise RuntimeError(f"edge-tts no respondió con {v}")
     voz.narrar = con_reintento
-    cfg["video"] = {**cfg["video"], **g.get("video", {})}
+    cfg["video"] = {**cfg["video"], "pausa_subtitulos": 0.3, **g.get("video", {})}
     cfg["cta"] = {**cfg.get("cta", {}), **g.get("cta", {})}
     t = salida / g["id"]; t.mkdir(parents=True, exist_ok=True)
     narr, vel = g.get("narrador", cfg["voz"]["nombre"]), g.get("velocidad", cfg["voz"]["velocidad"])

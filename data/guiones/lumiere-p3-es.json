@@ -309,13 +309,18 @@
    ]
   },
   {
-   "nueva": "jiwoo",
    "avance": "PARTE 4",
    "lineas": [
     [
      "Narrador",
      "No te pierdas la parte 4, el final. Dale like y sigue la página. Comenta PARTE 4 si la quieres."
     ]
+   ],
+   "nueva": "anillo",
+   "foco": [
+    0.6,
+    0.62,
+    2.0
    ]
   }
  ]

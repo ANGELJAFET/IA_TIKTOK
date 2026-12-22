@@ -86,8 +86,9 @@ def _ts(s: float) -> str:
 
 
 def subtitulos_ass(palabras: list[tuple[float, float, str]], destino: Path, w: int, h: int, por_linea: int = 3,
-                   textos: list[tuple[float, float, str]] | None = None):
-    """Subtítulos grandes, en mayúsculas, de pocas palabras a la vez."""
+                   textos: list[tuple[float, float, str]] | None = None, pausa: float = 0):
+    """Subtítulos grandes, en mayúsculas, de pocas palabras a la vez. Con pausa > 0 no junta en un mismo
+    letrero palabras separadas por un silencio mayor (así no se mezclan frases de dos personajes)."""
     cab = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {w}
@@ -103,10 +104,15 @@ Style: TOP,DejaVu Sans,96,&H0000E5FF,&H0000FFFF,&H00000000,&H64000000,-1,0,0,0,1
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lineas = []
-    for i in range(0, len(palabras), por_linea):
-        grupo = palabras[i:i + por_linea]
+    grupos = []
+    for p in palabras:
+        if grupos and len(grupos[-1]) < por_linea and not (pausa and p[0] - grupos[-1][-1][1] > pausa):
+            grupos[-1].append(p)
+        else:
+            grupos.append([p])
+    for i, grupo in enumerate(grupos):
         ini = grupo[0][0]
-        fin = palabras[i + por_linea][0] if i + por_linea < len(palabras) else grupo[-1][1] + 0.3
+        fin = grupos[i + 1][0][0] if i + 1 < len(grupos) else grupo[-1][1] + 0.3
         texto = " ".join(p[2] for p in grupo).upper().replace("{", "").replace("}", "")
         lineas.append(f"Dialogue: 0,{_ts(ini)},{_ts(fin)},TT,,0,0,0,,{{\\fad(60,0)}}{texto}")
     for ini, fin, txt in textos or []:
@@ -161,7 +167,7 @@ def montar(trabajo: Path, escenas: list[dict], cfg: dict, carpeta_musica: Path,
         textos.append((ini, total, cta.get("proxima", "Próxima parte:") + r"\N" + titulo + (r"\N{\fs60}" + extra if extra else "")))
     elif texto_final:
         textos.append((max(0, total - 4.5), total, texto_final + (r"\N" + extra if extra else "")))
-    subtitulos_ass(palabras, trabajo / "subs.ass", v["ancho"], v["alto"], textos=textos)
+    subtitulos_ass(palabras, trabajo / "subs.ass", v["ancho"], v["alto"], textos=textos, pausa=v.get("pausa_subtitulos", 0))
 
     musicas = sorted(carpeta_musica.glob("*.mp3")) if carpeta_musica.exists() else []
     final = trabajo / "final.mp4"
