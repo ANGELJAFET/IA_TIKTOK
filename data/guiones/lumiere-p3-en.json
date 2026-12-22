@@ -1,0 +1,304 @@
+{
+ "serie": "Lumière: The Crystal Heiress's Revenge",
+ "perfil": "mesera",
+ "parte": 3,
+ "total": 4,
+ "max_nuevas": 0,
+ "titulo": "The most feared critic tasted the waitress's dish… and his eyes filled with tears.",
+ "estilo": "cinematic Korean drama still, photorealistic, modern Seoul luxury restaurant, cold midnight blue and opulent gold palette, soft dramatic lighting, shallow depth of field",
+ "nota_ref": "Use the reference photos only for the faces of the characters: keep exactly the same faces, but follow the outfits, the place and the action described here.",
+ "texto_inicio": "Part 3",
+ "texto_final": "",
+ "video": {
+  "duracion_minima": 62
+ },
+ "voces": {
+  "Han Ji-woo": [
+   "en-US-AvaNeural",
+   "+0Hz"
+  ],
+  "Moon Sang-chul": [
+   "en-US-AndrewNeural",
+   "+0Hz"
+  ],
+  "Yoo Bo-ra": [
+   "en-US-EmmaNeural",
+   "+0Hz"
+  ],
+  "Lee Do-yoon": [
+   "en-US-BrianNeural",
+   "+0Hz"
+  ],
+  "Presidente Han": [
+   "en-US-RogerNeural",
+   "-8Hz"
+  ],
+  "Choi Jun-ho": [
+   "en-US-GuyNeural",
+   "+4Hz"
+  ],
+  "Crítico Seo": [
+   "en-GB-RyanNeural",
+   "-8Hz"
+  ]
+ },
+ "escenas": [
+  {
+   "lineas": [
+    [
+     "Presidente Han",
+     "If you say your real name tonight, we lose everything."
+    ],
+    [
+     "Han Ji-woo",
+     "Dad, I already have them. Moon and Bo-ra are finished."
+    ]
+   ],
+   "foco": [
+    0.5,
+    0.45,
+    1.05
+   ],
+   "usar": "lumiere-p3-es/presidente.jpg"
+  },
+  {
+   "lineas": [
+    [
+     "Presidente Han",
+     "They're just pawns, my girl. Someone is buying up Lumière's debts to take it from you. And he's coming tonight."
+    ]
+   ],
+   "foco": [
+    0.7,
+    0.4,
+    1.55
+   ],
+   "usar": "lumiere-p3-es/presidente.jpg"
+  },
+  {
+   "lineas": [
+    [
+     "Choi Jun-ho",
+     "Good evening, everyone! As of today, this restaurant's debt is mine. And Manager Moon stays."
+    ]
+   ],
+   "usar": "lumiere-p3-es/choi.jpg"
+  },
+  {
+   "lineas": [
+    [
+     "Moon Sang-chul",
+     "Did you miss me, waitress? Put your apron on. Tonight you wash dishes until sunrise."
+    ],
+    [
+     "Yoo Bo-ra",
+     "And the floor too. On your knees. It suits you better."
+    ]
+   ],
+   "foco": [
+    0.5,
+    0.42,
+    1.5
+   ],
+   "usar": "lumiere-p3-es/choi.jpg"
+  },
+  {
+   "lineas": [
+    [
+     "Han Ji-woo",
+     "Enjoy your position, Manager. Borrowed things always get returned."
+    ]
+   ],
+   "foco": [
+    0.5,
+    0.34,
+    1.25
+   ],
+   "usar": "lumiere-p3-es/jiwoo.jpg"
+  },
+  {
+   "lineas": [
+    [
+     "Choi Jun-ho",
+     "Tonight Critic Seo dines here, the most feared man in Korea. One bad review, and I get this place for nothing."
+    ],
+    [
+     "Moon Sang-chul",
+     "I already took care of the kitchen, sir. Not a single plate is coming out."
+    ]
+   ],
+   "foco": [
+    0.45,
+    0.42,
+    1.8
+   ],
+   "usar": "lumiere-p3-es/choi.jpg"
+  },
+  {
+   "lineas": [
+    [
+     "Lee Do-yoon",
+     "Ji-woo! They emptied the cold room. There's nothing left. And the critic is already seated."
+    ],
+    [
+     "Han Ji-woo",
+     "We have rice, broth, and one egg. That's all I need."
+    ]
+   ],
+   "foco": [
+    0.5,
+    0.45,
+    1.08
+   ],
+   "usar": "lumiere-p3-es/cocina.jpg"
+  },
+  {
+   "lineas": [
+    [
+     "Lee Do-yoon",
+     "Rice? That man has shut down twelve restaurants!"
+    ],
+    [
+     "Han Ji-woo",
+     "My mom used to say a humble dish never lies."
+    ]
+   ],
+   "foco": [
+    0.68,
+    0.5,
+    1.5
+   ],
+   "usar": "lumiere-p3-es/cocina.jpg"
+  },
+  {
+   "usar": "mesera-p2/12.jpg",
+   "lineas": [
+    [
+     "Lee Do-yoon",
+     "The way you cook… nobody has done that in twenty years. Who taught you?"
+    ],
+    [
+     "Han Ji-woo",
+     "Chef, if I make it through tonight, I'll tell you everything."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/12.jpg",
+   "lineas": [
+    [
+     "Moon Sang-chul",
+     "A waitress cooking for the critic? Perfect. Serve it yourself. You'll sink all on your own."
+    ]
+   ],
+   "foco": [
+    0.24,
+    0.32,
+    1.7
+   ]
+  },
+  {
+   "lineas": [
+    [
+     "Yoo Bo-ra",
+     "Mr. Seo, a thousand apologies. This servant insisted on cooking. If you don't like it, she's gone."
+    ],
+    [
+     "Crítico Seo",
+     "Silence. I judge plates, not uniforms."
+    ]
+   ],
+   "usar": "lumiere-p3-es/mesa.jpg"
+  },
+  {
+   "lineas": [
+    [
+     "Choi Jun-ho",
+     "Taste it, sir. And write exactly what this place deserves."
+    ]
+   ],
+   "foco": [
+    0.5,
+    0.4,
+    1.75
+   ],
+   "usar": "lumiere-p3-es/choi.jpg"
+  },
+  {
+   "lineas": [
+    [
+     "Crítico Seo",
+     "This flavor… No. It can't be."
+    ],
+    [
+     "Moon Sang-chul",
+     "I knew it! It's horrible. Security, get the waitress out!"
+    ]
+   ],
+   "usar": "lumiere-p3-es/probar.jpg"
+  },
+  {
+   "lineas": [
+    [
+     "Crítico Seo",
+     "Don't touch her! This is the dish Lumière was born with. Only one woman in the world could make it. And she died without giving anyone the recipe."
+    ]
+   ],
+   "foco": [
+    0.5,
+    0.38,
+    1.35
+   ],
+   "usar": "lumiere-p3-es/probar.jpg"
+  },
+  {
+   "lineas": [
+    [
+     "Crítico Seo",
+     "Young lady… show me that hand. That ring…"
+    ],
+    [
+     "Yoo Bo-ra",
+     "It's stolen! It has to be stolen!"
+    ]
+   ],
+   "usar": "lumiere-p3-es/anillo.jpg"
+  },
+  {
+   "lineas": [
+    [
+     "Crítico Seo",
+     "Only one person in this country can inherit that ring. Then you are…"
+    ]
+   ],
+   "foco": [
+    0.45,
+    0.42,
+    1.55
+   ],
+   "usar": "lumiere-p3-es/anillo.jpg"
+  },
+  {
+   "avance": "PART 4",
+   "lineas": [
+    [
+     "Narrador",
+     "Don't miss part 4, the finale. Like and follow the page. Comment PART 4 if you want it."
+    ]
+   ],
+   "foco": [
+    0.6,
+    0.62,
+    2.0
+   ],
+   "usar": "lumiere-p3-es/anillo.jpg"
+  }
+ ],
+ "narrador": "en-US-ChristopherNeural",
+ "velocidad": "+0%",
+ "cta": {
+  "mitad": "Like and comment what you would do",
+  "final": "Like · Comment · Follow",
+  "proxima": "Follow to watch"
+ }
+}
