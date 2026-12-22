@@ -1,0 +1,59 @@
+name: Banco de imágenes (sin Gemini)
+# Rescata las imágenes de videos ya hechos (limpias de subtítulos) y las guarda en la rama "banco" para reutilizarlas gratis.
+on:
+  workflow_dispatch:
+    inputs:
+      videos:
+        description: 'Lista JSON: [{"nombre":"mesera-p2","run":"50712541594"}]'
+        required: true
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: banco
+jobs:
+  limpiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        v: ${{ fromJSON(inputs.videos) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q numpy opencv-python-headless
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ matrix.v.run }}
+          NOMBRE: ${{ matrix.v.nombre }}
+        run: |
+          gh run download "$RUN" -R "$GITHUB_REPOSITORY" -D dl
+          python tools/banco.py --video "$(find dl -name final.mp4 | head -1)" --nombre "$NOMBRE" --salida banco --hilos 4
+          cp "$(find dl -name guion.json | head -1)" "banco/$NOMBRE/guion.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: banco-${{ matrix.v.nombre }}
+          path: banco/
+          retention-days: 3
+  guardar:
+    needs: limpiar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: banco-*
+          merge-multiple: true
+          path: nuevos
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          URL="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git clone -q --depth 1 -b banco "$URL" b || { mkdir b && cd b && git init -q && git checkout -q -b banco && git remote add origin "$URL" && cd ..; }
+          cp -r nuevos/. b/ && cd b
+          git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Banco de imágenes" && git push -q origin banco
