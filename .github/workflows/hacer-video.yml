@@ -37,7 +37,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core && pip install -q -r requirements.txt pillow
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core && pip install -q -r requirements.txt pillow numpy opencv-python-headless
       - run: |
           git clone -q --depth 1 -b banco "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" banco
           git config --global user.name tiktok-bot && git config --global user.email bot@users.noreply.github.com

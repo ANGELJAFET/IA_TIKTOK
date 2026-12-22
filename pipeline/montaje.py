@@ -48,6 +48,18 @@ def segmento(imagen: Path, audio: Path, destino: Path, cfg_video: dict, idx: int
     return dur
 
 
+def segmento_camara(imagen: Path, audio: Path, destino: Path, cfg_video: dict, camara: str, figuras, idx: int) -> float:
+    """Clip de una escena con movimiento de cámara y profundidad (ver camara.py)."""
+    from pipeline.camara import mover
+    dur = duracion(audio) + 0.1
+    mudo = destino.with_suffix(".mudo.mp4")
+    mover(imagen, mudo, dur, cfg_video["fps"], camara, figuras, idx)
+    _run(["ffmpeg", "-y", "-i", str(mudo), "-i", str(audio), "-filter_complex", "[1:a]apad,aresample=44100[a]",
+          "-map", "0:v", "-map", "[a]", "-t", f"{dur:.3f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ac", "2", str(destino)])
+    mudo.unlink()
+    return dur
+
+
 def segmento_video(clip: Path, audio: Path, destino: Path, cfg_video: dict) -> float:
     """Escena a partir de un clip (Veo o stock): recorta a vertical, lo ralentiza un poco si la voz
     dura más (hasta 1.6x) o lo repite si hace falta; quita el audio original del clip."""
@@ -130,6 +142,8 @@ def montar(trabajo: Path, escenas: list[dict], cfg: dict, carpeta_musica: Path,
         seg = trabajo / f"seg_{i:02d}.mp4"
         if e.get("tipo") == "video":
             dur = segmento_video(e["imagen"], e["audio"], seg, v)
+        elif e.get("camara"):
+            dur = segmento_camara(e["imagen"], e["audio"], seg, v, e["camara"], e.get("figuras"), i)
         else:
             dur = segmento(e["imagen"], e["audio"], seg, v, i)
         palabras += [(a + t, b + t, txt) for a, b, txt in e["palabras"]]

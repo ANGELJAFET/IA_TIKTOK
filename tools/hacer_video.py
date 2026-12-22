@@ -9,7 +9,9 @@ repetir la corrida NO las vuelve a pagar. Voces gratis (edge-tts).
 
 Escena: {"usar": "mesera-p2/11.jpg" | "nueva": "pasillo", "prompt": "...", "ref": ["mesera-p2/11.jpg"],
          "foco": [cx, cy, zoom]  (encuadre: centro en fracción de la imagen y cuánto acercar), "lineas": [["Quien", "texto"]]}
-Opcional en el guion: "borrar": {"imagen": [[x0, y0, x1, y1], ...]} difumina letreros con letras.
+      "camara": "empuje|golpe|alejar|izquierda|derecha|subir|orbita" (movimiento con profundidad, pipeline/camara.py)
+Opcional en el guion: "borrar": {"imagen": [[x0, y0, x1, y1], ...]} difumina letreros con letras; "tapar": {igual} rellena
+restos blancos dentro del rectángulo; "figuras": {igual} dónde hay personas (para dar profundidad al movimiento).
 """
 import argparse
 import json
@@ -91,15 +93,33 @@ def fase_imagenes(g: dict, cfg: dict, banco: Path):
         sys.exit(f"Faltan imágenes: {sin}. Sin cupo gratis: cambia esas escenas a imágenes del banco (\"usar\").")
 
 
-def encuadrar(origen: Path, foco, destino: Path, borrar=()) -> Path:
+def rellenar_blancos(im, tapar):
+    """Quita restos blancos (de letras viejas) dentro de cada rectángulo, reconstruyendo con lo de alrededor.
+    Con un quinto valor "marca" borra un logo de trazo fino sobre algo oscuro (deja la textura de debajo)."""
+    import cv2
+    import numpy as np
+    a = np.array(im); H, W = a.shape[:2]; m = np.zeros((H, W), np.uint8)
+    for x0, y0, x1, y1, *marca in tapar:
+        c = np.s_[int(y0 * H):int(y1 * H), int(x0 * W):int(x1 * W)]; r = a[c].astype(int)
+        m[c] = (r.max(2) > 62 if marca else (r.min(2) > 222) & (r.max(2) - r.min(2) < 30)).astype(np.uint8)
+    return Image.fromarray(cv2.inpaint(a, cv2.dilate(m, np.ones((7, 7), np.uint8)), 5, cv2.INPAINT_TELEA))
+
+
+def recorte(W, H, foco):
+    cx, cy, z = foco or (.5, .5, 1)
+    w = min(W, H * 9 / 16) / z; h = w * 16 / 9
+    return min(max(cx * W - w / 2, 0), W - w), min(max(cy * H - h / 2, 0), H - h), w, h
+
+
+def encuadrar(origen: Path, foco, destino: Path, borrar=(), tapar=()) -> Path:
     im = Image.open(origen).convert("RGB"); W, H = im.size
+    if tapar:
+        im = rellenar_blancos(im, tapar)
     for x0, y0, x1, y1 in borrar or ():  # letreros con letras: se difuminan (rectángulos en fracción de la imagen)
         c = tuple(round(v) for v in (x0 * W, y0 * H, x1 * W, y1 * H)); t = (c[2] - c[0], c[3] - c[1])
         parche = im.crop(c).filter(ImageFilter.MedianFilter(15)).filter(ImageFilter.GaussianBlur(14))
         m = Image.new("L", t, 0); m.paste(255, (12, 12, t[0] - 12, t[1] - 12)); im.paste(parche, c[:2], m.filter(ImageFilter.GaussianBlur(6)))
-    cx, cy, z = foco or (.5, .5, 1)
-    w = min(W, H * 9 / 16) / z; h = w * 16 / 9
-    x = min(max(cx * W - w / 2, 0), W - w); y = min(max(cy * H - h / 2, 0), H - h)
+    x, y, w, h = recorte(W, H, foco)
     im.crop((round(x), round(y), round(x + w), round(y + h))).resize((1080, 1920), Image.LANCZOS).save(destino, quality=95)
     return destino
 
@@ -123,13 +143,18 @@ def fase_video(g: dict, cfg: dict, banco: Path, salida: Path):
     narr, vel = g.get("narrador", cfg["voz"]["nombre"]), g.get("velocidad", cfg["voz"]["velocidad"])
     escenas = []
     for i, e in enumerate(g["escenas"]):
-        img = encuadrar(ruta(banco, g["id"], e), e.get("foco"), t / f"img{i:02d}.jpg", g.get("borrar", {}).get(e.get("usar") or e.get("nueva")))
+        org, clave = ruta(banco, g["id"], e), e.get("usar") or e.get("nueva")
+        img = encuadrar(org, e.get("foco"), t / f"img{i:02d}.jpg", g.get("borrar", {}).get(clave), g.get("tapar", {}).get(clave))
         mp3 = t / f"voz{i:02d}.mp3"
         for q, _ in e["lineas"]:
             if q != "Narrador" and q not in g["voces"]:
                 sys.exit(f"Falta la voz de {q}")
         pal = voz.narrar_escena([{"quien": q, "texto": x} for q, x in e["lineas"]], g["voces"], narr, vel, mp3)
         esc = {"imagen": img, "tipo": "imagen", "audio": mp3, "palabras": pal}
+        if e.get("camara"):  # las figuras vienen en fracción de la imagen original: se pasan al encuadre
+            W, H = Image.open(org).size; x, y, w, h = recorte(W, H, e.get("foco"))
+            figs = [[(a * W - x) / w, (b * H - y) / h, (c * W - x) / w, (d * H - y) / h] for a, b, c, d in g.get("figuras", {}).get(clave, [])]
+            esc["camara"], esc["figuras"] = e["camara"], [f for f in figs if f[2] > .08 and f[0] < .92 and f[3] > .1 and f[1] < .95]
         if e.get("avance"):
             esc["avance"] = e["avance"]
         escenas.append(esc)

@@ -1,0 +1,521 @@
+{
+ "serie": "El caddie",
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "titulo": "Humilló al muchacho que le cargaba los palos… sin saber que esa noche tenía que pedirle la firma.",
+ "texto_inicio": "Historia completa",
+ "texto_final": "¿Le firmabas? SÍ o NO",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "voces": {
+  "Señor Baek": [
+   "es-AR-TomasNeural",
+   "-4Hz"
+  ],
+  "Tae-oh": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Su-ah": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Yu-ri": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Secretario Nam": [
+   "es-CL-LorenzoNeural",
+   "-6Hz"
+  ]
+ },
+ "borrar": {
+  "chofer-p3/01.jpg": [
+   [
+    0.345,
+    0.645,
+    0.475,
+    0.7
+   ]
+  ]
+ },
+ "tapar": {
+  "chofer-p3/00.jpg": [
+   [
+    0.46,
+    0.655,
+    0.66,
+    0.7
+   ],
+   [
+    0.42,
+    0.612,
+    0.575,
+    0.668,
+    "marca"
+   ]
+  ]
+ },
+ "figuras": {
+  "chofer-p3/00.jpg": [
+   [
+    0.2,
+    0.3,
+    0.62,
+    0.96
+   ],
+   [
+    0.55,
+    0.26,
+    0.95,
+    0.95
+   ]
+  ],
+  "chofer-p3/01.jpg": [
+   [
+    0.06,
+    0.33,
+    0.42,
+    1
+   ],
+   [
+    0.46,
+    0.28,
+    1,
+    1
+   ]
+  ],
+  "chofer-p3/02.jpg": [
+   [
+    0,
+    0.34,
+    0.5,
+    1
+   ],
+   [
+    0.55,
+    0.26,
+    1,
+    1
+   ]
+  ],
+  "chofer-p3/06.jpg": [
+   [
+    0.12,
+    0.28,
+    0.4,
+    0.92
+   ],
+   [
+    0.32,
+    0.25,
+    0.72,
+    0.98
+   ]
+  ],
+  "chofer-p3/09.jpg": [
+   [
+    0,
+    0.32,
+    0.5,
+    1
+   ],
+   [
+    0.45,
+    0.29,
+    1,
+    1
+   ]
+  ],
+  "chofer-p4/00.jpg": [
+   [
+    0,
+    0.12,
+    0.42,
+    1
+   ],
+   [
+    0.4,
+    0.1,
+    1,
+    1
+   ]
+  ],
+  "chofer-p4/03.jpg": [
+   [
+    0.08,
+    0.12,
+    0.42,
+    1
+   ],
+   [
+    0.45,
+    0.35,
+    1,
+    0.8
+   ]
+  ],
+  "chofer-p4/04.jpg": [
+   [
+    0.27,
+    0.25,
+    0.6,
+    0.86
+   ]
+  ],
+  "chofer-p4/09.jpg": [
+   [
+    0,
+    0.28,
+    0.5,
+    1
+   ],
+   [
+    0.4,
+    0.25,
+    1,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "chofer-p3/00.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.12
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Señor Baek",
+     "¡Carga bien esos palos, inútil! ¡Valen más que tu casa!"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/00.jpg",
+   "foco": [
+    0.4,
+    0.38,
+    1.9
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Tae-oh",
+     "¿Siempre les grita así a los que trabajan, señor?"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/00.jpg",
+   "foco": [
+    0.72,
+    0.36,
+    1.8
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señor Baek",
+     "Yo grito donde quiero. Esta noche firmo con el dueño de este club, y lo primero que voy a pedirle es que te eche."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/01.jpg",
+   "foco": [
+    0.25,
+    0.45,
+    1.6
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Yu-ri",
+     "Míralo cómo suda, amor. Oye, muchacho, ¿te pagan por viaje, o por lástima?"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/01.jpg",
+   "foco": [
+    0.7,
+    0.42,
+    1.6
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Tae-oh",
+     "Me pagan con paciencia, señorita."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/02.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.08
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Su-ah",
+     "Toma agua. Llevas cuatro horas bajo el sol."
+    ],
+    [
+     "Tae-oh",
+     "Si ese hombre te ve ayudándome, también te va a echar."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/02.jpg",
+   "foco": [
+    0.24,
+    0.45,
+    1.8
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Su-ah",
+     "Que me eche. Me da más miedo volverme como él."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/00.jpg",
+   "foco": [
+    0.55,
+    0.4,
+    1.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Señor Baek",
+     "¿Qué hace este cargador en mi sala de firmas? ¡Fuera, antes de que llegue el presidente!"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/00.jpg",
+   "foco": [
+    0.22,
+    0.34,
+    1.8
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Tae-oh",
+     "Solo vine a ver su contrato, señor. Es muy interesante."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/06.jpg",
+   "foco": [
+    0.42,
+    0.5,
+    1.12
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Narrador",
+     "A las siete, Su-ah vio algo que no entendió."
+    ],
+    [
+     "Su-ah",
+     "¿Tae-oh? ¿Ese no es el carro del dueño?"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/06.jpg",
+   "foco": [
+    0.62,
+    0.38,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Tae-oh",
+     "Ven conmigo, Su-ah. Esta noche necesito un testigo."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/09.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Secretario Nam",
+     "Señor presidente, el señor Baek ya está en la sala. Todavía no sabe quién es usted."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/09.jpg",
+   "foco": [
+    0.72,
+    0.42,
+    1.7
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Tae-oh",
+     "No se lo diga. Quiero verle la cara."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/04.jpg",
+   "foco": [
+    0.47,
+    0.42,
+    1.45
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "A las ocho en punto, el dueño del club entró a la sala."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/03.jpg",
+   "foco": [
+    0.74,
+    0.52,
+    1.75
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Señor Baek",
+     "¿Tú? ¡No puede ser! ¡Tú me cargaste los palos!"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/03.jpg",
+   "foco": [
+    0.3,
+    0.28,
+    1.8
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Tae-oh",
+     "Dieciocho hoyos, señor Baek. Y en ninguno me dijo gracias."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/03.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Tae-oh",
+     "Aquí está su contrato. Solo le falta una firma. La mía."
+    ],
+    [
+     "Señor Baek",
+     "¡Le pido perdón! ¡Puse todo mi dinero en ese contrato!"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/09.jpg",
+   "foco": [
+    0.45,
+    0.5,
+    1.08
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Narrador",
+     "Al amanecer, ya había una directora nueva en el club."
+    ],
+    [
+     "Tae-oh",
+     "Me diste agua cuando nadie me miraba, Su-ah. Desde hoy, tú diriges este lugar."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/09.jpg",
+   "foco": [
+    0.25,
+    0.45,
+    1.7
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Su-ah",
+     "¿Y el señor Baek? Dice que hace lo que usted le pida."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/09.jpg",
+   "foco": [
+    0.62,
+    0.42,
+    1.7
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Tae-oh",
+     "Perfecto. Dile que venga mañana a las seis. Son dieciocho hoyos, y los palos pesan."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/03.jpg",
+   "foco": [
+    0.72,
+    0.5,
+    1.35
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú le firmabas el contrato? Comenta SÍ o NO, y sigue la página para la próxima historia."
+    ]
+   ]
+  }
+ ]
+}
