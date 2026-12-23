@@ -1,0 +1,473 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Ella guarda un secreto",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "limpiadora-p1/06.jpg": [
+   [
+    0.02,
+    0.14,
+    0.32,
+    0.26
+   ]
+  ],
+  "limpiadora-p1/00.jpg": [
+   [
+    0.565,
+    0.625,
+    0.8,
+    0.72
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "La presidenta que trapeaba",
+ "titulo": "La nueva presidenta limpia los pisos de noche… y nadie sabe por qué.",
+ "texto_final": "¿TRAPEAR o CÁRCEL?",
+ "voces": {
+  "Hae-won": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Directora Cha": [
+   "es-AR-ElenaNeural",
+   "-6Hz"
+  ],
+  "Gerente": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "limpiadora-p2/00.jpg": [
+   [
+    0.5,
+    0.2,
+    0.9,
+    0.97
+   ]
+  ],
+  "limpiadora-p1/00.jpg": [
+   [
+    0.25,
+    0.38,
+    0.58,
+    1
+   ]
+  ],
+  "limpiadora-p2/11.jpg": [
+   [
+    0.15,
+    0.17,
+    0.92,
+    1
+   ]
+  ],
+  "limpiadora-p1/01.jpg": [
+   [
+    0.28,
+    0.15,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p2/01.jpg": [
+   [
+    0.02,
+    0.2,
+    0.6,
+    1
+   ],
+   [
+    0.58,
+    0.28,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p2/06.jpg": [
+   [
+    0.12,
+    0.28,
+    0.95,
+    0.98
+   ]
+  ],
+  "limpiadora-p2/03.jpg": [
+   [
+    0,
+    0.45,
+    0.95,
+    0.95
+   ]
+  ],
+  "limpiadora-p5/00.jpg": [
+   [
+    0.3,
+    0.28,
+    0.75,
+    0.92
+   ]
+  ],
+  "limpiadora-p1/06.jpg": [
+   [
+    0.55,
+    0.24,
+    0.97,
+    1
+   ],
+   [
+    0.25,
+    0.28,
+    0.5,
+    0.85
+   ],
+   [
+    0,
+    0.42,
+    0.27,
+    0.75
+   ]
+  ],
+  "limpiadora-p5/10.jpg": [
+   [
+    0.2,
+    0.27,
+    0.66,
+    1
+   ],
+   [
+    0.6,
+    0.3,
+    0.95,
+    1
+   ]
+  ],
+  "limpiadora-p5/04.jpg": [
+   [
+    0,
+    0.48,
+    0.38,
+    1
+   ],
+   [
+    0.52,
+    0.12,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p2/10.jpg": [
+   [
+    0.12,
+    0.3,
+    0.7,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p2/00.jpg",
+   "foco": [
+    0.62,
+    0.45,
+    1.35
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "La nueva presidenta limpia los pisos de noche. Nadie sabe por qué."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/00.jpg",
+   "foco": [
+    0.4,
+    0.6,
+    1.35
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Hae-won",
+     "Mi mamá limpió aquí dieciocho años. La echaron por ladrona."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/11.jpg",
+   "foco": [
+    0.52,
+    0.45,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hae-won",
+     "Murió sin poder limpiar su nombre. Así que vine a limpiarlo yo."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/01.jpg",
+   "foco": [
+    0.55,
+    0.5,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Directora Cha",
+     "¡Tú, la nueva! ¡Te faltó ahí!"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/01.jpg",
+   "foco": [
+    0.55,
+    0.3,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Directora Cha",
+     "La última que limpiaba aquí me robó un collar."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/00.jpg",
+   "foco": [
+    0.66,
+    0.36,
+    2.2
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hae-won",
+     "¿Y usted la vio, señora?"
+    ],
+    [
+     "Directora Cha",
+     "No hace falta. Yo conozco a esa gente."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/01.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Directora Cha",
+     "¡Cuiden sus bolsas! ¡Que aquí anda la de la limpieza!"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/06.jpg",
+   "foco": [
+    0.55,
+    0.5,
+    1.08
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "Esa noche, Hae-won se escondió debajo de un escritorio. Y la oyó."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/06.jpg",
+   "foco": [
+    0.55,
+    0.38,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Directora Cha",
+     "El collar lo vendí yo. Y además cobré el seguro."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/03.jpg",
+   "foco": [
+    0.5,
+    0.6,
+    1.15
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Hae-won",
+     "Aquí está el recibo. Con su firma."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/00.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.25
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hae-won",
+     "Trapeé hasta las cinco. A las ocho, tenía junta."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/06.jpg",
+   "foco": [
+    0.6,
+    0.5,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Narrador",
+     "A las ocho en punto, entró por la puerta principal."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/10.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Gerente",
+     "¡Señora, no puede pasar! ¡La junta es de directivos!"
+    ],
+    [
+     "Hae-won",
+     "Lo sé. Yo la convoqué."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/04.jpg",
+   "foco": [
+    0.74,
+    0.32,
+    1.8
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Directora Cha",
+     "¿Usted… es la que trapeaba?"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/10.jpg",
+   "foco": [
+    0.44,
+    0.42,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hae-won",
+     "Y la hija de la señora Soo-ja. ¿Se acuerda de ella?"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/06.jpg",
+   "foco": [
+    0.76,
+    0.38,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hae-won",
+     "Va a devolver cada peso. Y mañana, el trapeador le toca a usted."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/00.jpg",
+   "foco": [
+    0.45,
+    0.5,
+    1.1
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "Hoy, el edificio lleva el nombre de su mamá."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/10.jpg",
+   "foco": [
+    0.42,
+    0.5,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hae-won",
+     "Ya quedó limpio, mamá."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/10.jpg",
+   "foco": [
+    0.4,
+    0.42,
+    1.8
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú la ponías a trapear, o la mandabas a la cárcel? Comenta TRAPEAR o CÁRCEL, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}
