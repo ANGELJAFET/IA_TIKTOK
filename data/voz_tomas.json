@@ -1,4 +1,28 @@
-{"voz":"Sulafat","estilo":"","modelos":["gemini-3.8-flash-tts","gemini-3.1-flash-tts-preview"],"tomas":[
-{"id":"c1","voz":"Sulafat","estilo":"voz de un personaje animado cálido, calmado y pícaro, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio","texto":"Yo, doctora. Usted siga con la muela.\n\n¿El jueves? Tengo a las nueve o a las once. ¡Apartada!\n\nDe Instagram y de Messenger. Y hay uno que escribe desde muy cerquita.\n\nDoctora, el de la silla ya apartó su próxima cita.\n\nDice que tenía la boca abierta."},
-{"id":"k1","voz":"Kore","estilo":"voz de una dentista joven, simpática y apurada, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, expresiva, ritmo ágil, nada de tono de locutora ni de anuncio","texto":"Abra grande, don Beto.\n\n¡Ay, los mensajes! ¿Y ahora quién contesta?\n\n¿De dónde escribe tanta gente?\n\n¿Qué tan cerquita?\n\n¡Don Beto! ¿Y por qué no me dijo a mí?"},
-{"id":"b1","voz":"Algenib","estilo":"voz de un señor bonachón y bigotudo de película animada que está en el dentista con la boca muy abierta y no puede cerrar la boca ni hablar, solo le sale el sonido de la a, primero obediente y luego como excusándose, muy cómico","texto":"Aaaaah.\n\n¡Aaa! ¡Aaa aaah aaa!"}]}
+{
+ "voz": "Sulafat",
+ "estilo": "",
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "tomas": [
+  {
+   "id": "k2",
+   "voz": "Kore",
+   "estilo": "voz de una dentista joven, simpática y apurada, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, expresiva, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "Abra grande, don Beto.\n\n¡Ay, los mensajes! ¿Y ahora quién contesta?\n\n¿De dónde escribe tanta gente?\n\n¿Qué tan cerquita?\n\n¡Don Beto! ¿Y por qué no me dijo a mí?"
+  },
+  {
+   "id": "b2",
+   "voz": "Algenib",
+   "estilo": "señor de película animada, en el dentista, dice solo la vocal A abierta y clara, como cuando el doctor le pide que diga aaa; después insiste con la misma vocal A, como excusándose, cómico",
+   "texto": "¡Aaaaaah!\n\n¡Ah, ah, aaah! ¡Aaaah!"
+  },
+  {
+   "id": "b3",
+   "voz": "Charon",
+   "estilo": "señor de película animada, en el dentista, dice solo la vocal A abierta y clara, como cuando el doctor le pide que diga aaa; después insiste con la misma vocal A, como excusándose, cómico",
+   "texto": "¡Aaaaaah!\n\n¡Ah, ah, aaah! ¡Aaaah!"
+  }
+ ]
+}
