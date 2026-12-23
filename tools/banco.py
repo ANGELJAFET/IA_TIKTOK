@@ -130,7 +130,8 @@ def main():
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", a.video],
                                capture_output=True, text=True, check=True).stdout)
     t = [0.0] + cortes(Path(a.video)) + [dur]
-    tareas = [(Path(a.video), t[i], t[i + 1], i, dest / f"{i:02d}.jpg") for i in range(len(t) - 1)]
+    # un corte pegado al final deja un pedazo sin cuadros útiles: se salta (el número de escena no cambia)
+    tareas = [(Path(a.video), t[i], t[i + 1], i, dest / f"{i:02d}.jpg") for i in range(len(t) - 1) if t[i + 1] - t[i] > 1.2]
     with ProcessPoolExecutor(a.hilos) as ex:
         info = list(ex.map(procesar, tareas))
     (dest / "info.json").write_text(json.dumps(info, indent=1))
