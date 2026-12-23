@@ -6,34 +6,16 @@
  ],
  "tomas": [
   {
-   "id": "t1b",
-   "voz": "Orus",
-   "estilo": "voz de un señor dueño de una tienda de barrio, bonachón, simpático y un poco distraído, español latinoamericano de Honduras, natural, como actor de película animada en una escena de comedia, ritmo ágil, nada de tono de locutor ni de anuncio",
-   "texto": "¡Ay, están escribiendo! ¿Hoy, en Nochebuena?\n\n¿En Nochebuena?"
-  },
-  {
-   "id": "t2",
-   "voz": "Orus",
-   "estilo": "voz de un señor dueño de una tienda de barrio, bonachón, simpático y un poco distraído, español latinoamericano de Honduras, natural, como actor de película animada en una escena de comedia, ritmo ágil, nada de tono de locutor ni de anuncio, cansado, contando cajas a medianoche",
-   "texto": "Ciento dieciocho, ciento diecinueve...\n\nSí, con dos de azúcar. Tres, cuatro, cinco... ¡Ay, no! ¡Ya perdí la cuenta!\n\n¿Y usted cómo sabe?\n\n¿Y desde cuándo lo sabe?"
-  },
-  {
-   "id": "k1",
+   "id": "k2",
    "voz": "Kore",
    "estilo": "voz de una cajera joven, amable y apurada, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
-   "texto": "Sí, doña Lupe. Déjeme buscarla en el cuaderno.\n\nLucía, Luisa, Lupita...\n\n¡Ahí está!\n\n¿Y usted qué lleva, don Beto?"
+   "texto": "A ver... ¿Lucía? No. ¿Luisa? Tampoco. ¡Lupita!"
   },
   {
-   "id": "l1",
-   "voz": "Gacrux",
-   "estilo": "voz de una señora mayor de barrio, simpática y con confianza, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
-   "texto": "Me lo apunta, mija."
-  },
-  {
-   "id": "b1",
-   "voz": "Charon",
-   "estilo": "voz de un señor de barrio, quejoso y cómico, en la fila de la pulpería, español latinoamericano de Honduras, natural, como actor de película animada en una escena de comedia, ritmo ágil, nada de tono de locutor ni de anuncio",
-   "texto": "¡Señorita, se me derrite el helado!\n\nLlevaba... un helado."
+   "id": "k3",
+   "voz": "Kore",
+   "estilo": "voz de una cajera joven, amable y apurada, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "¡Lucía!\n\n¡Luisa!\n\n¡Lupita!"
   }
  ]
 }
