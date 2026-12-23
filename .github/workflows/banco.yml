@@ -14,7 +14,7 @@ concurrency:
 jobs:
   limpiar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 9
     strategy:
       fail-fast: false
       max-parallel: 8

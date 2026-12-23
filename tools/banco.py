@@ -24,7 +24,8 @@ def cortes(video: Path) -> list[float]:
     r = subprocess.run(["ffmpeg", "-i", str(video), "-vf", "scale=180:-1,select='gt(scene,0.12)',showinfo", "-f", "null", "-"],
                        capture_output=True, text=True)
     crudos = [float(x) for x in re.findall(r"pts_time:([0-9.]+)", r.stderr)]
-    return [t for i, t in enumerate(crudos) if i == 0 or t - crudos[i - 1] > 1.5]
+    # Facebook deja a veces un "corte" falso en el primer cuadro: contarlo corre el número de escena y su movimiento
+    return [t for i, t in enumerate(crudos) if t > 1.2 and (i == 0 or t - crudos[i - 1] > 1.5)]
 
 
 def movimiento(idx: int, on: float, f: int):
