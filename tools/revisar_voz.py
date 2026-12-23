@@ -6,7 +6,7 @@ from faster_whisper import WhisperModel
 from huggingface_hub import hf_hub_download
 from transformers import Wav2Vec2ForCTC, Wav2Vec2FeatureExtractor
 
-w = WhisperModel("small", device="cpu", compute_type="int8")
+w = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
 M = "facebook/wav2vec2-lv-60-espeak-cv-ft"
 vocab = {v: k for k, v in json.load(open(hf_hub_download(M, "vocab.json"))).items()}
 fe, m = Wav2Vec2FeatureExtractor.from_pretrained(M), Wav2Vec2ForCTC.from_pretrained(M).eval()
