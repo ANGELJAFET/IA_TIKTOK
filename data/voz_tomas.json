@@ -2,27 +2,50 @@
  "voz": "Sulafat",
  "estilo": "",
  "modelos": [
-  "gemini-3.8-flash-tts",
-  "gemini-3.1-flash-tts-preview"
+  "gemini-3.8-flash-tts"
  ],
  "tomas": [
   {
-   "id": "k2",
+   "id": "c1",
+   "voz": "Sulafat",
+   "estilo": "voz de un personaje animado cálido, calmado y pícaro, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "Vaya tranquilo, don Toño. Yo contesto.\n\nPor Instagram y por Messenger. Usted coma.\n\nUna, si hay luces. Otro, si abren el sábado.\n\nY este sí le toca a usted. Su suegra pregunta quién se comió las torrejas.\n\n¡Feliz Navidad!"
+  },
+  {
+   "id": "c2",
+   "voz": "Sulafat",
+   "estilo": "voz de un personaje animado cálido, calmado y pícaro, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "¿La ayudo? Escriba Lupe aquí.\n\nCon su cuenta y todo.\n\nQueda apuntado. ¡El que sigue!\n\nEse no se lo cobramos.\n\nDon Toño, ¿le traigo café?\n\nSon ciento veinte.\n\nLo que se vende, la caja lo rebaja sola. Y le avisa qué se está acabando.\n\nDesde que iba por la caja uno."
+  },
+  {
+   "id": "t1",
+   "voz": "Orus",
+   "estilo": "voz de un señor dueño de una tienda de barrio, bonachón, simpático y un poco distraído, español latinoamericano de Honduras, natural, como actor de película animada en una escena de comedia, ritmo ágil, nada de tono de locutor ni de anuncio",
+   "texto": "Listo, cerrado. ¡Me voy a cenar!\n\n¡Ay, están escribiendo! ¿En Nochebuena?\n\n¿Y qué quieren?\n\nDígale que ya cerramos."
+  },
+  {
+   "id": "t2",
+   "voz": "Orus",
+   "estilo": "voz de un señor dueño de una tienda de barrio, bonachón, simpático y un poco distraído, español latinoamericano de Honduras, natural, como actor de película animada en una escena de comedia, ritmo ágil, nada de tono de locutor ni de anuncio, cansado, contando cajas a medianoche",
+   "texto": "Ciento dieciocho, ciento diecinueve...\n\nSí, con dos de azúcar. Tres, cuatro, cinco... ¡Ay, no! ¡Ya perdí la cuenta!\n\n¿Y usted cómo sabe?\n\n¿Y desde cuándo lo sabe?"
+  },
+  {
+   "id": "k1",
    "voz": "Kore",
-   "estilo": "voz de una dentista joven, simpática y apurada, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, expresiva, ritmo ágil, nada de tono de locutora ni de anuncio",
-   "texto": "Abra grande, don Beto.\n\n¡Ay, los mensajes! ¿Y ahora quién contesta?\n\n¿De dónde escribe tanta gente?\n\n¿Qué tan cerquita?\n\n¡Don Beto! ¿Y por qué no me dijo a mí?"
+   "estilo": "voz de una cajera joven, amable y apurada, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "Sí, doña Lupe. Déjeme buscarla en el cuaderno.\n\nLucía, Luisa, Lupita...\n\n¡Ahí está!\n\n¿Y usted qué lleva, don Beto?"
   },
   {
-   "id": "b2",
-   "voz": "Algenib",
-   "estilo": "señor de película animada, en el dentista, dice solo la vocal A abierta y clara, como cuando el doctor le pide que diga aaa; después insiste con la misma vocal A, como excusándose, cómico",
-   "texto": "¡Aaaaaah!\n\n¡Ah, ah, aaah! ¡Aaaah!"
+   "id": "l1",
+   "voz": "Gacrux",
+   "estilo": "voz de una señora mayor de barrio, simpática y con confianza, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "texto": "Me lo apunta, mija."
   },
   {
-   "id": "b3",
+   "id": "b1",
    "voz": "Charon",
-   "estilo": "señor de película animada, en el dentista, dice solo la vocal A abierta y clara, como cuando el doctor le pide que diga aaa; después insiste con la misma vocal A, como excusándose, cómico",
-   "texto": "¡Aaaaaah!\n\n¡Ah, ah, aaah! ¡Aaaah!"
+   "estilo": "voz de un señor de barrio, quejoso y cómico, en la fila de la pulpería, español latinoamericano de Honduras, natural, como actor de película animada en una escena de comedia, ritmo ágil, nada de tono de locutor ni de anuncio",
+   "texto": "¡Señorita, se me derrite el helado!\n\nLlevaba... un helado."
   }
  ]
 }

@@ -1,5 +1,5 @@
 """Graba varias tomas con Gemini TTS (SOLO clave gratuita). Uso: python tools/voz_tomas.py tomas.json salida/"""
-import base64, json, os, sys, urllib.error, urllib.request, wave
+import base64, json, os, sys, time, urllib.error, urllib.request, wave
 from pathlib import Path
 
 CLAVE = os.environ["GEMINI_API_KEY_FREE"].strip()
@@ -47,7 +47,9 @@ def guardar(b, f):
 
 n = 0
 modelos = list(g["modelos"])  # todos con la clave gratuita; el cupo diario es por modelo
-for t in g["tomas"]:
+for i, t in enumerate(g["tomas"]):
+    if i and i % 3 == 0:
+        time.sleep(65)  # cupo por minuto: 3 tomas
     for modelo in list(modelos):
         try:
             guardar(pedir(modelo, t["texto"], t.get("voz", g["voz"]), t.get("estilo", g["estilo"])), sal / f"{t['id']}.wav")
