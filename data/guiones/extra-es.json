@@ -1,0 +1,410 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "¿Qué pasó en esa hora?",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "papa-p3/10.jpg": [
+   [
+    0.86,
+    0,
+    1,
+    0.16
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "El extra",
+ "titulo": "Hace una hora me corrió del estudio. Ahora me pide perdón.",
+ "texto_final": "¿DENTRO o FUERA?",
+ "voces": {
+  "Han-gyeol": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Director Ma": [
+   "es-VE-SebastianNeural",
+   "-8Hz"
+  ],
+  "Actriz": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Presentador": [
+   "es-GT-AndresNeural",
+   "-8Hz"
+  ],
+  "Productor": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "papa-p3/10.jpg": [
+   [
+    0.02,
+    0.3,
+    0.54,
+    0.95
+   ],
+   [
+    0.57,
+    0.15,
+    0.95,
+    0.95
+   ]
+  ],
+  "papa-p3/07.jpg": [
+   [
+    0,
+    0.15,
+    0.5,
+    1
+   ],
+   [
+    0.42,
+    0.25,
+    1,
+    1
+   ]
+  ],
+  "papa-p2/07.jpg": [
+   [
+    0,
+    0.05,
+    0.73,
+    1
+   ],
+   [
+    0.48,
+    0.3,
+    1,
+    1
+   ]
+  ],
+  "papa-p3/02.jpg": [
+   [
+    0.02,
+    0.35,
+    0.42,
+    0.85
+   ],
+   [
+    0.58,
+    0.33,
+    0.85,
+    0.85
+   ],
+   [
+    0.8,
+    0.38,
+    1,
+    0.75
+   ]
+  ],
+  "papa-p3/11.jpg": [
+   [
+    0,
+    0.02,
+    1,
+    1
+   ]
+  ],
+  "papa-p4/07.jpg": [
+   [
+    0.15,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "papa-p4/10.jpg": [
+   [
+    0.07,
+    0.13,
+    0.7,
+    0.92
+   ],
+   [
+    0.62,
+    0.38,
+    0.92,
+    0.72
+   ]
+  ],
+  "papa-p3/05.jpg": [
+   [
+    0.36,
+    0.2,
+    0.68,
+    0.87
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "papa-p3/10.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.08
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Han-gyeol",
+     "Hace una hora, este director me corrió. Ahora me pide perdón."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/10.jpg",
+   "foco": [
+    0.3,
+    0.45,
+    1.8
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Director Ma",
+     "Se lo suplico, señor. No cancele la película."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/07.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.08
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Narrador",
+     "Una hora antes."
+    ],
+    [
+     "Director Ma",
+     "¡Eres un extra! ¡Los extras no opinan!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/07.jpg",
+   "foco": [
+    0.3,
+    0.42,
+    1.7
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Han-gyeol",
+     "Solo dije que esa línea está mal. Mi mamá no la escribió así."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/07.jpg",
+   "foco": [
+    0.74,
+    0.46,
+    1.8
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Director Ma",
+     "¿Tu mamá? ¡Ese guion lo escribí yo!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/11.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.08
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Han-gyeol",
+     "Mi mamá limpió ese estudio veinte años. De noche escribía, en servilletas."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/07.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.1
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Han-gyeol",
+     "Un día le robaron su cuaderno. Lo contó, y nadie le creyó."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/07.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.08
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Han-gyeol",
+     "¡Yo no quiero su dinero! ¡Quiero que diga mi nombre!"
+    ],
+    [
+     "Actriz",
+     "¡Así! ¡Así se siente esa escena!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/07.jpg",
+   "foco": [
+    0.76,
+    0.5,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Actriz",
+     "¿Quién te enseñó a decirla?"
+    ],
+    [
+     "Han-gyeol",
+     "La mujer que la escribió."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/02.jpg",
+   "foco": [
+    0.5,
+    0.55,
+    1.12
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Director Ma",
+     "¡Sáquenlo! ¡No vuelve a pisar un estudio!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/02.jpg",
+   "foco": [
+    0.7,
+    0.5,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Han-gyeol",
+     "Está bien. Pero acuérdese bien de mi cara."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/10.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.08
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "Una hora después, volvió. Ya no venía como extra."
+    ],
+    [
+     "Productor",
+     "¡Perdón, señor! ¡No sabíamos que usted es el nuevo dueño!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/10.jpg",
+   "foco": [
+    0.4,
+    0.32,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Han-gyeol",
+     "Lo compré con la primera novela que mi mamá sí firmó."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/10.jpg",
+   "foco": [
+    0.76,
+    0.32,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Han-gyeol",
+     "No quiero su perdón. Quiero el nombre de ella en la pantalla."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/05.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Presentador",
+     "El premio al mejor guion es para Oh Mal-sun, que por años limpió este escenario."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/07.jpg",
+   "foco": [
+    0.55,
+    0.4,
+    1.6
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú dejabas al director en la película? Comenta DENTRO o FUERA, y sigue la página para la próxima historia."
+    ]
+   ]
+  }
+ ]
+}

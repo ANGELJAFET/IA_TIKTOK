@@ -1,0 +1,444 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Él no sabe que ella está afuera",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "La cuenta de quince años",
+ "titulo": "Mi esposo me presentó como su contadora… y vine a cerrar la cuenta.",
+ "texto_final": "¿Lo perdonabas? SÍ o NO",
+ "voces": {
+  "Señora Yoon": [
+   "es-MX-DaliaNeural",
+   "-6Hz"
+  ],
+  "Min-ho": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Ye-ri": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Señor Bae": [
+   "es-GT-AndresNeural",
+   "-6Hz"
+  ],
+  "Hermana": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Abogado": [
+   "es-CL-LorenzoNeural",
+   "-6Hz"
+  ]
+ },
+ "figuras": {
+  "chofer-p1/07.jpg": [
+   [
+    0,
+    0.22,
+    0.45,
+    1
+   ],
+   [
+    0.48,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "chofer-p2/07.jpg": [
+   [
+    0,
+    0.33,
+    0.45,
+    1
+   ],
+   [
+    0.45,
+    0.3,
+    1,
+    1
+   ]
+  ],
+  "chofer-p2/00.jpg": [
+   [
+    0,
+    0.17,
+    0.45,
+    1
+   ],
+   [
+    0.48,
+    0.42,
+    1,
+    0.76
+   ]
+  ],
+  "chofer-p2/03.jpg": [
+   [
+    0.1,
+    0.18,
+    0.42,
+    0.95
+   ],
+   [
+    0.62,
+    0.18,
+    0.95,
+    0.95
+   ]
+  ],
+  "chofer-p2/04.jpg": [
+   [
+    0,
+    0.35,
+    1,
+    1
+   ]
+  ],
+  "chofer-p2/06.jpg": [
+   [
+    0.2,
+    0.27,
+    0.6,
+    1
+   ],
+   [
+    0.5,
+    0.22,
+    1,
+    1
+   ]
+  ],
+  "chofer-p1/12.jpg": [
+   [
+    0,
+    0.25,
+    0.52,
+    0.76
+   ],
+   [
+    0.55,
+    0.28,
+    1,
+    0.78
+   ]
+  ],
+  "chofer-p1/02.jpg": [
+   [
+    0.12,
+    0.22,
+    0.5,
+    0.95
+   ],
+   [
+    0.55,
+    0.2,
+    0.92,
+    0.93
+   ]
+  ],
+  "chofer-p1/05.jpg": [
+   [
+    0.35,
+    0.32,
+    0.7,
+    0.76
+   ],
+   [
+    0.74,
+    0.3,
+    0.96,
+    0.7
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "chofer-p1/07.jpg",
+   "foco": [
+    0.24,
+    0.42,
+    1.75
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señora Yoon",
+     "Mi esposo está cenando con otra, en el restaurante que yo pagué."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/07.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Señor Bae",
+     "Señora Yoon, ¿la llevo a la casa?"
+    ],
+    [
+     "Señora Yoon",
+     "No, señor Bae. Hoy ceno aquí."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/07.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ye-ri",
+     "¿Y tu esposa no sospecha?"
+    ],
+    [
+     "Min-ho",
+     "Esa señora me cree todo. Le dije que tenía junta."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/00.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.08
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Señora Yoon",
+     "Buenas noches, Min-ho. ¿No me presentas?"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/00.jpg",
+   "foco": [
+    0.76,
+    0.52,
+    1.9
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Min-ho",
+     "Eh… Ye-ri, ella es… la contadora del restaurante."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/00.jpg",
+   "foco": [
+    0.3,
+    0.3,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señora Yoon",
+     "Mucho gusto. Vine a cerrar una cuenta de quince años."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/04.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Señora Yoon",
+     "Ese reloj se lo regalé yo. Vendí mis aretes para comprarlo."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/06.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señora Yoon",
+     "Tres días antes, mi hermana me enseñó una foto de ellos dos."
+    ],
+    [
+     "Hermana",
+     "No llores todavía. Mejor lee lo que te dio a firmar."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/12.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "camara": "orbita",
+   "lineas": [
+    [
+     "Min-ho",
+     "Firma aquí, amor. Es solo para el seguro."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/12.jpg",
+   "foco": [
+    0.76,
+    0.42,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señora Yoon",
+     "¿Y por qué dice que te regalo el restaurante?"
+    ],
+    [
+     "Min-ho",
+     "Ay, tú no entiendes de papeles."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/03.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.08
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Abogado",
+     "Señor, soy el abogado de la señora Yoon. Ese papel no vale nada."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/03.jpg",
+   "foco": [
+    0.76,
+    0.32,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Min-ho",
+     "¿Cómo que no? ¡Yo vi que lo firmó!"
+    ],
+    [
+     "Abogado",
+     "Léalo bien. Firmó con el nombre del perro."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/07.jpg",
+   "foco": [
+    0.26,
+    0.45,
+    1.8
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Ye-ri",
+     "¿Entonces nada de esto es tuyo? ¿Y quién paga la cena?"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/02.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.08
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Señor Bae",
+     "Señora, el señor pregunta si lo llevamos a la casa."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/02.jpg",
+   "foco": [
+    0.33,
+    0.36,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señora Yoon",
+     "Que camine. El carro es mío. Y la casa también."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/05.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.1
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "Esa noche, Min-ho lavó platos hasta las dos para pagar la cuenta."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/05.jpg",
+   "foco": [
+    0.52,
+    0.44,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú lo perdonabas? Comenta SÍ o NO, y sigue la página para la próxima historia."
+    ]
+   ]
+  }
+ ]
+}

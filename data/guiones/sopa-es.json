@@ -1,0 +1,424 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Él no sabe quién cocina",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "mesera-p2/03.jpg": [
+   [
+    0.36,
+    0.38,
+    0.57,
+    0.46
+   ]
+  ],
+  "mesera-p2/12.jpg": [
+   [
+    0.85,
+    0.48,
+    1,
+    0.59
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "La sopa de mamá",
+ "titulo": "El hombre que espera mi plato me abandonó hace veinte años.",
+ "texto_final": "¿Le dabas otra oportunidad?",
+ "voces": {
+  "Na-eun": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Presidente Kang": [
+   "es-GT-AndresNeural",
+   "-10Hz"
+  ],
+  "Gerente Oh": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ],
+  "Amiga": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Do-yun": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Abogado": [
+   "es-CL-LorenzoNeural",
+   "-6Hz"
+  ]
+ },
+ "figuras": {
+  "mesera-p2/12.jpg": [
+   [
+    0,
+    0.1,
+    0.16,
+    0.75
+   ],
+   [
+    0.18,
+    0.33,
+    0.52,
+    0.7
+   ],
+   [
+    0.5,
+    0.12,
+    1,
+    0.9
+   ]
+  ],
+  "mesera-p1/07.jpg": [
+   [
+    0.42,
+    0.13,
+    0.85,
+    0.97
+   ],
+   [
+    0,
+    0.2,
+    0.3,
+    0.7
+   ]
+  ],
+  "mesera-p1/06.jpg": [
+   [
+    0.05,
+    0.4,
+    0.45,
+    0.8
+   ],
+   [
+    0.3,
+    0.36,
+    0.72,
+    0.85
+   ]
+  ],
+  "mesera-p1/02.jpg": [
+   [
+    0,
+    0.24,
+    0.65,
+    1
+   ],
+   [
+    0.65,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "mesera-p2/03.jpg": [
+   [
+    0.15,
+    0.17,
+    0.62,
+    1
+   ],
+   [
+    0.6,
+    0.22,
+    0.93,
+    1
+   ]
+  ],
+  "mesera-p2/11.jpg": [
+   [
+    0.1,
+    0.2,
+    0.95,
+    1
+   ]
+  ],
+  "mesera-p1/04.jpg": [
+   [
+    0,
+    0.3,
+    0.5,
+    0.98
+   ],
+   [
+    0.58,
+    0.34,
+    1,
+    0.66
+   ]
+  ],
+  "mesera-p1/11.jpg": [
+   [
+    0.2,
+    0.07,
+    1,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "mesera-p2/12.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.08
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Na-eun",
+     "El hombre que espera mi plato me abandonó hace veinte años."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/12.jpg",
+   "foco": [
+    0.36,
+    0.42,
+    2.1
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Narrador",
+     "Es el presidente Kang. Y no sabe que la cocinera es su hija."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/07.jpg",
+   "foco": [
+    0.6,
+    0.45,
+    1.12
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Gerente Oh",
+     "¡Muévanse! ¡Si el presidente se queja, hoy se van todos!"
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/06.jpg",
+   "foco": [
+    0.45,
+    0.55,
+    1.25
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Amiga",
+     "El presidente pregunta por una cocinera de antes."
+    ],
+    [
+     "Do-yun",
+     "Era la mamá de Na-eun. Llega tarde."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/02.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Gerente Oh",
+     "¡Tú no tocas ese plato! ¡Tú solo pelas papas!"
+    ],
+    [
+     "Do-yun",
+     "Ella cocina mejor que todos nosotros, señor."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/03.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Do-yun",
+     "¿Qué le vas a servir?"
+    ],
+    [
+     "Na-eun",
+     "La sopa que mi mamá hacía cuando él iba a volver."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/12.jpg",
+   "foco": [
+    0.78,
+    0.42,
+    1.7
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Na-eun",
+     "Con poca sal. Así le gustaba."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/12.jpg",
+   "foco": [
+    0.36,
+    0.42,
+    2.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Presidente Kang",
+     "Esta sopa… Yo conozco esta sopa. ¿Quién la hizo?"
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/11.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Na-eun",
+     "Me escondí detrás de la puerta. No quería que me viera llorar."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/04.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.08
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Abogado",
+     "Señorita, su papá le escribió cada mes. Su abuela escondió las cartas."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/04.jpg",
+   "foco": [
+    0.25,
+    0.45,
+    1.8
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Na-eun",
+     "Aquí dice: querida hija, hoy cumples seis años, y no sé dónde estás."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/12.jpg",
+   "foco": [
+    0.36,
+    0.42,
+    2.3
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Presidente Kang",
+     "Yo creí que ustedes no querían verme. Perdóname, hija."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/03.jpg",
+   "foco": [
+    0.76,
+    0.38,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Na-eun",
+     "Mi mamá murió esperándolo. Pero siempre le guardó un plato."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/11.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.08
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "Un año después, Na-eun abrió su propio lugar, con el nombre de su mamá."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/11.jpg",
+   "foco": [
+    0.5,
+    0.3,
+    1.8
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Na-eun",
+     "El primer cliente pidió mesa para uno. Yo le dije: para dos, papá."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/12.jpg",
+   "foco": [
+    0.6,
+    0.45,
+    1.15
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú le dabas otra oportunidad? Comenta SÍ o NO, y sigue la página para la próxima historia."
+    ]
+   ]
+  }
+ ]
+}
