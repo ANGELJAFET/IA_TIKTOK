@@ -1,0 +1,451 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Oyó lo que dijo su suegra",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "limpiadora-p6/12.jpg": [
+   [
+    0.03,
+    0.26,
+    0.36,
+    0.31
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "La nuera",
+ "titulo": "Mi suegra le ofreció la empresa a su hijo… si me dejaba.",
+ "texto_final": "¿QUITAR o DEJAR?",
+ "voces": {
+  "Ha-na": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Suegra": [
+   "es-AR-ElenaNeural",
+   "-6Hz"
+  ],
+  "Joon": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Asistente": [
+   "es-CL-CatalinaNeural",
+   "+0Hz"
+  ],
+  "Socio": [
+   "es-AR-TomasNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "limpiadora-p4/02.jpg": [
+   [
+    0.3,
+    0.16,
+    0.85,
+    1
+   ]
+  ],
+  "limpiadora-p1/07.jpg": [
+   [
+    0,
+    0.24,
+    0.45,
+    0.75
+   ],
+   [
+    0.62,
+    0.42,
+    1,
+    0.76
+   ]
+  ],
+  "limpiadora-p4/05.jpg": [
+   [
+    0.08,
+    0.24,
+    0.35,
+    0.88
+   ],
+   [
+    0.4,
+    0.22,
+    1,
+    0.7
+   ]
+  ],
+  "limpiadora-p5/05.jpg": [
+   [
+    0.38,
+    0.19,
+    0.95,
+    1
+   ]
+  ],
+  "limpiadora-p4/07.jpg": [
+   [
+    0.03,
+    0.25,
+    0.43,
+    0.9
+   ],
+   [
+    0.7,
+    0.28,
+    0.95,
+    0.95
+   ]
+  ],
+  "limpiadora-p4/10.jpg": [
+   [
+    0.36,
+    0,
+    1,
+    0.75
+   ]
+  ],
+  "limpiadora-p5/08.jpg": [
+   [
+    0.13,
+    0.17,
+    0.72,
+    0.8
+   ]
+  ],
+  "limpiadora-p6/02.jpg": [
+   [
+    0,
+    0.27,
+    0.48,
+    0.96
+   ],
+   [
+    0.62,
+    0.2,
+    0.98,
+    0.95
+   ]
+  ],
+  "limpiadora-p6/12.jpg": [
+   [
+    0.05,
+    0.3,
+    0.5,
+    0.68
+   ],
+   [
+    0.45,
+    0.33,
+    0.85,
+    0.68
+   ]
+  ],
+  "limpiadora-p4/09.jpg": [
+   [
+    0,
+    0.32,
+    0.45,
+    1
+   ],
+   [
+    0.3,
+    0.18,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p1/05.jpg": [
+   [
+    0.13,
+    0.22,
+    0.4,
+    0.8
+   ],
+   [
+    0.45,
+    0.22,
+    0.95,
+    0.8
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p4/02.jpg",
+   "foco": [
+    0.5,
+    0.36,
+    1.35
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ha-na",
+     "Anoche oí a mi suegra. Le ofreció la empresa a mi esposo… si me dejaba."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/07.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Suegra",
+     "Esa muchacha no es de nuestra clase, hijo. Déjala, y todo esto es tuyo."
+    ],
+    [
+     "Joon",
+     "Mamá, es mi esposa."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/05.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Suegra",
+     "¡Ni para traer un café sirves!"
+    ],
+    [
+     "Ha-na",
+     "Perdón, suegra."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/05.jpg",
+   "foco": [
+    0.68,
+    0.35,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Suegra",
+     "¡Aquí no soy tu suegra! ¡A mí me dices señora directora!"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/05.jpg",
+   "foco": [
+    0.6,
+    0.4,
+    1.25
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Suegra",
+     "Firma el divorcio, querida. Yo te pago el pasaje a tu pueblo."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/07.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Joon",
+     "No firmes nada. Si te vas, yo me voy contigo."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/10.jpg",
+   "foco": [
+    0.72,
+    0.3,
+    1.3
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ha-na",
+     "Eso era lo único que yo quería oír. Esa noche escribí un solo correo."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/08.jpg",
+   "foco": [
+    0.45,
+    0.38,
+    1.35
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Suegra",
+     "¿Cómo que hay que pagar mañana? ¿Quién compró toda nuestra deuda?"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/02.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.05
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Asistente",
+     "Buenos días, presidenta. La están esperando."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/02.jpg",
+   "foco": [
+    0.8,
+    0.32,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "Nadie en esa familia le preguntó nunca de quién era hija."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/12.jpg",
+   "foco": [
+    0.45,
+    0.45,
+    1.15
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Socio",
+     "¡Saquen a esa mujer! ¡Es la que trae el café!"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/12.jpg",
+   "foco": [
+    0.62,
+    0.42,
+    2.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ha-na",
+     "También soy la que les prestó cuarenta millones."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/09.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Joon",
+     "¿Por qué nunca me lo dijiste?"
+    ],
+    [
+     "Ha-na",
+     "Quería saber si me querías a mí."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/05.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Suegra",
+     "¡Entonces quítamelo todo! ¡Anda, échame a la calle!"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/05.jpg",
+   "foco": [
+    0.27,
+    0.33,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ha-na",
+     "No le voy a quitar nada, suegra. Solo le pido una cosa."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/02.jpg",
+   "foco": [
+    0.78,
+    0.3,
+    2.2
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ha-na",
+     "Aquí, a mí me dice señora directora."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/07.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú le quitabas la empresa, o se la dejabas? Comenta QUITAR o DEJAR, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}

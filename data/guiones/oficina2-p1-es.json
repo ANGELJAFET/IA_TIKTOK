@@ -1,0 +1,452 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Temporada 2: la carta",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "oficina-p1/00.jpg": [
+   [
+    0.3,
+    0.57,
+    0.64,
+    0.625
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "El Heredero en el Piso 3 (Temporada 2)",
+ "titulo": "El Heredero en el Piso 3, temporada 2, parte 1: la carta.",
+ "texto_final": "¿Es su hermano? SÍ o NO",
+ "voces": {
+  "Do-hyun": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Ji-woo": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Park": [
+   "es-AR-TomasNeural",
+   "+0Hz"
+  ],
+  "Tae-min": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ],
+  "Presidente Lee": [
+   "es-GT-AndresNeural",
+   "-8Hz"
+  ],
+  "Secretaria": [
+   "es-CL-CatalinaNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "oficina-p1/10.jpg": [
+   [
+    0.1,
+    0.16,
+    0.95,
+    1
+   ]
+  ],
+  "oficina-p1/00.jpg": [
+   [
+    0.12,
+    0.36,
+    0.62,
+    0.95
+   ]
+  ],
+  "oficina-p4/08.jpg": [
+   [
+    0.38,
+    0.3,
+    0.65,
+    0.85
+   ],
+   [
+    0.1,
+    0.4,
+    0.4,
+    0.75
+   ],
+   [
+    0.68,
+    0.35,
+    1,
+    0.8
+   ]
+  ],
+  "oficina-p1/02.jpg": [
+   [
+    0,
+    0.2,
+    0.66,
+    1
+   ],
+   [
+    0.45,
+    0.27,
+    1,
+    0.85
+   ]
+  ],
+  "oficina-p6/03.jpg": [
+   [
+    0,
+    0.18,
+    0.38,
+    0.7
+   ],
+   [
+    0.38,
+    0.26,
+    0.95,
+    0.8
+   ]
+  ],
+  "oficina-p1/03.jpg": [
+   [
+    0.1,
+    0.08,
+    0.95,
+    0.85
+   ]
+  ],
+  "oficina-p6/08.jpg": [
+   [
+    0.05,
+    0.42,
+    0.62,
+    0.95
+   ],
+   [
+    0.5,
+    0.1,
+    0.97,
+    0.95
+   ]
+  ],
+  "oficina-p6/10.jpg": [
+   [
+    0,
+    0.26,
+    0.45,
+    1
+   ],
+   [
+    0.45,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "oficina-p4/11.jpg": [
+   [
+    0.45,
+    0.15,
+    0.92,
+    0.7
+   ],
+   [
+    0.2,
+    0.42,
+    0.78,
+    1
+   ]
+  ],
+  "oficina-p6/01.jpg": [
+   [
+    0.12,
+    0.28,
+    0.55,
+    1
+   ],
+   [
+    0.68,
+    0.38,
+    0.93,
+    0.65
+   ]
+  ],
+  "oficina-p4/03.jpg": [
+   [
+    0,
+    0.27,
+    0.48,
+    1
+   ],
+   [
+    0.48,
+    0.24,
+    1,
+    0.9
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "oficina-p1/10.jpg",
+   "foco": [
+    0.52,
+    0.35,
+    1.5
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Mi papá me ocultó algo toda la vida. Anoche encontré la carta."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p1/10.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Dice: cuida a tu hermano. Pero yo soy hijo único."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p1/00.jpg",
+   "foco": [
+    0.45,
+    0.5,
+    1.15
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "Do-hyun entró a su propia empresa como un empleado pobre. Lo humillaron todos."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p4/08.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Narrador",
+     "Hoy es el dueño. Y en el piso tres, todos bajan la cabeza."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p1/02.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Tae-min",
+     "Todos menos yo. Esa silla te queda grande, Do-hyun."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p6/03.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.05
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ji-woo",
+     "Mira esto. Tu papá pagó la escuela de un niño, en secreto, durante veinte años."
+    ],
+    [
+     "Do-hyun",
+     "¿Qué niño?"
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p6/03.jpg",
+   "foco": [
+    0.22,
+    0.3,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ji-woo",
+     "No sé. Alguien borró el apellido. Ayer."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p1/03.jpg",
+   "foco": [
+    0.5,
+    0.38,
+    1.15
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Presidente Lee",
+     "Quema esa carta, hijo."
+    ],
+    [
+     "Do-hyun",
+     "¿Quién es, papá?"
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p1/03.jpg",
+   "foco": [
+    0.5,
+    0.26,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Presidente Lee",
+     "El error que nunca pude arreglar."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p6/08.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Park",
+     "¡Señor, deme trabajo otra vez! ¡Yo sé quién es su hermano!"
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p6/10.jpg",
+   "foco": [
+    0.5,
+    0.42,
+    1.1
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Entonces habla."
+    ],
+    [
+     "Park",
+     "Usted almuerza con él todos los días. Y él lo odia."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p4/11.jpg",
+   "foco": [
+    0.55,
+    0.55,
+    1.3
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Esta moneda me la dio mi papá al nacer. Solo hay una."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p4/11.jpg",
+   "foco": [
+    0.66,
+    0.26,
+    2.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Secretaria",
+     "No, señor. Hay dos. Yo vi la otra… aquí, en el piso tres."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p6/01.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Narrador",
+     "Esa noche, alguien lo esperaba junto a la ventana."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p6/01.jpg",
+   "foco": [
+    0.37,
+    0.38,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Tae-min",
+     "Te tardaste mucho… hermano."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p4/03.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tae-min dice la verdad? Comenta SÍ o NO, y sigue la página para ver la parte dos."
+    ]
+   ]
+  }
+ ]
+}

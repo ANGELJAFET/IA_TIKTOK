@@ -1,0 +1,409 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Su hija todavía no lo sabe",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "Despedido en Nochebuena",
+ "titulo": "Lo despidieron en Nochebuena… y su hija todavía no lo sabe.",
+ "texto_final": "¿Tú regresabas? SÍ o NO",
+ "voces": {
+  "Señor Nam": [
+   "es-GT-AndresNeural",
+   "+0Hz"
+  ],
+  "Hija": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Director Ma": [
+   "es-AR-TomasNeural",
+   "+0Hz"
+  ],
+  "Sobrina": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Empleado": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Ingeniero": [
+   "es-CL-LorenzoNeural",
+   "+0Hz"
+  ],
+  "Gerente": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "papa-p4/02.jpg": [
+   [
+    0.1,
+    0.28,
+    0.52,
+    1
+   ],
+   [
+    0.55,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "papa-p1/02.jpg": [
+   [
+    0.1,
+    0.24,
+    0.7,
+    1
+   ],
+   [
+    0.66,
+    0.43,
+    1,
+    0.68
+   ]
+  ],
+  "papa-p2/02.jpg": [
+   [
+    0.05,
+    0.19,
+    0.62,
+    1
+   ],
+   [
+    0.52,
+    0.37,
+    0.97,
+    1
+   ]
+  ],
+  "papa-p1/06.jpg": [
+   [
+    0.05,
+    0.2,
+    0.92,
+    1
+   ]
+  ],
+  "papa-p1/03.jpg": [
+   [
+    0.14,
+    0.15,
+    1,
+    1
+   ]
+  ],
+  "papa-p1/08.jpg": [
+   [
+    0.1,
+    0.4,
+    0.56,
+    0.82
+   ],
+   [
+    0.62,
+    0.24,
+    0.97,
+    1
+   ]
+  ],
+  "papa-p1/10.jpg": [
+   [
+    0,
+    0.26,
+    0.48,
+    0.85
+   ],
+   [
+    0.45,
+    0.32,
+    1,
+    0.9
+   ]
+  ],
+  "papa-p4/09.jpg": [
+   [
+    0.02,
+    0.31,
+    0.6,
+    0.75
+   ],
+   [
+    0.55,
+    0.28,
+    1,
+    0.85
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "papa-p4/02.jpg",
+   "foco": [
+    0.76,
+    0.32,
+    1.7
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señor Nam",
+     "Hoy me despidieron. Es Nochebuena… y mi hija todavía no lo sabe."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/02.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Hija",
+     "Papá, ¿y por qué saliste tan temprano?"
+    ],
+    [
+     "Señor Nam",
+     "Porque quería verte, mi amor."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/02.jpg",
+   "foco": [
+    0.45,
+    0.45,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Director Ma",
+     "¡Doce años aquí, y ya estás viejo! Tu puesto es de mi sobrina."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/02.jpg",
+   "foco": [
+    0.84,
+    0.5,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Sobrina",
+     "Gracias por enseñarme todo, don Nam. Feliz Navidad."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/02.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señor Nam",
+     "Por ese trabajo me perdí todos sus cumpleaños."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/02.jpg",
+   "foco": [
+    0.75,
+    0.47,
+    2.0
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Señor Nam",
+     "Ella nunca me reclamó. Solo me esperaba en la puerta."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/06.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Empleado",
+     "¡Director! ¡Se apagó el sistema! ¡Ninguna tienda puede cobrar!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/03.jpg",
+   "foco": [
+    0.55,
+    0.42,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ingeniero",
+     "Ese sistema lo hizo el señor Nam. Él solo. Nadie más lo entiende."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/02.jpg",
+   "foco": [
+    0.33,
+    0.36,
+    2.0
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Director Ma",
+     "¡Pues que lo arregle mi sobrina!"
+    ],
+    [
+     "Sobrina",
+     "Tío… yo no sé ni prenderlo."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/08.jpg",
+   "foco": [
+    0.52,
+    0.5,
+    1.05
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Gerente",
+     "Señor Nam, regrese, por favor. Se lo ruego."
+    ],
+    [
+     "Señor Nam",
+     "Hoy no puedo. Voy a cenar con mi hija."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/10.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Gerente",
+     "¡Le pagamos el doble! ¡El triple!"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/10.jpg",
+   "foco": [
+    0.8,
+    0.46,
+    1.7
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señor Nam",
+     "No quiero más dinero. Quiero dos cosas. La primera, el puesto del director."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/09.jpg",
+   "foco": [
+    0.42,
+    0.45,
+    1.2
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Sobrina",
+     "¡Suéltenme! ¡Mi tío es el director!"
+    ],
+    [
+     "Gerente",
+     "Su tío ya va en el taxi, señorita."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/02.jpg",
+   "foco": [
+    0.3,
+    0.36,
+    1.8
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hija",
+     "¿Y la segunda cosa, papá?"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/02.jpg",
+   "foco": [
+    0.74,
+    0.34,
+    1.6
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Señor Nam",
+     "Salir a las cinco. Todos los días. Para cenar contigo."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/02.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú regresabas a esa empresa? Comenta SÍ o NO, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}

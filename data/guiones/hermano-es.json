@@ -1,0 +1,436 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Él no sabe quién maneja su carro",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "chofer-p1/00.jpg": [
+   [
+    0.72,
+    0.265,
+    1,
+    0.32
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "El chofer de su hermano",
+ "titulo": "Manejo el carro de mi hermano… y él no sabe quién soy.",
+ "texto_final": "¿CHOFER o PERDÓN?",
+ "voces": {
+  "Ji-ho": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Tae-min": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ],
+  "Papá": [
+   "es-GT-AndresNeural",
+   "-8Hz"
+  ],
+  "Abogado": [
+   "es-CL-LorenzoNeural",
+   "+0Hz"
+  ],
+  "Cuñada": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "chofer-p2/11.jpg": [
+   [
+    0,
+    0.1,
+    1,
+    1
+   ]
+  ],
+  "chofer-p1/00.jpg": [
+   [
+    0.2,
+    0.3,
+    0.45,
+    0.8
+   ],
+   [
+    0.53,
+    0.34,
+    0.78,
+    0.8
+   ]
+  ],
+  "chofer-p2/01.jpg": [
+   [
+    0.08,
+    0.3,
+    0.38,
+    0.95
+   ],
+   [
+    0.4,
+    0.27,
+    1,
+    1
+   ]
+  ],
+  "chofer-p1/08.jpg": [
+   [
+    0.08,
+    0.24,
+    0.68,
+    1
+   ]
+  ],
+  "chofer-p4/11.jpg": [
+   [
+    0,
+    0.05,
+    0.85,
+    0.65
+   ]
+  ],
+  "chofer-p1/11.jpg": [
+   [
+    0.08,
+    0,
+    1,
+    1
+   ]
+  ],
+  "chofer-p3/12.jpg": [
+   [
+    0.13,
+    0.42,
+    0.5,
+    0.75
+   ],
+   [
+    0.5,
+    0.18,
+    1,
+    1
+   ]
+  ],
+  "chofer-p4/05.jpg": [
+   [
+    0.3,
+    0.29,
+    0.68,
+    0.68
+   ],
+   [
+    0.62,
+    0.31,
+    0.95,
+    0.68
+   ]
+  ],
+  "chofer-p4/06.jpg": [
+   [
+    0.08,
+    0.1,
+    0.55,
+    1
+   ],
+   [
+    0.6,
+    0.37,
+    0.98,
+    0.65
+   ]
+  ],
+  "chofer-p4/01.jpg": [
+   [
+    0.5,
+    0.16,
+    0.95,
+    0.5
+   ],
+   [
+    0,
+    0.52,
+    0.97,
+    0.8
+   ]
+  ],
+  "chofer-p1/04.jpg": [
+   [
+    0,
+    0.33,
+    0.48,
+    1
+   ],
+   [
+    0.5,
+    0.37,
+    0.78,
+    0.78
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "chofer-p2/11.jpg",
+   "foco": [
+    0.52,
+    0.45,
+    1.15
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ji-ho",
+     "Llevo un año manejando el carro de mi hermano. Y él no sabe quién soy."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/00.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Ji-ho",
+     "Se llama Tae-min. Nunca me ha preguntado ni el nombre."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/01.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Tae-min",
+     "¡Oiga, chofer! ¡Tres minutos tarde! ¡Se los descuento!"
+    ],
+    [
+     "Ji-ho",
+     "Estaba lloviendo, señor."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/08.jpg",
+   "foco": [
+    0.42,
+    0.45,
+    1.1
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Narrador",
+     "Esa noche el carro se apagó, y Tae-min se fue en taxi. Ji-ho se quedó bajo la lluvia."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/11.jpg",
+   "foco": [
+    0.45,
+    0.4,
+    1.05
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ji-ho",
+     "En la guantera había una carta. Con la letra de mi papá."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/11.jpg",
+   "foco": [
+    0.52,
+    0.45,
+    1.15
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Papá",
+     "Tae-min, busca a tu hermano. La mitad de todo es de él. Perdóname, Ji-ho."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/11.jpg",
+   "foco": [
+    0.3,
+    0.22,
+    1.9
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Ji-ho",
+     "La carta tenía seis años ahí. Mi hermano ya la había leído."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/01.jpg",
+   "foco": [
+    0.72,
+    0.36,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Tae-min",
+     "¿Un hermano? Ah, sí. Un muerto de hambre. Que ni se le ocurra aparecer."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/12.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Ji-ho",
+     "Buenos días. Vengo por la mitad que me dejó mi papá."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p3/12.jpg",
+   "foco": [
+    0.72,
+    0.32,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ji-ho",
+     "Yo soy el muerto de hambre."
+    ],
+    [
+     "Abogado",
+     "La prueba de sangre es verdadera. Es su hijo."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/05.jpg",
+   "foco": [
+    0.6,
+    0.45,
+    1.25
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Tae-min",
+     "¡Hermanito, por favor! ¡Somos familia!"
+    ],
+    [
+     "Cuñada",
+     "¡Siempre preguntábamos por ti!"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/01.jpg",
+   "foco": [
+    0.68,
+    0.4,
+    1.15
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Ji-ho",
+     "Qué raro. Ayer me decías oiga, chofer."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/06.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.05
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Tae-min",
+     "¿Y ahora qué va a pasar conmigo?"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p4/06.jpg",
+   "foco": [
+    0.36,
+    0.25,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ji-ho",
+     "Te quedas en la empresa. Pero el carro necesita chofer."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/04.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "Y ese día, por fin, Tae-min aprendió a llegar temprano."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/04.jpg",
+   "foco": [
+    0.25,
+    0.42,
+    1.8
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú lo ponías de chofer, o lo perdonabas? Comenta CHOFER o PERDÓN, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}
