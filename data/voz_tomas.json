@@ -1,21 +1,10 @@
 {
- "voz": "Sulafat",
- "estilo": "",
- "modelos": [
-  "gemini-3.8-flash-tts"
- ],
+ "voz": "Puck",
+ "estilo": "voz de un joven hondureño que le recomienda algo a un amigo, español latinoamericano, natural, cercano y con energía, ritmo ágil y sin pausas largas, nada de tono de locutor",
+ "modelos": ["gemini-3.8-flash-tts"],
  "tomas": [
-  {
-   "id": "k2",
-   "voz": "Kore",
-   "estilo": "voz de una cajera joven, amable y apurada, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
-   "texto": "A ver... ¿Lucía? No. ¿Luisa? Tampoco. ¡Lupita!"
-  },
-  {
-   "id": "k3",
-   "voz": "Kore",
-   "estilo": "voz de una cajera joven, amable y apurada, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
-   "texto": "¡Lucía!\n\n¡Luisa!\n\n¡Lupita!"
-  }
+  {"id": "n1", "texto": "¿Se te llena el restaurante y nadie contesta los mensajes?\n\nCada mensaje sin respuesta puede ser un pedido perdido.\n\nElla es Cici, el chatbot de C y C Software.\n\nContesta Instagram y Messenger a cualquier hora.\n\nEnseña tu menú con fotos y precios, y arma el pedido ahí mismo, en el chat.\n\nTú lo ves en tu panel y sigues cocinando.\n\n¿Lo quieres en tu restaurante? Escríbenos hoy por WhatsApp."},
+  {"id": "n2", "texto": "¿Se te llena el restaurante y nadie contesta los mensajes?\n\nCada mensaje sin respuesta puede ser un pedido perdido.\n\nElla es Cici, el chatbot de C y C Software.\n\nContesta Instagram y Messenger a cualquier hora.\n\nEnseña tu menú con fotos y precios, y arma el pedido ahí mismo, en el chat.\n\nTú lo ves en tu panel y sigues cocinando.\n\n¿Lo quieres en tu restaurante? Escríbenos hoy por WhatsApp."},
+  {"id": "c1", "voz": "Sulafat", "estilo": "voz de un personaje animado cálido, calmado y pícaro, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio", "texto": "¡Yo contesto!\n\n¡Pedido nuevo, chef!\n\n¡Nos vemos en el chat!"}
  ]
 }
