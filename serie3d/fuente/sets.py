@@ -2,7 +2,7 @@ from lib import *
 rng=random.Random(7)
 def pr(i): return mat(f'Pr{i}','#fff',.45,coat=.2,img=f'tex/prod{i}.png')
 def lata(i,x,y,z,r,h): 
-    cil('Lata',(x,y,z+h/2),r,h,pr(i),None,rot=(0,0,R(90)),nu=28,uvk=(1,1/h)); 
+    loft('Lata',[(0,r,r,0),(h,r,r,0)],pr(i),None,28,False,(1,1/h),loc=(x,y,z),rot=(0,0,R(90))); 
     for q in(0,1): cil('LataT',(x,y,z+h*q),r*1.02,.008,mat('Lam','#cfd3d8',.25,metal=.9),bev=.002)
 def cajap(i,x,y,z,w,h,d=.09):
     c=['#60301c','#f0f0e8','#961e28','#face3c','#286eb4','#f8e296','#46aabe','#e66e32'][i]; caja('Cj',(x,y,z+h/2),(w,d,h),mat(f'CjM{i}',c,.5),None,.006)
@@ -79,8 +79,8 @@ def maceta(x,y,z,e=1,fl='#e2483d'):
 def exterior():
     """fachada en y=0 mirando a -Y; puerta en x 0"""
     az=mat('Fach','#2fa3a0',.85,ruido=.14,bumpe=4,bump=.1); zo=mat('FachZ','#e0663f',.85,ruido=.15,bumpe=5); mp=mat('MadE','#fff',.6,img='tex/madera.png',esc=(1.2,1.2))
-    for a,b in((-3.4,-.52),(.52,3.4)): caja('FA',((a+b)/2,.06,1.75),(b-a,.12,2.5),az,None,0); caja('FZ',((a+b)/2,.045,.27),(b-a,.15,.55),zo,None,.006)
-    caja('FD',(0,.06,2.62),(1.06,.12,.76),az,None,0)
+    for a,b in((-3.4,-.52),(.52,3.4)): caja('FA',((a+b)/2,.06,1.86),(b-a,.12,2.72),az,None,0); caja('FZ',((a+b)/2,.045,.27),(b-a,.15,.55),zo,None,.006)
+    caja('FD',(0,.06,2.73),(1.06,.12,.98),az,None,0)
     for x in(-.52,.52): caja('J',(x,-.0,1.12),(.10,.20,2.25),mp,None,.012)
     caja('Dt',(0,-.0,2.28),(1.14,.20,.12),mp,None,.012); caja('Osc',(0,1.8,1.3),(2.6,.05,3),mat('Oscu','#6b4a30',.9),None,0); caja('PisoO',(0,.9,-.01),(2.6,1.9,.02),mat('PisoOs','#8a5a40',.8),None,0)
     # adentro se adivina el mostrador
@@ -94,12 +94,12 @@ def exterior():
     # alero de lámina
     v=[];N=120
     for q in range(2):
-        for i in range(N+1): v.append((-3.6+7.2*i/N,.25-1.15*q,3.46-.34*q+.018*sn(i*math.pi/2.0)))
+        for i in range(N+1): v.append((-3.6+7.2*i/N,.25-1.15*q,3.68-.34*q+.018*sn(i*math.pi/2.0)))
     malla('Alero',v,[(i,i+1,N+1+i+1,N+1+i) for i in range(N)],mat('Lam2','#c0562f',.5,metal=.25,ruido=.25,bumpe=5)).modifiers.new('s','SOLIDIFY').thickness=.012
-    for x in(-3.1,-1.55,1.55,3.1): caja('Can',(x,-.40,3.22),(.06,1.1,.08),mp,None,.006,(R(16.5),0,0))
+    for x in(-3.1,-1.55,1.55,3.1): caja('Can',(x,-.40,3.44),(.06,1.1,.08),mp,None,.006,(R(16.5),0,0))
     # banderines azul y blanco
-    for i in range(17): x=-2.0+i*.25; z=3.02-.10*(1-((x)/2.0)**2); malla('Bd',[(x-.085,-.86,z),(x+.085,-.86,z),(x,-.86,z-.17)],[(2,1,0)],mat('Bz%d'%(i%2),['#2a7fd0','#fbfbfb'][i%2],.8),None,None,False)
-    tubo('Hi',[(-2.1,-.86,3.04),(-1,-.86,2.96),(0,-.86,2.925),(1,-.86,2.96),(2.1,-.86,3.04)],.004,mat('Blan','#fdfdf8',.4))
+    for i in range(17): x=-2.0+i*.25; z=3.27-.07*(1-((x)/2.0)**2); malla('Bd',[(x-.085,-.86,z),(x+.085,-.86,z),(x,-.86,z-.15)],[(2,1,0)],mat('Bz%d'%(i%2),['#2a7fd0','#fbfbfb'][i%2],.8),None,None,False)
+    tubo('Hi',[(-2.1,-.86,3.28),(-1,-.86,3.218),(0,-.86,3.20),(1,-.86,3.218),(2.1,-.86,3.28)],.004,mat('Blan','#fdfdf8',.4))
     saco(-1.55,-.32,0,'#d9c29a'); saco(-2.05,-.35,0,'#cdb48a',.9); maceta(.92,-.28,0,1.1); maceta(-.92,-.26,0,.9,'#f2b23a'); maceta(2.55,-.3,0,1.2,'#e06aa0')
     cj=mat('Jaba','#d8433b',.5,coat=.2)
     for z in(0,.24): 

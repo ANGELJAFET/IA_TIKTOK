@@ -1,6 +1,6 @@
 {
- "res": "360,640,8",
- "crf": 18,
+ "res": "720,1280,16",
+ "crf": 12,
  "tomas": [
   "T1",
   "T2",
@@ -20,5 +20,5 @@
   "T16",
   "T17"
  ],
- "n": "Serie 3D: borrador en baja para revisar el movimiento"
+ "n": "Serie 3D: render final del cap\u00edtulo 1"
 }

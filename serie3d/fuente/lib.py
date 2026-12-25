@@ -38,6 +38,11 @@ def mat(n,c='#ffffff',ro=.6,coat=0,metal=0,em=0,img=None,esc=(1,1),bump=0,bumpe=
             else: mx.inputs[6].default_value=lin(c)
             nt.links.new(rr.outputs[0],mx.inputs[7]); nt.links.new(mx.outputs[2],I['Base Color'])
     _M[n]=m; return m
+def rubor(n,c):  # mancha suave: se desvanece hacia la orilla
+    if n in _M: return _M[n]
+    m=mat(n,c,.6); t=m.node_tree; b=t.nodes['Principled BSDF']; o=t.nodes.new('ShaderNodeTexCoord'); x=t.nodes.new('ShaderNodeVectorMath'); x.operation='MULTIPLY'; x.inputs[1].default_value=(1,0,1); l=t.nodes.new('ShaderNodeVectorMath'); l.operation='LENGTH'; q=t.nodes.new('ShaderNodeMapRange'); q.interpolation_type='SMOOTHSTEP'
+    for i,v in((1,.15),(2,.92),(3,.55),(4,0)): q.inputs[i].default_value=v
+    t.links.new(o.outputs['Object'],x.inputs[0]); t.links.new(x.outputs[0],l.inputs[0]); t.links.new(l.outputs['Value'],q.inputs[0]); t.links.new(q.outputs[0],b.inputs['Alpha']); return m
 def vac(n,loc=(0,0,0),p=None):
     o=D.objects.new(n,None); S.collection.objects.link(o); o.location=loc; o.parent=p; return o
 def malla(n,v,f,m,p=None,uv=None,suave=True,loc=(0,0,0),rot=(0,0,0),esc=(1,1,1)):
@@ -162,7 +167,7 @@ class Persona:
             o=esfera('Oreja',(s*W*.99,.02,-.02),(.026,.045,.062),g.piel,g.h,(0,R(s*12),R(s*18))); esfera('OrejaD',(s*(W*.99+.014),.005,-.02),(.016,.028,.042),g.piel2,g.h,(0,R(s*12),R(s*18)))
         nz=c.get('nariz',(.034,.036,.034)); zn=-.055*A/.28; y=g.sup(0,zn); g.nz=esfera('Nariz',(0,y-nz[1]*.45,zn),nz,mat('Nariz'+n,c.get('nariz_c',c['piel']),.45),g.h); tubo('Tabique',[(0,g.sup(0,.03)+.012,.03),(0,y-.004,zn+.012)],[.014,.020],g.piel,g.h)
         for s in(-1,1): esfera('Ala',(s*nz[0]*.78,y-nz[1]*.12,zn-.006),(nz[0]*.5,nz[1]*.62,nz[2]*.6),g.nz.data.materials[0],g.h)
-        for s in(-1,1): x,z=s*W*.56,-.075*A/.28; q=esfera('Rubor',(x,g.sup(x,z)+.0125,z),(.045,.016,.03),mat('Rub'+n,c.get('rubor','#d9775f'),.6,alfa=.30),g.h,(0,0,R(s*28)))
+        for s in(-1,1): x,z=s*W*.56,-.075*A/.28; q=esfera('Rubor',(x,g.sup(x,z)+.0125,z),(.045,.016,.03),rubor('Rub'+n,c.get('rubor','#d9775f')),g.h,(0,0,R(s*28)))
         # ojos
         r=c.get('ojo_r',.052); g.r=r; g.ojos=[]; ex,ez=c.get('ojo_x',.082),c.get('ojo_z',.022); esc=mat('Esclera','#f7f3ec',.18,coat=.6); iris=mat('Iris'+n,c['iris'],.25,coat=1); iris2=mat('Iris2'+n,c.get('iris2','#2a160c'),.3); pup=mat('Pupila','#080506',.12,coat=1); bri=mat('Brillo','#ffffff',.3,em=2.2)
         pes=mat('Pest'+n,c.get('pest',c['piel2']),.6)
@@ -198,11 +203,11 @@ class Persona:
         t=c['torso']; g.ropa=c['ropa'](); loft('Torso',suaviza(t,26),g.ropa,g.pe,uvk=c.get('uvk',(4,5)),exp=.92)
         g.hom=c.get('hombro',(.185,.0,.415)); g.L=c.get('brazo',(.255,.245)); g.rb=c.get('brazo_r',(.062,.052,.040)); g.br={}
         for s in(-1,1):
-            d={}; largo=c.get('manga','corta')=='larga'; d['manga']=Tubo('Manga',c.get('ropa_m',c['ropa'])(),None,20 if largo else 10,18,(1.6,4.5) if largo else (1.6,2)); d['ante']=None if largo else Tubo('Ante',g.piel,None,18,16); d['puno']=Tubo('Puno',c['puno']() if 'puno' in c else c['ropa'](),None,4,18,(1,.3))
-            d['m']=vac('Mano'); d['m'].rotation_mode='QUATERNION'; d['m'].scale=(c.get('mano_e',1),)*3; d['f']={k:g.mano(d['m'],s,k) for k in c.get('manos',('suelta','puno','punta','toma'))}; g.br[s]=d
+            d={}; largo=c.get('manga','corta')=='larga'; d['manga']=Tubo('Manga',c.get('ropa_m',c['ropa'])(),None,34 if largo else 22,26,(1.6,4.5) if largo else (1.6,2)); d['ante']=None if largo else Tubo('Ante',g.piel,None,34,22); d['puno']=Tubo('Puno',c['puno']() if 'puno' in c else c['ropa'](),None,4,26,(1,.3))
+            d['m']=vac('Mano'); d['m'].rotation_mode='QUATERNION'; d['m'].scale=(c.get('mano_e',1),)*3; d['f']={k:g.mano(d['m'],s,k) for k in c.get('manos',('suelta','puno','punta','toma','plana'))}; g.br[s]=d
         g.pier={}
         if c.get('piernas',True):
-            for s in(-1,1): g.pier[s]=(Tubo('Pierna',c['pantalon'](),None,18,18,(1.5,5)),g.zapato(s))
+            for s in(-1,1): g.pier[s]=(Tubo('Pierna',c['pantalon'](),None,26,22,(1.5,5)),g.zapato(s))
     def sup(g,x,z,off=0):
         h=g.bvh.ray_cast(V((x,-1,z)),V((0,1,0)))
         return (h[0].y if h[0] else 0)+off
@@ -210,7 +215,7 @@ class Persona:
         m=g.c['zapato'](); o=vac('Zap'); loft('Z',[(0,.052,.115,-.045),(.02,.058,.125,-.05),(.05,.055,.11,-.04),(.085,.046,.066,.0),(.13,.046,.052,.012)],m,o,28); loft('Zs',[(-.012,.056,.122,-.048),(.008,.060,.128,-.05)],mat('Suela','#2b2320',.8),o,28); return o
     def mano(g,p,s,k):
         """dedos hacia +X local, palma hacia -Z local; s: lado"""
-        o=vac('F_'+k,(0,0,0),p); r=.0135; curl={'suelta':(18,24),'puno':(82,95),'punta':(82,95),'toma':(48,58),'plana':(4,6)}[k]; L=[]
+        o=vac('F_'+k,(0,0,0),p); r=.0135; curl={'suelta':(18,24),'puno':(82,95),'punta':(82,95),'toma':(48,58),'plana':(10,14)}[k]; L=[]
         L.append(esfera('Palma',(.045,0,0),(.052,.044,.021),g.piel,o,nu=22,nv=14))
         for i,q in enumerate((-1.5,-.5,.5,1.5)):
             y=q*.0205*s*-1; cu=(0,4) if (k=='punta' and i==0) else curl; l=(.040,.046,.044,.036)[i]; a=R(cu[0]); b=R(cu[0]+cu[1]); P0=V((.080,y*1.0,.002)); P1=P0+V((cs(a)*l,y*.12,-sn(a)*l)); P2=P1+V((cs(b)*l*.8,y*.05,-sn(b)*l*.8)); L.append(tubo('Dedo',[P0,P1,P2],[r*1.05,r,r*.82],g.piel,o,nr=12,nu=10))

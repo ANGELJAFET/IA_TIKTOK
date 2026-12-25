@@ -54,7 +54,7 @@ elif TOMA in('T5','T9'):
             k=ss(0,4,t); camara((.42-.06*k,1.22-.16*k,1.52),(.02,-.6,1.36),52,2.4,(0,-.75,1.42),T)
         else:
             gi=ss(ya[1]+.35,ya[1]+1.0,T)*(1-ss(so[1]-.15,so[1]+.35,T)*.75); up=ss(so[1]+.35,so[1]+1.0,T)
-            C.pon(T,(0,-.62,0,180+26*gi),lean=(10-4*up,0,0),cab=mas(vivo(T),(17*(1-up)-9*up+3*o[0],3,(22*gi-12*up))),mira=(-6*up,-12+26*up),par=max(parp(T,8),pul(T,ya[1]-.5,ya[1]-.2,.12)),lid=(-15+13*up,0,13),ceja=(.002+.006*up,-17),boca=o,R_=mano_b(p,-1,(0,1,0)),L_=caida(1))
+            C.pon(T,(0,-.62,0,180+15*gi),lean=(10-4*up,0,0),cab=mas(vivo(T),(17*(1-up)-9*up+3*o[0],3,(12*gi-9*up))),mira=(-6*up,-12+26*up),par=max(parp(T,8),pul(T,ya[1]-.5,ya[1]-.2,.12)),lid=(-15+13*up,0,13),ceja=(.002+.006*up,-17),boca=o,R_=mano_b(p,-1,(0,1,0)),L_=caida(1))
             k=ss(0,3.3,t); camara((-.34,1.10-.22*k,1.56),(.0,-.6,1.38+.03*k),56,2.3,(0,-.75,1.42),T)
 elif TOMA in('T10','T14'):
     interior(); foto((0,1.695,2.06),'tex/foto.png'); luz_int(); area((-.5,.5,2.5),(0,1.69,2.06),9,.5,'#ffe9c4')
@@ -69,7 +69,7 @@ elif TOMA=='T6':
         T=f/FPS; t=(f-F0)/FPS; o=bo('maynor',f,1,-.25,.5); up=ss(vj-.25,vj+.1,T); pi=pul(T,b[1]-.15,va-.05,.25); fl=ss(va,va+.16,T)*(1-ss(va+.5,va+.9,T)); br=sn(T*22)*pi
         G.pon(T,(.14,.86,0,-3),lean=(8-4*up,0,0),cab=mas(vivo(T),(13-15*up+3*o[0],5*up-7*fl,4-5*up+9*fl)),mira=(-5*(1-up),-24*(1-up)-4*up),par=max(parp(T,9),pul(T,vj-.35,vj-.2,.1)),lid=(-17,3,-5),ceja=(-.003+.006*up,7),ceja2=.012*up,boca=o,
             L_=dict(pos=(.09,-.30,.25-.08*up),dedos=(-.7,-.5,.5),palma=(.1,1,.25),forma='toma',polo=(1,.3,-.9)),
-            R_=dict(pos=tuple(kf(T,(0,(-.17,-.36,.02)),(b[1]-.2,(-.17,-.33,.30),.3),(va-.05,(-.12,-.30,.27),.12),(va+.08,(-.33,-.36,.33),.18))),dedos=tuple(V(kf(T,(0,(.5,-1,-.05)),(b[1]-.2,(.1,-.35,1),.3),(va-.05,(.4,-.6,.2),.12),(va+.08,(-1,-.55,.25),.18)))+V((.10*br,0,0))),palma=tuple(kf(T,(0,(0,0,-1)),(b[1]-.2,(.25,1,.2),.3),(va,(.2,.3,-1),.2))),forma='toma' if T<va else 'plana',polo=(-1,.3,-.9)))
+            R_=dict(pos=tuple(kf(T,(0,(-.17,-.36,.02)),(b[1]-.2,(-.17,-.33,.30),.3),(va-.05,(-.12,-.30,.27),.12),(va+.08,(-.25,-.38,.36),.18))),dedos=tuple(V(kf(T,(0,(.5,-1,-.05)),(b[1]-.2,(.1,-.35,1),.3),(va-.05,(.4,-.6,.2),.12),(va+.08,(-.75,-.55,.55),.18)))+V((.10*br,0,0))),palma=tuple(kf(T,(0,(0,0,-1)),(b[1]-.2,(.25,1,.2),.3),(va,(.2,.3,-1),.2))),forma='toma' if T<va else 'plana',polo=(-1,.3,-.9)))
         Tm,de,pa=G.mw[1]; ce.location=Tm+de*.070+pa*.030+V((0,0,.035)); ce.rotation_euler=(R(-24),0,R(6)); k=ss(0,4.4,t); camara((-.12,-1.30+.22*k,1.46),(.10,.8,1.46),50,2.6,(.14,.72,1.5),T)
 elif TOMA=='T7':
     interior(); foto((0,1.695,2.06),'tex/foto.png'); G=maynor(); K=karla(); ce=celular(); va=vaso(); luz_int(); a=fr('Tenga'); b=fr('Yo se lo')
@@ -91,15 +91,15 @@ elif TOMA=='T8':
         va.location=(-.22,.06,.952+vz); va.rotation_euler=(R(14)*sn(12*(T-g0))*math.exp(-6*max(0,T-g0)) if T>g0 else 0,0,0)
         G.pon(T,(.14,.86,0,-22*gi+4*pu),lean=(9+7*pu+5*gol,0,-10*gi),cab=mas(vivo(T),(2+6*o[0]*.6-5*pu,-5*gi+4*pu,-26*gi+2)),mira=(-10*gi,2*gi-3),par=pul(T,b[1]-.30,b[1]-.12,.09),lid=(-9,6,-13),ceja=(-.012,19),boca=o,
             L_=dict(w=1,pos=tuple(kf(T,(0,(.38,.50,1.32)),(g0-.16,(.36,.42,.995),.16))),dedos=(-.3,-1,-.1),palma=(0,0,-1) if T<g0 else (0,0,-1),forma='puno',polo=(1,.6,.2)),
-            R_=dict(pos=tuple(kf(T,(0,(-.25,-.34,.12)),(a[1],(-.30,-.30,.30),.25),(af-.14,(-.30,-.40,.47),.16),(c[1]+.5,(-.30,-.26,.30),.35))),dedos=tuple(kf(T,(0,(-.1,-1,.2)),(af-.14,(-.30,-1,.12),.16),(c[1]+.5,(-.6,-.6,.55),.35))),palma=tuple(kf(T,(0,(1,.2,-.2)),(af-.14,(.4,0,-1),.16),(c[1]+.5,(.2,-.4,1),.35))),forma='punta' if af-.3<T<c[1]+.7 else 'plana' if q>.5 else 'suelta',polo=(-1,.4,-.4)))
-        sh=.018*math.exp(-9*max(0,T-g0))*sn(60*(T-g0)) if T>g0 else 0; k=ss(af-.2,af+.25,T); camara((-.16+.06*k,-1.22+.20*k,1.24+sh),(.10,.8,1.44+sh),45,2.8,(.14,.65,1.5),T)
+            R_=dict(pos=tuple(kf(T,(0,(-.25,-.34,.12)),(a[1],(-.30,-.30,.30),.25),(af-.14,(-.40,-.27,.42),.16),(c[1]+.5,(-.24,-.33,.30),.35))),dedos=tuple(kf(T,(0,(-.1,-1,.2)),(af-.14,(-1,-.42,.10),.16),(c[1]+.5,(-.35,-.8,.5),.35))),palma=tuple(kf(T,(0,(1,.2,-.2)),(af-.14,(.4,0,-1),.16),(c[1]+.5,(.2,-.4,1),.35))),forma='punta' if af-.3<T<c[1]+.7 else 'plana' if q>.5 else 'suelta',polo=(-1,.4,-.4)))
+        sh=.018*math.exp(-9*max(0,T-g0))*sn(60*(T-g0)) if T>g0 else 0; k=ss(af-.2,af+.25,T); camara((-.16+.02*k,-1.26+.16*k,1.24+sh),(.10-.10*k,.8,1.46+sh),43,2.8,(.14,.65,1.5),T)
 elif TOMA=='T11':
     interior(); foto((0,1.695,2.06),'tex/foto.png'); G=maynor(); luz_int(); area((-.5,.5,2.5),(0,1.69,2.06),7,.5,'#ffe9c4'); a=fr('¿Esa vieja?'); b=fr('Ni sé'); c=fr('Mañana')
     def pose(f):
         T=f/FPS; t=(f-F0)/FPS; o=bo('maynor',f,1,.25,.9); at=ss(0.05,.45,t)*(1-ss(b[1]-.10,b[1]+.30,T)); en=pul(T,b[1]-.05,c[1]-.05,.2); pu=ss(c[1]-.05,c[1]+.25,T)
         G.pon(T,(.30,.92,0,-6-42*at),lean=(4-3*at,0,-26*at),cab=mas(vivo(T),(0-9*at+3*o[0],-6*en+5*pu,-44*at-2)),mira=(-24*at-2,16*at),par=max(parp(T,21),pul(T,b[1]-.05,b[1]+.12,.1)),lid=(-15,4,-3),ceja=(.006*en,5),ceja2=.014*(1-at),boca=o,
-            L_=dict(pos=tuple(kf(T,(0,(.24,-.22,.02)),(b[1]-.05,(.36,-.24,.20),.25),(c[1]-.05,(.26,-.20,.04),.3))),dedos=tuple(kf(T,(0,(.1,-.8,-.4)),(b[1]-.05,(.6,-.8,.25),.25),(c[1]-.05,(.1,-.8,-.4),.3))),palma=tuple(kf(T,(0,(-1,0,0)),(b[1]-.05,(0,-.25,1),.25),(c[1]-.05,(-1,0,0),.3))),forma='plana' if en>.3 else 'suelta'),
-            R_=dict(pos=tuple(kf(T,(0,(-.24,-.22,.02)),(b[1]-.05,(-.36,-.24,.20),.25),(c[1]-.05,(-.27,-.20,.40),.25))),dedos=tuple(kf(T,(0,(-.1,-.8,-.4)),(b[1]-.05,(-.6,-.8,.25),.25),(c[1]-.05,(.25,.75,.65),.25))),palma=tuple(kf(T,(0,(1,0,0)),(b[1]-.05,(0,-.25,1),.25),(c[1]-.05,(1,-.2,0),.25))),forma='plana' if en>.3 else 'punta' if pu>.3 else 'suelta',polo=(-1,.2,-.6)))
+            L_=dict(pos=tuple(kf(T,(0,(.24,-.22,.02)),(b[1]-.05,(.33,-.26,.22),.25),(c[1]-.05,(.26,-.20,.04),.3))),dedos=tuple(kf(T,(0,(.1,-.8,-.4)),(b[1]-.05,(.6,-.8,.25),.25),(c[1]-.05,(.1,-.8,-.4),.3))),palma=tuple(kf(T,(0,(-1,0,0)),(b[1]-.05,(0,-.25,1),.25),(c[1]-.05,(-1,0,0),.3))),forma='plana' if en>.3 else 'suelta'),
+            R_=dict(pos=tuple(kf(T,(0,(-.24,-.22,.02)),(b[1]-.05,(-.33,-.26,.22),.25),(c[1]-.05,(-.27,-.20,.40),.25))),dedos=tuple(kf(T,(0,(-.1,-.8,-.4)),(b[1]-.05,(-.6,-.8,.25),.25),(c[1]-.05,(.25,.75,.65),.25))),palma=tuple(kf(T,(0,(1,0,0)),(b[1]-.05,(0,-.25,1),.25),(c[1]-.05,(1,-.2,0),.25))),forma='plana' if en>.3 else 'punta' if pu>.3 else 'suelta',polo=(-1,.2,-.6)))
         k=ss(0,4.1,t); camara((.30,-1.35+.18*k,1.40),(.13,.95,1.60),43,4.5,(.28,.8,1.55),T)
 elif TOMA in('T12','T17'):
     interior(True,False); C=chepe(); B=baston(); luz_int_r(.92 if TOMA=='T12' else .85); area((-.6,.75,1.5),(0,-.6,1.45),9 if TOMA=='T12' else 6,.4,'#fff2dc')
@@ -136,7 +136,7 @@ elif TOMA=='T15':
     interior(); foto((0,1.695,2.06),'tex/foto.png'); K=karla(); luz_int(); k_=llave(None,(.02,.17,.957),1.35); k_.rotation_euler=(R(90),0,R(-60)); a=fr('Don…'); b=fr('¿por qué')
     def pose(f):
         T=f/FPS; t=(f-F0)/FPS; o=bo('karla',f,.9,-.15); v=ss(.12,.62,t); m=ss(b[1]-.2,b[1]+.2,T)
-        K.pon(T,(-.20,.90,0,150*(1-v)*.55),lean=(3+5*m,0,40*(1-v)),cab=mas(vivo(T,1),(-10*(1-v)+3*o[0],5*m,35*(1-v)-2)),mira=(14*(1-v),12*(1-v)+1),par=max(parp(T,51,2.6),pul(t,.2,.45,.1)),lid=(9*v,-3,5),ceja=(.012*v+.003,-13),boca=(max(o[0],.16*v*(1-ss(a[1]-.1,a[1],T))),*o[1:]),R_=dict(pos=tuple(kf(T,(0,(-.2,-.1,-.05)),(F0/FPS+.35,(-.05,-.20,.30),.45),(b[1]-.1,(-.12,-.33,.20),.4))),dedos=tuple(kf(T,(0,(0,-.4,-1)),(F0/FPS+.35,(.7,-.05,.75),.45),(b[1]-.1,(.2,-1,.35),.4))),palma=tuple(kf(T,(0,(1,0,0)),(F0/FPS+.35,(.2,1,-.1),.45),(b[1]-.1,(.3,.2,1),.4))),forma='plana'),L_=dict(pos=(.20,-.16,-.02),dedos=(-.4,-.7,-.4),palma=(-1,0,0)))
+        K.pon(T,(-.20,.90,0,150*(1-v)*.55),lean=(3+5*m,0,40*(1-v)),cab=mas(vivo(T,1),(-10*(1-v)+3*o[0],5*m,35*(1-v)-2)),mira=(14*(1-v),12*(1-v)+1),par=max(parp(T,51,2.6),pul(t,.2,.45,.1)),lid=(9*v,-3,5),ceja=(.012*v+.003,-13),boca=(max(o[0],.16*v*(1-ss(a[1]-.1,a[1],T))),*o[1:]),R_=dict(pos=tuple(kf(T,(0,(-.2,-.1,-.05)),(F0/FPS+.35,(-.05,-.20,.30),.45),(b[1]-.1,(-.12,-.33,.31),.4))),dedos=tuple(kf(T,(0,(0,-.4,-1)),(F0/FPS+.35,(.7,-.05,.75),.45),(b[1]-.1,(.2,-1,.35),.4))),palma=tuple(kf(T,(0,(1,0,0)),(F0/FPS+.35,(.2,1,-.1),.45),(b[1]-.1,(.3,.2,1),.4))),forma='plana'),L_=dict(pos=(.20,-.16,-.02),dedos=(-.4,-.7,-.4),palma=(-1,0,0)))
         K.cola.rotation_euler=(R(10*sn(t*7)*math.exp(-1.6*t)),0,R(26*sn(t*6)*math.exp(-1.6*t))); k=ss(0,3.5,t); camara((-.04-.05*k,-.80+.24*k,1.46),(-.17,.85,1.45),50,3,(-.2,.78,1.46),T)
 elif TOMA=='T16':
     interior(); foto((0,1.695,2.06),'tex/foto.png'); G=maynor(); ce=celular(); luz_int(); a=fr('¿Cómo…'); b=fr('que sale'); ca=b[1]+.15
@@ -154,7 +154,7 @@ def principal():
     elif '--muestra' in sys.argv: n=int(arg('--muestra','3')); L=[round(F0+(F1-1-F0)*(i+.5)/n) for i in range(n)]
     else: k,n=map(int,arg('--parte','0/1').split('/')); L=list(range(F0,F1))[k::n]
     c=S.cycles; S.render.engine='CYCLES'; c.samples=spp; c.use_adaptive_sampling=True; c.adaptive_threshold=.04; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.max_bounces=4; c.diffuse_bounces=2; c.glossy_bounces=2; c.transparent_max_bounces=6; c.caustics_reflective=c.caustics_refractive=False; c.sample_clamp_indirect=4
-    S.render.use_persistent_data=True; S.render.resolution_x,S.render.resolution_y,S.render.resolution_percentage=w,h,100; S.view_settings.view_transform='AgX'; S.view_settings.look='AgX - Medium High Contrast'; S.view_settings.exposure=.15; S.render.image_settings.file_format='PNG'; S.render.fps=24
+    S.render.use_persistent_data=True; S.render.resolution_x,S.render.resolution_y,S.render.resolution_percentage=w,h,100; S.view_settings.view_transform='AgX'; S.view_settings.look='AgX - Medium High Contrast'; S.view_settings.exposure=.48; S.render.image_settings.file_format='PNG'; S.render.fps=24
     for f in L:
         p=os.path.abspath(f'{sal}/{f:04d}.png') if TOMA!='FOTO' else os.path.abspath(f'{sal}/foto.png')
         if os.path.exists(p): continue

@@ -1,0 +1,150 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Poppins ExtraBold,76,&H00FFFFFF,&H00FFFFFF,&H00140C08,&H90000000,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: T,Lilita One,82,&H00FFFFFF,&H00FFFFFF,&H00201410,&H90000000,0,0,0,0,100,100,1,0,1,8,4,5,50,50,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:00.88,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Esta{\c&HFFFFFF&} pulpería
+Dialogue: 0,0:00:00.88,0:00:01.91,S,,0,0,0,,{\pos(540,1440)}Esta {\c&H3CD4FF&}pulpería{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.91,0:00:02.26,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}es{\c&HFFFFFF&} mía.
+Dialogue: 0,0:00:02.26,0:00:02.94,S,,0,0,0,,{\pos(540,1440)}es {\c&H3CD4FF&}mía.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.16,0:00:03.46,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Pero{\c&HFFFFFF&} hoy…
+Dialogue: 0,0:00:03.46,0:00:04.10,S,,0,0,0,,{\pos(540,1440)}Pero {\c&H3CD4FF&}hoy…{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.22,0:00:04.46,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}me{\c&HFFFFFF&} van a echar
+Dialogue: 0,0:00:04.46,0:00:04.77,S,,0,0,0,,{\pos(540,1440)}me {\c&H3CD4FF&}van{\c&HFFFFFF&} a echar
+Dialogue: 0,0:00:04.77,0:00:04.92,S,,0,0,0,,{\pos(540,1440)}me van {\c&H3CD4FF&}a{\c&HFFFFFF&} echar
+Dialogue: 0,0:00:04.92,0:00:05.39,S,,0,0,0,,{\pos(540,1440)}me van a {\c&H3CD4FF&}echar{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.39,0:00:05.63,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}de{\c&HFFFFFF&} aquí.
+Dialogue: 0,0:00:05.63,0:00:06.24,S,,0,0,0,,{\pos(540,1440)}de {\c&H3CD4FF&}aquí.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.72,0:00:07.06,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}La{\c&HFFFFFF&} levanté con mi
+Dialogue: 0,0:00:07.06,0:00:07.62,S,,0,0,0,,{\pos(540,1440)}La {\c&H3CD4FF&}levanté{\c&HFFFFFF&} con mi
+Dialogue: 0,0:00:07.62,0:00:07.86,S,,0,0,0,,{\pos(540,1440)}La levanté {\c&H3CD4FF&}con{\c&HFFFFFF&} mi
+Dialogue: 0,0:00:07.86,0:00:08.12,S,,0,0,0,,{\pos(540,1440)}La levanté con {\c&H3CD4FF&}mi{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.12,0:00:08.68,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}esposa,{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.78,0:00:09.58,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}hace{\c&HFFFFFF&} cuarenta años.
+Dialogue: 0,0:00:09.58,0:00:10.22,S,,0,0,0,,{\pos(540,1440)}hace {\c&H3CD4FF&}cuarenta{\c&HFFFFFF&} años.
+Dialogue: 0,0:00:10.22,0:00:11.06,S,,0,0,0,,{\pos(540,1440)}hace cuarenta {\c&H3CD4FF&}años.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.41,0:00:11.65,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}El{\c&HFFFFFF&} muchacho que la
+Dialogue: 0,0:00:11.65,0:00:12.07,S,,0,0,0,,{\pos(540,1440)}El {\c&H3CD4FF&}muchacho{\c&HFFFFFF&} que la
+Dialogue: 0,0:00:12.07,0:00:12.25,S,,0,0,0,,{\pos(540,1440)}El muchacho {\c&H3CD4FF&}que{\c&HFFFFFF&} la
+Dialogue: 0,0:00:12.25,0:00:12.43,S,,0,0,0,,{\pos(540,1440)}El muchacho que {\c&H3CD4FF&}la{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.43,0:00:13.05,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}atiende{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.07,0:00:13.65,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}nunca{\c&HFFFFFF&} me ha visto
+Dialogue: 0,0:00:13.65,0:00:13.85,S,,0,0,0,,{\pos(540,1440)}nunca {\c&H3CD4FF&}me{\c&HFFFFFF&} ha visto
+Dialogue: 0,0:00:13.85,0:00:13.93,S,,0,0,0,,{\pos(540,1440)}nunca me {\c&H3CD4FF&}ha{\c&HFFFFFF&} visto
+Dialogue: 0,0:00:13.93,0:00:14.21,S,,0,0,0,,{\pos(540,1440)}nunca me ha {\c&H3CD4FF&}visto{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.21,0:00:14.47,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}la{\c&HFFFFFF&} cara.
+Dialogue: 0,0:00:14.47,0:00:14.97,S,,0,0,0,,{\pos(540,1440)}la {\c&H3CD4FF&}cara.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.39,0:00:15.63,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Por{\c&HFFFFFF&} eso vine con
+Dialogue: 0,0:00:15.63,0:00:15.85,S,,0,0,0,,{\pos(540,1440)}Por {\c&H3CD4FF&}eso{\c&HFFFFFF&} vine con
+Dialogue: 0,0:00:15.85,0:00:16.13,S,,0,0,0,,{\pos(540,1440)}Por eso {\c&H3CD4FF&}vine{\c&HFFFFFF&} con
+Dialogue: 0,0:00:16.13,0:00:16.39,S,,0,0,0,,{\pos(540,1440)}Por eso vine {\c&H3CD4FF&}con{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.39,0:00:16.55,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}mi{\c&HFFFFFF&} ropa más vieja,
+Dialogue: 0,0:00:16.55,0:00:16.83,S,,0,0,0,,{\pos(540,1440)}mi {\c&H3CD4FF&}ropa{\c&HFFFFFF&} más vieja,
+Dialogue: 0,0:00:16.83,0:00:17.11,S,,0,0,0,,{\pos(540,1440)}mi ropa {\c&H3CD4FF&}más{\c&HFFFFFF&} vieja,
+Dialogue: 0,0:00:17.11,0:00:17.77,S,,0,0,0,,{\pos(540,1440)}mi ropa más {\c&H3CD4FF&}vieja,{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.85,0:00:18.21,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}para{\c&HFFFFFF&} ver
+Dialogue: 0,0:00:18.21,0:00:18.71,S,,0,0,0,,{\pos(540,1440)}para {\c&H3CD4FF&}ver{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.71,0:00:19.17,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}cómo{\c&HFFFFFF&} trata a
+Dialogue: 0,0:00:19.17,0:00:19.57,S,,0,0,0,,{\pos(540,1440)}cómo {\c&H3CD4FF&}trata{\c&HFFFFFF&} a
+Dialogue: 0,0:00:19.57,0:00:19.77,S,,0,0,0,,{\pos(540,1440)}cómo trata {\c&H3CD4FF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.77,0:00:19.95,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}la{\c&HFFFFFF&} gente.
+Dialogue: 0,0:00:19.95,0:00:20.51,S,,0,0,0,,{\pos(540,1440)}la {\c&H3CD4FF&}gente.{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.45,0:00:22.09,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Buenas,{\c&HFFFFFF&} muchacho.
+Dialogue: 0,0:00:22.09,0:00:22.57,S,,0,0,0,,{\pos(540,1440)}Buenas, {\c&H3CD4FF&}muchacho.{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.75,0:00:23.34,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}¿Me{\c&HFFFFFF&} regala un
+Dialogue: 0,0:00:23.34,0:00:23.52,S,,0,0,0,,{\pos(540,1440)}¿Me {\c&H3CD4FF&}regala{\c&HFFFFFF&} un
+Dialogue: 0,0:00:23.52,0:00:23.70,S,,0,0,0,,{\pos(540,1440)}¿Me regala {\c&H3CD4FF&}un{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.70,0:00:24.00,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}vasito{\c&HFFFFFF&} de agua?
+Dialogue: 0,0:00:24.00,0:00:24.27,S,,0,0,0,,{\pos(540,1440)}vasito {\c&H3CD4FF&}de{\c&HFFFFFF&} agua?
+Dialogue: 0,0:00:24.27,0:00:24.71,S,,0,0,0,,{\pos(540,1440)}vasito de {\c&H3CD4FF&}agua?{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.43,0:00:25.75,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Aquí{\c&HFFFFFF&} no se regala
+Dialogue: 0,0:00:25.75,0:00:25.89,S,,0,0,0,,{\pos(540,1440)}Aquí {\c&H3CD4FF&}no{\c&HFFFFFF&} se regala
+Dialogue: 0,0:00:25.89,0:00:26.09,S,,0,0,0,,{\pos(540,1440)}Aquí no {\c&H3CD4FF&}se{\c&HFFFFFF&} regala
+Dialogue: 0,0:00:26.09,0:00:26.36,S,,0,0,0,,{\pos(540,1440)}Aquí no se {\c&H3CD4FF&}regala{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.36,0:00:26.84,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}nada,{\c&HFFFFFF&} viejo.
+Dialogue: 0,0:00:26.84,0:00:27.32,S,,0,0,0,,{\pos(540,1440)}nada, {\c&H3CD4FF&}viejo.{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.43,0:00:27.50,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Si{\c&HFFFFFF&} no trae pisto,
+Dialogue: 0,0:00:27.50,0:00:27.64,S,,0,0,0,,{\pos(540,1440)}Si {\c&H3CD4FF&}no{\c&HFFFFFF&} trae pisto,
+Dialogue: 0,0:00:27.64,0:00:27.89,S,,0,0,0,,{\pos(540,1440)}Si no {\c&H3CD4FF&}trae{\c&HFFFFFF&} pisto,
+Dialogue: 0,0:00:27.89,0:00:28.50,S,,0,0,0,,{\pos(540,1440)}Si no trae {\c&H3CD4FF&}pisto,{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.50,0:00:29.08,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}váyase.{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.08,0:00:30.68,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Tenga,{\c&HFFFFFF&} don.
+Dialogue: 0,0:00:30.68,0:00:31.10,S,,0,0,0,,{\pos(540,1440)}Tenga, {\c&H3CD4FF&}don.{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.37,0:00:31.57,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Yo{\c&HFFFFFF&} se lo pago.
+Dialogue: 0,0:00:31.57,0:00:31.71,S,,0,0,0,,{\pos(540,1440)}Yo {\c&H3CD4FF&}se{\c&HFFFFFF&} lo pago.
+Dialogue: 0,0:00:31.71,0:00:31.89,S,,0,0,0,,{\pos(540,1440)}Yo se {\c&H3CD4FF&}lo{\c&HFFFFFF&} pago.
+Dialogue: 0,0:00:31.89,0:00:32.43,S,,0,0,0,,{\pos(540,1440)}Yo se lo {\c&H3CD4FF&}pago.{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.13,0:00:33.27,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}¡Te{\c&HFFFFFF&} lo descuento
+Dialogue: 0,0:00:33.27,0:00:33.45,S,,0,0,0,,{\pos(540,1440)}¡Te {\c&H3CD4FF&}lo{\c&HFFFFFF&} descuento
+Dialogue: 0,0:00:33.45,0:00:33.73,S,,0,0,0,,{\pos(540,1440)}¡Te lo {\c&H3CD4FF&}descuento{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.73,0:00:33.87,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}del{\c&HFFFFFF&} sueldo!
+Dialogue: 0,0:00:33.87,0:00:34.45,S,,0,0,0,,{\pos(540,1440)}del {\c&H3CD4FF&}sueldo!{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.80,0:00:34.90,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Y{\c&HFFFFFF&} usted, ¡afuera!
+Dialogue: 0,0:00:34.90,0:00:35.34,S,,0,0,0,,{\pos(540,1440)}Y {\c&H3CD4FF&}usted,{\c&HFFFFFF&} ¡afuera!
+Dialogue: 0,0:00:35.34,0:00:35.84,S,,0,0,0,,{\pos(540,1440)}Y usted, {\c&H3CD4FF&}¡afuera!{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.90,0:00:36.00,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Que{\c&HFFFFFF&} me espanta a
+Dialogue: 0,0:00:36.00,0:00:36.12,S,,0,0,0,,{\pos(540,1440)}Que {\c&H3CD4FF&}me{\c&HFFFFFF&} espanta a
+Dialogue: 0,0:00:36.12,0:00:36.34,S,,0,0,0,,{\pos(540,1440)}Que me {\c&H3CD4FF&}espanta{\c&HFFFFFF&} a
+Dialogue: 0,0:00:36.34,0:00:36.44,S,,0,0,0,,{\pos(540,1440)}Que me espanta {\c&H3CD4FF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.44,0:00:36.50,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}los{\c&HFFFFFF&} clientes.
+Dialogue: 0,0:00:36.50,0:00:37.12,S,,0,0,0,,{\pos(540,1440)}los {\c&H3CD4FF&}clientes.{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.22,0:00:38.36,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Ya{\c&HFFFFFF&} me voy.
+Dialogue: 0,0:00:38.36,0:00:38.54,S,,0,0,0,,{\pos(540,1440)}Ya {\c&H3CD4FF&}me{\c&HFFFFFF&} voy.
+Dialogue: 0,0:00:38.54,0:00:38.94,S,,0,0,0,,{\pos(540,1440)}Ya me {\c&H3CD4FF&}voy.{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.41,0:00:39.89,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Solo{\c&HFFFFFF&} dígame…
+Dialogue: 0,0:00:39.89,0:00:40.89,S,,0,0,0,,{\pos(540,1440)}Solo {\c&H3CD4FF&}dígame…{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.13,0:00:41.57,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}¿Quién{\c&HFFFFFF&} es la señora
+Dialogue: 0,0:00:41.57,0:00:41.85,S,,0,0,0,,{\pos(540,1440)}¿Quién {\c&H3CD4FF&}es{\c&HFFFFFF&} la señora
+Dialogue: 0,0:00:41.85,0:00:42.17,S,,0,0,0,,{\pos(540,1440)}¿Quién es {\c&H3CD4FF&}la{\c&HFFFFFF&} señora
+Dialogue: 0,0:00:42.17,0:00:42.49,S,,0,0,0,,{\pos(540,1440)}¿Quién es la {\c&H3CD4FF&}señora{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.49,0:00:42.77,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}de{\c&HFFFFFF&} esa foto?
+Dialogue: 0,0:00:42.77,0:00:42.91,S,,0,0,0,,{\pos(540,1440)}de {\c&H3CD4FF&}esa{\c&HFFFFFF&} foto?
+Dialogue: 0,0:00:42.91,0:00:43.51,S,,0,0,0,,{\pos(540,1440)}de esa {\c&H3CD4FF&}foto?{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.16,0:00:44.47,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}¿Esa{\c&HFFFFFF&} vieja?
+Dialogue: 0,0:00:44.47,0:00:44.99,S,,0,0,0,,{\pos(540,1440)}¿Esa {\c&H3CD4FF&}vieja?{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.99,0:00:45.52,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Ni{\c&HFFFFFF&} sé.
+Dialogue: 0,0:00:45.52,0:00:46.25,S,,0,0,0,,{\pos(540,1440)}Ni {\c&H3CD4FF&}sé.{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.41,0:00:46.57,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Mañana{\c&HFFFFFF&} la boto a
+Dialogue: 0,0:00:46.57,0:00:46.71,S,,0,0,0,,{\pos(540,1440)}Mañana {\c&H3CD4FF&}la{\c&HFFFFFF&} boto a
+Dialogue: 0,0:00:46.71,0:00:46.87,S,,0,0,0,,{\pos(540,1440)}Mañana la {\c&H3CD4FF&}boto{\c&HFFFFFF&} a
+Dialogue: 0,0:00:46.87,0:00:46.91,S,,0,0,0,,{\pos(540,1440)}Mañana la boto {\c&H3CD4FF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.91,0:00:47.03,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}la{\c&HFFFFFF&} basura.
+Dialogue: 0,0:00:47.03,0:00:47.57,S,,0,0,0,,{\pos(540,1440)}la {\c&H3CD4FF&}basura.{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.77,0:00:49.14,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Esa{\c&HFFFFFF&} vieja…
+Dialogue: 0,0:00:49.14,0:00:49.91,S,,0,0,0,,{\pos(540,1440)}Esa {\c&H3CD4FF&}vieja…{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.45,0:00:50.77,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}era{\c&HFFFFFF&} mi Mercedes.
+Dialogue: 0,0:00:50.77,0:00:50.95,S,,0,0,0,,{\pos(540,1440)}era {\c&H3CD4FF&}mi{\c&HFFFFFF&} Mercedes.
+Dialogue: 0,0:00:50.95,0:00:51.88,S,,0,0,0,,{\pos(540,1440)}era mi {\c&H3CD4FF&}Mercedes.{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.02,0:00:53.32,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}No{\c&HFFFFFF&} le dije nada.
+Dialogue: 0,0:00:53.32,0:00:53.54,S,,0,0,0,,{\pos(540,1440)}No {\c&H3CD4FF&}le{\c&HFFFFFF&} dije nada.
+Dialogue: 0,0:00:53.54,0:00:53.70,S,,0,0,0,,{\pos(540,1440)}No le {\c&H3CD4FF&}dije{\c&HFFFFFF&} nada.
+Dialogue: 0,0:00:53.70,0:00:54.28,S,,0,0,0,,{\pos(540,1440)}No le dije {\c&H3CD4FF&}nada.{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.73,0:00:55.01,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Solo{\c&HFFFFFF&} saqué
+Dialogue: 0,0:00:55.01,0:00:55.31,S,,0,0,0,,{\pos(540,1440)}Solo {\c&H3CD4FF&}saqué{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.31,0:00:55.49,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}mi{\c&HFFFFFF&} llave.
+Dialogue: 0,0:00:55.49,0:00:56.00,S,,0,0,0,,{\pos(540,1440)}mi {\c&H3CD4FF&}llave.{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.58,0:00:59.38,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}Don…{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.69,0:00:59.93,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}¿por{\c&HFFFFFF&} qué usted sale
+Dialogue: 0,0:00:59.93,0:01:00.09,S,,0,0,0,,{\pos(540,1440)}¿por {\c&H3CD4FF&}qué{\c&HFFFFFF&} usted sale
+Dialogue: 0,0:01:00.09,0:01:00.49,S,,0,0,0,,{\pos(540,1440)}¿por qué {\c&H3CD4FF&}usted{\c&HFFFFFF&} sale
+Dialogue: 0,0:01:00.49,0:01:00.75,S,,0,0,0,,{\pos(540,1440)}¿por qué usted {\c&H3CD4FF&}sale{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.75,0:01:00.95,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}en{\c&HFFFFFF&} esa foto?
+Dialogue: 0,0:01:00.95,0:01:01.07,S,,0,0,0,,{\pos(540,1440)}en {\c&H3CD4FF&}esa{\c&HFFFFFF&} foto?
+Dialogue: 0,0:01:01.07,0:01:01.73,S,,0,0,0,,{\pos(540,1440)}en esa {\c&H3CD4FF&}foto?{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.19,0:01:02.87,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}¿Cómo…{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.01,0:01:03.27,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}que{\c&HFFFFFF&} sale en
+Dialogue: 0,0:01:03.27,0:01:03.47,S,,0,0,0,,{\pos(540,1440)}que {\c&H3CD4FF&}sale{\c&HFFFFFF&} en
+Dialogue: 0,0:01:03.47,0:01:03.61,S,,0,0,0,,{\pos(540,1440)}que sale {\c&H3CD4FF&}en{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.61,0:01:03.79,S,,0,0,0,,{\pos(540,1440)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\c&H3CD4FF&}la{\c&HFFFFFF&} foto?
+Dialogue: 0,0:01:03.79,0:01:04.20,S,,0,0,0,,{\pos(540,1440)}la {\c&H3CD4FF&}foto?{\c&HFFFFFF&}
+Dialogue: 1,0:00:00.00,0:00:02.70,T,,0,0,0,,{\pos(540,165)\fad(0,200)}Nadie sabe que él\Nes el {\c&H3CD4FF&}DUEÑO
+Dialogue: 1,0:01:05.99,0:01:08.17,T,,0,0,0,,{\pos(540,1330)\fs92\fad(120,0)\fscx80\fscy80\t(0,160,\fscx100\fscy100)}¿Lo {\c&H5A5AFF&}DESPIDES{\c&HFFFFFF&} o lo\N{\c&H7BE07B&}PERDONAS{\c&HFFFFFF&}?
+Dialogue: 1,0:01:06.34,0:01:08.17,T,,0,0,0,,{\pos(540,1540)\fs58\fad(150,0)}Comenta y sigue la página: {\c&H3CD4FF&}PARTE 2

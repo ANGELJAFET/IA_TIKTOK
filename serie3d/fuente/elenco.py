@@ -48,7 +48,7 @@ def chepe(joven=False,n='Chepe'):
     return g
 def solapa(g,s,m,r,largo):
     """punta de cuello doblada hacia abajo, pegada al pecho"""
-    v=[]; T=suaviza(g.c['torso'],40); z_=[q[0] for q in T]; N=8
+    v=[]; T=suaviza(g.c['torso'],40); z_=[q[0] for q in T]; N=16
     for j in range(N):
         q=j/(N-1); z=.492-largo*q; rx=np.interp(z,z_,[k[1] for k in T]); ry=np.interp(z,z_,[k[2] for k in T]); yc=np.interp(z,z_,[k[3] for k in T]); a0=R(4+26*q); a1=R(78-40*q)
         for i in range(N): b=(a0+(a1-a0)*i/(N-1))*s; o=.012+.006*sn(math.pi*q); v.append(((max(rx,r*.95)+o)*sn(b),yc-(max(ry,r*.95)+o)*cs(b),z))
@@ -72,7 +72,10 @@ def maynor():
     # cuello polo, cadena, botones, gafete
     cu=mat('PoloB'); toro('CuelloP',(0,.006,.478),.086,.017,cu,g.pe,(R(10),0,0),esc=(1,.98,1.3))
     for s in(-1,1): solapa(g,s,cu,.078,.090)
-    or_=mat('OroM','#eab13c',.2,metal=.95); toro('Cadena',(0,-.028,.432),.098,.0062,or_,g.pe,(R(38),0,0),nu=60); esfera('Dije',(0,-.150,.355),(.016,.007,.020),or_,g.pe)
+    or_=mat('OroM','#eab13c',.2,metal=.95); T=suaviza(c['torso'],40); z_=[q[0] for q in T]
+    cad=[]
+    for q in np.linspace(-1,1,13): z=.352+.085*q*q; an=.62*q; cad.append((np.interp(z,z_,[k[1] for k in T])*sn(an)*.99,np.interp(z,z_,[k[3] for k in T])-np.interp(z,z_,[k[2] for k in T])*cs(an)-.004,z))
+    tubo('Cadena',cad,.0042,or_,g.pe,nr=50,nu=8); esfera('Dije',(0,cad[6][1]-.004,.336),(.016,.007,.020),or_,g.pe)
     caja('Gafete',(.098,-.136,.262),(.082,.006,.040),mat('Gaf','#fdfdf8',.4),g.pe,.003,(R(4),0,R(24))); texto('GafT','ENCARGADO',(.0995,-.1405,.262),.0135,mat('GafT','#8a1538',.5),g.pe,.0003,(R(94),0,R(24)))
     loft('CintoM',[(-.118,.160,.128,0),(-.082,.166,.133,0)],mat('CintoM','#1b1b20',.4),g.pe,36); return g
 def karla():
