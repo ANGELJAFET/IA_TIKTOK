@@ -24,8 +24,8 @@ jobs:
             ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -vf fps=24 -frames:v $(wc -l < l.txt) -c:v libx264 -preset slow -crf $CRF -pix_fmt yuv420p out/$T.mp4 </dev/null
           done
           cp mama3d/unir.json out/; ls -la out
-          pip install -q faster-whisper >/dev/null 2>&1 && python3 -c "
+          python3 -m venv /tmp/v && /tmp/v/bin/pip install -q faster-whisper 2>&1 | tail -2; /tmp/v/bin/python -c "
           from faster_whisper import WhisperModel
-          for q in WhisperModel('small',compute_type='int8').transcribe('mama3d/mezcla.mp3',language='es')[0]: print(round(q.start,2),round(q.end,2),q.text)" > out/oido.txt || true
+          for q in WhisperModel('small',compute_type='int8').transcribe('mama3d/mezcla.mp3',language='es')[0]: print(round(q.start,2),round(q.end,2),q.text)" > out/oido.txt 2> out/err.txt || true
           cd out && git init -q && git checkout -q -b llamada-mama-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
           git add . && git commit -qm "Clips de la llamada de mamá" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" llamada-mama-clips
