@@ -65,7 +65,6 @@ for a,b,q in[(f[1],f[2],f[0]) for f in FR]: i,j=int((a-.02)*SR),int((b+.03)*SR);
 e=r(voz,int(.06*SR)); hay=(e>.012).astype(float); k=int(.30*SR); hay=np.convolve(hay,np.ones(k)/k,'same'); duck=1-.50*np.clip(hay*1.6,0,1)
 em=np.sqrt(np.convolve((mus**2).mean(1),np.hanning(int(.8*SR))/np.hanning(int(.8*SR)).sum(),'same')+1e-9); mus*=(np.clip((.055/np.maximum(em,.008))**.60,.45,2.6))[:,None]
 fade=np.ones(NN); fade[-int(.35*SR):]=np.linspace(1,0,int(.35*SR))
-for t0,t1,k_ in((P('segurísimo'),fin('¡Segur'),1.35),(P('¿cruzamos'.strip('¿')),P('medio'),1.30)): voz[int((t0-.02)*SR):int(t1*SR)]*=k_
 mz=voz*1.08+mus*duck[:,None]*1.05+fx*np.maximum(duck,.6)[:,None]*1.0; mz*=fade[:,None]; print('pico',np.abs(mz).max(),'mus rms',np.sqrt((mus**2).mean()))
 mz=np.tanh(mz*1.1)*.95
 with wave.open('../mezcla0.wav','wb') as wv: wv.setnchannels(2); wv.setsampwidth(2); wv.setframerate(SR); wv.writeframes((np.clip(mz,-1,1)*32767).astype('<i2').tobytes())

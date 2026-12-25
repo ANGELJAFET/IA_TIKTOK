@@ -18,6 +18,8 @@ Style: T,Lilita One,82,&H00FFFFFF,&H00FFFFFF,&H00201410,&H90000000,0,0,0,0,100,1
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
 L=[]; pal=TI['palabras']; Y=1555
+for f in TI['frases']:
+    if f[3].startswith('Pero mira'): f[1]+=.63; [p.__setitem__(0,f[1]) for p in pal if p[2]=='Pero' and p[3]=='juanchi']
 for q,a,b,tx,id_ in TI['frases']:
     W=[p for p in pal if p[3]==q and a-.01<=p[0]<b]; G=[];cur=[]
     for p in W:
