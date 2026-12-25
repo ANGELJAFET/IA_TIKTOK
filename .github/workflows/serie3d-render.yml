@@ -25,19 +25,3 @@ jobs:
           ls ../../cuadros | wc -l
       - uses: actions/upload-artifact@v4
         with: {name: "c${{ matrix.i }}", path: cuadros, retention-days: 3, compression-level: 0}
-  unir:
-    needs: cuadros
-    if: always()
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with: {pattern: "c*", path: cuadros, merge-multiple: true}
-      - run: sudo apt-get update -q >/dev/null; which ffmpeg || sudo apt-get install -y -q ffmpeg >/dev/null
-      - env: {GH_TOKEN: "${{ github.token }}"}
-        run: |
-          CRF=$(jq -r .crf serie3d/render.json); mkdir out
-          for T in $(jq -r '.tomas[]' serie3d/render.json); do ls cuadros/$T | grep -v tmp | sort > out/$T.txt; ffmpeg -v error -y -framerate 24 -pattern_type glob -i "cuadros/$T/[0-9][0-9][0-9][0-9].png" -c:v libx264 -preset slow -crf $CRF -pix_fmt yuv420p out/$T.mp4; done
-          cp serie3d/render.json out/; ls -la out
-          cd out && git init -q && git checkout -q -b serie-3d-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
-          git add . && git commit -qm "Clips del capítulo 3D" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" serie-3d-clips
