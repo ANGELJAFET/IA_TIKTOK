@@ -41,9 +41,4 @@ for n,p in G["personajes"].items():
     for i,t in p["lineas"]:
         try: asyncio.run(edge(t,p["edge"],sal/f"edge_{i}.mp3")); log[f"edge_{i}"]=p["edge"][0]
         except Exception as e: print("edge",i,e)
-from faster_whisper import WhisperModel
-w=WhisperModel("medium",device="cpu",compute_type="int8"); res={}
-for f in sorted(sal.glob("*_g*.wav")):
-    seg,_=w.transcribe(str(f),language="es",word_timestamps=True,beam_size=5,condition_on_previous_text=False)
-    res[f.stem]=[[x.word.strip(),round(x.start,2),round(x.end,2),round(x.probability,2)] for s in seg for x in s.words]; print(f.stem," ".join(x[0] for x in res[f.stem]),flush=True)
-json.dump({"modelos":log,"palabras":res},open(sal/"oido.json","w"),ensure_ascii=False)
+json.dump(log,open(sal/"modelos.json","w"))
