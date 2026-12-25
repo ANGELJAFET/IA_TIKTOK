@@ -17,7 +17,7 @@ Style: T,Lilita One,82,&H00FFFFFF,&H00FFFFFF,&H00201410,&H90000000,0,0,0,0,100,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-L=[]; pal=TI['palabras']; Y=1480
+L=[]; pal=TI['palabras']; Y=1555
 for q,a,b,tx,id_ in TI['frases']:
     W=[p for p in pal if p[3]==q and a-.01<=p[0]<b]; G=[];cur=[]
     for p in W:
@@ -39,8 +39,12 @@ for a,b,tx in((3.5,5.9,'Puente de Choluteca'),(X['S3'][0]+.1,X['S3'][0]+2.4,'Cam
     L.append(f"Dialogue: 1,{ts(a)},{ts(b)},T,,0,0,0,,{{\\an8\\fs60\\bord6\\move(540,215,540,235,0,160)\\fad(140,200)}}{tx}")
 e=fin('Esta')+.50
 L.append(f"Dialogue: 1,{ts(e)},{ts(D)},T,,0,0,0,,{{\\pos(540,330)\\fs88\\fad(100,0)\\fscx80\\fscy80\\t(0,160,\\fscx100\\fscy100)}}¿Qué te ha {{\\c&H3CD4FF&}}INVENTADO{{\\c&HFFFFFF&}}\\Na ti la IA?")
-L.append(f"Dialogue: 1,{ts(e+.35)},{ts(D)},T,,0,0,0,,{{\\pos(540,1480)\\fs62\\fad(150,0)}}Cuéntame en los comentarios")
+L.append(f"Dialogue: 1,{ts(e+.35)},{ts(D)},T,,0,0,0,,{{\\pos(540,1540)\\fs62\\fad(150,0)}}Cuéntame en los comentarios")
 open('subs.ass','w').write(cab+'\n'.join(L)+'\n')
 open('../lista.txt','w').write(''.join(f"file '{os.path.abspath(C)}/{i}.mp4'\n" for i,_,_ in TI['tomas']))
-vf="scale=1080:1920:flags=lanczos,unsharp=5:5:.45:5:5:0,eq=contrast=1.03:saturation=1.10:gamma=1.05,vignette=PI/9,ass=subs.ass:fontsdir=.,format=yuv420p"
-subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','../lista.txt','-i','../mezcla.wav','-vf',vf,'-map','0:v','-map','1:a','-r','24','-c:v','libx264','-preset','medium','-crf',crf,'-c:a','aac','-b:a','192k','-t',f'{D:.3f}','-movflags','+faststart',SAL],check=True)
+import numpy as np
+from PIL import Image
+yy,xx=np.mgrid[0:1920,0:1080]; d=np.hypot((xx-770)/1.0,(yy-1310)/1.15); al=np.exp(-(d/520)**2)*.95+.18; Image.fromarray(np.dstack([np.full_like(d,255),np.full_like(d,246),np.full_like(d,222),np.clip(al,0,1)*255]).astype('uint8'),'RGBA').save('/tmp/flash.png')
+bu=X['S7'][0]+1.52
+vf=f"[0:v]scale=1080:1920:flags=lanczos,unsharp=5:5:.40:5:5:0,eq=contrast=1.03:saturation=1.10:gamma=1.05,vignette=PI/9[a];[2:v]format=rgba,fade=in:st={bu-.13:.3f}:d=.12:alpha=1,fade=out:st={bu+.04:.3f}:d=.34:alpha=1[f];[a][f]overlay=enable='between(t,{bu-.14:.3f},{bu+.40:.3f})':shortest=1,ass=subs.ass:fontsdir=.,format=yuv420p[v]"
+subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','../lista.txt','-i','../mezcla.wav','-loop','1','-framerate','24','-i','/tmp/flash.png','-filter_complex',vf,'-map','[v]','-map','1:a','-r','24','-c:v','libx264','-preset','medium','-crf',crf,'-c:a','aac','-b:a','192k','-t',f'{D:.3f}','-movflags','+faststart',SAL],check=True)
