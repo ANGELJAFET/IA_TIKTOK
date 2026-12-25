@@ -16,7 +16,7 @@ if TOMA in('S1','S2'):
         else: k=ss(0,3,t); z=ss(d[2]-.25,d[2]+.05,T); camara(lz(lz((.42,-3.00,1.52),(.44,-2.75,1.48),k),(.47,-2.05,1.40),z),lz((.22,-.1,1.30),(.40,-.15,1.10),z),36,5.6,(.45,-.35,1.1),T)
 # ================= BUS
 elif TOMA in('S3','S4'):
-    EX=.25; bus_real(RAP); cielo(30,232,.20,.95,1.2,6.0,6.0,'#ffe2b8'); area((.5,-2.5,1.9),(-.3,0,1.1),17,1.6,'#fff0de'); area((0,1.6,2.28),(0,1.6,0),10,2.6,'#f4ecd8',1.0); P=Pulpo(); MA=mapa_de(P); a=fr('¿Seguro'); b=fr('¡Segur'); c=fr('Olas'); VE=9.
+    EX=.25; bus_real(RAP); cielo(30,232,.20,.95,1.2,6.0,6.0,'#ffe2b8'); area((.2,-2.6,1.75),(-.4,0,1.15),30,1.6,'#fff0de'); area((0,1.6,2.28),(0,1.6,0),10,2.6,'#f4ecd8',1.0); P=Pulpo(); MA=mapa_de(P); a=fr('¿Seguro'); b=fr('¡Segur'); c=fr('Olas'); VE=9.
     FU=lib.FUERA; FU.location=(0,-2*VE,0); FU.keyframe_insert('location',frame=0); FU.location=(0,28*VE,0); FU.keyframe_insert('location',frame=720)
     off=t0*VE-6
     for fc in (FU.animation_data.action.fcurves if hasattr(FU.animation_data.action,'fcurves') else [x for l in FU.animation_data.action.layers for s_ in l.strips for cb in s_.channelbags for x in cb.fcurves]):
