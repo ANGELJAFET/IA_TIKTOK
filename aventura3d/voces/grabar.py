@@ -38,8 +38,6 @@ for k in range(N):
 import edge_tts
 async def edge(t,v,f): await edge_tts.Communicate(t,v[0],pitch=v[1],rate=v[2]).save(str(f))
 for n,p in G["personajes"].items():
-    if f"{n}_g0" in log: continue  # solo de respaldo
-    asyncio.run(edge("
-
-".join(t for _,t in p["lineas"]),p["edge"],sal/f"edge_{n}.mp3")); log[f"edge_{n}"]=p["edge"][0]
+    if f"{n}_g0" in log: continue  # edge solo de respaldo
+    asyncio.run(edge("\n\n".join(t for _,t in p["lineas"]),p["edge"],sal/f"edge_{n}.mp3")); log[f"edge_{n}"]=p["edge"][0]
 json.dump(log,open(sal/"modelos.json","w"))
