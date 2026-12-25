@@ -17,6 +17,7 @@ Style: T,Lilita One,82,&H00FFFFFF,&H00FFFFFF,&H00201410,&H90000000,0,0,0,0,100,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
+FT={i:f1/24 for i,_,f1 in TI['tomas']}  # el subtítulo no pasa a la toma siguiente
 L=[]; pal=TI['palabras']; Y=1480
 for q,a,b,tx,id_ in TI['frases']:
     W=[p for p in pal if p[3]==q and a-.01<=p[0]<b]; G=[];cur=[]
@@ -27,7 +28,7 @@ for q,a,b,tx,id_ in TI['frases']:
     if len(G)>1 and len(G[-1])==1 and len(' '.join(x[2] for x in G[-2][1:]+G[-1]))<=20 and len(G[-2])>2: G[-1]=[G[-2].pop()]+G[-1]
     sg=min([f[1] for f in TI['frases'] if f[1]>=b]+[D])
     for i,g in enumerate(G):
-        t0=g[0][0]; t1=G[i+1][0][0] if i+1<len(G) else min(b+.22,sg)
+        t0=g[0][0]; t1=G[i+1][0][0] if i+1<len(G) else min(b+.22,sg,max(b,FT[id_]))
         for k,p in enumerate(g):
             u=p[0] if k else t0; v=g[k+1][0] if k+1<len(g) else t1
             if v-u<.02: continue
