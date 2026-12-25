@@ -10,6 +10,7 @@ def paso(t,v,T=.96,alto=.06):
     return P,-.022+.014*cs(2*tau*t/T),sn(tau*t/T)
 def baston_en(B,pie,inc=(0,0),rz=0): p=V(pie); B.location=p+V((0,0,.862)); B.rotation_euler=(R(inc[0]),R(inc[1]),R(rz)); return p+V((0,0,.875))
 def mano_b(p,s,dir_): d=V(dir_); return dict(w=1,pos=tuple(p-d*.045+V((0,0,.022))),dedos=tuple(d+V((0,0,-.25))),palma=(0,0,-1),forma='toma',polo=(s*.9,.5,-.4))
+def rostro(g): return g.M@(V((0,0,.52))+g.ca.rotation_euler.to_matrix()@V((0,-.20,.25)))
 if TOMA=='FOTO':
     exterior(); A=chepe(True,'Joven'); M=mercedes(); A.pon(0,(.20,-1.0,0,-6),cab=(0,3,-4),boca=(.0,.8,0,0),lid=(-4,8,0),R_=dict(pos=(-.27,-.16,.12),dedos=(-1,-.1,.0),palma=(0,1,0),polo=(-1,.2,-.5))); M.pon(0,(-.17,-1.02,-.02,8),cab=(0,-6,6),boca=(.35,1,0,0),lid=(-4,10,0),R_=dict(pos=(-.05,-.17,.12),dedos=(1,-.1,.1),palma=(0,1,0)),L_=dict(pos=(.05,-.18,.08),dedos=(-1,-.1,.1),palma=(0,1,0)))
     luz_ext(); camara((.02,-3.35,1.50),(.02,-1,1.45),62,8,mano=0)
@@ -38,7 +39,7 @@ elif TOMA=='T3':
         w=sn(T*5.2); hv=V((-.52+.10*w,1.46,1.42+.02*cs(T*5.2))); K.pon(T,(-.40,1.10,0,158),lean=(4,0,0),cab=mas(vivo(T,1),(-4,0,-52*bl)),mira=(-18*bl,0),par=parp(T,3),boca=(0,-.2,0,0),lid=(-4,0,6),ceja=(.003,-8),L_=dict(w=1,pos=tuple(hv),dedos=(-.1,1,.1),palma=(0,.2,-1),forma='toma'),R_=caida(-1)); TP.location=hv+V((0,.075,-.02)); K.cola.rotation_euler=(R(4*sn(T*2.6)),0,R(6*sn(T*2.6)))
         k=ss(0,4,t); camara((-.16+.16*k,-2.05+.35*k,1.60-.05*k),(.03+.09*k,.85,1.40),42,3.2,(.3,.8,1.45),T)
 elif TOMA=='T4':
-    interior(True,False); C=chepe(); B=baston(); luz_int_r()
+    interior(True,False); C=chepe(); B=baston(); luz_int_r(lejos=True)
     def pose(f):
         t=(f-F0)/FPS; T=f/FPS; v=.40; te=min(t,4.35); an=1-ss(4.1,4.6,t); P,bz,ba=paso(te,v); P={s:((q[0][0],q[0][1]*an,q[0][2]*an),q[1]*an) for s,q in P.items()}; y=-3.35+v*te; ph=(t/.96)%1; bp=V((.36,y+.24+.14*(cs(tau*ph) if an>.02 else 1)*an,.05*max(0,sn(tau*ph))*an)); p=baston_en(B,bp,rz=180); mi=pul(t,1.6,3.3,.5)
         C.pon(T,(.10,y,0,180),lean=(8,2*ba*an,0),sube=bz*an-.01,cab=mas(vivo(T),(0-4*mi,0,-26*mi+10*ss(3.4,4,t))),mira=(-16*mi,4),par=parp(T,5),lid=(-8,0,8),ceja=(.004,-9),R_=mano_b(p,-1,(0,1,0)),L_=dict(pos=(.235,-.03-.09*ba*an,-.04),dedos=(.04,-.2,-1),palma=(-1,0,0)),pies=P)
@@ -51,11 +52,11 @@ elif TOMA in('T5','T9'):
         if TOMA=='T5':
             g=ss(ag[1]-.25,ag[1]+.15,T); no=ss(fr('Buenas')[1]-.15,fr('Buenas')[1]+.12,T)*(1-ss(fr('Buenas')[1]+.4,fr('Buenas')[1]+.8,T)); ten=T-ag[1]
             C.pon(T,(0,-.62,0,180),lean=(7+3*no,0,0),cab=mas(vivo(T),(0+9*no+3*g+3*o[0],4*g,5)),mira=(4,2),par=parp(T,6),lid=(-6,4,8),ceja=(.004+.007*g,-8-7*g),boca=o,R_=mano_b(p,-1,(0,1,0)),L_=dict(pos=tuple(kf(T,(0,(.235,-.02,-.05)),(ag[1]-.2,(.10,-.30,.17),.4),(ag[2]+.1,(.13,-.27,.13),.4))),dedos=tuple(kf(T,(0,(.04,-.2,-1)),(ag[1]-.2,(-.55,-.7,.45),.4))),palma=tuple(kf(T,(0,(-1,0,0)),(ag[1]-.2,(-.5,.25,-.55),.4))),forma='toma' if g>.4 else 'suelta'))
-            k=ss(0,4,t); camara((.42-.06*k,1.22-.16*k,1.52),(.02,-.6,1.36),52,2.4,(0,-.75,1.42),T)
+            k=ss(0,4,t); camara((.42-.06*k,1.22-.16*k,1.52),(.02,-.6,1.36),52,2.4,rostro(C),T)
         else:
             gi=ss(ya[1]+.35,ya[1]+1.0,T)*(1-ss(so[1]-.15,so[1]+.35,T)*.75); up=ss(so[1]+.35,so[1]+1.0,T)
             C.pon(T,(0,-.62,0,180+15*gi),lean=(10-4*up,0,0),cab=mas(vivo(T),(17*(1-up)-9*up+3*o[0],3,(12*gi-9*up))),mira=(-6*up,-12+26*up),par=max(parp(T,8),pul(T,ya[1]-.5,ya[1]-.2,.12)),lid=(-15+13*up,0,13),ceja=(.002+.006*up,-17),boca=o,R_=mano_b(p,-1,(0,1,0)),L_=caida(1))
-            k=ss(0,3.3,t); camara((-.34,1.10-.22*k,1.56),(.0,-.6,1.38+.03*k),56,2.3,(0,-.75,1.42),T)
+            k=ss(0,3.3,t); camara((-.34,1.10-.22*k,1.56),(.0,-.6,1.38+.03*k),56,2.3,rostro(C),T)
 elif TOMA in('T10','T14'):
     interior(); foto((0,1.695,2.06),'tex/foto.png'); luz_int(); area((-.5,.5,2.5),(0,1.69,2.06),9,.5,'#ffe9c4')
     def pose(f):
@@ -105,7 +106,7 @@ elif TOMA in('T12','T17'):
     interior(True,False); C=chepe(); B=baston(); luz_int_r(.92 if TOMA=='T12' else .85); area((-.6,.75,1.5),(0,-.6,1.45),9 if TOMA=='T12' else 6,.4,'#fff2dc')
     if TOMA=='T12':
         L=[esfera('Lag',(0,0,0),(.0085,.0055,.012),mat('Lagr','#cfeaff',.03,coat=1),C.h) for _ in(0,1)]
-        for o in L: o.data.materials[0]=mat('Lagr2','#e8f6ff',.02,coat=1,alfa=.42)
+        for o in L: o.data.materials[0]=mat('Lagr2','#dff0ff',.02,coat=1,alfa=.20)
     m1=fr('Esa vieja…'); m2=fr('era mi')
     def pose(f):
         T=f/FPS; t=(f-F0)/FPS; p=baston_en(B,(.22,-.32,0),rz=180)
@@ -113,11 +114,11 @@ elif TOMA in('T12','T17'):
             q=ss(m2[1]-.3,m2[1]+.4,T); ba=ss(m2[2]+.1,m2[2]+.7,T); C.pon(T,(0,-.62,0,180),lean=(6,0,0),cab=mas(vivo(T,0,.7),(-9+3*q+12*ba,4*q,-3)),mira=(-3,15-24*ba),par=max(parp(T,31,2.2)*(1-ba),pul(T,m2[2]+.05,m2[2]+.5,.18)),lid=(-7-7*q,5,16),ceja=(.004+.004*sn(T*9)*.4*q,-21-3*q),boca=(.0,-.75-.25*q,0,.12*sn(T*11)*q),R_=mano_b(p,-1,(0,1,0)),L_=caida(1))
             for i,(o,ti,x0) in enumerate(((L[0],m1[2]+.35,.082),(L[1],m2[2]-.2,-.078))):
                 u=(T-ti)/1.55; o.hide_render=not 0<u<1; uu=.25*ss(0,.35,u)+.75*max(0,(u-.3)/.7)**1.7; z=-.028-.118*uu; x=x0+math.copysign(.012,x0)*sn(uu*2.4); o.location=(x,C.sup(x,z)-.004,z); o.scale=(.0085,.0055,.012*(1+.5*uu))
-            k=ss(0,4.8,t); camara((.10-.05*k,.62-.18*k,1.49),(0,-.72,1.44+.01*k),60,2.6,(0,-.80,1.46),T)
+            k=ss(0,4.8,t); camara((.10-.05*k,.62-.18*k,1.49),(0,-.72,1.44+.01*k),60,2.6,rostro(C),T)
         else:
             u=ss(.55,1.5,t); s=ss(1.5,2.2,t); p=baston_en(B,(.22,-.34,0),rz=180); C.pon(T,(0,-.62,0,180),lean=(9-9*u,0,0),sube=.012*u,cab=mas(vivo(T,0,.6),(27-29*u,-3*s,-2)),mira=(0,8-8*u),par=max(parp(T,41,9)*0,pul(t,.35,.75,.2)),lid=(-13+3*u,3+6*s,-1+1*u),ceja=(-.004+.004*s,5*u),ceja2=.012*s,boca=(0,-.2+.95*s,0,.5*s),R_=mano_b(p,-1,(0,1,0)),L_=caida(1)); C.llavec.hide_render=True
             for o in [*C.llavec.children,*C.cordon]: o.hide_render=True
-            k=ss(0,3.6,t); camara((.16-.10*k,.86-.38*k,1.30+.06*k),(0,-.65,1.38+.04*k),52,2.6,(0,-.78,1.44),T)
+            k=ss(0,3.6,t); camara((.16-.10*k,.86-.38*k,1.30+.06*k),(0,-.65,1.38+.04*k),52,2.6,rostro(C),T)
 elif TOMA=='T13':
     interior(True,False); C=chepe(); B=baston(); luz_int_r(); area((.5,.9,1.9),(0,.2,.95),10,.4,'#fff2dc'); k_=llave(None,(0,0,0),1.35); ca=fr('Solo saqué'); tp=ca[2]-.32
     cor=Tubo('CordK',mat('Cordon','#3a2a20',.8),None,40,8)
