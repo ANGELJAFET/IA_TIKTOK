@@ -4,19 +4,19 @@ SRC='/mnt/project-files/video-ia-3d/voz/'; SR=48000; FPS=24; oido=json.load(open
 def leer(n,q): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',SRC+n+'.wav','-af',f'aresample={SR},rubberband=pitch={TONO[q]}:tempo={VEL[q]}:formant=shifted:pitchq=quality,highpass=f=80','-ar',str(SR),'-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).copy()
 W={q:leer(q+'_g0',q) for q in TONO}
 # toma, silencio antes, [(quién, texto, desde, hasta, silencio previo)], silencio después
-P=[('S1',.30,[('angel','Juanchi,',0,.95,0),('angel','llévame a la playa más bonita de Honduras.',.98,3.60,.02)],.20),
-('S2',.12,[('juanchi','¡Claro!',0,1.05,0),('juanchi','¡La playa de Copán!',1.20,2.95,.10)],.45),
-('S3',.55,[('angel','¿Seguro que ahí hay playa?',3.95,5.95,0)],.12),
-('S4',.10,[('juanchi','¡Segurísimo!',3.55,4.66,0),('juanchi','Olas, palmeras y coco helado.',4.72,7.25,.12)],.40),
+P=[('S1',.30,[('angel','Juanchi,',0,.84,0),('angel','llévame a la playa más bonita de Honduras.',.84,3.60,.17)],.20),
+('S2',.12,[('juanchi','¡Claro!',0,1.13,0),('juanchi','¡La playa de Copán!',1.135,2.95,.03)],.37),
+('S3',.42,[('angel','¿Seguro que ahí hay playa?',3.82,5.95,0)],.12),
+('S4',.10,[('juanchi','¡Segurísimo!',3.08,4.61,0),('juanchi','Olas, palmeras y coco helado.',4.61,7.25,.10)],.40),
 ('S5',1.9,[],0),
 ('S6',.45,[('angel','Juanchi…',6.1,7.05,0),('angel','aquí no hay mar.',7.55,8.78,.45)],.45),
 ('S7',3.0,[],0),
-('S8',.30,[('juanchi','Pero mira qué bonitas piedras.',8.0,10.95,0)],.35),
+('S8',.30,[('juanchi','Pero mira qué bonitas piedras.',7.42,10.95,0)],.35),
 ('S9',.15,[('angel','¿Por qué me dijiste que había playa?',9.02,11.40,0)],.20),
 ('S10',.30,[('juanchi','Porque sonaba bien.',11.02,12.80,0),('juanchi','Yo respondo prediciendo palabras,',13.05,14.84,.30),('juanchi','y a veces invento sin darme cuenta.',14.84,17.2,.0)],.25),
 ('S11',.10,[('angel','¡Pero sonabas tan seguro!',11.55,13.75,0)],.15),
 ('S12',.20,[('juanchi','Sueno seguro hasta cuando me equivoco.',17.55,19.70,0),('juanchi','Por eso, comprueba antes de hacer maletas.',19.80,22.80,.25)],.40),
-('S13',1.0,[('angel','¿Cruzamos medio país…',14.10,15.85,0),('angel','y la playa estaba cerca de mi casa?',16.05,18.0,.10)],.30),
+('S13',.92,[('angel','¿Cruzamos medio país…',13.95,15.85,0),('angel','y la playa estaba cerca de mi casa?',16.05,18.0,.10)],.26),
 ('S14',.25,[('juanchi','Esta sí la comprobé.',23.3,24.5,0)],2.1)]
 def recorta(q,a,b):
     v=VEL[q]; x=W[q][int(a/v*SR):int(b/v*SR)]; h=int(.01*SR); e=np.array([np.sqrt((x[i:i+h]**2).mean()) for i in range(0,len(x)-h,h)]); u=np.where(e>max(.012,e.max()*.045))[0]; i=max(0,u[0]-3)*h; j=min(len(x),(u[-1]+7)*h); return x[i:j].copy(),a/v+i/SR
