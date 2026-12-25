@@ -1,0 +1,47 @@
+name: Aventura 3D - render
+# Solo en la rama aventura-3d. Reparte los cuadros entre varios equipos (gratis en repos públicos) y deja los clips en la rama aventura-3d-clips.
+on:
+  push:
+    branches: [aventura-3d]
+    paths: ["aventura3d/render.json"]
+permissions: {contents: write}
+concurrency: {group: aventura3d-render, cancel-in-progress: true}
+jobs:
+  cuadros:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: {i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: aventura3d/requisitos.txt}
+      - run: sudo apt-get update -q >/dev/null; sudo apt-get install -y -q libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 >/dev/null; pip install -q -r aventura3d/requisitos.txt
+      - run: |
+          cd aventura3d/fuente
+          RES=$(jq -r .res ../render.json); jq -r '.tomas[]' ../render.json > /tmp/t
+          for v in 1 2 3; do xargs -P2 -I{} sh -c "timeout 20000 python tomas.py {} ../../cuadros/{} --res $RES --parte ${{ matrix.i }}/14 2>&1 | grep -E 'CUADRO|Error|line'" < /tmp/t && break; done || true
+          N=$(find ../../cuadros -name "[0-9]*.png" | wc -l); echo cuadros $N; test $N -gt 0
+      - uses: actions/upload-artifact@v4
+        with: {name: "c${{ matrix.i }}", path: cuadros, retention-days: 3, compression-level: 0}
+  unir:
+    needs: cuadros
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "c*", path: cuadros, merge-multiple: true}
+      - run: find cuadros -name '*.png' | wc -l; which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          CRF=$(jq -r .crf aventura3d/render.json); RAMA=$(jq -r .rama aventura3d/render.json); mkdir out
+          for T in $(jq -r '.tomas[]' aventura3d/render.json); do
+            find cuadros -path "*/$T/*" -name '[0-9]*.png' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt
+            sed "s#^#file '$PWD/#;s#\$#'#" l.txt | awk '{print; print "duration 0.0416666667"}' > lista.txt
+            ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -vf fps=24 -frames:v $(wc -l < l.txt) -c:v libx264 -preset slow -crf $CRF -pix_fmt yuv420p out/$T.mp4 </dev/null
+          done
+          cp aventura3d/render.json out/; ls -la out | head -80
+          cd out && git init -q && git checkout -q -b $RAMA && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Clips de la aventura 3D" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" $RAMA
