@@ -13,9 +13,11 @@ jobs:
       - id: c
         run: echo "run=$(jq -r .run guia3d/unir.json)" >> $GITHUB_OUTPUT; echo "run2=$(jq -r .run2 guia3d/unir.json)" >> $GITHUB_OUTPUT
       - uses: actions/download-artifact@v4
-        with: {pattern: "c*", path: cuadros, merge-multiple: true, run-id: "${{ steps.c.outputs.run }}", github-token: "${{ github.token }}"}
+        with: {pattern: "no*", path: cuadros, merge-multiple: true, run-id: "${{ steps.c.outputs.run }}", github-token: "${{ github.token }}"}
       - uses: actions/download-artifact@v4
         with: {pattern: "d*", path: cuadros, merge-multiple: true, run-id: "${{ steps.c.outputs.run2 }}", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "e*", path: cuadros, merge-multiple: true, run-id: "51786495119", github-token: "${{ github.token }}"}
       - run: git fetch -q --depth 1 origin guia-perdido-locales && mkdir -p cuadros/z && git archive FETCH_HEAD | tar x -C cuadros/z || true
       - run: find cuadros | head -5; find cuadros -name '*.png' | wc -l; which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
       - env: {GH_TOKEN: "${{ github.token }}"}
