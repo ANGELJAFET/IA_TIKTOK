@@ -118,7 +118,7 @@ elif TOMA in('S5','S6','S7','S8','S9','S10','S11','S12'):
         CEL=P_((-.34,-.27,.22),(-.45,-.8,.45),(.2,.4,1),'abierta',(-1,.5,-.5))
 # ================= CEDEÑO
 else:
-    EX=.12; cedeno_real(RAP); cielo(3.2,-17,.15,1.0,.80,3.7,3.6,'#ff9c4e',col_nube=('#8a5360','#ffae72'),halo=1.5,est=(.55,1.5,0),tinte='#ffb27c'); area((-1.9,-4.0,2.6),(-.05,0,1.0),95,2.6,'#ffd9b8'); area((2.8,-3.0,1.8),(0,0,1),24,2,'#ffc9a0'); AV=aves(6,-14,60,14,12,.9,5); G_=Guacamaya(1.25); a=fr('¿Cruz'); b=fr('y la playa'); c=fr('Esta sí')
+    EX=.12; cedeno_real(RAP); cielo(3.2,-17,.15,1.0,.80,3.7,3.6,'#ff9c4e',col_nube=('#8a5360','#ffae72'),halo=1.5,est=(.55,1.5,0),tinte='#ffb27c'); area((-1.9,-4.0,2.6),(-.05,0,1.0),150,2.6,'#ffe0c4'); area((2.8,-3.0,1.8),(0,0,1),24,2,'#ffc9a0'); AV=aves(6,-14,60,14,12,.9,5); G_=Guacamaya(1.25); a=fr('¿Cruz'); b=fr('y la playa'); c=fr('Esta sí')
     def en_mano(o,g,s,d,v=(0,0,0),rot=(0,0,0)): T,de,pa_=g.mw[s]; o.location=T+de*d[0]+pa_*d[1]+V(v); o.rotation_euler=[R(x) for x in rot]; return o
     CO_=LG.coco(); ma=mat('MadT_','#7a5a44',.9,bump=.7,bumpe=14,ruido=.3); loft('Tocon',suaviza([(-.05,.27,.26,0),(.05,.23,.22,0),(.30,.19,.185,0),(.44,.20,.195,0)],14),ma,None,30,loc=(.46,-.12,0)); cil('TocT',(.46,-.12,.445),.185,.02,mat('MadT2','#c99a6c',.85,ruido=.25,bumpe=12)); maleta((.98,.55,.03),24)
     TOMAR=P_((-.25,-.34,.27),(.55,-.8,.15),(.7,.45,0),'toma',(-1,.2,-.7)); BEBE=P_((-.13,-.33,.40),(.62,-.7,.25),(.7,.55,0),'toma',(-1,.1,-.6)); PEG=dict(E=(.165,.025,.165),H=(.170,.035,.065),atras=(-.05,1,-.35),cara=(1,-.25,0),abre=40)

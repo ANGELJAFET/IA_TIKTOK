@@ -71,10 +71,14 @@ def muta(nom,off):
     if m: m.node_tree.nodes['MOV'].inputs[1].default_value=off
 def aves(n,cx,cy,cz,r,e,sem=1):
     m=simple('AveM','#1b1a1c').m; L=[]
-    for i in range(n): o=malla('Ave',np.zeros((6,3)),[(0,1,2,3),(0,3,4,5)],m,None,None,False); L.append(o)
+    AL=((.06,.13,-.13,0),(.55,.21,-.03,.10),(1.10,.12,-.06,.08),(1.62,-.14,-.17,-.01)); CP=((.44,0),(.30,.07),(0,.10),(-.30,.05),(-.52,.13),(-.52,-.13),(-.30,-.05),(0,-.10),(.30,-.07))
+    FA=[(0,1,3,2),(2,3,5,4),(4,5,7,6),(8,9,11,10),(10,11,13,12),(12,13,15,14),tuple(range(16,25))]
+    for i in range(n): L.append(malla('Ave',np.zeros((25,3)),FA,m,None,None,False))
     def f(t):
         for i,o in enumerate(L):
-            g=random.Random(sem*10+i); a=t*.22*(1 if i%2 else .8)+g.uniform(0,6.28); c=V((cx+g.uniform(-9,9)+r*cs(a),cy+r*sn(a),cz+g.uniform(-3,4)+.8*sn(t*.5+i))); d=V((-sn(a),cs(a),0)); l=V((cs(a),sn(a),0)); al=.22+.30*sn(t*3+i*2)*max(0,sn(t*.7+i)); v=[c+d*.35*e,c+l*e*.8+V((0,0,al*e*.6))+d*.12*e,c+l*e*1.5+V((0,0,al*e))-d*.15*e,c-d*.30*e,c-l*e*1.5+V((0,0,al*e))-d*.15*e,c-l*e*.8+V((0,0,al*e*.6))+d*.12*e]; o.data.vertices.foreach_set('co',np.array([tuple(q) for q in v]).ravel()); o.data.update()
+            g=random.Random(sem*10+i); a=t*.22*(1 if i%2 else .8)+g.uniform(0,6.28); c=V((cx+g.uniform(-9,9)+r*cs(a),cy+r*sn(a),cz+g.uniform(-3,4)+.8*sn(t*.5+i))); d=V((-sn(a),cs(a),0)); l=V((cs(a),sn(a),.18)).normalized(); up=V((0,0,1)); al=.10+.42*sn(t*7+i*2)*max(0,sn(t*.9+i*1.7)); E=e*.62
+            v=[c+(l*(s_*x)+d*y+up*(z+al*x*x*.45))*E for s_ in(1,-1) for x,y0,y1,z in AL for y in(y0,y1)]+[c+(d*y+l*x)*E for y,x in CP]
+            o.data.vertices.foreach_set('co',np.array([tuple(q) for q in v]).ravel()); o.data.update()
     return f
 antes=lambda t:None
 exec(open('escenas_anim.py').read())
