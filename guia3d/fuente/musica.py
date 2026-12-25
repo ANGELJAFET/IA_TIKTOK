@@ -79,7 +79,7 @@ n('piz',X['S11'][0]+.02,'E3',.2,78); n('piz',X['S11'][0]+.4,'G#2',.2,70); n('piz
 t=X['S12'][0]; B=.5; rasg(t,38.6,['F','C','G','C','F'],B,46); bajo(t,38.6,['F','C','G','C','F'],B,74); bat(t+1,38.6,B,44); mel('mar',fin('Sueno')-.05,[('A5',.5),('G5',.5)],.3,46); ac('piz',38.52,'G3 B3 D4 G4',.25,84); n('bat',38.52,64,.1,80)
 # 13-14 la playa de verdad
 t=X['S13'][0]; B=.5; n('bat',t,81,.5,60); rasg(t,46.55,['C','F','C','G','Am','F','G','C'],B,52); bajo(t,46.55,['C','F','C','G','Am','F','G','C'],B,80); bat(t+.0,46.5,B,54); ac('cue',t,'C3 G3 C4 E4',4,34)
-mel('ste',t+.05,[('G5',1),('E5',.5),('G5',.5),('C6',1)],.32,66); mel('ste',fin('Esta')+.12,[('G5',.5),('A5',.5),('C6',.5),('D6',.5),('E6',1),('D6',.5),('C6',2)],.30,80); mel('mar',fin('Esta')+.12,[('E5',.5),('F5',.5),('A5',.5),('B5',.5),('C6',1),('B5',.5),('G5',2)],.30,56)
+mel('ste',t+.05,[('G5',1),('E5',.5),('G5',.5),('C6',.8)],.25,60); mel('ste',fin('Esta')+.12,[('G5',.5),('A5',.5),('C6',.5),('D6',.5),('E6',1),('D6',.5),('C6',2)],.30,80); mel('mar',fin('Esta')+.12,[('E5',.5),('F5',.5),('A5',.5),('B5',.5),('C6',1),('B5',.5),('G5',2)],.30,56)
 ac('uke',46.62,'C3 G3 C4 E4 G4 C5',.6,78); n('baj',46.62,'C2',.6,96); n('bat',46.62,64,.2,86); n('bat',46.62,49,.6,50); n('ste',46.62,'C6',.5,80)
 EV.sort(key=lambda e:(e[0],e[1])); m=MidiFile(ticks_per_beat=480); tr=MidiTrack(); m.tracks.append(tr); tr.append(MetaMessage('set_tempo',tempo=500000)); pan={'uke':48,'mar':82,'cue':64,'piz':74,'arp':54,'acc':84,'ste':76,'baj':64,'met':70,'tro':60,'cel':44,'cor':64}
 for i,(c,p) in IN.items(): tr.append(Message('program_change',channel=c,program=p)); tr.append(Message('control_change',channel=c,control=10,value=pan.get(i,64))); tr.append(Message('control_change',channel=c,control=91,value=62))

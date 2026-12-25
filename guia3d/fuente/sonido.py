@@ -35,7 +35,7 @@ t=A0+.25
 while t<A1-.2: pon(golpe(.10,[(240,.4),(610,.3)],55,.4,3000),t,.035*g.uniform(.5,1.2),g.uniform(-.5,.5)); t+=g.uniform(.22,.55)
 for t in(A0+.95,A0+3.1,A0+5.0): pon(chirp(820,1130,.16,1,(1,.4))*np.sin(np.pi*T(.16)/.16),t,.010,.4)
 for t,f in((A0+.02,370),(A0+.02,466)): pon(sum(np.sin(2*np.pi*f*k*T(.42))/k for k in(1,2,3,4))*np.minimum(1,np.minimum(T(.42)/.02,(.42-T(.42))/.05)),t,.030)
-boing(P('segurísimo')-.05,.10,250)
+boing(P('segurísimo')-.12,.035,250)
 # 5-12 Copán: monte, viento, grillo en el silencio
 A0,A1=X['S5'][0],X['S12'][1]; amb(A0,A1,160,900,.022); amb(A0,A1,4200,7000,.0035); pajaros(A0,X['S6'][0],3,.018); pajaros(X['S8'][0],A1,16,.014)
 pon(soplo(.5,200,2600,.5),A0-.12,.10)
@@ -53,7 +53,7 @@ for k,f in enumerate((1568,2093)): pon(np.sin(2*np.pi*f*T(.6))*np.exp(-T(.6)*7),
 # 13-14 playa
 A0,A1=X['S13'][0],D; amb(A0,A1,120,520,.030); amb(A0,A1,700,3200,.016)
 for t,d,v,p in((A0-.15,2.9,.060,-.4),(A0+2.2,3.0,.050,.3),(A0+4.5,2.9,.060,-.3),(A0+6.6,2.4,.050,.3)): ola(t,d,v,p)
-for t in(A0+.55,A0+.95,A0+5.55,A0+5.85): pon(fil(chirp(1500,950,.26,1,(1,.6,.3)),700,5000)*np.sin(np.pi*T(.26)/.26),t,.012,.6)
+for t in(A0+.20,A0+.55,A0+5.55,A0+5.85): pon(fil(chirp(1500,950,.26,1,(1,.6,.3)),700,5000)*np.sin(np.pi*T(.26)/.26),t,.012,.6)
 aleteo(P('esta',43.9)-.12,2,.06); aleteo(fin('Esta')+.02,4,.07,.12); pop(fin('Esta')+.55,.13)
 q=T(.55); pon(fil(g.normal(0,1,len(q)),500,2600)*(.5+.5*np.sign(np.sin(2*np.pi*(22+16*q)*q)))*np.sin(np.pi*q/.55),fin('Esta')+1.15,.045,-.3)
 voz=rd('voz.wav'); voz=voz[:NN]; voz=np.pad(voz,((0,NN-len(voz)),(0,0))); mus=rd('../musica.wav')[:NN]; mus=np.pad(mus,((0,NN-len(mus)),(0,0)))
@@ -65,7 +65,8 @@ for a,b,q in[(f[1],f[2],f[0]) for f in FR]: i,j=int((a-.02)*SR),int((b+.03)*SR);
 e=r(voz,int(.06*SR)); hay=(e>.012).astype(float); k=int(.30*SR); hay=np.convolve(hay,np.ones(k)/k,'same'); duck=1-.50*np.clip(hay*1.6,0,1)
 em=np.sqrt(np.convolve((mus**2).mean(1),np.hanning(int(.8*SR))/np.hanning(int(.8*SR)).sum(),'same')+1e-9); mus*=(np.clip((.055/np.maximum(em,.008))**.60,.45,2.6))[:,None]
 fade=np.ones(NN); fade[-int(.35*SR):]=np.linspace(1,0,int(.35*SR))
-mz=voz*1.0+mus*duck[:,None]*1.05+fx*np.maximum(duck,.6)[:,None]*1.0; mz*=fade[:,None]; print('pico',np.abs(mz).max(),'mus rms',np.sqrt((mus**2).mean()))
+for t0,t1,k_ in((P('segurísimo'),fin('¡Segur'),1.35),(P('¿cruzamos'.strip('¿')),P('medio'),1.30)): voz[int((t0-.02)*SR):int(t1*SR)]*=k_
+mz=voz*1.08+mus*duck[:,None]*1.05+fx*np.maximum(duck,.6)[:,None]*1.0; mz*=fade[:,None]; print('pico',np.abs(mz).max(),'mus rms',np.sqrt((mus**2).mean()))
 mz=np.tanh(mz*1.1)*.95
 with wave.open('../mezcla0.wav','wb') as wv: wv.setnchannels(2); wv.setsampwidth(2); wv.setframerate(SR); wv.writeframes((np.clip(mz,-1,1)*32767).astype('<i2').tobytes())
 subprocess.run(['ffmpeg','-v','error','-y','-i','../mezcla0.wav','-af','loudnorm=I=-15:TP=-1.5:LRA=11','-ar','48000','../mezcla.wav'],check=True)

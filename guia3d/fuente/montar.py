@@ -44,7 +44,7 @@ open('subs.ass','w').write(cab+'\n'.join(L)+'\n')
 open('../lista.txt','w').write(''.join(f"file '{os.path.abspath(C)}/{i}.mp4'\n" for i,_,_ in TI['tomas']))
 import numpy as np
 from PIL import Image
-yy,xx=np.mgrid[0:1920,0:1080]; d=np.hypot((xx-770)/1.0,(yy-1310)/1.15); al=np.exp(-(d/520)**2)*.95+.18; Image.fromarray(np.dstack([np.full_like(d,255),np.full_like(d,246),np.full_like(d,222),np.clip(al,0,1)*255]).astype('uint8'),'RGBA').save('/tmp/flash.png')
+yy,xx=np.mgrid[0:1920,0:1080]; d=np.hypot((xx-770)/1.0,(yy-1310)/1.15); al=np.exp(-(d/680)**2)*.95+.30; Image.fromarray(np.dstack([np.full_like(d,255),np.full_like(d,246),np.full_like(d,222),np.clip(al,0,1)*255]).astype('uint8'),'RGBA').save('/tmp/flash.png')
 bu=X['S7'][0]+1.52
 vf=f"[0:v]scale=1080:1920:flags=lanczos,unsharp=5:5:.40:5:5:0,eq=contrast=1.03:saturation=1.10:gamma=1.05,vignette=PI/9[a];[2:v]format=rgba,fade=in:st={bu-.13:.3f}:d=0.12:alpha=1,fade=out:st={bu+.04:.3f}:d=0.34:alpha=1[f];[a][f]overlay=enable='between(t,{bu-.14:.3f},{bu+.40:.3f})':shortest=1,ass=subs.ass:fontsdir=.,format=yuv420p[v]"
 subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','../lista.txt','-i','../mezcla.wav','-loop','1','-framerate','24','-i','/tmp/flash.png','-filter_complex',vf,'-map','[v]','-map','1:a','-r','24','-c:v','libx264','-preset','medium','-crf',crf,'-c:a','aac','-b:a','192k','-t',f'{D:.3f}','-movflags','+faststart',SAL],check=True)
