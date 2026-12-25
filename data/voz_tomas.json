@@ -2,23 +2,9 @@
  "voz": "Sulafat",
  "estilo": "voz de un personaje animado cálido y simpático que presenta algo útil a un amigo, español latinoamericano de Honduras, natural, como actriz de película animada, con energía, ritmo ágil y sin pausas largas, nada de tono de locutora",
  "modelos": [
-  "gemini-3.8-flash-tts"
+  "gemini-3.1-flash-tts-preview"
  ],
  "tomas": [
-  {
-   "id": "s1",
-   "texto": "¿Te pasa esto en tu salón? Somos C y C Software.\n\n¡Tranquila! Yo contesto.\n\nSoy un chatbot. Contesto tu Instagram y tu Messenger, a cualquier hora.\n\nPregunto el servicio, el día y la hora, y anoto la cita.\n\nTú solo la confirmas.\n\n¿Lo quieres en tu salón? ¡Síguenos y escríbenos para probarlo!"
-  },
-  {
-   "id": "s2",
-   "texto": "¿Te pasa esto en tu salón? Somos C y C Software.\n\n¡Tranquila! Yo contesto.\n\nSoy un chatbot. Contesto tu Instagram y tu Messenger, a cualquier hora.\n\nPregunto el servicio, el día y la hora, y anoto la cita.\n\nTú solo la confirmas.\n\n¿Lo quieres en tu salón? ¡Síguenos y escríbenos para probarlo!"
-  },
-  {
-   "id": "e1",
-   "voz": "Aoede",
-   "estilo": "voz de una estilista joven, simpática y apurada, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
-   "texto": "¡Ay, otro mensaje! ¡Y yo con las manos llenas de tinte!\n\n¡Confirmada!\n\n¡Quedaste bella!"
-  },
   {
    "id": "t1",
    "texto": "¿Tienes un taller? Somos C y C Software.\n\n¡No salgas! Yo contesto.\n\nSoy un chatbot. Contesto tu Instagram y tu Messenger, a cualquier hora.\n\n¿Cambio de aceite? ¿Qué día? ¿A qué hora? ¡Anotado!\n\nCuando salgas, tú solo confirmas las citas.\n\n¿Lo quieres en tu taller? ¡Síguenos y escríbenos para probarlo!"
