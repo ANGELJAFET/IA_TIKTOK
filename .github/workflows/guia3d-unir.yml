@@ -1,0 +1,28 @@
+name: Guia 3D - unir
+# Une los cuadros de una corrida anterior de render y deja los clips en la rama guia-perdido-clips.
+on:
+  push:
+    branches: [guia-perdido]
+    paths: ["guia3d/unir.json"]
+permissions: {contents: write, actions: read}
+jobs:
+  unir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: echo "run=$(jq -r .run guia3d/unir.json)" >> $GITHUB_OUTPUT
+      - uses: actions/download-artifact@v4
+        with: {pattern: "c*", path: cuadros, merge-multiple: true, run-id: "${{ steps.c.outputs.run }}", github-token: "${{ github.token }}"}
+      - run: find cuadros | head -5; find cuadros -name '*.png' | wc -l; which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          CRF=$(jq -r .crf guia3d/unir.json); mkdir out
+          for T in $(jq -r '.tomas[]' guia3d/unir.json); do
+            find cuadros -path "*/$T/*" -name '[0-9]*.png' ! -name '*tmp*' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt
+            sed "s#^#file '$PWD/#;s#\$#'#" l.txt | awk '{print; print "duration 0.0416666667"}' > lista.txt
+            ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -vf fps=24 -frames:v $(wc -l < l.txt) -c:v libx264 -preset slow -crf $CRF -pix_fmt yuv420p out/$T.mp4 </dev/null
+          done
+          cp guia3d/unir.json out/; ls -la out
+          cd out && git init -q && git checkout -q -b guia-perdido-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Clips del guía perdido" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" guia-perdido-clips
