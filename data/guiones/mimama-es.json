@@ -1,0 +1,464 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Su hija la negó",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "limpiadora-p7/06.jpg": [
+   [
+    0.57,
+    0.195,
+    0.98,
+    0.25
+   ]
+  ],
+  "limpiadora-p7/12.jpg": [
+   [
+    0.43,
+    0.405,
+    0.61,
+    0.5
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "No es mi mamá",
+ "titulo": "Mi hija les dice a todos que no me conoce.",
+ "texto_final": "¿La perdonabas? SÍ o NO",
+ "voces": {
+  "Mamá": [
+   "es-MX-DaliaNeural",
+   "-8Hz"
+  ],
+  "Hye-jin": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Director Ko": [
+   "es-AR-TomasNeural",
+   "+0Hz"
+  ],
+  "Compañera": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Abogada": [
+   "es-CL-CatalinaNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "limpiadora-p7/07.jpg": [
+   [
+    0.15,
+    0.23,
+    0.92,
+    1
+   ]
+  ],
+  "limpiadora-p7/00.jpg": [
+   [
+    0.26,
+    0.41,
+    0.46,
+    0.84
+   ]
+  ],
+  "limpiadora-p7/05.jpg": [
+   [
+    0.18,
+    0.28,
+    0.9,
+    0.76
+   ],
+   [
+    0,
+    0.34,
+    0.35,
+    0.6
+   ],
+   [
+    0.8,
+    0.36,
+    1,
+    0.62
+   ]
+  ],
+  "limpiadora-p7/10.jpg": [
+   [
+    0,
+    0.25,
+    0.6,
+    0.72
+   ],
+   [
+    0.68,
+    0.37,
+    1,
+    0.75
+   ]
+  ],
+  "limpiadora-p7/11.jpg": [
+   [
+    0,
+    0.26,
+    0.5,
+    1
+   ],
+   [
+    0.78,
+    0.31,
+    0.97,
+    0.83
+   ]
+  ],
+  "limpiadora-p7/03.jpg": [
+   [
+    0,
+    0.31,
+    0.42,
+    1
+   ],
+   [
+    0.58,
+    0.23,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p3/06.jpg": [
+   [
+    0,
+    0.41,
+    0.5,
+    0.95
+   ],
+   [
+    0.53,
+    0.37,
+    1,
+    0.82
+   ]
+  ],
+  "limpiadora-p7/01.jpg": [
+   [
+    0.02,
+    0.35,
+    0.28,
+    0.95
+   ],
+   [
+    0.25,
+    0.32,
+    0.7,
+    1
+   ],
+   [
+    0.68,
+    0.37,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p7/06.jpg": [
+   [
+    0,
+    0.23,
+    0.5,
+    1
+   ],
+   [
+    0.68,
+    0.27,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p7/12.jpg": [
+   [
+    0,
+    0.25,
+    0.4,
+    0.65
+   ],
+   [
+    0.4,
+    0.27,
+    0.66,
+    0.6
+   ],
+   [
+    0.75,
+    0.4,
+    1,
+    0.75
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p7/07.jpg",
+   "foco": [
+    0.5,
+    0.42,
+    1.3
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Mamá",
+     "Mi hija trabaja en esta empresa. Y les dice a todos que no me conoce."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/00.jpg",
+   "foco": [
+    0.44,
+    0.52,
+    1.2
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Mamá",
+     "Yo limpio de noche, para que nadie nos vea juntas."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/05.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Compañera",
+     "Oye, Hye-jin, ¿esa señora no es tu mamá?"
+    ],
+    [
+     "Hye-jin",
+     "No. Es la de la limpieza."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/07.jpg",
+   "foco": [
+    0.47,
+    0.38,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Mamá",
+     "La oí. Pero seguí trapeando."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/10.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Director Ko",
+     "¡Faltan ochenta millones! ¡Y la única que tenía la clave eras tú!"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/10.jpg",
+   "foco": [
+    0.84,
+    0.45,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hye-jin",
+     "¡Yo no fui, director! ¡Se lo juro!"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/06.jpg",
+   "foco": [
+    0.5,
+    0.52,
+    1.08
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Abogada",
+     "Sin pruebas, mañana te detienen."
+    ],
+    [
+     "Hye-jin",
+     "No tengo a nadie que me ayude."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/11.jpg",
+   "foco": [
+    0.55,
+    0.48,
+    1.08
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Narrador",
+     "Pero alguien vaciaba la basura del director todas las noches. Y guardaba cada papel."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/01.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Director Ko",
+     "¡Confiesa de una vez!"
+    ],
+    [
+     "Mamá",
+     "No fue ella, director. Fue usted."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/06.jpg",
+   "foco": [
+    0.45,
+    0.5,
+    1.08
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Director Ko",
+     "¿Quién dejó entrar a la de la limpieza?"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/07.jpg",
+   "foco": [
+    0.52,
+    0.45,
+    1.5
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Mamá",
+     "Aquí están sus recibos. Venían rotos. Yo los pegué uno por uno."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/03.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.08
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Abogada",
+     "Con esto nadie te toca. ¿Quién te ayudó?"
+    ],
+    [
+     "Hye-jin",
+     "La persona que yo negué."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/12.jpg",
+   "foco": [
+    0.45,
+    0.45,
+    1.15
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Hye-jin",
+     "Señores… esa señora no es la de la limpieza. Es mi mamá."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/12.jpg",
+   "foco": [
+    0.51,
+    0.34,
+    2.2
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hye-jin",
+     "Y lo que me da vergüenza… es haberla negado."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/07.jpg",
+   "foco": [
+    0.45,
+    0.36,
+    2.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Mamá",
+     "Dilo otra vez, hija."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/00.jpg",
+   "foco": [
+    0.45,
+    0.5,
+    1.05
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú la perdonabas? Comenta SÍ o NO, y sigue la página para la próxima historia."
+    ]
+   ]
+  }
+ ]
+}

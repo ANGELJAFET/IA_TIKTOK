@@ -1,0 +1,447 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Temporada 2, parte 2",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "oficina-p7/10.jpg": [
+   [
+    0.05,
+    0.2,
+    0.34,
+    0.29
+   ],
+   [
+    0.79,
+    0.2,
+    1,
+    0.3
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "El Heredero en el Piso 3 (Temporada 2)",
+ "titulo": "El Heredero en el Piso 3, temporada 2, parte 2: el de la camisa blanca.",
+ "texto_final": "¿AMOR o VENGANZA?",
+ "voces": {
+  "Do-hyun": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Ji-woo": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Tae-min": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ],
+  "Presidente Lee": [
+   "es-GT-AndresNeural",
+   "-8Hz"
+  ],
+  "Director Choi": [
+   "es-AR-TomasNeural",
+   "+0Hz"
+  ],
+  "Joon": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "oficina-p5/00.jpg": [
+   [
+    0.3,
+    0.27,
+    0.88,
+    1
+   ]
+  ],
+  "oficina-p2/01.jpg": [
+   [
+    0.1,
+    0.34,
+    0.5,
+    1
+   ],
+   [
+    0.55,
+    0.3,
+    0.98,
+    1
+   ]
+  ],
+  "oficina-p8/10.jpg": [
+   [
+    0.58,
+    0.36,
+    0.78,
+    0.95
+   ]
+  ],
+  "oficina-p7/11.jpg": [
+   [
+    0,
+    0.25,
+    0.37,
+    1
+   ],
+   [
+    0.73,
+    0.19,
+    1,
+    0.95
+   ]
+  ],
+  "oficina-p7/05.jpg": [
+   [
+    0.38,
+    0.37,
+    0.75,
+    0.95
+   ],
+   [
+    0.6,
+    0.14,
+    1,
+    0.85
+   ]
+  ],
+  "oficina-p5/06.jpg": [
+   [
+    0,
+    0.27,
+    0.32,
+    1
+   ],
+   [
+    0.3,
+    0.23,
+    0.75,
+    1
+   ],
+   [
+    0.65,
+    0.27,
+    1,
+    1
+   ]
+  ],
+  "oficina-p7/10.jpg": [
+   [
+    0,
+    0.36,
+    0.6,
+    0.95
+   ],
+   [
+    0.77,
+    0.31,
+    1,
+    1
+   ]
+  ],
+  "oficina-p5/11.jpg": [
+   [
+    0.15,
+    0.13,
+    0.92,
+    0.7
+   ]
+  ],
+  "oficina-p6/01.jpg": [
+   [
+    0.12,
+    0.28,
+    0.55,
+    1
+   ],
+   [
+    0.68,
+    0.38,
+    0.93,
+    0.65
+   ]
+  ],
+  "oficina-p8/01.jpg": [
+   [
+    0,
+    0.24,
+    0.45,
+    1
+   ],
+   [
+    0.53,
+    0.29,
+    1,
+    1
+   ]
+  ],
+  "oficina-p2/00.jpg": [
+   [
+    0.05,
+    0.26,
+    0.62,
+    1
+   ],
+   [
+    0.67,
+    0.24,
+    0.97,
+    0.98
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "oficina-p5/00.jpg",
+   "foco": [
+    0.53,
+    0.4,
+    1.4
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Tae-min",
+     "Yo también soy hijo del presidente. Y tengo la moneda para probarlo."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p2/01.jpg",
+   "foco": [
+    0.52,
+    0.48,
+    1.08
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Tae-min",
+     "Hola, hermano. ¿Me das la mitad de tu oficina?"
+    ],
+    [
+     "Do-hyun",
+     "Primero, enséñame la moneda."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p8/10.jpg",
+   "foco": [
+    0.6,
+    0.5,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "En la parte uno, Do-hyun encontró una carta: cuida a tu hermano."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p7/11.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Papá, ¿Tae-min es tu hijo?"
+    ],
+    [
+     "Presidente Lee",
+     "No. Pero esa moneda sí es de tu hermano. Se la robaron."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p7/05.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.1
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Ji-woo",
+     "¡Ya sé quién borró el apellido! Fue Tae-min. Desde esta computadora."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p5/06.jpg",
+   "foco": [
+    0.55,
+    0.48,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Do-hyun",
+     "¿A quién le robaste esa moneda?"
+    ],
+    [
+     "Tae-min",
+     "¡Me la dio mi papá! ¡El director Choi!"
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p5/06.jpg",
+   "foco": [
+    0.2,
+    0.42,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Director Choi",
+     "¡Cállate, inútil! ¡Íbamos a quedarnos con todo!"
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p7/10.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Director Choi",
+     "¡Tu hermano está en el piso tres, Do-hyun! ¡Y ni siquiera sabes cómo se llama!"
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p5/11.jpg",
+   "foco": [
+    0.55,
+    0.36,
+    1.35
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Do-hyun",
+     "El piso tres. Veintidós personas. Yo almorcé con todas."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p6/01.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Te acuerdas de esta escena? No mires a Tae-min. Mira atrás."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p6/01.jpg",
+   "foco": [
+    0.77,
+    0.49,
+    2.6
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "El de la camisa blanca. El que saca las copias."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p8/01.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Do-hyun",
+     "¿Tú eres mi hermano?"
+    ],
+    [
+     "Joon",
+     "Tardaste dos años en preguntarme el nombre."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p2/00.jpg",
+   "foco": [
+    0.52,
+    0.46,
+    1.08
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Joon",
+     "Aquí me gritaban todos los días. Y tú nunca volteaste."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p8/01.jpg",
+   "foco": [
+    0.24,
+    0.4,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Joon",
+     "Tú creciste con papá. Yo crecí con un recibo de la escuela."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p8/01.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.1
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Joon viene por amor, o por venganza? Comenta AMOR o VENGANZA, y sigue la página para la parte tres."
+    ]
+   ]
+  }
+ ]
+}

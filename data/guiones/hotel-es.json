@@ -1,0 +1,385 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Su esposo no la vio",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "limpiadora-p6/03.jpg": [
+   [
+    0.88,
+    0.43,
+    1,
+    0.52
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "Cuarto 1107",
+ "titulo": "Trabajo en un hotel… y mi esposo pidió un cuarto para dos.",
+ "texto_final": "¿LLAVE o PUERTA?",
+ "voces": {
+  "Soo-min": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Kyung-ho": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Botones": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Señorita": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Abogada": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "limpiadora-p6/00.jpg": [
+   [
+    0.3,
+    0.28,
+    0.85,
+    1
+   ]
+  ],
+  "limpiadora-p2/08.jpg": [
+   [
+    0.07,
+    0.28,
+    0.55,
+    1
+   ],
+   [
+    0.5,
+    0.28,
+    0.95,
+    1
+   ]
+  ],
+  "limpiadora-p5/02.jpg": [
+   [
+    0.03,
+    0.23,
+    0.55,
+    1
+   ],
+   [
+    0.55,
+    0.29,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p4/03.jpg": [
+   [
+    0.02,
+    0.21,
+    0.52,
+    0.98
+   ],
+   [
+    0.58,
+    0.25,
+    0.95,
+    1
+   ]
+  ],
+  "limpiadora-p4/12.jpg": [
+   [
+    0.15,
+    0.31,
+    0.42,
+    1
+   ],
+   [
+    0.6,
+    0.28,
+    0.92,
+    1
+   ]
+  ],
+  "limpiadora-p3/03.jpg": [
+   [
+    0.36,
+    0.3,
+    0.8,
+    0.96
+   ]
+  ],
+  "limpiadora-p6/03.jpg": [
+   [
+    0,
+    0.28,
+    0.45,
+    1
+   ],
+   [
+    0.55,
+    0.17,
+    0.9,
+    1
+   ]
+  ],
+  "limpiadora-p6/08.jpg": [
+   [
+    0.2,
+    0.26,
+    0.78,
+    0.8
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p6/00.jpg",
+   "foco": [
+    0.6,
+    0.42,
+    1.55
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Soo-min",
+     "Trabajo en la recepción de un hotel. Anoche, mi esposo pidió un cuarto para dos."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/00.jpg",
+   "foco": [
+    0.55,
+    0.5,
+    1.08
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Soo-min",
+     "No me vio. Yo estaba agachada, buscando una pluma."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/08.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Kyung-ho",
+     "Sube las maletas, joven. Y discreción. Mi esposa cree que estoy en Busan."
+    ],
+    [
+     "Botones",
+     "Sí, señor… claro que sí."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/02.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Botones",
+     "Señora Soo-min… el del cuarto once cero siete… ¿no es su esposo?"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/02.jpg",
+   "foco": [
+    0.73,
+    0.42,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Soo-min",
+     "Sí. Mándale la cena, yo la invito. Y pon esto debajo del plato."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/03.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Botones",
+     "Señorita, ¿está bien?"
+    ],
+    [
+     "Señorita",
+     "¡Había una foto de su boda! ¡A mí me dijo que era viudo!"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/12.jpg",
+   "foco": [
+    0.52,
+    0.48,
+    1.08
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Abogada",
+     "¿Estás segura? Son quince años de casados."
+    ],
+    [
+     "Soo-min",
+     "Quince años. Y a mí nunca me trajo a un hotel."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/03.jpg",
+   "foco": [
+    0.52,
+    0.48,
+    1.08
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Narrador",
+     "A las seis de la mañana, el botones bajó las maletas del señor. Directo a la calle."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/03.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Soo-min",
+     "Buenos días, señor. ¿Qué tal el clima en Busan?"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/03.jpg",
+   "foco": [
+    0.71,
+    0.28,
+    2.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Kyung-ho",
+     "¿Soo-min? ¿Tú… trabajas aquí?"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/00.jpg",
+   "foco": [
+    0.6,
+    0.36,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Soo-min",
+     "Hace tres años. Te lo dije dos veces."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/08.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.15
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Kyung-ho",
+     "Mi amor, te lo puedo explicar. Era una reunión de trabajo."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/00.jpg",
+   "foco": [
+    0.58,
+    0.44,
+    1.35
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Soo-min",
+     "Son una noche, dos cenas y un divorcio. ¿Paga con tarjeta o en efectivo?"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/08.jpg",
+   "foco": [
+    0.32,
+    0.42,
+    1.9
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Botones",
+     "¿Le ayudo con la maleta, señor?"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/00.jpg",
+   "foco": [
+    0.55,
+    0.5,
+    1.05
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú le dabas la llave de la casa, o la puerta? Comenta LLAVE o PUERTA, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}

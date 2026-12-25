@@ -1,0 +1,430 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Ella lo dejó por pobre",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "El mesero",
+ "titulo": "Hoy le serví la cena a la mujer que me dejó por pobre.",
+ "texto_final": "¿INVITAR o COBRAR?",
+ "voces": {
+  "Dae-ho": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Yu-na": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Señor Cha": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ],
+  "Gerente": [
+   "es-GT-AndresNeural",
+   "+0Hz"
+  ],
+  "Amiga": [
+   "es-PE-CamilaNeural",
+   "+0Hz"
+  ],
+  "Cajero": [
+   "es-CL-LorenzoNeural",
+   "+0Hz"
+  ],
+  "Clienta": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Mi-so": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "mesera-p1/00.jpg": [
+   [
+    0.08,
+    0.38,
+    0.52,
+    0.92
+   ],
+   [
+    0.48,
+    0.17,
+    0.95,
+    0.9
+   ]
+  ],
+  "mesera-p1/01.jpg": [
+   [
+    0.1,
+    0.19,
+    0.56,
+    0.75
+   ],
+   [
+    0.55,
+    0.39,
+    1,
+    0.75
+   ]
+  ],
+  "papa-p1/00.jpg": [
+   [
+    0.07,
+    0.2,
+    0.52,
+    0.75
+   ],
+   [
+    0.4,
+    0.37,
+    1,
+    0.78
+   ]
+  ],
+  "chofer-p2/10.jpg": [
+   [
+    0,
+    0.27,
+    0.5,
+    1
+   ],
+   [
+    0.55,
+    0.3,
+    1,
+    0.72
+   ]
+  ],
+  "mesera-p1/08.jpg": [
+   [
+    0,
+    0.24,
+    0.55,
+    0.82
+   ],
+   [
+    0.52,
+    0.3,
+    1,
+    0.78
+   ]
+  ],
+  "mesera-p2/02.jpg": [
+   [
+    0.05,
+    0.27,
+    0.5,
+    0.78
+   ],
+   [
+    0.54,
+    0.29,
+    1,
+    0.78
+   ]
+  ],
+  "chofer-p2/09.jpg": [
+   [
+    0.08,
+    0.36,
+    0.5,
+    1
+   ],
+   [
+    0.45,
+    0.32,
+    0.7,
+    0.8
+   ],
+   [
+    0.65,
+    0.26,
+    0.92,
+    1
+   ]
+  ],
+  "papa-p4/08.jpg": [
+   [
+    0.03,
+    0.36,
+    0.62,
+    0.94
+   ],
+   [
+    0.58,
+    0.23,
+    0.95,
+    0.92
+   ]
+  ],
+  "papa-p3/04.jpg": [
+   [
+    0.18,
+    0.24,
+    0.55,
+    0.9
+   ],
+   [
+    0.5,
+    0.28,
+    1,
+    0.9
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "mesera-p1/00.jpg",
+   "foco": [
+    0.36,
+    0.46,
+    1.8
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Dae-ho",
+     "Hoy le serví la cena a la mujer que me dejó por pobre."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/01.jpg",
+   "foco": [
+    0.52,
+    0.45,
+    1.1
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Amiga",
+     "Yu-na… ¿ese mesero no es tu ex?"
+    ],
+    [
+     "Yu-na",
+     "Sí. Mira hasta dónde llegó. Qué pena."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/00.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.08
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Dae-ho",
+     "Hace cinco años me dejó los papeles sobre la mesa."
+    ],
+    [
+     "Yu-na",
+     "No nací para contar monedas, Dae-ho."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/10.jpg",
+   "foco": [
+    0.55,
+    0.47,
+    1.08
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Señor Cha",
+     "¡Muchacho! Se me cayó la servilleta. Recógela… de rodillas."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/00.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Gerente",
+     "¡Hazlo! ¡El señor Cha es nuestro mejor cliente!"
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/00.jpg",
+   "foco": [
+    0.37,
+    0.44,
+    2.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Dae-ho",
+     "Con mucho gusto. ¿Van a querer postre?"
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/08.jpg",
+   "foco": [
+    0.52,
+    0.45,
+    1.08
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Cajero",
+     "Señor Cha, su tarjeta no pasa. Ninguna de las cuatro."
+    ],
+    [
+     "Señor Cha",
+     "¡Imposible! ¡Llame al dueño!"
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/02.jpg",
+   "foco": [
+    0.5,
+    0.47,
+    1.08
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Clienta",
+     "¿Al dueño? Pero si el dueño les sirvió la sopa."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p2/02.jpg",
+   "foco": [
+    0.78,
+    0.42,
+    2.0
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Yu-na",
+     "¿Dae-ho? ¿El… mesero?"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/09.jpg",
+   "foco": [
+    0.55,
+    0.5,
+    1.08
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Gerente",
+     "¡Perdóneme, señor Dae-ho! ¡Soy nuevo, no lo reconocí!"
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/09.jpg",
+   "foco": [
+    0.78,
+    0.38,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Dae-ho",
+     "Una noche al mes sirvo mesas. Para no olvidar de dónde vengo."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p2/09.jpg",
+   "foco": [
+    0.62,
+    0.42,
+    1.6
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Mi-so",
+     "¿Y ellos, mi amor? No tienen con qué pagar."
+    ],
+    [
+     "Dae-ho",
+     "La cena la invita el mesero."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/08.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Dae-ho",
+     "Mi esposa me dijo que sí cuando yo todavía lavaba platos."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/04.jpg",
+   "foco": [
+    0.52,
+    0.47,
+    1.1
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Dae-ho",
+     "Por eso, la mejor mesa siempre es para ella."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p3/04.jpg",
+   "foco": [
+    0.52,
+    0.4,
+    1.6
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú les invitabas la cena, o se la cobrabas? Comenta INVITAR o COBRAR, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}
