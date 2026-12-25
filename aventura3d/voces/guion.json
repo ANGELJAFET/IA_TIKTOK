@@ -1,0 +1,130 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "personajes": {
+  "lia": {
+   "voz": "Leda",
+   "edge": [
+    "es-HN-KarlaNeural",
+    "+12Hz",
+    "+6%"
+   ],
+   "estilo": "voz de una niña hondureña de doce años, curiosa, lista y dulce, español latinoamericano de Honduras; narra su propia aventura como si contara un secreto en voz baja a un amigo, con calma, asombro e intriga, cercana al micrófono y muy clara; ritmo ágil de cuento, sin arrastrar las palabras, con pausas cortas solo donde hay puntos suspensivos; crece la emoción cuando suben a la luna y al descubrir el secreto; imita a doña Berta con voz gruesa y regañona en su única frase; se maravilla en la palabra lejos; el final muy bajito, cómplice y misterioso; nada de tono de locutora; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "L1",
+     "En Comayagua, el cielo queda tan bajito... que hay que barrerlo. Ese es mi trabajo: yo barro el cielo."
+    ],
+    [
+     "L2",
+     "Quito las telarañas, sacudo las nubes, y les saco brillo a las estrellas."
+    ],
+    [
+     "L3",
+     "Aquí los globos nunca se pierden, y la ropa se cuelga de una nube."
+    ],
+    [
+     "L4",
+     "Lo pintó mi abuelo, antes de desaparecer. Y solo dejó una regla: la luna no se toca."
+    ],
+    [
+     "L5",
+     "Pero les confieso algo. Cada noche, cuando el reloj de la catedral da las doce, alguien toca detrás de la luna."
+    ],
+    [
+     "L6",
+     "Tres golpes. Siempre tres."
+    ],
+    [
+     "L7",
+     "Y cada noche hay una estrella menos. Antes eran cientos. Anoche conté nueve."
+    ],
+    [
+     "L8",
+     "Se lo dije a doña Berta, la guardiana del cielo. «¡Detrás de la luna no hay nada!», me dijo. Y me quitó la escalera."
+    ],
+    [
+     "L9",
+     "Así que mi gallo Domingo y yo juntamos todas las sillas del pueblo, tres mesas, una hamaca, y hasta la marimba. Domingo es un gallo raro: nunca en su vida ha cantado."
+    ],
+    [
+     "L10",
+     "Subimos por encima de las tejas, del campanario, de las nubes. Y toqué la luna. Se abrió... como una puerta."
+    ],
+    [
+     "L11",
+     "Detrás del cielo había otro mundo. Poleas, cuerdas, engranajes. Un tambor para los truenos. Una caja de peces que decía: Yoro. Y el sol era un farol, dormido debajo de una sábana."
+    ],
+    [
+     "L12",
+     "Cada estrella era un candil. Y el gas se estaba acabando."
+    ],
+    [
+     "L13",
+     "Entonces miré hacia abajo. En la espalda del cielo había letras, grandes como casas. Era la letra de mi abuelo."
+    ],
+    [
+     "L14",
+     "Solo nos había llegado la mitad de la regla. No era un fantasma. Era mi abuelo, avisando que el invierno ya se acabó."
+    ],
+    [
+     "L15",
+     "Abajo se apagó la última estrella. Corrí a oscuras hasta la última puerta. Y esta vez... toqué yo."
+    ],
+    [
+     "L16",
+     "Y abrí."
+    ],
+    [
+     "L17",
+     "Y vi algo que en mi pueblo no existe: lejos."
+    ],
+    [
+     "L18",
+     "Domingo miró el sol, el de verdad. Y por fin... cantó."
+    ],
+    [
+     "L19",
+     "Mi abuelo tenía la barba hasta las rodillas, y un martillo en la mano."
+    ],
+    [
+     "L20",
+     "Pero detrás de él vi algo más. El nuestro no era el único cielo. Había uno sobre Gracias. Uno sobre Choluteca. Uno sobre Antigua, uno sobre Suchitoto, uno sobre Granada."
+    ],
+    [
+     "L21",
+     "Y debajo de cada uno, un pueblo entero que no sabe que ya amaneció."
+    ],
+    [
+     "L22",
+     "Por eso ahora yo también tengo un martillo."
+    ],
+    [
+     "L23",
+     "Así que si esta noche oyes tres golpes en el techo... no tengas miedo. Ábreme."
+    ]
+   ]
+  },
+  "abuelo": {
+   "voz": "Algenib",
+   "edge": [
+    "es-HN-CarlosNeural",
+    "-18Hz",
+    "-12%"
+   ],
+   "estilo": "voz de un abuelo hondureño de ochenta años, ronca, tierna y pausada, español latinoamericano de Honduras; la primera frase es una carta para los niños de su pueblo, con cariño y un poco de tristeza; la segunda cansado, feliz y con humor, al ver por fin a su nieta; deja un silencio largo de dos segundos entre párrafos",
+   "lineas": [
+    [
+     "AB1",
+     "Afuera todo es hielo. Nevó hasta en Choluteca. Aquí les pinté un cielo. No toquen la luna... hasta que yo toque tres veces."
+    ],
+    [
+     "AB2",
+     "Llevo años tocando."
+    ]
+   ]
+  }
+ }
+}
