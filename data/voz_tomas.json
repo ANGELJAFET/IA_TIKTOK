@@ -2,22 +2,21 @@
  "voz": "Sulafat",
  "estilo": "voz de un personaje animado cálido y simpático que presenta algo útil a un amigo, español latinoamericano de Honduras, natural, como actriz de película animada, con energía, ritmo ágil y sin pausas largas, nada de tono de locutora",
  "modelos": [
+  "gemini-3.8-flash-tts",
   "gemini-3.1-flash-tts-preview"
  ],
  "tomas": [
   {
-   "id": "t1",
-   "texto": "¿Tienes un taller? Somos C y C Software.\n\n¡No salgas! Yo contesto.\n\nSoy un chatbot. Contesto tu Instagram y tu Messenger, a cualquier hora.\n\n¿Cambio de aceite? ¿Qué día? ¿A qué hora? ¡Anotado!\n\nCuando salgas, tú solo confirmas las citas.\n\n¿Lo quieres en tu taller? ¡Síguenos y escríbenos para probarlo!"
+   "id": "ws1",
+   "texto": "¿Te pasa esto en tu salón? Somos C y C Software.\n\n¡Tranquila! Yo contesto.\n\nSoy un chatbot. Contesto tu WhatsApp, tu Instagram y tu Messenger, a cualquier hora.\n\nPregunto el servicio, el día y la hora, y anoto la cita.\n\nTú solo la confirmas."
   },
   {
-   "id": "t2",
-   "texto": "¿Tienes un taller? Somos C y C Software.\n\n¡No salgas! Yo contesto.\n\nSoy un chatbot. Contesto tu Instagram y tu Messenger, a cualquier hora.\n\n¿Cambio de aceite? ¿Qué día? ¿A qué hora? ¡Anotado!\n\nCuando salgas, tú solo confirmas las citas.\n\n¿Lo quieres en tu taller? ¡Síguenos y escríbenos para probarlo!"
+   "id": "ws2",
+   "texto": "¿Te pasa esto en tu salón? Somos C y C Software.\n\n¡Tranquila! Yo contesto.\n\nSoy un chatbot. Contesto tu WhatsApp, tu Instagram y tu Messenger, a cualquier hora.\n\nPregunto el servicio, el día y la hora, y anoto la cita.\n\nTú solo la confirmas."
   },
   {
-   "id": "m1",
-   "voz": "Algenib",
-   "estilo": "voz de un mecánico de barrio, grandote, bonachón y cómico, hablando desde debajo de un carro, español latinoamericano de Honduras, natural, como actor de película animada en una escena de comedia, ritmo ágil, nada de tono de locutor ni de anuncio",
-   "texto": "¡Tres mensajes! ¡Y yo aquí debajo del carro!\n\n¡Ay, mi cabeza!\n\n¡Tres citas! ¡Qué bárbara!"
+   "id": "wt1",
+   "texto": "¿Tienes un taller? Somos C y C Software.\n\n¡No salgas! Yo contesto.\n\nSoy un chatbot. Contesto tu WhatsApp, tu Instagram y tu Messenger, a cualquier hora.\n\n¿Cambio de aceite? ¿Qué día? ¿A qué hora? ¡Anotado!\n\nCuando salgas, tú solo confirmas las citas."
   }
  ]
 }
