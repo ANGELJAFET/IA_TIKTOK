@@ -1,0 +1,19 @@
+0.0 3.0  Me llamó mi mamá llorando, pidiendo dinero.
+3.0 5.0  Lo raro es que iba sentada a mi lado.
+6.0 11.0  Hijo, tuve una emergencia, más dame 5.000 lempiras.
+11.0 13.0  Mamá, usted me está llamando.
+13.0 16.0  Yo, si tengo las manos llenas de mango.
+17.0 19.0  Le copiaron la voz, doña.
+19.0 22.0  A una IA le bastan unos segundos de audio.
+22.0 24.0  ¿Y de dónde lo sacaron?
+24.0 26.0  De sus videos cantando.
+26.0 28.0  Hay 32.
+31.0 33.0  Hijo, ponte un suéter.
+33.0 35.0  ¿Esa soy yo?
+35.0 37.0  ¿Y cómo sé cuál es la verdadera?
+37.0 39.0  Cuelga y llámala tú al número de siempre.
+39.0 42.0  Y tengan una palabra clave, que solo sepa la familia.
+44.0 46.0  ¿Palabra clave?
+46.0 49.0  ¡Chancleta, ya está la comida!
+50.0 51.0  Es ella.
+51.0 53.0  Sí, pero ya toca cambiar la palabra.
