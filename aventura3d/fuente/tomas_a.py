@@ -55,7 +55,7 @@ def _(d):
 def _(d):
     n0=(L0[0]-1.35,L0[1]+.15); g,do,E,L,H=barre(tele=False,do=False,nubes=[(n0[0],n0[1],1.0,.85)]+NUB[1:]); N=[o for o in D.objects if o.name.startswith('Nube') and o.type=='EMPTY'][0]; K=Cam(); ts=(.28,.72); B=bocanada((n0[0]+.45,n0[1]-.25,H-.95),ts,12,e=.2); P_=polvo((n0[0]+.3,n0[1]-.2,H-1.1),60,ts)
     def an(t):
-        a=sum(pul(t,q-.02,q+.02,.16,.18) for q in ts); fin=V((n0[0]+1.05-.55*a,n0[1]-.32,H-.62-.12*a)); escobazo(g,E,fin,fin-V((L[0]-.62,L[1]-.75,H-1.62)),m1=1.5,m2=1.2); vida(g,t); g.boc(1.1,.8,.08); g.tor.rotation_euler=(R(-4),R(-14*a),0); x=golpes(t,ts,7,7); N.rotation_euler=(0,R(7*x),R(3*x)); N.scale=(1-.08*x,1,1+.10*x); B(t); P_(t); K.va(t/d,((L[0]-1.0,L[1]-4.1,H-1.35),(L[0]-.62,L[1],H-1.15),38),((L[0]-1.0,L[1]-3.8,H-1.3),(L[0]-.62,L[1],H-1.12),38),t=t,mano=.012)
+        a=sum(pul(t,q-.02,q+.02,.16,.18) for q in ts); fin=V((L[0]-.62-.34*a,L[1]-.55,H-.60-.12*a)); escobazo(g,E,fin,fin-V((L[0]-.30,L[1]-.62,H-1.50)),m1=1.42,m2=1.12); vida(g,t); g.boc(1.1,.8,.08); g.tor.rotation_euler=(R(-4),R(-14*a),0); x=golpes(t,ts,7,7); N.rotation_euler=(0,R(7*x),R(3*x)); N.scale=(1-.08*x,1,1+.10*x); B(t); P_(t); K.va(t/d,((L[0]-1.0,L[1]-4.1,H-1.35),(L[0]-.62,L[1],H-1.15),38),((L[0]-1.0,L[1]-3.8,H-1.3),(L[0]-.62,L[1],H-1.12),38),t=t,mano=.012)
     an.ex=.1; return an
 @toma('T06')
 def _(d):
@@ -82,7 +82,7 @@ def _(d):
 @toma('T08')
 def _(d):
     nx,ny=(.3,-1.0); dia([(nx,ny,1.15,1.0)]+NUB,True); H=zc(nx,ny); K=Cam(); a,b=V((nx-1.15,ny-.15,H-1.45)),V((nx+.95,ny-.15,H-1.45)); q=vac('Rop'); ropa(a,b,q,3); [tubo('Cg',[p,p+V((0,.1,.35))],.012,mat('Hilo','#c9a46a',.8),nu=5) for p in(a,b)]
-    g=vecino(3,nx+.95,ny-.55,H-3.05,38,1.12,falda=tela('FaC','cuadros.png')); escalera((nx+1.0,ny-1.7,0),(nx+.95,ny-.1,H-1.7),.6); T_=[o for o in D.objects if o.name.startswith('Tela')]; pz=bl('Pinza',(0,0,0),(.03,.03,.09),madera('MadE','#c08548'),None,.006)
+    g=vecino(1,nx+.95,ny-.55,H-3.05,38,1.12,falda=tela('FaR','rayas2.png')); escalera((nx+1.0,ny-1.7,0),(nx+.95,ny-.1,H-1.7),.6); T_=[o for o in D.objects if o.name.startswith('Tela')]; pz=bl('Pinza',(0,0,0),(.03,.03,.09),madera('MadE','#c08548'),None,.006)
     def an(t):
         for i,o in enumerate(T_): o.rotation_euler[0]=R(8*sn(t*3.2+i*.9)+4)
         u=.5+.5*sn(t*5); p=V((nx+.60,ny-.24,H-1.50+.05*u)); bpy.context.view_layer.update(); iv=g.tor.matrix_world.inverted(); g.mano(-1,iv@p,(-1,-.3,-.4)); g.mano(1,iv@(p+V((.22,-.05,.02))),(1,-.3,-.5)); pz.location=p+V((.0,-.03,.05)); g.cab.rotation_euler=(R(-14),0,R(-4)); g.mira(-.2,.5); vida(g,t,2); g.boc(1.1,.3,.07); K.va(t/d,((nx+.0,ny-5.0,H-1.95),(nx+.34,ny,H-1.50),34),((nx+.2,ny-4.6,H-1.85),(nx+.36,ny,H-1.46),34),t=t,mano=.012)
@@ -168,7 +168,7 @@ def _(d):
 def _(d):
     E_=[(.0,-2.0),(-.9,-1.0),(.95,-.7),(-1.9,.4),(.1,.9),(1.9,1.0),(-.9,2.2),(2.6,3.0)]; noche(E_); K=Cam(); S=[lib._M['Est0']]; o=[q for q in D.objects if q.name.startswith('Estr')][0]; pl=[q for q in D.objects if q.name.startswith('Pt') and q.type=='LIGHT'][0]; H=zc(0,-2); o.scale=(1.5,)*3; c=V((0,-2.0,H-.42)); td=1.55; B=bocanada(tuple(c+V((0,-.1,.12))),(td,),6,'#8d8aa0',.10,vel=.15,sube=.6)
     def an(t):
-        f=1 if t<.7 else (.25+.75*(sn(t*37)>-.2)) if t<td else 0; emi(S[0],9*f); pl.data.energy=14*f*1.6; o.rotation_euler=(0,R(6*sn(t*2)),0); B(t); K.va(t/d,((-1.0,-5.4,H-1.15),(.10,-1.6,H-.60),38),((-.55,-4.5,H-1.0),(.05,-1.7,H-.52),41),tuple(c),2.4,t=t,mano=.008)
+        f=1 if t<.7 else (.25+.75*(sn(t*17)>-.2)) if t<td else 0; emi(S[0],9*f); pl.data.energy=14*f*1.6; o.rotation_euler=(0,R(6*sn(t*2)),0); B(t); K.va(t/d,((-1.0,-5.4,H-1.15),(.10,-1.6,H-.60),38),((-.55,-4.5,H-1.0),(.05,-1.7,H-.52),41),tuple(c),2.4,t=t,mano=.008)
     an.ex=.3; return an
 @toma('T16')
 def _(d):

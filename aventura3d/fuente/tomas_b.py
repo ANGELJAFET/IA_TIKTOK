@@ -28,9 +28,9 @@ def _(d):
 @toma('T29')
 def _(d):
     A=atico(maq=False); K=Cam(); X,Y=-6.5,1.0; z=zt(X,Y); g,cu=tambor(None,(X,Y,z),1.45); H=z+1.45*1.21; dm=Domingo(); dm.root.scale=(1.2,)*3; l=lia(); l.root.location=(X+1.95,Y-.5,z); l.root.rotation_euler[2]=R(-62); tg=voz('T29')[0][1]-.02; P_=polvo((X,Y,H+.02),60,(tg,),esp=.55,cae=3.2,c='#efdcb4',r0=(.012,.03)); fl=punto((X-1,Y-3,H+2.5),0,'#cfe0ff',.4); ry=mat('RayoE','#fff2b0',.5,em=14); rz=poly('Ry',[(0,1.2),(.42,1.2),(.18,.55),(.46,.55),(-.22,-.9),(.02,.1),(-.26,.1)],.05,ry,None,(X-1.0,Y+1.2,-60),b=.01)
-    punto((X+1.0,Y-2.4,H+1.0),80,'#ffcf98',.5)
+    punto((X+1.0,Y-2.4,H+1.0),80,'#ffcf98',.5); tz=vac('Trap',(X+.05,Y-.1,H+6)); bl('TrT',(0,0,-4.14),(.75,.32,.06),madera(),tz,.015); [tubo('TrC',[(q,0,-4.12),(q,0,3)],.018,mat('Hilo','#c9a46a',.8),tz,nu=7) for q in(-.33,.33)]
     def an(t):
-        A(t); u=min(1,max(0,(t-(tg-.75))/.75)); dm.root.location=(X+.05-.0*u,Y-.1,H+1.9*(1-u*u)); q=t-tg; b=golpes(t,(tg,),9,5); cu.scale=(1,1,1); cu.location[2]=1.16-.05*b; g.scale=(1.45*(1+.03*b),1.45*(1+.03*b),1.45*(1-.05*b)); 
+        tz.rotation_euler=(R(5*sn((t-tg+.75)*6)) if t>tg-.75 else 0,0,0); A(t); u=min(1,max(0,(t-(tg-.75))/.75)); dm.root.location=(X+.05-.0*u,Y-.1,H+1.9*(1-u*u)); q=t-tg; b=golpes(t,(tg,),9,5); cu.scale=(1,1,1); cu.location[2]=1.16-.05*b; g.scale=(1.45*(1+.03*b),1.45*(1+.03*b),1.45*(1-.05*b)); 
         if q>0: dm.root.location[2]=H+.42*abs(sn(q*7))*math.exp(-q*2.5)
         dm.root.rotation_euler[2]=R(-18); palas(dm,75*(1-ss(tg,tg+.25,t))+20*abs(b)); gvida(dm,t); dm.cu.scale=(1+.10*abs(b),1+.10*abs(b),1-.14*abs(b)); fl.data.energy=2200*max(0,1-q*6) if q>=0 else 0; rz.location[2]=H+1.6 if 0<=q<.16 else -60; P_(t); vida(l,t); a=ss(tg-.35,tg-.05,t)
         for s in(-1,1): l.mano(s,V((s*.30,-.10,.10)).lerp(V((s*.40,-.06,.80)),a),(s,.2,.1))
@@ -188,7 +188,7 @@ def _(d):
     for i,g in enumerate(P_): f=farolito(g,1,(.30,-.38,.10),14); ve.append([q for q in f.children if q.type=='LIGHT'][0]); g.mano(1,(.30,-.36,.26)); g.root.rotation_euler[2]=R(10*sn(i*2.4))
     td=voz('T46')[0][1]-.35; W=lib.S.world.node_tree.nodes['Background'].inputs[1]; L_=[q for q in D.objects if q.type=='LIGHT' and q.data.type=='SUN'][0]; e0=L_.data.energy; w0=W.default_value; lu=lib._M.get('LuzN'); hu=lib._M.get('HuecoN'); ci=lib._M['CieloTrue'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength']; c0=ci.default_value; B=bocanada((-.6,-3.05,H-.25),(td,),6,'#8d8aa0',.12,vel=.15,sube=.5)
     def an(t):
-        f=1 if t<td-.6 else (.25+.75*(sn(t*41)>-.1)) if t<td else 0; emi(S[0][0],9*f); S[0][1].data.energy=60*f; k=1-.72*ss(td,td+.25,t); W.default_value=w0*k; L_.data.energy=e0*k; ci.default_value=c0*(1-.75*ss(td,td+.25,t)); emi(hu,2.2*(1-ss(td,td+.3,t))); B(t)
+        f=1 if t<td-.6 else (.25+.75*(sn(t*17)>-.1)) if t<td else 0; emi(S[0][0],9*f); S[0][1].data.energy=60*f; k=1-.72*ss(td,td+.25,t); W.default_value=w0*k; L_.data.energy=e0*k; ci.default_value=c0*(1-.75*ss(td,td+.25,t)); emi(hu,2.2*(1-ss(td,td+.3,t))); B(t)
         for i,g in enumerate(P_): vida(g,t,i); a=ss(td+.05,td+.35,t); g.cab.rotation_euler=(R(-34+10*a),0,R(10*sn(i*2+t))); g.mira(0,.9); g.cejas(.5,-.9*a); g.boc(.2-a,.3+.5*a,.05)
         K.va(ss(td-.05,d+.2,t),((.5,-7.0,H-.70),(-.15,-1.2,H-3.2),24),((.35,-6.8,H-1.8),(-.1,-1.0,H-6.4),24),(-.4,-2.6,H-2.5),8,t=t,mano=.01)
     an.ex=.45; return an
@@ -217,7 +217,10 @@ def ultima():
 def _(d):
     g,h,z,fu=ultima(); K=Cam(); l=lia(); dm=Domingo(); e=.30; bl('Cj',(-.1,0,.15+.17),(.9,.7,.62),madera('MadCa','#b9834e'),None,.03); l.root.location=(-.1,0,.64); l.root.rotation_euler[2]=R(20); dm.root.location=(.95,-.15,0); dm.root.rotation_euler[2]=R(-50); dm.root.scale=(1.1,)*3; farolito(l,1,(.34,-.20,-.06),26); v=voz('T48')[0][1]; A=[v+.20,v+.58,v+.96]; B=[A[2]+.95,A[2]+1.33,A[2]+1.71]; P1=polvo((-.42,-.12,z-.05),26,A,esp=.10,cae=2,c='#a8977c'); P2=polvo((-.1,0,z-.05),80,B,esp=.55,cae=2,c='#d9cbb0'); punto((-1.5,-2.0,1.9),30,'#ffcf98',.4); lb=punto((0,-.2,z-.25),0,'#ffe9b8',.4)
     def an(t):
-        x=sum(pul(t,q-.02,q+.02,.11,.13) for q in A); y=sum(pul(t,q-.01,q+.03,.02,.16) for q in B); l.mano(-1,V((-.34,-.16,.52)).lerp(V((-.36,-.12,1.02)),max(x,.25*ss(.2,.8,t))),(-1,.3,0)); l.mano(1,(.34,-.20,.12)); a=ss(B[0]-.02,B[0]+.12,t); vida(l,t); l.cab.rotation_euler=(R(-26-4*a+4*y),0,R(6)); l.mira(-.1,.9); l.cejas(.4+.8*a,-.6); l.boc(-.2+1.4*ss(B[1],B[2]+.2,t),.1+.9*a,.05+.02*a); gvida(dm,t); dm.cab.rotation_euler=(R(-34),0,0); dm.mira(0,.9); palas(dm,50*y); P1(t); P2(t); emi(fu,3+9*y); lb.data.energy=60*y; h.rotation_euler[0]=R(-.7*y); u=t/d; K.va(u,((-1.0,-4.6,1.0),(.10,0,1.45),30),((-.55,-3.4,1.05),(.02,0,1.62),32),(-.1,-.2,1.75),3.6,t=t,mano=.008)
+        x=sum(pul(t,q-.02,q+.02,.11,.13) for q in A); y=sum(pul(t,q-.01,q+.03,.02,.16) for q in B); l.mano(-1,V((-.34,-.16,.52)).lerp(V((-.36,-.12,1.02)),max(x,.25*ss(.2,.8,t))),(-1,.3,0)); l.mano(1,(.34,-.20,.12)); a=ss(B[0]-.02,B[0]+.12,t); vida(l,t); l.cab.rotation_euler=(R(-26-4*a+4*y),0,R(6)); l.mira(-.1,.9); l.cejas(.4+.8*a,-.6); l.boc(-.2+1.4*ss(B[1],B[2]+.2,t),.1+.9*a,.05+.02*a); gvida(dm,t); dm.cab.rotation_euler=(R(-34),0,0); dm.mira(0,.9); palas(dm,50*y); P1(t); P2(t); emi(fu,3+9*y); lb.data.energy=60*y; h.rotation_euler[0]=R(-.7*y); u=t/d
+        if A[2]+.30<t<B[0]-.10: w=(t-A[2]-.30)/max(.1,B[0]-A[2]-.40); l.boc(-.1,.05,.05); l.cab.rotation_euler=(R(-15),0,R(8)); K.va(w,((-.75,-1.75,1.55),(-.10,0,1.60),42),((-.68,-1.62,1.56),(-.10,0,1.62),42),(-.15,-.35,1.65),4.5,t=t,mano=.006)
+        elif t<A[2]+.31: K.va(t/(A[2]+.3),((-1.0,-4.6,1.0),(.10,0,1.45),30),((-.80,-4.0,1.02),(.06,0,1.52),31),(-.1,-.2,1.75),3.6,t=t,mano=.008)
+        else: K.va((t-B[0]+.1)/(d-B[0]+.1),((-.62,-3.5,1.0),(.05,0,1.62),30),((-.45,-3.0,1.05),(.02,0,1.70),31),(-.1,-.2,1.75),3.6,t=t,mano=.010)
     an.ex=.6; return an
 @toma('T49')
 def _(d):
@@ -348,13 +351,13 @@ def cuarto():
     fo=vac('Foco',(-.95,-.25,z)); tubo('Fc',[(0,0,0),(0,0,-.45)],.012,mat('Neg','#26302f',.5),fo,nu=6); esfera('Fb',(0,0,-.53),(.055,.055,.075),mat('Bulbo','#e9e4d4',.15,coat=1),fo,nu=18,nv=12); return h,z,fo
 @toma('T63')
 def _(d):
-    h,z,fo=cuarto(); K=Cam(); ts=tocs('T63',.22,.42); P_=polvo((0,0,z-.03),90,ts,esp=.42,cae=.9,c='#cfd2d4',r0=(.004,.012)); bl('Cob',(0,-1.5,.45),(1.9,1.4,.30),mat('Cobi','#fff',.9,img=T+'flores.png',esc=(1.5,1.5)),None,.12)
+    h,z,fo=cuarto(); K=Cam(); ts=tocs('T63',.22,.42); P_=polvo((0,0,z-.03),90,ts,esp=.42,cae=.9,c='#cfd2d4',r0=(.004,.012)); bl('Cob',(0,-1.6,.08),(1.9,1.4,.30),mat('Cobi','#fff',.9,img=T+'flores.png',esc=(1.5,1.5)),None,.12)
     def an(t):
         x=golpes(t,ts,15,10); h.location[2]=z+.018*x; h.rotation_euler[0]=R(-.8*x); fo.rotation_euler=(R(3*sn(t*2)+7*golpes(t,ts,3,2.2)),R(4*sn(t*1.6)),0); P_(t); s=.012*x; K.va(t/d,((.05,-1.55,.55),(.02,.30,z),20),((.03+s,-1.15,.62+s),(0,.12,z),22),(0,0,z),6,t=t,mano=.010)
     an.ex=.75; return an
 @toma('T64')
 def _(d):
-    h,z,fo=cuarto(); K=Cam(); l=lia(); dm=Domingo(); hm=martillo(None,1); v=voz('T64'); ci=mat('CielB','#ffc684',1,em=1.05); esfera('Afu',(0,0,z+9),8.6,ci,nu=32,nv=20).visible_shadow=False; lz=spot((.1,.25,z+3.4),(0,-.2,0),0,'#ffd28a',34,.3); fr=punto((0,-.7,z-.55),0,'#ffd9a8',.3); ry=rayo((0,0,z),(0,-.1,.6),.60,.95,'#ffd590',.2,'RayoC'); mk=[k for k in lib._M['RayoC'].node_tree.nodes if k.type=='MATH' and k.operation=='MULTIPLY'][0]; l.root.rotation_mode='XYZ'
+    h,z,fo=cuarto(); K=Cam(); l=lia(); dm=Domingo(); hm=martillo(None,1); v=voz('T64'); ci=mat('CielB','#ffc684',1,em=1.05); esfera('Afu',(0,0,z+11),8.6,ci,nu=32,nv=20).visible_shadow=False; lz=spot((.1,.25,z+3.4),(0,-.2,0),0,'#ffd28a',34,.3); fr=punto((0,-.7,z-.55),0,'#ffd9a8',.3); ry=rayo((0,0,z),(0,-.1,.6),.60,.95,'#ffd590',.2,'RayoC'); mk=[k for k in lib._M['RayoC'].node_tree.nodes if k.type=='MATH' and k.operation=='MULTIPLY'][0]; l.root.rotation_mode='XYZ'
     def an(t):
         a=ss(.0,.42,t); h.rotation_euler[0]=R(118*a); lz.data.energy=900*a; fr.data.energy=26*a; mk.inputs[1].default_value=.20*a; u=ss(.28,.75,t); w=ss(v[1][0]-.1,v[1][0]+.15,t); q=ss(v[1][1]+.45,v[1][1]+.75,t)
         l.root.location=(.0,1.16-.10*u+.55*(1-u),z+.62-.44*u+.012*sn(t*2.5)); l.root.rotation_euler=(R(84),0,0); vida(l,t,1.6); l.cab.rotation_euler=(R(-4+4*w),R(7*sn(t*1.6)+9*q),R(4*sn(t*1.3))); l.boc(1.3,.75*pul(t,v[0][0]+.0,v[0][1],.1)*0,.09); l.cejas(.6+.5*w,.0); l.mira(0,.1); wi=pul(t,v[1][1]+.70,v[1][1]+.86,.07,.09); l.ojos[1][1].scale=(1+.15*wi,1,max(.08,1-wi))
