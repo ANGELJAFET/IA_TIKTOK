@@ -22,6 +22,6 @@ jobs:
           cd guia3d/fuente
           RES=$(jq -r .res ../render.json); export EX=$(jq -r .extra ../render.json); jq -r '.tomas[]' ../render.json > /tmp/t
           for v in 1 2 3; do xargs -P2 -I{} sh -c "timeout 20000 python tomas.py {} ../../cuadros/{} --res $RES --parte ${{ matrix.i }}/20 $EX 2>&1 | grep -E 'CUADRO|Error|line'" < /tmp/t && break; done || true
-          ls ../../cuadros | wc -l
+          N=$(find ../../cuadros -name "[0-9]*.png" | wc -l); echo cuadros $N; test $N -gt 0
       - uses: actions/upload-artifact@v4
         with: {name: "c${{ matrix.i }}", path: cuadros, retention-days: 3, compression-level: 0}
