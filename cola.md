@@ -14,16 +14,16 @@ Se hace en orden: 1, 1b, 2, 3, 4. Cada trabajo empieza cuando el anterior dice T
 - rama de clips: hora-clips (subir los de la v4 en lugar de los A15 y A16 que ya están; conviene subirlos en grupos de unas 10 tomas, conforme salgan)
 - clips esperados: 50
 
-## 1b. La hora que nos falta: dos tomas (12 minutos)
+## 1b. La hora que nos falta: diez tomas (cerca de una hora)
 - estado: lista
 - cuándo: apenas termine el trabajo 1 (50 clips) y ANTES del trabajo 2
-- zip: https://raw.githubusercontent.com/ANGELJAFET/IA_TIKTOK/211c148bc2178bf6afd43ab199ee32f509277e47/hora-v5.zip
-- sha256: 12f734970b4b719351b5a6ca7206298e3e646e429d998442c93c27dda443607c
-- carpeta: hora (completa; contra la v4 solo cambia tomas_c.py)
-- tomas a repetir: A21, A45. Antes de arrancar se borran solo hora\clips\A21.mp4 y hora\clips\A45.mp4, y sus carpetas de cuadros si existen
+- zip: https://raw.githubusercontent.com/ANGELJAFET/IA_TIKTOK/c6276e0cd9fd4f45f1911b565cc6965bd3137638/hora-v6.zip
+- sha256: 4f64111f2edfb90f59a10db6bc37a58c21acc2e5c11fc3a53c2b8ea895fa63be
+- carpeta: hora (completa; contra la v4 solo cambian tomas_c.py y elenco3.py)
+- tomas a repetir: A21, A30, A35, A38, A39, A40, A43, A45, A49, A50. Antes de arrancar se borran solo los clips hora\clips\<toma>.mp4 de esas diez y sus carpetas de cuadros si existen
 - arranque: igual que el trabajo 1
-- cuadros: 136 en 2 tomas
-- rama de clips: hora-clips (reemplazar A21 y A45)
+- cuadros: 533 en 10 tomas
+- rama de clips: hora-clips (reemplazar esas diez; sirve subirlas en dos grupos)
 - clips esperados: 50
 
 ## 2. La sombra sin dueño
