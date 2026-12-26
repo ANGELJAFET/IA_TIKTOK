@@ -30,8 +30,8 @@ Se hace en orden: 1, 2, 3, 4. Cada trabajo empieza cuando el anterior dice TERMI
 
 ## 4. Si mientes, flotas
 - estado: lista
-- zip: https://raw.githubusercontent.com/ANGELJAFET/IA_TIKTOK/037a0bf764ba3f3ed4b8b2ab5620109212e17982/mientes-v2.zip
-- sha256: 11708ec9b06cdd2c43c30042031b11c0eb34c7414791727d749c18d7b91f241a
+- zip: https://raw.githubusercontent.com/ANGELJAFET/IA_TIKTOK/a5a5689ecea6d3fa1ccfbd03a4943191ac1ad865/mientes-v3.zip
+- sha256: 2c2b7d1a3bc49ca26b94a25143a39e6cfa01999c00448460c5d7f9a231d85870
 - carpeta: mientes (queda en videos-3d\mientes al descomprimir; no toca hora ni sombra)
 - tomas a repetir: ninguna
 - arranque: igual que el trabajo 1, con -WorkingDirectory "$b\mientes"
