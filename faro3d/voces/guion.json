@@ -1,0 +1,438 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "personajes": {
+  "marina_a": {
+   "voz": "Leda",
+   "edge": [
+    "es-MX-DaliaNeural",
+    "+18Hz",
+    "+0%"
+   ],
+   "estilo": "voz de una niña latinoamericana de doce años, español neutro, serena y valiente; cuenta un secreto en voz baja, muy cerca del micrófono, con misterio y cariño, sin prisa pero sin arrastrar, dicción muy clara; nada de tono de locutora; \"Sí. Apagarlo.\" seca y segura; \"Ni el de mi mamá\" más bajito, con un nudo en la garganta; las rarezas de la isla con curiosidad de niña; \"tapa la luz y llora\" muy suave, con pena; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "a1",
+     "Mi trabajo es apagar el faro cuando viene un barco."
+    ],
+    [
+     "a2",
+     "Sí. Apagarlo."
+    ],
+    [
+     "a3",
+     "Doce años. Y ningún barco nos ha encontrado."
+    ],
+    [
+     "a4",
+     "Ni el de mi mamá."
+    ],
+    [
+     "a5",
+     "Vivo en una isla que no sale en los mapas."
+    ],
+    [
+     "a6",
+     "En la orilla hay un barco partido. Mi abuelo dice que fueron las piedras."
+    ],
+    [
+     "a7",
+     "Somos mi abuelo y yo. Nadie más."
+    ],
+    [
+     "a8",
+     "Él tiene una sola regla: si viene un barco, la luz se tapa."
+    ],
+    [
+     "a9",
+     "Una vez le pregunté por qué."
+    ],
+    [
+     "a10",
+     "Al otro año le volví a preguntar."
+    ],
+    [
+     "a11",
+     "Es una isla rara. Aquí nunca hay peces. Ni gaviotas."
+    ],
+    [
+     "a12",
+     "El pozo echa neblina. Un rato sí..."
+    ],
+    [
+     "a13",
+     "y un rato no. Siempre igual."
+    ],
+    [
+     "a14",
+     "El faro no tiene foco. Ni cable. Nunca le hemos echado aceite."
+    ],
+    [
+     "a15",
+     "Y en la playa del sur hay unas piedras blancas, en fila."
+    ],
+    [
+     "a16",
+     "Mi abuelo no me deja bañarme ahí."
+    ],
+    [
+     "a17",
+     "Algunas noches, la isla tiembla."
+    ],
+    [
+     "a18",
+     "Tarareo la canción de mi mamá. Y se le pasa."
+    ],
+    [
+     "a19",
+     "De mi mamá solo tengo eso. Una canción... y una foto."
+    ],
+    [
+     "a20",
+     "Se fue en un bote a buscar ayuda, cuando yo era bebé. Y no volvió."
+    ],
+    [
+     "a21",
+     "Mi abuelo no habla de ella. Pero cada vez que pasa un barco... tapa la luz y llora."
+    ]
+   ]
+  },
+  "marina_b": {
+   "voz": "Leda",
+   "edge": [
+    "es-MX-DaliaNeural",
+    "+18Hz",
+    "+0%"
+   ],
+   "estilo": "voz de una niña latinoamericana de doce años, español neutro, serena y valiente; cuenta un secreto en voz baja, muy cerca del micrófono, con misterio y cariño, sin prisa pero sin arrastrar, dicción muy clara; nada de tono de locutora; intriga que va creciendo: el cuaderno es un descubrimiento; \"Era la letra de mi mamá\" conmovida; \"¿Y si es ella?\" con esperanza y miedo; \"no la tapé\" con decisión; desde \"el pozo dejó de echar neblina\" con miedo contenido; \"Abuelo... ¿qué es eso?\" asustada, casi susurrando; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "b1",
+     "Un día le encontré un cuaderno."
+    ],
+    [
+     "b2",
+     "Cada noche dibuja las estrellas."
+    ],
+    [
+     "b3",
+     "Y cada noche están en otro lugar."
+    ],
+    [
+     "b4",
+     "Las estrellas no se mueven así."
+    ],
+    [
+     "b5",
+     "Nos movíamos nosotros. Mi isla flota. Eso pensé yo."
+    ],
+    [
+     "b6",
+     "Por eso mi mamá no vuelve. Nos busca en un lugar donde ya no estamos."
+    ],
+    [
+     "b7",
+     "Al otro día, el mar trajo una botella."
+    ],
+    [
+     "b8",
+     "Era la letra de mi mamá."
+    ],
+    [
+     "b9",
+     "Esa noche pasó un barco. Uno chiquito. Solo."
+    ],
+    [
+     "b10",
+     "¿Y si es ella?"
+    ],
+    [
+     "b11",
+     "Por primera vez en doce años... no la tapé."
+    ],
+    [
+     "b12",
+     "El barco dobló hacia nosotros."
+    ],
+    [
+     "b13",
+     "Alguien levantó una lámpara."
+    ],
+    [
+     "b14",
+     "Y entonces... el pozo dejó de echar neblina."
+    ],
+    [
+     "b15",
+     "En la playa del sur, las piedras se levantaron."
+    ],
+    [
+     "b16",
+     "Abuelo... ¿qué es eso?"
+    ],
+    [
+     "b17",
+     "Eran más altas que la casa. Y el barco quedó en medio."
+    ],
+    [
+     "b18",
+     "El agua corría para adentro. Y el barco, con ella."
+    ],
+    [
+     "b19",
+     "La tapa se trabó."
+    ],
+    [
+     "b20",
+     "La isla tembló. Como todas las noches."
+    ]
+   ]
+  },
+  "marina_c": {
+   "voz": "Leda",
+   "edge": [
+    "es-MX-DaliaNeural",
+    "+18Hz",
+    "+0%"
+   ],
+   "estilo": "voz de una niña latinoamericana de doce años, español neutro, serena y valiente; cuenta un secreto en voz baja, muy cerca del micrófono, con misterio y cariño, sin prisa pero sin arrastrar, dicción muy clara; nada de tono de locutora; aquí se descubre todo: \"se abrió un ojo\" en un susurro de asombro; \"Mi isla... no era una isla\" muy despacio; \"Los pescaba\" grave y seco; \"era ella\" con ternura; \"Más bajito, mamá. Se acaba de dormir\" susurrando y sonriendo, a punto de llorar de alegría; el final con misterio, casi una advertencia de cuento; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "c1",
+     "Y yo hice lo único que sé hacer cuando tiembla."
+    ],
+    [
+     "c2",
+     "Y en la loma donde juego desde chiquita..."
+    ],
+    [
+     "c3",
+     "se abrió un ojo."
+    ],
+    [
+     "c4",
+     "No eran piedras. No era una loma."
+    ],
+    [
+     "c5",
+     "Mi isla... no era una isla."
+    ],
+    [
+     "c6",
+     "En lo más hondo del mar vive un pez que lleva una luz en la cabeza."
+    ],
+    [
+     "c7",
+     "No es para ver. Es para que los demás se acerquen."
+    ],
+    [
+     "c8",
+     "Nuestro faro no guiaba a los barcos."
+    ],
+    [
+     "c9",
+     "Los pescaba."
+    ],
+    [
+     "c10",
+     "Doce años creí que me cantaba a mí. La que no se podía dormir... era ella."
+    ],
+    [
+     "c11",
+     "Entonces, desde el barco, alguien me contestó."
+    ],
+    [
+     "c12",
+     "Era la otra mitad de la canción. La que yo no me sabía."
+    ],
+    [
+     "c13",
+     "Más bajito, mamá. Se acaba de dormir."
+    ],
+    [
+     "c14",
+     "Nos fuimos antes de que amaneciera."
+    ],
+    [
+     "c15",
+     "Ahora tengo otro trabajo."
+    ],
+    [
+     "c16",
+     "Porque esa noche, desde el barco, vi otro faro."
+    ],
+    [
+     "c17",
+     "Y otro. Y otro."
+    ],
+    [
+     "c18",
+     "Ninguno sale en los mapas."
+    ],
+    [
+     "c19",
+     "Así que si una noche, en el mar, ve una luz... no se acerque."
+    ],
+    [
+     "c20",
+     "A menos que oiga a alguien tarareando."
+    ]
+   ]
+  },
+  "marinab_a": {
+   "voz": "Autonoe",
+   "edge": [
+    "es-MX-DaliaNeural",
+    "+18Hz",
+    "+0%"
+   ],
+   "estilo": "voz de una niña latinoamericana de doce años, español neutro, serena y valiente; cuenta un secreto en voz baja, muy cerca del micrófono, con misterio y cariño, sin prisa pero sin arrastrar, dicción muy clara; nada de tono de locutora; \"Sí. Apagarlo.\" seca y segura; \"Ni el de mi mamá\" más bajito, con un nudo en la garganta; las rarezas de la isla con curiosidad de niña; \"tapa la luz y llora\" muy suave, con pena; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "a1",
+     "Mi trabajo es apagar el faro cuando viene un barco."
+    ],
+    [
+     "a2",
+     "Sí. Apagarlo."
+    ],
+    [
+     "a3",
+     "Doce años. Y ningún barco nos ha encontrado."
+    ],
+    [
+     "a4",
+     "Ni el de mi mamá."
+    ],
+    [
+     "a5",
+     "Vivo en una isla que no sale en los mapas."
+    ],
+    [
+     "a6",
+     "En la orilla hay un barco partido. Mi abuelo dice que fueron las piedras."
+    ],
+    [
+     "a7",
+     "Somos mi abuelo y yo. Nadie más."
+    ],
+    [
+     "a8",
+     "Él tiene una sola regla: si viene un barco, la luz se tapa."
+    ],
+    [
+     "a9",
+     "Una vez le pregunté por qué."
+    ],
+    [
+     "a10",
+     "Al otro año le volví a preguntar."
+    ],
+    [
+     "a11",
+     "Es una isla rara. Aquí nunca hay peces. Ni gaviotas."
+    ],
+    [
+     "a12",
+     "El pozo echa neblina. Un rato sí..."
+    ],
+    [
+     "a13",
+     "y un rato no. Siempre igual."
+    ],
+    [
+     "a14",
+     "El faro no tiene foco. Ni cable. Nunca le hemos echado aceite."
+    ],
+    [
+     "a15",
+     "Y en la playa del sur hay unas piedras blancas, en fila."
+    ],
+    [
+     "a16",
+     "Mi abuelo no me deja bañarme ahí."
+    ],
+    [
+     "a17",
+     "Algunas noches, la isla tiembla."
+    ],
+    [
+     "a18",
+     "Tarareo la canción de mi mamá. Y se le pasa."
+    ],
+    [
+     "a19",
+     "De mi mamá solo tengo eso. Una canción... y una foto."
+    ],
+    [
+     "a20",
+     "Se fue en un bote a buscar ayuda, cuando yo era bebé. Y no volvió."
+    ],
+    [
+     "a21",
+     "Mi abuelo no habla de ella. Pero cada vez que pasa un barco... tapa la luz y llora."
+    ]
+   ]
+  },
+  "simon": {
+   "voz": "Algenib",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "-16Hz",
+    "-8%"
+   ],
+   "estilo": "voz de un abuelo latinoamericano de setenta años, farero, ronca, honda y cálida, español neutro; hombre de pocas palabras que guarda un secreto: \"Porque sí\" cortante; \"Porque sí, Marina\" más cansado y con cariño; \"¡Tapa la luz, Marina!\" gritado, con urgencia; \"Siempre es ella\" y \"es ella\" roto por dentro, casi sin voz; \"Por eso la tapo\" muy bajito; \"Así llegamos nosotros\" confesando; nada de tono de locutor; deja un silencio de dos segundos entre párrafos",
+   "lineas": [
+    [
+     "s1",
+     "Porque sí."
+    ],
+    [
+     "s2",
+     "Porque sí, Marina."
+    ],
+    [
+     "s3",
+     "¡Tapa la luz, Marina!"
+    ],
+    [
+     "s4",
+     "Siempre es ella."
+    ],
+    [
+     "s5",
+     "Cada barco que pasa... es ella."
+    ],
+    [
+     "s6",
+     "Por eso la tapo."
+    ],
+    [
+     "s7",
+     "Así llegamos nosotros. Hace doce años."
+    ]
+   ]
+  },
+  "mama": {
+   "voz": "Sulafat",
+   "edge": [
+    "es-MX-DaliaNeural",
+    "-6Hz",
+    "-6%"
+   ],
+   "estilo": "voz de una mujer latinoamericana de treinta y ocho años, madre, cálida, un poco ronca de cansancio y de mar, español neutro; la primera es una carta leída en voz baja, con amor y urgencia contenida; la segunda, conmovida, con una sonrisa y lágrimas, casi un susurro; nada de tono de locutora; deja un silencio de dos segundos entre párrafos",
+   "lineas": [
+    [
+     "m1",
+     "Marina: nunca dejé de buscarte. Enciende el faro."
+    ],
+    [
+     "m2",
+     "Qué grande estás."
+    ]
+   ]
+  }
+ }
+}
