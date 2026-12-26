@@ -5,7 +5,7 @@ def cam(loc,al,lens=30,f=None,ap=2.8,roll=0):
     if f: c.dof.use_dof=True; c.dof.focus_distance=(V(f)-V(loc)).length; c.dof.aperture_fstop=ap
     return o
 def listo(sal,w,h,n,ex=0,look='AgX - Medium High Contrast'):
-    S=lib.S; S.render.engine='CYCLES'; c=S.cycles; c.device='CPU'; c.samples=n; c.use_adaptive_sampling=True; c.adaptive_threshold=.03; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.max_bounces=5; c.diffuse_bounces=3; c.glossy_bounces=2; c.transmission_bounces=2; c.caustics_reflective=c.caustics_refractive=False; c.sample_clamp_indirect=4
+    S=lib.S; S.render.engine='CYCLES'; c=S.cycles; c.device='CPU'; c.samples=n; c.use_adaptive_sampling=True; c.adaptive_threshold=.05; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.max_bounces=3; c.diffuse_bounces=2; c.glossy_bounces=1; c.transmission_bounces=2; c.caustics_reflective=c.caustics_refractive=False; c.sample_clamp_indirect=4
     S.render.resolution_x,S.render.resolution_y=w,h; S.render.resolution_percentage=100; S.view_settings.view_transform='AgX'; S.view_settings.look=look; S.view_settings.exposure=ex; S.render.filepath=os.path.abspath(sal); S.render.image_settings.file_format='PNG'
     import time; t=time.time(); bpy.ops.render.render(write_still=True); print('LISTO',sal,round(time.time()-t,1),flush=True)
 def spot(loc,al,e,c,ang=50,r=.3,mezcla=.6):

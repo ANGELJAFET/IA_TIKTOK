@@ -11,7 +11,7 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: S,{P},82,&H00FFFFFF,&H00FFFFFF,&H00140C08,&H90000000,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: S,{P},102,&H00FFFFFF,&H00FFFFFF,&H00140C08,&H90000000,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
 Style: T,Lilita One,82,&H00FFFFFF,&H00FFFFFF,&H00201410,&H90000000,0,0,0,0,100,100,1,0,1,8,4,5,50,50,0,1
 
 [Events]
@@ -33,7 +33,7 @@ for q,a,b,tx,id_ in TI['frases']:
             u=p[0] if k else t0; v=g[k+1][0] if k+1<len(g) else t1
             if v-u<.02: continue
             t=' '.join((r'{\c&H3CD4FF&}'+x[2]+r'{\c&HFFFFFF&}') if j==k else x[2] for j,x in enumerate(g)); pop=r'\fscx90\fscy90\t(0,90,\fscx100\fscy100)' if k==0 else ''
-            L.append(f"Dialogue: 0,{ts(u)},{ts(v)},S,,0,0,0,,{{\\pos(540,{1000 if id_=='A01' else Y}){pop}}}{t}")
+            L.append(f"Dialogue: 0,{ts(u)},{ts(v)},S,,0,0,0,,{{\\pos(540,{1010 if id_=='A01' else Y}){pop}}}{t}")
 fin=lambda t:next(f[2] for f in TI['frases'] if f[3].startswith(t)); X={i:(a/24,b/24) for i,a,b in TI['tomas']}
 def tit(a,b,y,fs,tx,ex='\\fad(0,180)',an=''): L.append(f"Dialogue: 1,{ts(a)},{ts(b)},T,,0,0,0,,{{{an}\\pos(540,{y})\\fs{fs}{ex}}}{tx}")
 Am=r'{\c&H3CD4FF&}'; Bl=r'{\c&HFFFFFF&}'
