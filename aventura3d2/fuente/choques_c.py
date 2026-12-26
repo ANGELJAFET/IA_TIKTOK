@@ -1,0 +1,44 @@
+"""choques_c.py A01 ...: busca mallas que se atraviesan (personajes, manos, utilería y lugar)"""
+import sys
+from tomas_c import *
+from mathutils.bvhtree import BVHTree
+PISO=('Empedrado','TierraC','Lajas','SueloF','PisoN','PisoG','Polvo'); REGD=[]
+def grupo(o):
+    while o:
+        if o.type=='EMPTY' and o.name.split('.')[0] in RA: return o.name
+        o=o.parent
+RA=('Lia','Berta','Pan','Vec0','Vec1','Vec2','Vec3','Vec4','Domingo','ManoG','Paloma','Papel_','Bandeja','Broch','Goma')
+def mall(o,dg):
+    e=o.evaluated_get(dg); m=e.to_mesh(); n=len(m.vertices)
+    if not n or not len(m.polygons): e.to_mesh_clear(); return
+    c=np.empty(n*3,np.float32); m.vertices.foreach_get('co',c); M=np.array(o.matrix_world); c=c.reshape(-1,3)@M[:3,:3].T+M[:3,3]; m.calc_loop_triangles(); t=np.empty(len(m.loop_triangles)*3,np.int32); m.loop_triangles.foreach_get('vertices',t); e.to_mesh_clear(); return c,t.reshape(-1,3)
+for id_ in sys.argv[1:]:
+    limpiar(); random.seed(1); d=DU[id_]; an=REG[id_](d); tot={}; amb={}
+    for u in (.03,.2,.4,.6,.8,.97):
+        an(u*d); bpy.context.view_layer.update(); dg=bpy.context.evaluated_depsgraph_get(); G_={}; E=[]
+        for o in lib.S.collection.objects:
+            if o.type!='MESH' or o.hide_render: continue
+            n=o.name.split('.')[0]; g=grupo(o)
+            if n in PISO or n.startswith(('Mig','Gota','GoG')): continue
+            bb=np.array([o.matrix_world@V(q) for q in o.bound_box]); 
+            if bb[:,2].max()<-50 and n!='x': 
+                if g or not n.startswith(('Mesa','Pata')): continue
+            (G_.setdefault(g,[]) if g else E).append((n,o,bb.min(0),bb.max(0)))
+        B={g:(np.min([q[2] for q in L],0),np.max([q[3] for q in L],0)) for g,L in G_.items()}; ks=list(G_); H={}
+        def bv(o):
+            if o.name not in H: r=mall(o,dg); H[o.name]=BVHTree.FromPolygons(r[0].tolist(),r[1].tolist()) if r else None
+            return H[o.name]
+        def ch(A,Bq,ga,gb):
+            for n1,o1,a1,b1 in A:
+                for n2,o2,a2,b2 in Bq:
+                    if (a1>b2).any() or (a2>b1).any(): continue
+                    x,y=bv(o1),bv(o2)
+                    if x and y: P=x.overlap(y); 
+                    else: continue
+                    if len(P)>2: k=(ga.split('.')[0]+':'+n1,gb.split('.')[0]+':'+n2); q=tot.setdefault(k,[0,0]); q[0]+=1; q[1]=max(q[1],len(P))
+        for i,a in enumerate(ks):
+            for b in ks[i+1:]:
+                if (B[a][0]>B[b][1]).any() or (B[b][0]>B[a][1]).any(): continue
+                ch(G_[a],G_[b],a,b)
+            ch(G_[a],[q for q in E if not((q[2]>B[a][1]).any() or (B[a][0]>q[3]).any())],a,'lugar')
+    print('CHOQUE',id_,'limpia' if not tot else ' | '.join(f'{a} x {b} {n}/6 {m}' for (a,b),(n,m) in sorted(tot.items(),key=lambda q:-q[1][1])[:14]),flush=True)

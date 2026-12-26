@@ -1,0 +1,24 @@
+name: Aventura 3D 2 - oir la mezcla
+# Transcribe la mezcla final para comprobar que la voz se entiende sobre la música.
+on:
+  push:
+    branches: [aventura-3d-2]
+    paths: ["aventura3d2/mezcla.ogg", ".github/workflows/aventura3d2-oido.yml"]
+permissions: {contents: read}
+jobs:
+  oir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          which ffmpeg >/dev/null || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
+          pip install -q faster-whisper
+          ffmpeg -v error -y -i aventura3d2/mezcla.ogg -ar 16000 -ac 1 -f f32le m.raw
+          python - <<'P'
+          from faster_whisper import WhisperModel
+          import numpy as np
+          m=WhisperModel('medium',device='cpu',compute_type='int8')
+          s,_=m.transcribe(np.fromfile('m.raw',np.float32),language='es')
+          for x in s: print('OIDO',round(x.start,1),x.text,round(x.avg_logprob,2))
+          P
