@@ -8,7 +8,7 @@ permissions: {contents: write}
 jobs:
   voces:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,7 +20,7 @@ jobs:
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           cat > subir.sh <<'S'
-          cd out && rm -rf .git && git init -q && git checkout -q -b si-mientes-voz && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
-          git add . && git commit -qm "Voces de prueba" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" si-mientes-voz
+          cd out && rm -rf .git && git init -q && git checkout -q -b si-mientes-voz-h && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Voces de prueba" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" si-mientes-voz-h
           S
           bash subir.sh && python simientes/voces/oir.py out && bash subir.sh

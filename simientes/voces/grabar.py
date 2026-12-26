@@ -21,6 +21,9 @@ def pedir(modelo,texto,p):
     b=audio(json.load(urllib.request.urlopen(r,timeout=120)))
     if not b: raise RuntimeError("sin audio")
     return b
+import datetime,time
+_a=datetime.datetime.now(datetime.timezone.utc); _m=_a.replace(hour=8,minute=2,second=0); _q=(_m-_a).total_seconds()
+if _a.date()==datetime.date(2026,12,26) and 0<_q<45*60: print("espero el cupo gratis",round(_q)); time.sleep(_q)
 modelos=list(G["modelos"]); log={}
 for k in range(N):
     for n,p in G["personajes"].items():
