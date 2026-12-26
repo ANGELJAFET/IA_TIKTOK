@@ -1,0 +1,221 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "personajes": {
+  "teo": {
+   "voz": "Enceladus",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "+18Hz",
+    "+4%"
+   ],
+   "estilo": "voz de un muchacho de quince años que confiesa un secreto en voz baja, íntima, cerca del micrófono, con misterio y tristeza contenida, español latinoamericano centroamericano neutro, dicción muy clara, ritmo ágil de historia corta para el celular, sin exagerar; las preguntas suenan tímidas; '¡No! ¡Él me cuida a mí!' es un grito desesperado; 'Me estaba buscando' casi se quiebra; deja un silencio de un segundo y medio entre párrafos",
+   "lineas": [
+    [
+     "T1",
+     "Mi papá cazó al mismo monstruo durante quince años."
+    ],
+    [
+     "T2",
+     "Anoche lo encontró... en mi cuarto."
+    ],
+    [
+     "T3",
+     "Y el que tembló... fue él."
+    ],
+    [
+     "T4",
+     "En San Lucero, cuando cumples quince, tu sombra despierta."
+    ],
+    [
+     "T5",
+     "Se levanta del suelo, se vuelve un animal... y te cuida toda la vida."
+    ],
+    [
+     "T6",
+     "La de Vera es un venado."
+    ],
+    [
+     "T7",
+     "La de Bruno, un jaguar."
+    ],
+    [
+     "T8",
+     "La mía... nunca despertó."
+    ],
+    [
+     "T9",
+     "En el colegio me dicen el Apagado."
+    ],
+    [
+     "T10",
+     "Mi papá es el jefe de los cazadores. Atrapa sombras sin dueño."
+    ],
+    [
+     "T11",
+     "Sobre todo una: el Cadejo. La que destrozó media ciudad."
+    ],
+    [
+     "T12",
+     "En la cena casi no me mira. Solo apaga la lámpara que tengo detrás."
+    ],
+    [
+     "T13",
+     "Papá... ¿y si la mía no despierta?"
+    ],
+    [
+     "T14",
+     "Esa noche me fui debajo del puente, a llorar donde nadie me viera."
+    ],
+    [
+     "T15",
+     "Y algo... lloró conmigo."
+    ],
+    [
+     "T16",
+     "Era el Cadejo."
+    ],
+    [
+     "T17",
+     "Debí correr. Pero estaba temblando. Más que yo."
+    ],
+    [
+     "T18",
+     "Tenía un corte recto. Como de tijera."
+    ],
+    [
+     "T19",
+     "Y a mí me ardió la cicatriz del talón."
+    ],
+    [
+     "T20",
+     "¿Tienes hambre?"
+    ],
+    [
+     "T21",
+     "Lo escondí debajo de mi cama."
+    ],
+    [
+     "T22",
+     "No cabía."
+    ],
+    [
+     "T23",
+     "Comía pan dulce. Dormía a mis pies."
+    ],
+    [
+     "T24",
+     "Y lloraba si veía unas tijeras."
+    ],
+    [
+     "T25",
+     "Al tercer día, Bruno me esperó en el callejón."
+    ],
+    [
+     "T26",
+     "Y entonces... se apagaron las luces."
+    ],
+    [
+     "T27",
+     "No lo tocó. Solo se paró detrás de mí."
+    ],
+    [
+     "T28",
+     "Por primera vez, alguien me cuidaba."
+    ],
+    [
+     "T29",
+     "Pero Bruno habló."
+    ],
+    [
+     "T30",
+     "Y esa noche, mi papá subió con las tijeras de plata."
+    ],
+    [
+     "T31",
+     "¡No! ¡Él me cuida a mí!"
+    ],
+    [
+     "T32",
+     "Entonces lo vio bien. Y se le cayeron las tijeras."
+    ],
+    [
+     "T33",
+     "No estaba destruyendo la ciudad."
+    ],
+    [
+     "T34",
+     "Me estaba buscando."
+    ],
+    [
+     "T35",
+     "Se acostó a mis pies... y encajó."
+    ],
+    [
+     "T36",
+     "Y esa noche, todas las sombras de San Lucero... se arrodillaron."
+    ]
+   ]
+  },
+  "bruno": {
+   "voz": "Fenrir",
+   "edge": [
+    "es-HN-CarlosNeural",
+    "+14Hz",
+    "+8%"
+   ],
+   "estilo": "voz de un muchacho de dieciséis años, abusivo y burlón, seguro de sí mismo, español latinoamericano centroamericano neutro, dicción muy clara; las dos primeras gritadas en un pasillo para que todos se rían; la tercera en voz baja y amenazante; deja un silencio de dos segundos entre párrafos",
+   "lineas": [
+    [
+     "B1",
+     "¡Cuidado! ¡No le pisen la sombra!"
+    ],
+    [
+     "B2",
+     "Ah, no... ¡si está apagada!"
+    ],
+    [
+     "B3",
+     "Sin sombra... nadie te cuida."
+    ]
+   ]
+  },
+  "ismael": {
+   "voz": "Alnilam",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "-22Hz",
+    "-6%"
+   ],
+   "estilo": "voz grave de un padre de cincuenta años, seco y cansado, que esconde una culpa enorme, español latinoamericano centroamericano neutro, dicción muy clara; la primera cortante y fría; la segunda firme y baja; las tres siguientes temblando, con la voz rota, confesando; la última un susurro muy bajo y aterrado; deja un silencio de dos segundos entre párrafos",
+   "lineas": [
+    [
+     "I1",
+     "Mejor."
+    ],
+    [
+     "I2",
+     "Hijo... apártate."
+    ],
+    [
+     "I3",
+     "Esa sombra... es tuya."
+    ],
+    [
+     "I4",
+     "El día que naciste... ya venía despierta."
+    ],
+    [
+     "I5",
+     "Me dio miedo. Y te la corté."
+    ],
+    [
+     "I6",
+     "Por eso te la quité."
+    ]
+   ]
+  }
+ }
+}
