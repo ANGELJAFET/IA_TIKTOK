@@ -236,7 +236,7 @@ class Persona:
             gl.rotation_euler=(R(-mira[1]),0,R(mira[0])); up=40+lid[0]+mira[1]*.35; lo=-44+lid[1]+mira[1]*.15; c_=lo+3; up=up+(c_-up)*max(0,min(1,par)); up=max(up,c_)
             a.rotation_quaternion=Quaternion((0,1,0),R(lid[2]*s))@Quaternion((1,0,0),-R(up)); b.rotation_quaternion=Quaternion((1,0,0),-R(lo))
         for s,o,l in g.cejas:
-            o.location=l+V((0,0,ceja[0]+(ceja2 if s>0 else 0))); o.rotation_euler=(0,R(-ceja[1]*s),0)
+            d=min(g.c.get("ceja_max",9),ceja[0]+(ceja2 if s>0 else 0)); o.location=l+V((0,max(0,g.sup(l.x,l.z+d)-g.sup(l.x,l.z)),d)); o.rotation_euler=(0,R(-ceja[1]*s),0)
         g._boca(*boca)
         M=Matrix.Translation(V(root[:3]))@Matrix.Rotation(R(root[3]),4,'Z')@Matrix.Scale(e,4)@Matrix.Translation(V((0,0,.80+sube)))@Euler([R(q) for q in lean]).to_matrix().to_4x4(); g.M=M; g.MR=Matrix.Translation(V(root[:3]))@Matrix.Rotation(R(root[3]),4,'Z')@Matrix.Scale(e,4)
         for s,h in((-1,R_),(1,L_)): g._brazo(s,h or {},M,e,t)

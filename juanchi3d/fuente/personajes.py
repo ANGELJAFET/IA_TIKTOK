@@ -36,12 +36,12 @@ class Humano(Persona):
         return [une(L,'Man',g.piel,o,.0032,5)]
 def angel(flota=True):
     c=dict(piel='#c4875f',piel2='#925a3a',pelo='#1c120f',pelo_ro=.62,pelo_coat=.0,iris='#5a341a',iris2='#24120a',ancho=.180,fondo=.186,alto=.232,quijada=.055,menton=.030,cachete=.045,cuello=.064,nariz=(.027,.031,.025),nariz_c='#c07f58',rubor='#d9775f',
-        ojo_r=.054,ojo_x=.074,ojo_z=.014,ojo_alto=1.10,pest='#1a0f0c',ceja_w=.044,ceja_g=.0115,ceja_z=.094,boca_z=-.116,boca_w=.052,labio='#a86052',labio_g=.0046,
+        ojo_r=.054,ojo_x=.074,ojo_z=.014,ojo_alto=1.10,pest='#1a0f0c',ceja_w=.044,ceja_g=.0115,ceja_z=.090,ceja_max=.014,boca_z=-.116,boca_w=.052,labio='#a86052',labio_g=.0046,
         hombro=(.160,.0,.400),brazo=(.245,.235),brazo_r=(.060,.047,.036),mano_e=1.0,manos=tuple(FORMAS),
         torso=[(-.13,.160,.128,0),(-.11,.166,.134,-.002),(-.02,.158,.130,-.006),(.10,.152,.126,-.008),(.22,.160,.124,-.006),(.33,.170,.116,.004),(.405,.150,.100,.012),(.455,.100,.082,.012),(.485,.072,.070,.006)],
         ropa=lambda:mat('Camisa','#f0593a',.85,bump=.12,bumpe=170),manga='corta',puno=lambda:mat('CamisaB','#fff0d8',.85),pantalon=None,zapato=None)
     c['pantalon']=lambda:mat('PielAngel'); c['zapato']=lambda:mat('PielAngel'); g=Humano('Angel',c); pe=g.pelo; so=mat('CamisaB')
-    g.casco('Lados',lambda x,y,z:max(sm(-.045,.015,y)*sm(-.115,-.045,z),sm(-.098,-.070,y)*sm(-.030,.015,z),sm(.062,.086,z+.45*min(0,y+.09))),mat('LadoP','#241814',.85,bump=.6,bumpe=90),.012)
+    g.casco('Lados',lambda x,y,z:max(sm(-.045,.015,y)*sm(-.115,-.045,z),sm(-.098,-.070,y)*sm(-.030,.015,z),sm(.098,.118,z+.45*min(0,y+.09))),mat('LadoP','#241814',.85,bump=.6,bumpe=90),.012)
     # copete: mechones fundidos en una sola masa
     rg=random.Random(5); L=[g.casco('PeloB',lambda x,y,z:sm(.100,.155,z+.24*y+.0),pe,.026)]
     for fila,(y0,z0,n,l) in enumerate(((-.150,.172,7,1.1),(-.115,.196,7,1.2),(-.060,.224,7,1.1),(.005,.232,6,1.0),(.065,.218,5,.9),(.115,.170,5,.8))):
