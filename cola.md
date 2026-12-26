@@ -22,7 +22,7 @@ Se hace en orden: 1, 1b, 2, 3, 4. Cada trabajo empieza cuando el anterior dice T
 - carpeta: hora (completa; contra la v4 solo cambia tomas_c.py)
 - tomas a repetir: A21, A45. Antes de arrancar se borran solo hora\clips\A21.mp4 y hora\clips\A45.mp4, y sus carpetas de cuadros si existen
 - arranque: igual que el trabajo 1
-- cuadros: 137 en 2 tomas
+- cuadros: 136 en 2 tomas
 - rama de clips: hora-clips (reemplazar A21 y A45)
 - clips esperados: 50
 
