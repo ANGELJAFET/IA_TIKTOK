@@ -16,7 +16,7 @@ def _():
     return g
 @toma('S02')
 def _():
-    A,P=ANGEL(),PULPO(); w=pa('pulpo.')[0]-t0 if 0 else fr('Y la culpa')[2]-t0-.45
+    A,P=ANGEL(),PULPO(); w=pa('pulpo.')[0]-t0 if 0 else fr('Y la culpa')[2]-t0-.68
     def g(T,t,f):
         ap=K(t,(0,CAE(1)),(.30,P_((.30,.02,.40),(.55,.80,.15),(-.6,.3,-.5),'punta',(1,.1,-.7)),.30)); A.pon(T,(-.80,-.15,0,14),lean=mas(vivo(T,0,.8),(2,0,-4)),cab=mas(cab_h('angel',f,T),(0,3,-6)),mira=tuple(kf(t,(0,(10,0)),(.7,(18,0),.2))),par=parp(T,5),ceja=(.006,8),boca=hab('angel',f,.9,-.3),lid=(-10,4,-4),L_=ap,R_=CADERA(-1))
         s=ss(w-.15,w+.25,t); sal=pul(t,w+.35,9,.2)
@@ -84,7 +84,7 @@ def _():
         else: q=T*tau*.85; x=4.55+1.05*t; zc=cor(x); C.pon(T,(x,0,zc,90),lean=(2,1.5*sn(q),0),sube=.022+.012*abs(sn(q)),cab=(3,0,-46*pul(t,.55,1.25,.2)),mira=(-10*pul(t,.55,1.25,.2),0),par=pul(t,.95,1.02,.05),ceja=(0,10),lid=(-10,4,0),boca=(0,-.35,0,0),R_=ATRAS(-1),L_=ATRAS(1),pies=corre(q,.19,.055)); luces((x,0,1.2),-30,30,d=2.4)
         CK(t,(0,1,(5.35,-5.4,.62),(5.35,0,1.16),40,5.6,(5.35,0,1.2)),mano=.6)
     return g
-def montamoto(M,yy,rz,x=6.0): M.location=(x,yy,ZC+.052); M.scale=(1.18,)*3; M.rotation_euler=(0,0,R(rz)); return ZC+.03+.425
+def montamoto(M,yy,rz,x=6.0): M.location=(x,yy,ZC+.052); M.scale=(1.18,)*3; M.rotation_euler=(0,0,R(rz)); return ZC+.052+.430
 @toma('S12','S14')
 def _():
     A,C=ANGEL(),CHEPE(); M=cosa('moto',KA.mototaxi)
@@ -98,7 +98,7 @@ def _():
 def _():
     C=CHEPE(); M=cosa('moto',KA.mototaxi); w=fr('¿Para')[1]-t0
     def g(T,t,f):
-        yy=4+3.6*t; z=montamoto(M,yy,180)+.004*sn(T*37); b=.006*sn(T*23); u=ss(w-.50,w-.05,t); v=max(0,ss(w+.9,w+1.1,t)); C.pon(T,(6,yy+.13,z,180),lean=(6-2*u,0,42*u),sube=-.205+b,cab=mas(cab_h('chepe',f,T,2),(2*(1-u),0,92*u)),mira=(20*u,2),par=pul(t,w-.36,w-.24,.06),ceja=(.002+.012*v,8*(1-v)),ceja2=.008*v,lid=(-8,6,2),boca=hab('chepe',f,1,.35,.2),R_=P_((-.30,-.40,.14),(-.1,-.9,.1),(0,0,-1),'puno',(-1,.3,-.2)),L_=P_((.30,-.38,.12),(.1,-.9,.1),(0,0,-1),'puno',(1,.3,-.2)),pies={-1:((-.14,-.34,0),0),1:((.14,-.34,0),0)})
+        yy=4+3.6*t; z=montamoto(M,yy,180)+.004*sn(T*37); b=.006*sn(T*23); u=ss(w-.50,w-.05,t); v=max(0,ss(w+.9,w+1.1,t)); C.pon(T,(6,yy+.085,z,180),lean=(6-2*u,0,42*u),sube=-.205+b,cab=mas(cab_h('chepe',f,T,2),(2*(1-u),0,92*u)),mira=(20*u,2),par=pul(t,w-.36,w-.24,.06),ceja=(.002+.012*v,8*(1-v)),ceja2=.008*v,lid=(-8,6,2),boca=hab('chepe',f,1,.35,.2),R_=P_((-.30,-.40,.14),(-.1,-.9,.1),(0,0,-1),'puno',(-1,.3,-.2)),L_=P_((.30,-.38,.12),(.1,-.9,.1),(0,0,-1),'puno',(1,.3,-.2)),pies={-1:((-.14,-.34,0),0),1:((.14,-.34,0),0)})
         luces((6.1,yy+.13,z+1.3),28,22,d=1.1,alt=.35,s=.6,rel=.5,con=.4); CK(t,(0,1,(5.72,yy-1.12,z+1.36),(6.02,yy+.12,z+1.20),26,5.6,(6.05,yy+.0,z+1.32)),(w-.45,.45,(5.80,yy-.84,z+1.32),(6.04,yy+.12,z+1.25),30,5.6,(6.05,yy+.0,z+1.32)),(w+.85,.35,(5.86,yy-.67,z+1.34),(6.05,yy+.12,z+1.29),34,5.6,(6.05,yy+.0,z+1.32)),sh=.5)
     return g
 @toma('S24','S26')
