@@ -18,13 +18,13 @@ def pedir(modelo,texto,p):
     else:
         ruta,cu=f"models/{modelo}:generateContent",{"contents":[{"parts":[{"text":f"Lee en voz alta con este estilo: {p['estilo']}.\n\n{texto}"}]}],"generationConfig":{"responseModalities":["AUDIO"],"speechConfig":{"voiceConfig":{"prebuiltVoiceConfig":{"voiceName":p["voz"]}}}}}
     r=urllib.request.Request(URL+ruta,json.dumps(cu).encode(),{"Content-Type":"application/json","x-goog-api-key":CLAVE})
-    b=audio(json.load(urllib.request.urlopen(r,timeout=120)))
-    if not b: raise RuntimeError("sin audio")
+    j=json.load(urllib.request.urlopen(r,timeout=170)); b=audio(j)
+    if not b: raise RuntimeError("sin audio "+json.dumps(j)[:500])
     return b
 modelos=list(G["modelos"]); log={}
 for k in range(N):
     for n,p in G["personajes"].items():
-        for modelo in list(modelos)*3:
+        for modelo in list(modelos)*2:
             try:
                 b=pedir(modelo,"\n\n".join(t for _,t in p["lineas"]),p); f=sal/f"{n}_g{k}.wav"
                 if b[:4]==b"RIFF": f.write_bytes(b)
@@ -34,7 +34,7 @@ for k in range(N):
             except urllib.error.HTTPError as e:
                 m=e.read().decode(errors="replace"); print(n,modelo,e.code,m[:300],flush=True)
                 if e.code==429 and "per day" in m.lower() and modelo in modelos: modelos.remove(modelo)
-            except Exception as e: print(n,modelo,str(e)[:200],flush=True)
+            except Exception as e: print(n,modelo,str(e)[:600],flush=True)
 import edge_tts
 async def edge(t,v,f): await edge_tts.Communicate(t,v[0],pitch=v[1],rate=v[2]).save(str(f))
 for n,p in G["personajes"].items():
