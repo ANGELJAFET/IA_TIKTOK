@@ -1,0 +1,171 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "personajes": {
+  "sami": {
+   "voz": "Leda",
+   "edge": [
+    "es-BO-SofiaNeural",
+    "+14Hz",
+    "+4%"
+   ],
+   "estilo": "voz de una niña latinoamericana de diez años, tierna y tranquila, español neutro; cuenta un secreto en voz baja a un amigo, muy cerca del micrófono, con asombro y nostalgia, dicción muy clara; ritmo ágil de historia corta para el celular; las frases sobre el hermano que llora y sobre la mamá, más suaves y con un nudo en la garganta, sin sollozar; la última frase con ilusión, casi sonriendo; nada de tono de locutora; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "E01",
+     "Tengo un hermano."
+    ],
+    [
+     "E02",
+     "Pero solo cuando llueve."
+    ],
+    [
+     "E03",
+     "Vivo junto al desierto de sal más grande del mundo."
+    ],
+    [
+     "E05",
+     "Cuando llueve, se vuelve un espejo."
+    ],
+    [
+     "E06",
+     "Hay cielo arriba."
+    ],
+    [
+     "E07",
+     "Y cielo abajo."
+    ],
+    [
+     "E08",
+     "Mi mamá tiene una sola regla:"
+    ],
+    [
+     "E09",
+     "cuando hay agua, no se mira para abajo."
+    ],
+    [
+     "E10",
+     "Claro que miré."
+    ],
+    [
+     "E11",
+     "Mi reflejo iba de la mano de un niño."
+    ],
+    [
+     "E13",
+     "Volteé."
+    ],
+    [
+     "E14",
+     "A mi lado no había nadie."
+    ],
+    [
+     "E15",
+     "Volví cada tarde."
+    ],
+    [
+     "E16",
+     "Yo corría, él corría."
+    ],
+    [
+     "E17",
+     "Yo le enseñaba mi dibujo, y él ya tenía otro."
+    ],
+    [
+     "E19",
+     "En mi casa hay dos camas."
+    ],
+    [
+     "E20",
+     "Dos tazas."
+    ],
+    [
+     "E21",
+     "Mi mamá dice que son para las visitas."
+    ],
+    [
+     "E22",
+     "Nunca tenemos visitas."
+    ],
+    [
+     "E23",
+     "Pero el agua se estaba secando."
+    ],
+    [
+     "E24",
+     "Quedaba un charco."
+    ],
+    [
+     "E25",
+     "Y él estaba llorando."
+    ],
+    [
+     "E26",
+     "Escribió en la sal, al revés."
+    ],
+    [
+     "E27",
+     "Tardé en leerlo."
+    ],
+    [
+     "E28",
+     "Perdí a mi hermana."
+    ],
+    [
+     "E29",
+     "Solo la veo cuando llueve."
+    ],
+    [
+     "E30",
+     "En su lado también hay dos camas."
+    ],
+    [
+     "E31",
+     "Y la vacía... es la mía."
+    ],
+    [
+     "E32",
+     "Entonces llegó mi mamá."
+    ],
+    [
+     "E33",
+     "Y por primera vez, miró para abajo."
+    ],
+    [
+     "E35",
+     "Del otro lado, otra mamá se arrodilló."
+    ],
+    [
+     "E36",
+     "A cada una le faltaba uno."
+    ],
+    [
+     "E37",
+     "El charco se secó."
+    ],
+    [
+     "E38",
+     "Mi mamá no dijo nada."
+    ],
+    [
+     "E39",
+     "Pero esa noche... sirvió las dos tazas."
+    ],
+    [
+     "E40",
+     "Tengo un hermano."
+    ],
+    [
+     "E41",
+     "Y ya va a llover."
+    ],
+    [
+     "Z",
+     "Y ahora, silencio."
+    ]
+   ]
+  }
+ }
+}
