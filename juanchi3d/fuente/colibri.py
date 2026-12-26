@@ -40,14 +40,14 @@ class Colibri:
         for p in g.AL.values(): p.rotation_mode='XYZ'
     def sf(g,x,z): return -g.B*math.sqrt(max(0,1-(x/g.A)**2-(z/g.C_)**2))
     parche=Robot.parche
-    def pon(g,root=(0,0,0,0),lean=(0,0,0),cab=(0,0,0),mira=(0,0),par=0,lid=(0,0,0),ceja=(0,0),pico=0,vuela=0,t=0,f=None,amp=62,hz=9.7):
+    def pon(g,root=(0,0,0,0),lean=(0,0,0),cab=(0,0,0),mira=(0,0),par=0,lid=(0,0,0),ceja=(0,0),pico=0,vuela=0,t=0,f=None,amp=44,hz=9.7):
         g.root.location=root[:3]; g.root.rotation_euler=(0,0,R(root[3])); g.cu.rotation_euler=[R(q) for q in lean]; g.ca.rotation_euler=[R(q) for q in cab]; g.oj.pon(mira,par,lid); g.pb.rotation_euler=(R(1+15*pico),0,0)
         for s,o,l in g.cejas: o.location=l+V((0,0,ceja[0])); o.rotation_euler=(0,R(-(ceja[1]-14)*s),R(s*22))
         for o in g.PL.children: o.hide_render=bool(vuela)
         for s,p in g.AL.items():
             for o in p.children: o.hide_render=not vuela
             if vuela:
-                fr_=lambda T: (R(-10),R(-s*(14+amp*sn(tau*hz*T+.4))),R(s*10*cs(tau*hz*T+.4)))
+                fr_=lambda T: (R(-10),R(-s*(-12+amp*sn(tau*hz*T+.4))),R(s*10*cs(tau*hz*T+.4)))
                 if f is None: p.rotation_euler=fr_(t)
                 else:
                     if p.animation_data: p.animation_data_clear()
@@ -56,14 +56,16 @@ def _pierna_fina(g,s,q,M,e):
     T,z=g.pier[s]; (pie,pitch)=q; f=g.MR@V(pie); hip=M@V((s*.070,0,-.06)); to=f+(g.MR.to_3x3()@V((0,.012,.10))); fr=(g.MR.to_3x3()@V((0,-1,0))).normalized(); k=ik(hip,to,.35*e,.34*e,fr); T.pon([hip,(hip+k)/2,k,(k+to)/2,to],[.056*e,.054*e,.047*e,.045*e,.038*e]); z.location=f; z.scale=(e*.9,)*3; z.rotation_euler=(R(pitch),0,g.root.rotation_euler.z)
 def novia():
     """la novia: sale del molde de Karla, con otro pelo y otra ropa"""
-    import elenco; g=elenco.karla()
+    import elenco; elenco.FR=.124; g=elenco.karla()
     for o in list(lib.S.collection.objects):
-        if o.name.split('.')[0] in('Del','Tir','Lazo','Bols','ColaT','Liga'): D.objects.remove(o,do_unlink=True)
+        if o.name.split('.')[0] in('Del','Tir','Lazo','Bols','ColaT','Liga','Oreja','OrejaD'): D.objects.remove(o,do_unlink=True)
     b=D.materials['Blusa'].node_tree; I=b.nodes['Principled BSDF'].inputs['Base Color']; [b.links.remove(l) for l in list(I.links)]; I.default_value=lin('#f6f1e4'); D.materials['JeanK'].node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=lin('#d8433f'); D.materials['BlusaC'].node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=lin('#d8433f'); pe=g.pelo
     L=[]
     for i in range(15):
         a=R(-8+196*i/14); x=.158*cs(a); y=.035+.150*sn(a); k=.5+.5*sn(i*2.3); L.append(tubo('Suelto',[(x*.82,y*.86,.10),(x*1.06,y*1.08,.0),(x*1.12+.010*sn(i),y*1.12+.010,-.14),(x*1.10+.018*sn(i*1.7),y*1.10+.018,-.26),(x*.98,y*1.02,-.345-.03*k)],[.030,.040,.040,.033,.006],pe,g.h,nr=30,nu=12))
     une(L,'PeloSuelto',pe,g.h,.0055,4)
+    for s,o,l in g.cejas: l.y+=g.sup(l.x,l.z-.010)-g.sup(l.x,l.z); l.z-=.010
+    g.c['ceja_max']=.008
     fa=mat('FaldaN','#d8433f',.8,bump=.12,bumpe=110); loft('FaldaN',suaviza([(-.44,.262,.242,0),(-.40,.264,.244,0),(-.28,.232,.212,0),(-.16,.196,.172,0),(-.08,.170,.144,0),(-.01,.152,.128,0),(.01,.146,.122,0)],20),fa,g.pe,48,tapa=False); D.materials['JeanK'].node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=lin('#c58a63')
     g._pierna=lambda s,q,M,e:_pierna_fina(g,s,q,M,e)
     esfera('FlorN',(.120,-.075,.125),(.030,.020,.030),mat('FlorN','#ffd23c',.5),g.h); [esfera('FlorNp',(.120+.030*cs(a),-.086,.125+.030*sn(a)),(.018,.010,.018),mat('FlorNp','#ffffff',.6),g.h) for a in np.linspace(0,tau,5,False)]

@@ -17,9 +17,10 @@ def sombrero(g,p,banda='#4a2a1c'):
             for i in range(NU): a=(cara*NV+j)*w+i; f_=(a,a+1,a+1+w,a+w); F.append(f_[::-1] if not cara else f_)
     malla('Ala',v,F,pj2,h,uv); tubo('Orilla',[((W*.93+.150)*cs(b),(W*.93+.150)*sn(b)*1.05,.049*abs(cs(b))**2.2-.021*abs(sn(b))**2) for b in np.linspace(0,tau,40)],.005,mat('Orilla','#a97f45',.7),h,nr=80,nu=8)
     loft('Banda',[(.002,W*1.012,W*1.04,0),(.032,W*1.0,W*1.035,0)],mat('Banda',banda,.6),h,48,tapa=False); g.somb=h; return h
+FR=.098
 def chepe(joven=False,n='Chepe'):
     c=dict(piel='#b97a52' if not joven else '#bd7f56',piel2='#87502f',pelo='#e8e4dc' if not joven else '#1d1412',pelo_ro=.75,iris='#5b3518',ancho=.172,fondo=.185,alto=.235,quijada=.07,menton=.026,cachete=.03,cuello=.062,nariz=(.036,.042,.034),nariz_c='#b06a45' if not joven else '#b5754d',rubor='#c8664a',
-        ojo_r=.045,ojo_x=.070,ojo_z=.018,ojo_alto=1.08,ceja_w=.046,ceja_g=.016 if not joven else .012,ceja_z=.092,boca_z=-.122,boca_w=.048,labio='#8a4a38',mano_e=.98,brazo_r=(.052,.044,.034),hombro=(.160,.0,.395),brazo=(.245,.235),
+        ojo_r=.045,ojo_x=.070,ojo_z=.018,ojo_alto=1.08,ceja_w=.046,ceja_g=.016 if not joven else .012,ceja_z=.090,ceja_max=.013,boca_z=-.122,boca_w=.048,labio='#8a4a38',mano_e=.98,brazo_r=(.052,.044,.034),hombro=(.160,.0,.395),brazo=(.245,.235),
         torso=[(-.10,.140,.112,0),(-.02,.150,.125,-.008),(.08,.158,.138,-.016),(.20,.160,.132,-.008),(.32,.166,.120,.006),(.40,.150,.102,.014),(.455,.098,.082,.014),(.49,.066,.066,.006)],
         ropa=lambda:mat('Cuadros' if not joven else 'CamJ','#ffffff',.85,img='tex/cuadros.png' if not joven else 'tex/cuadros2.png',esc=(1,1),bump=.15,bumpe=120),puno=lambda:mat('PunoCh','#7a4a34',.8) if not joven else mat('PunoJ','#d8c8a4',.8),manga='larga',pantalon=lambda:mat('PantCh','#4d4437',.85,bump=.2,bumpe=90),zapato=lambda:mat('BotaCh','#4a3122',.6))
     g=Persona(n,c); ca=mat('Cana'+n,c['pelo'],.8,bump=.5,bumpe=70)
@@ -83,7 +84,7 @@ def karla():
         hombro=(.142,.0,.392),brazo=(.235,.225),brazo_r=(.043,.036,.027),mano_e=.86,torso=[(-.12,.160,.130,0),(-.04,.150,.122,0),(.08,.120,.100,0),(.18,.122,.106,-.006),(.28,.136,.118,-.012),(.37,.140,.098,.004),(.435,.088,.070,.010),(.49,.050,.050,.004)],
         ropa=lambda:mat('Blusa','#f3b73a',.8,bump=.12,bumpe=120),manga='corta',pantalon=lambda:mat('JeanK','#3f5f8c',.8,bump=.2,bumpe=120),zapato=lambda:mat('ZapK','#e9e4da',.5))
     g=Persona('Karla',c); pe=g.pelo
-    g.casco('PeloK',lambda x,y,z:max(sm(-.05,-.012,y)*sm(-.13,-.07,z),sm(.098,.135,z+.30*abs(x)-.0*y)),pe,.020)
+    g.casco('PeloK',lambda x,y,z:max(sm(-.05,-.012,y)*sm(-.13,-.07,z),sm(FR,FR+.037,z+.30*abs(x)-.0*y)),pe,.020)
     _hebras(g,'Fleco',[([(.02,g.sup(.02,.150)-.004,.178),(-.045,g.sup(-.045,.135)-.016,.150),(-.105,g.sup(-.105,.10)-.014,.105),(-.150,-.050,.045),(-.158,-.045,-.03)],[.016,.026,.026,.018,.004]),([(.015,g.sup(.02,.150)-.004,.180),(.065,g.sup(.065,.135)-.014,.152),(.118,g.sup(.118,.10)-.012,.108),(.155,-.045,.045),(.160,-.040,-.045)],[.016,.025,.024,.016,.004]),([(-.01,g.sup(0,.150)+.01,.192),(-.07,-.10,.180),(-.135,-.05,.125),(-.165,-.01,.05)],[.014,.024,.024,.008])],pe)
     g.cola=vac('Cola',(0,.165,.085),g.h); esfera('Liga',(0,.018,0),(.034,.024,.034),mat('Liga','#e2483d',.5),g.cola); tubo('ColaT',[(0,.02,0),(0,.085,.030),(.004,.125,-.055),(.0,.105,-.170),(.01,.075,-.265)],[.022,.046,.056,.044,.006],pe,g.cola,nr=26,nu=16)
     for s in(-1,1): esfera('Arete',(s*.170,-.0,-.088),(.010,.010,.013),mat('OroM','#eab13c',.2,metal=.95),g.h)
