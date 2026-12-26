@@ -16,13 +16,13 @@ Se hace en orden: 1, 2, 3, 4. Cada trabajo empieza cuando el anterior dice TERMI
 
 ## 2. La sombra sin dueño
 - estado: lista
-- zip: https://raw.githubusercontent.com/ANGELJAFET/IA_TIKTOK/2a8ae93b4351782d459b054c025a92d7a6a11dd6/sombra.zip
-- sha256: 2884ff0cd668e0b76ffe9bb41cbe2849e8a565873a5b37390062a514e5b87211
+- zip: https://raw.githubusercontent.com/ANGELJAFET/IA_TIKTOK/5ed44fd63884e988b6079214e439c19437a10725/sombra.zip
+- sha256: 72ebf8179a1b0c3cb4418ad9466ccfeb556717a98ac2f0f0f301fc0622f647ce
 - carpeta: sombra (queda en videos-3d\sombra al descomprimir; no toca hora)
 - tomas a repetir: ninguna
-- arranque: blender.exe -b --factory-startup -P dibujar.py, con carpeta de trabajo videos-3d\sombra, en proceso aparte y sin ventana
-- cuadros: 2929 en 75 tomas, 1080x1920, 12 muestras
-- rama de clips: sombra-clips (rama nueva; subir el contenido de sombra\clips y avance.txt)
+- arranque: igual que el trabajo 1, con -WorkingDirectory "$b\sombra"
+- cuadros: 2929 en 75 tomas, 1080x1920, 8 muestras
+- rama de clips: sombra-clips (rama nueva; subir el contenido de sombra\clips y avance.txt; conviene en grupos de unas 10 tomas, conforme salgan)
 - clips esperados: 75
 
 ## 3. El hermano del espejo
