@@ -5,7 +5,7 @@ S=limpiar(); lib.S=S
 import personajes,lugares,criatura,real; personajes.S=lugares.S=criatura.S=real.S=S
 from criatura import *; from real import *; from puente_real import *; from lugares_real import *; import lugares as LG
 arg=lambda n,d: sys.argv[sys.argv.index(n)+1] if n in sys.argv else d
-RAP='--rapido' in sys.argv; FPS=24; TI=json.load(open('tiempos.json')); TOMA=sys.argv[1]; F0,F1=next((a,b) for i,a,b in TI['tomas'] if i==TOMA); FR=TI['frases']
+RAP='--rapido' in sys.argv; FPS=24; TI=json.load(open('tiempos.json')); TOMA=sys.argv[1]; F0,F1=next(((a,b) for i,a,b in TI['tomas'] if i==TOMA),(0,1)); FR=TI['frases']; DATOS=TI['tomas']
 def fr(tx): return next(f for f in FR if f[3].startswith(tx))
 def pa(w,desde=0): return next(p for p in TI['palabras'] if p[2].lower().strip('¿?¡!.,…')==w and p[0]>=desde)
 def bo(q,f,k=1,s=0,asim=0): a=TI['boca'][q]; o,r=a[min(f,len(a)-1)]; return (min(1,o*k),s,r,asim)
@@ -77,7 +77,7 @@ def aves(n,cx,cy,cz,r,e,sem=1):
             g=random.Random(sem*10+i); a=t*.22*(1 if i%2 else .8)+g.uniform(0,6.28); c=V((cx+g.uniform(-9,9)+r*cs(a),cy+r*sn(a),cz+g.uniform(-3,4)+.8*sn(t*.5+i))); d=V((-sn(a),cs(a),0)); l=V((cs(a),sn(a),0)); al=.22+.30*sn(t*3+i*2)*max(0,sn(t*.7+i)); v=[c+d*.35*e,c+l*e*.8+V((0,0,al*e*.6))+d*.12*e,c+l*e*1.5+V((0,0,al*e))-d*.15*e,c-d*.30*e,c-l*e*1.5+V((0,0,al*e))-d*.15*e,c-l*e*.8+V((0,0,al*e*.6))+d*.12*e]; o.data.vertices.foreach_set('co',np.array([tuple(q) for q in v]).ravel()); o.data.update()
     return f
 antes=lambda t:None
-exec(open('escenas_mama.py').read())
+exec(open('escenas_j.py').read())
 # ---------- render ----------
 def principal():
     w,h,spp=[int(x) for x in arg('--res','810,1440,24').split(',')]; sal=sys.argv[2]; os.makedirs(sal,exist_ok=True)
@@ -86,7 +86,26 @@ def principal():
     elif '--paso' in sys.argv: n=int(arg('--paso','3')); L=list(range(F0,F1,n))
     else: k,n=map(int,arg('--parte','0/1').split('/')); L=list(range(F0,F1))[k::n]
     c=S.cycles; S.render.engine='CYCLES'; c.samples=spp; c.use_adaptive_sampling=True; c.adaptive_threshold=.03; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.max_bounces=5; c.diffuse_bounces=2; c.glossy_bounces=3; c.transparent_max_bounces=8; c.transmission_bounces=4; c.caustics_reflective=c.caustics_refractive=False; c.sample_clamp_indirect=4; c.seed=7
-    r=S.render; r.use_persistent_data=True; r.resolution_x,r.resolution_y,r.resolution_percentage=w,h,100; S.view_settings.view_transform='AgX'; S.view_settings.look='AgX - High Contrast'; S.view_settings.exposure=EX; r.image_settings.file_format='PNG'; r.fps=24
+    r=S.render; r.use_persistent_data=True; r.resolution_x,r.resolution_y,r.resolution_percentage=w,h,100; S.view_settings.view_transform='AgX'; S.view_settings.look='AgX - High Contrast'; S.view_settings.exposure=0; r.image_settings.file_format='PNG'; r.fps=24
+    if '--final' in sys.argv:   # todas las tomas de un lugar en un proceso, repartidas entre k/n equipos
+        k,n=map(int,arg('--parte','0/1').split('/')); TS=arg('--final','').split(','); LT=[(tid,f) for tid in TS for f in range(*next((a,b) for i,a,b in TI['tomas'] if i==tid),int(arg('--paso','1')))][k::n]; ya=None; EXTN='.jpg' if '--jpg' in sys.argv else '.png'
+        if EXTN=='.jpg': r.image_settings.file_format='JPEG'; r.image_settings.quality=90
+        for tid,f in LT:
+            p=os.path.abspath(f'{sal}/{tid}/{f:04d}{EXTN}'); os.makedirs(os.path.dirname(p),exist_ok=True)
+            if os.path.exists(p): continue
+            if tid!=ya: pon_toma(tid); S.view_settings.exposure=EXT[0]; ya=tid
+            S.frame_set(f); a=time.time(); pose(f); q=p[:-4]+'.tmp'+EXTN; r.filepath=q; bpy.ops.render.render(write_still=True); os.replace(q,p); print('CUADRO',tid,f,round(time.time()-a,1),flush=True)
+        return
+    if '--grupo' in sys.argv:   # borrador: varias tomas en un solo proceso
+        n=int(arg('--muestra','3'))
+        for tid in arg('--grupo','').split(','):
+            pon_toma(tid); a_,b_=next((a,b) for i,a,b in TI['tomas'] if i==tid); S.view_settings.exposure=EXT[0]
+            LL=[round(a_+(b_-1-a_)*(i+.5)/n) for i in range(n)] if '--paso' not in sys.argv else list(range(a_,b_,int(arg('--paso','6'))))
+            if '--choques' in sys.argv: import choques; choques.revisa(tid,LL,pose,PJ,S,CO); continue
+            for f in LL:
+                p=os.path.abspath(f'{sal}/{tid}_{f:04d}.png'); S.frame_set(f); a=time.time(); pose(f); r.filepath=p; bpy.ops.render.render(write_still=True); print('CUADRO',tid,f,round(time.time()-a,1),flush=True)
+        return
+    pon_toma(TOMA); S.view_settings.exposure=EXT[0]
     for f in L:
         p=os.path.abspath(f'{sal}/{f:04d}.png')
         if os.path.exists(p): continue

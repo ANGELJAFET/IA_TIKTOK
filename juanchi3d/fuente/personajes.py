@@ -11,7 +11,7 @@ def une(obs,n,m,p,vox=.0035,suav=6):
     r=malla(n,v,f,m,p); q=r.modifiers.new('r','REMESH'); q.mode='VOXEL'; q.voxel_size=vox; q.use_smooth_shade=True; s=r.modifiers.new('s','SMOOTH'); s.factor=.5; s.iterations=suav; return r
 # dedos: ángulos (nudillo, medio, punta) de índice a meñique y separación lateral
 FORMAS={'suelta':([(14,22,14),(20,26,16),(26,30,18),(32,34,20)],(1.0),'suelto'),'abierta':([(2,8,6),(4,9,6),(7,12,8),(10,16,10)],(3.2),'abierto'),'punta':([(2,4,3),(74,88,50),(78,90,50),(80,90,50)],(.6),'dentro'),
-        'puno':([(72,88,50),(76,90,50),(78,90,50),(80,90,50)],(.5),'dentro'),'toma':([(34,46,28),(38,48,28),(42,50,28),(46,50,28)],(1.0),'oposicion'),'uno':([(0,3,2),(74,88,50),(78,90,50),(80,90,50)],(.6),'dentro')}
+        'puno':([(72,88,50),(76,90,50),(78,90,50),(80,90,50)],(.5),'dentro'),'toma':([(34,46,28),(38,48,28),(42,50,28),(46,50,28)],(1.0),'oposicion'),'dos':([(0,3,2),(2,4,2),(76,88,50),(80,90,50)],(2.6),'dentro'),'uno':([(0,3,2),(74,88,50),(78,90,50),(80,90,50)],(.6),'dentro')}
 class Humano(Persona):
     def zapato(g,s):
         o=vac('Zap'); su=mat('Chan','#1f6fd0',.6); sb=mat('ChanB','#ffd23c',.5)
