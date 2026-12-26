@@ -11,161 +11,23 @@
     "+12Hz",
     "+6%"
    ],
-   "estilo": "voz de una niña centroamericana de doce años, curiosa, lista y dulce, español latinoamericano neutro; confiesa un secreto en voz baja a un amigo, cercana al micrófono, con intriga y dicción muy clara; ritmo ágil de historia corta para el celular, sin arrastrar las palabras, con pausas cortas solo donde hay puntos suspensivos; divertida al contar lo del bigote; asustada y casi susurrando cuando todo se queda quieto; '¡Suéltalo!' es un grito valiente; tierna cuando conoce a la otra niña; la última pregunta muy bajito, cómplice y misteriosa; nada de tono de locutora; deja un silencio de un segundo entre párrafos",
+   "estilo": "voz de una niña centroamericana de doce años, curiosa, lista y dulce, español latinoamericano neutro; confiesa un secreto en voz baja a un amigo, cercana al micrófono, con intriga y dicción muy clara; ritmo ágil de historia corta para el celular; la pregunta muy bajito, cómplice y misteriosa, y termina bien pronunciada la palabra qué; nada de tono de locutora; deja un silencio de un segundo entre párrafos",
    "lineas": [
-    [
-     "L1",
-     "Esta nota la escribí yo. Y no me acuerdo."
-    ],
-    [
-     "L2",
-     "En mi pueblo hay una sola regla: cuando la campana da las tres, todos cerramos los ojos."
-    ],
-    [
-     "L3",
-     "Los abrimos... y ya son las cuatro."
-    ],
     [
      "L4",
      "Cada día nos falta una hora. Y nadie pregunta."
     ],
     [
-     "L5",
-     "Pero yo me fijo. Ayer mi casa era azul. Hoy es rosada."
-    ],
-    [
-     "L6",
-     "El panadero apareció en el techo."
-    ],
-    [
-     "L7",
-     "Y doña Berta... con bigote."
-    ],
-    [
-     "L8",
-     "Esa noche encontré más notas debajo de mi cama. Todas con mi letra."
-    ],
-    [
-     "L9",
-     "Día doce: se te volvió a olvidar."
-    ],
-    [
-     "L10",
-     "Día noventa: ya casi."
-    ],
-    [
-     "L11",
-     "Y la última: no mires hacia arriba."
-    ],
-    [
-     "L12",
-     "Así que a las tres... cerré solo un ojo."
-    ],
-    [
-     "L13",
-     "Todo se quedó quieto. Hasta las palomas."
-    ],
-    [
-     "L14",
-     "Y algo tapó el sol."
-    ],
-    [
-     "L15",
-     "Era una mano. Más grande que mi casa."
-    ],
-    [
-     "L16",
-     "Movió al panadero. Pintó una pared. Y agarró a Domingo, mi gallo."
-    ],
-    [
-     "L17",
-     "¡Suéltalo!"
-    ],
-    [
-     "L18",
-     "La mano se detuvo. Y yo... miré hacia arriba."
-    ],
-    [
-     "L19",
-     "Era una niña. Con mis trenzas. Con mi cara."
-    ],
-    [
-     "L20",
-     "Tenía una pierna enyesada, y una ventana por donde veía jugar a los demás."
-    ],
-    [
-     "L21",
-     "Me borraba la memoria para no asustarme."
-    ],
-    [
-     "L22",
-     "Le di la mano. Bueno... un dedo."
-    ],
-    [
-     "L23",
-     "Y prometió no borrarme nunca más."
-    ],
-    [
-     "L24",
-     "Pero entonces, en su cuarto... sonó una campana."
-    ],
-    [
-     "L25",
-     "Eran las tres."
-    ],
-    [
-     "L26",
-     "Y ella... cerró los ojos."
-    ],
-    [
      "L27",
      "Dime la verdad. ¿A ti nunca se te ha ido una hora... sin saber en qué?"
-    ]
-   ]
-  },
-  "nina": {
-   "voz": "Leda",
-   "edge": [
-    "es-HN-KarlaNeural",
-    "+6Hz",
-    "-4%"
-   ],
-   "estilo": "voz de una niña centroamericana de doce años, la misma niña pero cansada, sola y muy tierna, español latinoamericano neutro, casi susurrando, despacio, con una sonrisa triste; no quiere asustar a quien la oye; dicción muy clara; deja un silencio de dos segundos entre párrafos",
-   "lineas": [
-    [
-     "N1",
-     "Otra vez me descubriste."
     ],
     [
-     "N2",
-     "Yo no puedo salir."
+     "L4b",
+     "Cada día nos falta una hora."
     ],
     [
-     "N3",
-     "Por eso te hice a ti."
-    ],
-    [
-     "N4",
-     "De tres a cuatro... salgo contigo."
-    ]
-   ]
-  },
-  "berta": {
-   "voz": "Gacrux",
-   "edge": [
-    "es-MX-DaliaNeural",
-    "-14Hz",
-    "+4%"
-   ],
-   "estilo": "voz de una señora centroamericana de sesenta años, gruesa, mandona y regañona, muy cómica, español latinoamericano neutro, regaña fuerte a una niña en la calle; dicción muy clara; deja un silencio de dos segundos entre párrafos",
-   "lineas": [
-    [
-     "B1",
-     "¡Las preguntas se hacen a las cuatro!"
-    ],
-    [
-     "B2",
-     "¡Las preguntas... se hacen a las cuatro!"
+     "Z",
+     "Y ahora, silencio."
     ]
    ]
   }
