@@ -26,7 +26,7 @@ def ojos_luz(p,e,c='#ff9a2a'): return punto(p,e,c,.08)
 def f(i,D):
     o=careo(cad=False,lam=.0); o['t'].p.root.location=(0,9,0); pasil=area((3.6,.1,1.7),(1.2,.1,1.),55,.9,'#9fb8ff'); EX[0]=.95
     def p(t,T):
-        k=su(min(1,t/.62)); o['O']['pta'].rotation_euler=(0,0,R(-8-150*k)); w,sb,la,_=camina(t,1.5,.13,.05); a=1-ss(1.1,1.4,t); ag=pul(t,.45,1.0,.22); pi=w if a>.01 else PIES
+        k=.42+.58*su(min(1,t/.50)); o['O']['pta'].rotation_euler=(0,0,R(-8-150*k)); w,sb,la,_=camina(t,1.5,.13,.05); a=1-ss(1.1,1.4,t); ag=pul(t,.45,1.0,.22); pi=w if a>.01 else PIES
         pon_ism(o,t,T,(2.55-.99*su(max(0,min(1,(t-.30)/.95))),.12,0,-90),sube=sb*a-.10*ag,lean=(3+8*ag,la*a,0),cab=(8+6*ag,0,4),mira=(2,-3),ceja=(-.008,10),lid=(-10,2,0),boca=(0,-.35,0,0),pies=pi); C(t,D,((-.55,-1.05,.60),(1.95,.12,1.18),24),((-.30,-.90,.64),(1.75,.12,1.42),26),foco=(1.6,.12,1.6),ap=5,mano=.008)
     return p
 @toma('A2')
@@ -44,7 +44,7 @@ def f(i,D):
 @toma('A4')
 def f(i,D):
     o=careo(lam=.4); EX[0]=.85; L=ojos_luz((.45,-.95,1.9),5)
-    def p(t,T): pon_ism(o,t,T); o['t'](T,TEO0,lean=(-4,0,0),cab=(-6,0,2),mira=(-2,8),boca=(.3,-.6,0,0),ceja=(.018,-10),R_=ABRE(-1),L_=ABRE(1),par=0); pon_cad(o,T,enoj=.35,boca=.35,cab=(14,0,0)); C(t,D,((1.45,-1.55,1.22),(.30,-.48,1.45),30),((1.32,-1.42,1.20),(.32,-.48,1.48),32),foco=(.62,-.38,1.4),ap=4.5,rol=-3)
+    def p(t,T): pon_ism(o,t,T); o['t'](T,TEO0,lean=(-4,0,0),cab=(-6,0,2),mira=(-2,8),boca=(.3,-.6,0,0),ceja=(.018,-10),R_=ABRE(-1),L_=ABRE(1),par=0); pon_cad(o,T,enoj=.35,boca=.35,cab=(14,0,0)); C(t,D,((1.50,-1.62,1.20),(.36,-.42,1.45),26),((1.38,-1.50,1.18),(.39,-.41,1.48),28),foco=(.62,-.38,1.4),ap=4.5,rol=-3)
     return p
 @toma('A5','H6')
 def f(i,D):
@@ -55,13 +55,14 @@ def f(i,D):
     return p
 # ============ COMEDOR ============
 def mesa_(lamp=1.,padre=True):
-    O=comedor(); o={'O':O}; t=tijeras(None,.80,9,(0,1.92,1.62)); O['lamp'][0].data.energy=11*lamp; O['lamp'][1].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value=2.4*lamp; area((0,-2.8,2.2),(0,0,1),14,2,'#7f98d8'); o['t']=T_(0); o['i']=Act(ismael(),'ismael',0); EX[0]=.62; return o
+    O=comedor(); o={'O':O}; t=tijeras(None,.80,9,(0,1.92,1.62)); O['lamp'][0].data.energy=11*lamp; O['lamp'][1].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value=2.4*lamp; area((0,-2.8,2.2),(0,0,1),34,2,'#9fb0e0'); o['t']=T_(0); o['i']=Act(ismael(),'ismael',0); EX[0]=.62; return o
 MANO_M=lambda s,y=-.30,z=.445:P_((s*.17,y,z),(-s*.45,-.9,-.02),(0,.05,-1),'suelta',(s,.25,.12)); TS_=(-1.28,0,0,68); IS_=(1.33,.02,0,-70)
 def tsent(o,T,**k): k.setdefault('R_',MANO_M(-1)); k.setdefault('L_',MANO_M(1)); o['t'](T,TS_,sube=-.33,pies=SENTADO,**{**dict(lean=(8,0,0)),**k})
 def isent(o,T,**k): k.setdefault('R_',MANO_M(-1,-.27,.375)); k.setdefault('L_',MANO_M(1,-.27,.375)); o['i'](T,IS_,sube=-.42,pies=SENTADO,**{**dict(lean=(6,0,0)),**k})
 @toma('D1')
 def f(i,D):
     o=mesa_()
+    area((-.6,-1.6,1.0),(1.2,0,1.3),9,.8,'#ffd2a0')
     def p(t,T): tsent(o,T); isent(o,T,cab=(12-8*ss(.5,.9,t),0,-4),mira=(0,-14*(1-ss(.5,.8,t))),ceja=(-.004,8),lid=(-12,2,0),boca=(.07*max(0,sn(t*9)),-.3,.1,.3*sn(t*4.5))); C(t,D,((-.75,-1.25,1.30),(1.0,.25,1.28),29),((-.45,-1.05,1.30),(1.08,.18,1.32),32),foco=(1.1,0,1.4),ap=4)
     return p
 @toma('D2')
@@ -119,7 +120,7 @@ def f(i,D):
     return p
 @toma('F4')
 def f(i,D):
-    o=dias(.0); g=o['t'].p; b=o['O']['cama']; o['O']['colcha'].hide_render=True; colcha(0,-1.06,1.02,1.72,.615,tela_('ColchaT','#a63a35','#e8c98a',21),b,2,.17); EX[0]=1.0
+    o=dias(.0); g=o['t'].p; b=o['O']['cama']; o['O']['colcha'].hide_render=True; colcha(0,-1.06,1.02,1.72,.615,tela_('ColchaT','#a63a35','#e8c98a',21),b,2,.17); EX[0]=1.25
     ver=set(g.h.children_recursive)
     def p(t,T):
         o['t'](T,(0,0,0,0),par=1,parpadea=0,cab=(2,0,22),boca=(.05,.25,0,0),vida=0,ceja=(.004,-3)); 
@@ -142,7 +143,7 @@ def f(i,D):
         z=tem(t,1.); o['c'].pon(T,(-1.15,-1.05,0,70),ech=.55,cab=(26+z,0,z),cuello=(0,.34,-.42),oreja=1,tri=1,mira=(5,5),ojo=1.05,cola=(-.4,-.4),agita=.3); 
         for k,q in enumerate(L):
             s=-1 if k%2 else 1; u=(t*1.1+k*.27)%1; h=o['c']; w=h.root.matrix_world@h.cz if False else (Matrix.Translation(h.root.location)@Matrix.Rotation(h.root.rotation_euler.z,4,'Z')@Matrix.Scale(.8,4))@(h.cz+h.Mh@V((s*.17,-.26,.02))); q.location=w-V((0,0,.42*u*u+.02)); esc3(q,1.3,1.3,1.6)
-        C(t,D,((.02,-3.0,1.10),(-.02,-.8,.98),27),((-.12,-2.75,1.05),(-.10,-.8,.94),29),ap=6)
+        C(t,D,((.14,-3.1,1.14),(.14,-.8,1.02),24),((.10,-2.92,1.10),(.12,-.8,1.0),25),ap=6)
     return p
 # ============ LA NOCHE QUE SUBIÓ ============
 @toma('H2')
@@ -150,7 +151,7 @@ def f(i,D):
     o=careo(ism=False,abierta=False,lam=.5); o['O']['pta'].parent.location.z=.035; q=area((2.7,.12,.35),(1.2,.12,.1),75,.8,'#dfe8ff',.5); EX[0]=.85; bt=[vac('BtS',(2.25,.02,0)),vac('BtS',(2.25,.26,0))]; [caja('BtM',(0,0,.12),(.16,.12,.24),mat('NegB','#0a0a0c',.9),b_,.02) for b_ in bt]
     def p(t,T):
         for k,b_ in enumerate(bt): b_.location=(2.22,-.75+.62*su(min(1,max(0,t*1.1-.15*k)))+.22*k,.05*abs(sn(t*6+k*1.6))*(t<1.2))
-        o['t'](T,(.62,-.72,0,66),sube=-.30,lean=(6,0,0),cab=(-4,0,26*ss(.3,.6,t)),mira=(8*ss(.2,.4,t),2),boca=(.12,-.4,0,0),ceja=(.018,-9),lid=(8,0,0),pies={-1:((-.12,-.18,0),0),1:((.12,-.05,0),0)}); pon_cad(o,T,(-.84,-1.44,0,96),ech=.8,cuello=(0,.1,.0),oreja=.5*ss(.3,.6,t),cab=(12,0,8),mira=(4,0),ojo=1.05); C(t,D,((-.35,-3.15,1.15),(.52,-.10,.86),23),((-.20,-2.95,1.08),(.70,-.05,.80),25),foco=(.4,-.7,1.1),ap=7)
+        o['t'](T,(.62,-.72,0,66),sube=-.30,lean=(6,0,0),cab=(-4,0,26*ss(.3,.6,t)),mira=(8*ss(.2,.4,t),2),boca=(.12,-.4,0,0),ceja=(.018,-9),lid=(8,0,0),pies={-1:((-.12,-.18,0),0),1:((.12,-.05,0),0)}); pon_cad(o,T,(-.90,-1.14,0,96),ech=.8,cuello=(.0,.52,.12),oreja=.5*ss(.3,.6,t),cab=(12,0,8),mira=(4,0),ojo=1.05); C(t,D,((.12,-3.15,1.15),(.30,-.10,.86),23),((.20,-2.95,1.08),(.42,-.05,.82),24),foco=(.4,-.7,1.1),ap=7)
     return p
 @toma('H3')
 def f(i,D):
@@ -169,7 +170,7 @@ def f(i,D):
 def f(i,D):
     o=careo(lam=.5); a,b=fr('8d'); EX[0]=.85; ojos_luz((.6,-.95,1.9),3)
     def p(t,T):
-        q=bo('teo',T,1.15,-.5); k=ss(-.05+a-XT['H5'][0]/24,.22+a-XT['H5'][0]/24,t); pon_ism(o,t,T,R_=TJ_ALTO(),tj=(20,16,0),cab=(4,0,0)); o['t'](T,TEO0,lean=(6*k-3*(1-k),0,0),boca=(q[0],q[1],q[2],0),cab=(-8-4*q[0],0,2+3*sn(t*8)*(t<.9)),mira=(0,8),ceja=(.002,9),lid=(0,2,0),R_=K_(t,(0,CAE(-1)),(.02,ABRE(-1),.2)),L_=K_(t,(0,CAE(1)),(.02,ABRE(1),.2)),pies={-1:((-.15,-.05,0),0),1:((.15,.05,0),0)}); pon_cad(o,T,enoj=.2,cab=(12,0,2),mira=(0,-3)); C(t,D,((1.62,-1.72,1.12),(.44,-.38,1.42),24),((1.46,-1.56,1.10),(.47,-.37,1.45),26),foco=(.62,-.4,1.4),ap=5,golpe=.004*pul(t,.05,.5,.05))
+        q=bo('teo',T,1.15,-.5); k=ss(-.05+a-XT['H5'][0]/24,.22+a-XT['H5'][0]/24,t); pon_ism(o,t,T,R_=TJ_ALTO(),tj=(20,16,0),cab=(4,0,0)); o['t'](T,TEO0,lean=(6*k-3*(1-k),0,0),boca=(q[0],q[1],q[2],0),cab=(-8-4*q[0],0,2+3*sn(t*8)*(t<.9)),mira=(0,8),ceja=(.002,9),lid=(0,2,0),R_=K_(t,(0,CAE(-1)),(.02,ABRE(-1),.2)),L_=K_(t,(0,CAE(1)),(.02,ABRE(1),.2)),pies={-1:((-.15,-.05,0),0),1:((.15,.05,0),0)}); pon_cad(o,T,enoj=.2,cab=(12,0,2),mira=(0,-3)); C(t,D,((1.62,-1.76,1.12),(.36,-.44,1.42),23),((1.48,-1.62,1.10),(.38,-.43,1.45),24.5),foco=(.62,-.4,1.4),ap=5,golpe=.004*pul(t,.05,.5,.05))
     return p
 @toma('H7')
 def f(i,D):
@@ -207,7 +208,7 @@ def f(i,D):
     o=nacimiento(); g=cinta(); a,b=fr('9b'); s=a+1.7
     def p(t,T):
         k=ss(s-.3,s+.5,T); r=.010*sn(t*2.4); o['c'].pon(T,(.78,1.02,0,-52),cab=(22+4*r*50,8,10),cuello=(0,.05,.16+.08*(1-k)+r),par=1-k,tri=.45,oreja=.35,mira=(-3,-8),ojo=1.0,cola=(.4,.3),baja=.06); w=.03*sn(t*2); g.pon([(-.25,.0,.62),(-.02,-.12,.56),(.14,-.30+w,.20),(.36,-.22,.035),(.62,.10+w,.03),(.80,.50,.10)],[.012,.016,.024,.034,.040,.05])
-        C(t,D,((-1.05,-2.55,1.05),(.02,.45,.80),25),((-.55,-1.95,1.22),(.02,.42,.92),30),foco=(-.2,.3,.8),ap=5)
+        C(t,D,((-.95,-2.30,1.78),(.06,.45,.78),26),((-.62,-1.62,1.80),(.03,.42,.80),31),foco=(-.2,.3,.8),ap=5)
     return p
 @toma('I4')
 def f(i,D):
@@ -260,12 +261,12 @@ def pared(som=True,ism=True):
 def f(i,D):
     o=pared(); 
     def p(t,T):
-        k=su(min(1,t/.8)); o['fs'](t,max(.05,k),ss(.72,1.0,t),cab=(4,-6,8)); pon_ism(o,t,T,(1.42,.10,0,-120),tem_=1,cab=(-8,0,-10),lean=(-8,0,0),mira=(-6,10),lid=(14,0,0),ceja=(.02,-12),boca=(.3,-.6,0,0)); o['t'](T,(.52,-.75,0,0),cab=(2,0,0),mira=(0,0),boca=(0,.05,0,0),ceja=(.004,0)); C(t,D,((.20,-3.05,1.45),(.14,.8,1.26),23),((.20,-2.85,1.45),(.14,.8,1.34),25),ap=8)
+        k=su(min(1,t/.8)); o['fs'](t,max(.05,k),ss(.72,1.0,t),cab=(4,-6,8)); pon_ism(o,t,T,(1.42,.10,0,-120),tem_=1,cab=(-8,0,-10),lean=(-8,0,0),mira=(-6,10),lid=(14,0,0),ceja=(.02,-12),boca=(.3,-.6,0,0)); o['t'](T,(.52,-.75,0,0),cab=(2,0,0),mira=(0,0),boca=(0,.05,0,0),ceja=(.004,0),par=0,parpadea=0); C(t,D,((.20,-3.05,1.45),(.14,.8,1.26),23),((.20,-2.85,1.45),(.14,.8,1.34),25),ap=8)
     return p
 @toma('J6')
 def f(i,D):
     o=pared(); a,b=fr('10e'); l=ojos_luz((.75,-.5,1.9),7,'#ff9a2a')
-    def p(t,T): q=bo('ismael',T,.85,-.6); o['fs'](t); pon_ism(o,t,T,(1.40,-.30,0,-70),tem_=1,cab=(-7+tem(t,.7),0,-6),lean=(-5,0,0),mira=(kf(T,(0,-6),(a-.3,-3,.2)),kf(T,(0,10),(a-.3,5,.2))),lid=(14,-2,0),ceja=(.020,-14),boca=(max(.05+.04*abs(tem(t)),q[0]),-.65,q[2],0)); o['t'](T,(.52,-.75,0,0)); l.data.energy=6+1.5*sn(t*3); C(t,D,((.42,-1.35,1.40),(1.38,-.32,1.68),40),((.62,-1.18,1.42),(1.37,-.32,1.70),46),foco=(1.28,-.38,1.7),ap=3.,golpe=.001)
+    def p(t,T): q=bo('ismael',T,.85,-.6); o['fs'](t); pon_ism(o,t,T,(1.40,-.30,0,-70),tem_=1,cab=(-7+tem(t,.7),0,-6),lean=(-5,0,0),mira=(kf(T,(0,-6),(a-.3,-3,.2)),kf(T,(0,10),(a-.3,5,.2))),lid=(14,-2,0),ceja=(.020,-14),boca=(max(.05+.04*abs(tem(t)),q[0]),-.65,q[2],0)); o['t'](T,(0,9,0,0)); l.data.energy=6+1.5*sn(t*3); C(t,D,((.42,-1.35,1.40),(1.38,-.32,1.68),40),((.62,-1.18,1.42),(1.37,-.32,1.70),46),foco=(1.28,-.38,1.7),ap=3.,golpe=.001)
     return p
 @toma('J7')
 def f(i,D):

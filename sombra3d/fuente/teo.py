@@ -129,9 +129,9 @@ def ismael(sombrero_=False,guantes=True,n='Ismael'):
     une(L,'PelI',ca,g.h,.0040,1)
     ar=mat('Arnes','#3a2419',.5,bump=.3,bumpe=80)     # correa cruzada de las tijeras
     tubo('Corr',[(x,superf(g,x,z,.010),z) for x,z in zip(np.linspace(.150,-.140,14),np.linspace(.440,-.060,14))],.0165,ar,g.pe,nr=40,nu=10); caja('HebC',(.020,superf(g,.02,.215,.022),.215),(.046,.014,.052),pl,g.pe,.006,(0,R(-30),0))
-    g.casco('Barba',lambda x,y,z:sm(-.050,-.095,z+.35*max(0,-y-.10)*0+.10*(1-min(1,abs(x)/.12)))*(1-sm(.02,.07,y))*(1 if not(abs(x)<.052 and -.150<z<-.100 and y<-.12) else .25),mat('BarbaI','#6d6662',.95,bump=.9,bumpe=48),.010)
+    g.casco('Barba',lambda x,y,z:sm(-.050,-.095,z+.35*max(0,-y-.10)*0+.10*(1-min(1,abs(x)/.12)))*(1-sm(.02,.07,y))*(1 if not(abs(x)<.052 and -.150<z<-.100 and y<-.12) else .25),mat('BarbaI','#7c7570',.95,bump=.9,bumpe=48),.010)
     for s in(-1,1):
-        for x1,z1,rr in((.034,-.012,.0125),(.054,-.022,.0110)): zb=-.092; P=[(s*.004,g.sup(0,zb)-.008,zb),(s*x1*.6,g.sup(s*x1*.6,zb-.004)-.012,zb-.004),(s*x1,g.sup(s*x1,zb+z1)-.007,zb+z1)]; tubo('Big',P,[rr*.8,rr,rr*.25],mat('BarbaI'),g.h,nr=14,nu=8)
+        for x1,z1,rr in((.036,-.010,.0130),(.062,-.026,.0135),(.088,-.054,.0130)): zb=-.092; P=[(s*.004,g.sup(0,zb)-.008,zb),(s*x1*.6,g.sup(s*x1*.6,zb-.004)-.012,zb-.004),(s*x1,g.sup(s*x1,zb+z1)-.007,zb+z1)]; tubo('Big',P,[rr*.8,rr,rr*.25],mat('BarbaI'),g.h,nr=14,nu=8)
         g.arruga([(s*.044,-.036),(s*.066,-.046),(s*.090,-.034)],.0024); g.arruga([(s*.042,-.048),(s*.070,-.062),(s*.096,-.048)],.0018); [g.arruga([(s*.120,.012+q*.008),(s*.134,.014+q*.018),(s*.144,.018+q*.026)],.0016) for q in(-1,0,1)]
     for z,w in((.122,.060),(.140,.052)): g.arruga([(-w,z-.002),(-w*.4,z+.003),(w*.4,z+.003),(w,z-.002)],.0024)
     if sombrero_:                                    # sombrero de ala, fieltro

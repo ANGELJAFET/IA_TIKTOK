@@ -78,17 +78,19 @@ for m_ in('esc_calle','esc_interior','esc_noche'):
     if os.path.exists(m_+'.py'): exec(open(m_+'.py').read())
 # ---------- render ----------
 def ajusta(w,h,spp):
-    c=S.cycles; S.render.engine='CYCLES'; c.device='CPU'; c.samples=spp; c.use_adaptive_sampling=True; c.adaptive_threshold=.03; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.max_bounces=5; c.diffuse_bounces=2; c.glossy_bounces=2; c.transparent_max_bounces=10; c.transmission_bounces=3; c.caustics_reflective=c.caustics_refractive=False; c.sample_clamp_indirect=4; c.seed=7
+    c=S.cycles; S.render.engine='CYCLES'; c.device='CPU'; c.samples=spp; c.use_adaptive_sampling=True; c.adaptive_threshold=.05; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.max_bounces=3; c.diffuse_bounces=2; c.glossy_bounces=1; c.transparent_max_bounces=10; c.transmission_bounces=2; c.denoising_prefilter='ACCURATE'; c.denoising_quality='HIGH'; c.caustics_reflective=c.caustics_refractive=False; c.sample_clamp_indirect=4; c.seed=7
     r=S.render; r.use_persistent_data=True; r.resolution_x,r.resolution_y,r.resolution_percentage=w,h,100; S.view_settings.view_transform='AgX'; S.view_settings.look='AgX - Medium High Contrast'; r.image_settings.file_format='PNG'; r.fps=24
 def una(tid):
     random.seed(1); np.random.seed(1); EX[0]=.5; return REG[tid](tid,(XT[tid][1]-XT[tid][0])/FPS)
+LUZ_=dict(A=.30,B=0.,C=.20,D=.30,E=.45,F=.25,G=.42,H=.30,I=.35,J=.35)   # más luz para verse bien en el teléfono
 def pinta_(p,tid,pose,f):
-    a=time.time(); t=(f-XT[tid][0])/FPS; pose(t,f/FPS); bpy.context.view_layer.update(); S.view_settings.exposure=EX[0]; q=p[:-4]+'.tmp.png'; S.render.filepath=q; bpy.ops.render.render(write_still=True); os.replace(q,p); print('CUADRO',tid,f,round(time.time()-a,1),flush=True)
+    a=time.time(); t=(f-XT[tid][0])/FPS; pose(t,f/FPS); bpy.context.view_layer.update(); S.view_settings.exposure=EX[0]+LUZ_[tid[0]]; q=p[:-4]+'.tmp.png'; S.render.filepath=q; bpy.ops.render.render(write_still=True); os.replace(q,p); print('CUADRO',tid,f,round(time.time()-a,1),flush=True)
 def principal():
     ajusta(*[int(x) for x in arg('--res','720,1280,16').split(',')]); tid,sal=sys.argv[1:3]; os.makedirs(sal,exist_ok=True); F0,F1=XT[tid]
     if '--muestra' in sys.argv: n=int(arg('--muestra','3')); L=[round(F0+(F1-1-F0)*(i+.5)/n) for i in range(n)]
     elif '--en' in sys.argv: L=[round(F0+(F1-1-F0)*float(x)) for x in arg('--en','').split(',')]
     else: k,n=map(int,arg('--parte','0/1').split('/')); L=list(range(F0,F1))[k::n]
+    if '--cada' in sys.argv: L=L[1::int(arg('--cada','3'))]
     L=[f for f in L if not os.path.exists(os.path.abspath(f'{sal}/{f:04d}.png'))]
     if not L: return
     pose=una(tid)
