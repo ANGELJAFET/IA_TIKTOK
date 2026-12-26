@@ -23,6 +23,7 @@ jobs:
             sed "s#^#file '$PWD/#;s#\$#'#" l.txt > lista.txt
             ffmpeg -v error -y -r 24/$PASO -f concat -safe 0 -i lista.txt -frames:v $(wc -l < l.txt) -c:v libx264 -preset slow -crf $CRF -pix_fmt yuv420p out/$T.mp4 </dev/null
           done
+          python3 -m venv /tmp/v && /tmp/v/bin/pip install -q faster-whisper 2>&1 | tail -2; timeout 900 /tmp/v/bin/python juanchi3d/oir_mezcla.py > out/oido.txt 2> out/err.txt || true
           cp juanchi3d/unir.json out/; ls -la out
           cd out && git init -q && git checkout -q -b juanchi-3d-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
           git add . && git commit -qm "Clips de Juanchi 3D" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" juanchi-3d-clips
