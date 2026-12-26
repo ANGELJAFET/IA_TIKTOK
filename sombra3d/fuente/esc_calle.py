@@ -104,9 +104,9 @@ def f(i,D):
     return p
 @toma('C5')
 def f(i,D):
-    cole(); g=T_(0); j=B_('jaguar',.95); bk=[libro(k) for k in range(3)]; pa_=[malla('HojV',[(-.09,0,-.12),(.09,.01,-.12),(.09,0,.12),(-.09,.012,.12)],[(0,1,2,3)],mat('LibHo','#f1ead8',.9),None,None,False) for _ in range(7)]; r=random.Random(2); vv=[(V((r.uniform(.3,1.5),r.uniform(-.8,.4),r.uniform(1.2,2.6))),r.uniform(0,6),r.uniform(5,14)) for _ in range(10)]; m=.16
+    cole(); g=T_(0); j=B_('jaguar',.90); bk=[libro(k) for k in range(3)]; pa_=[malla('HojV',[(-.09,0,-.12),(.09,.01,-.12),(.09,0,.12),(-.09,.012,.12)],[(0,1,2,3)],mat('LibHo','#f1ead8',.9),None,None,False) for _ in range(7)]; r=random.Random(2); vv=[(V((r.uniform(.3,1.5),r.uniform(-.8,.4),r.uniform(1.2,2.6))),r.uniform(0,6),r.uniform(5,14)) for _ in range(10)]; m=.16
     def p(t,T):
-        k=ss(m-.12,m+.06,t); j.pon(T,(-1.12,.75,0,58),cab=(10,0,10),enoj=.9,boca=.7,mira=(4,-4),luz=.8,pies={(1,0):(.24-.10*k,-.60-.42*k,.30+.50*sn(math.pi*min(1,k*.62)))},cola=(0,.9)); s=ss(m,m+.25,t); g(T,(.42+.14*s,.05,0,-48),lean=(-10*s,8*s,0),cab=(-8*s,10*s,8),mira=(-8,-4),boca=(.45*s,-.4,.2,0),ceja=(.018,-8),lid=(10*s,0,0),R_=K_(t,(0,P_((-.09,-.29,.10),(.9,-.2,.2),(.1,1,.0),'suelta')),(m,ABRE(-1),.2)),L_=K_(t,(0,P_((.12,-.30,.17),(-.9,-.2,.2),(-.1,1,0),'suelta')),(m,ABRE(1),.2)))
+        k=ss(m-.12,m+.06,t); j.pon(T,(-1.31,.89,0,58),cab=(10,0,10),enoj=.9,boca=.7,mira=(4,-4),luz=.8,pies={(1,0):(.24-.10*k,-.60-.42*k,.30+.50*sn(math.pi*min(1,k*.62)))},cola=(0,.9)); s=ss(m,m+.25,t); g(T,(.42+.14*s,.05,0,-48),lean=(-10*s,8*s,0),cab=(-8*s,10*s,8),mira=(-8,-4),boca=(.45*s,-.4,.2,0),ceja=(.018,-8),lid=(10*s,0,0),R_=K_(t,(0,P_((-.09,-.29,.10),(.9,-.2,.2),(.1,1,.0),'suelta')),(m-.05,ABRE(-1),.10)),L_=K_(t,(0,P_((.12,-.30,.17),(-.9,-.2,.2),(-.1,1,0),'suelta')),(m-.05,ABRE(1),.10)))
         q=max(0,t-m)
         for n,b in enumerate(bk+pa_):
             v,a,w=vv[n]; b.location=V((.24,-.18,1.02))+V((.03,-.30,.12))*min(1,q/.05)+v*q*.85-V((0,0,4.6*q*q*(1 if n<3 else .45))); b.rotation_euler=(a*(q>0)+w*q,w*q*.7,a+q*w*.5); 
