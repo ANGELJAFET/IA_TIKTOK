@@ -14,16 +14,15 @@ jobs:
         run: echo "run=$(jq -r .run juanchi3d/unir.json)" >> $GITHUB_OUTPUT
       - uses: actions/download-artifact@v4
         with: {pattern: "c*", path: cuadros, merge-multiple: true, run-id: "${{ steps.c.outputs.run }}", github-token: "${{ github.token }}"}
-      - run: find cuadros | head -5; find cuadros -name '*.png' | wc -l; which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
+      - run: find cuadros | head -5; find cuadros -name '[0-9]*.??g' | wc -l; which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          CRF=$(jq -r .crf juanchi3d/unir.json); mkdir out
+          CRF=$(jq -r .crf juanchi3d/unir.json); PASO=$(jq -r .paso juanchi3d/unir.json); mkdir out
           for T in $(jq -r '.tomas[]' juanchi3d/unir.json); do
-            find cuadros -path "*/$T/*" -name '[0-9]*.png' ! -name '*tmp*' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt
-            sed "s#^#file '$PWD/#;s#\$#'#" l.txt | awk '{print; print "duration 0.0416666667"}' > lista.txt
-            ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -vf fps=24 -frames:v $(wc -l < l.txt) -c:v libx264 -preset slow -crf $CRF -pix_fmt yuv420p out/$T.mp4 </dev/null
+            find cuadros -path "*/$T/*" -name '[0-9]*.??g' ! -name '*tmp*' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt
+            sed "s#^#file '$PWD/#;s#\$#'#" l.txt > lista.txt
+            ffmpeg -v error -y -r 24/$PASO -f concat -safe 0 -i lista.txt -frames:v $(wc -l < l.txt) -c:v libx264 -preset slow -crf $CRF -pix_fmt yuv420p out/$T.mp4 </dev/null
           done
           cp juanchi3d/unir.json out/; ls -la out
-          python3 -m venv /tmp/v && /tmp/v/bin/pip install -q faster-whisper 2>&1 | tail -2; /tmp/v/bin/python juanchi3d/oir_mezcla.py > out/oido.txt 2> out/err.txt || true
           cd out && git init -q && git checkout -q -b juanchi-3d-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
           git add . && git commit -qm "Clips de Juanchi 3D" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" juanchi-3d-clips
