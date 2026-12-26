@@ -168,15 +168,15 @@ def _(d):
     O=dentro(); K=Cam()
     def an(t): K.va(t/d,((-.5,-3.3,1.55),(0,1,.80),23),((.35,-3.1,1.5),(0,1,.80),24),(0,.8,.7),8,t=t)
     an.ex=.6; return an
-def vapor(p,n=5,e=.05):
-    m=mat('Vap','#ffffff',1,alfa=.10,em=.2); G=[esfera('Vp',(0,0,-9),1,m,nu=12,nv=8) for _ in range(n)]
+def vapor(p,n=6,e=.075):
+    m=mat('Vap','#ffffff',1,alfa=.10,em=.2); N=m.node_tree.nodes; k=m.node_tree.links; b=next(x for x in N if x.type=='BSDF_PRINCIPLED'); w=N.new('ShaderNodeLayerWeight'); w.inputs[0].default_value=.5; r=N.new('ShaderNodeMath'); r.operation='SUBTRACT'; r.inputs[0].default_value=1; q=N.new('ShaderNodeMath'); q.operation='POWER'; q.inputs[1].default_value=2.6; f=N.new('ShaderNodeMath'); f.operation='MULTIPLY'; f.inputs[1].default_value=.17; k.new(w.outputs['Facing'],r.inputs[1]); k.new(r.outputs[0],q.inputs[0]); k.new(q.outputs[0],f.inputs[0]); k.new(f.outputs[0],b.inputs['Alpha']); G=[esfera('Vp',(0,0,-9),1,m,nu=24,nv=16) for _ in range(n)]
     def an(t):
         for i,o in enumerate(G): u=(t*.45+i/n)%1; o.location=V(p)+V((.02*sn(u*7+i),.0,.02+.26*u)); s=e*(.35+.9*u)*sn(math.pi*u)+1e-4; o.scale=(s,s,s*1.6)
     return an
 @toma('E20')
 def _(d):
     O=dentro(); K=Cam(); a,b=O['t1'],O['t2']; O['mesa'].location=(0,.4,0)
-    def an(t): K.va(t/d,((.55,-.75,1.10),(0,.32,.76),44),((-.35,-.80,1.06),(0,.32,.77),46),(0,.3,.78),3.5,t=t)
+    def an(t): K.va(t/d,((.42,-1.10,1.16),(0,.32,.80),42),((-.26,-1.02,1.12),(0,.32,.80),42),(0,.3,.78),3.5,t=t)
     an.ex=.5; return an
 @toma('E21')
 def _(d):
@@ -301,9 +301,9 @@ def _(d):
     an.ex=.5; return an
 @toma('E39')
 def _(d):
-    O=dentro(True); K=Cam(); me=O['mesa']; me.location=(0,-.45,0); m=mama(); g=sami(); f=voz('E39'); T0=f[1][0]; b,a=O['t2'],O['t1']; x0=-.20; vp=[vapor((s*.20,-.18,.84)) for s in(-1,1)]; a.location=(.20,-.02,.726)
+    O=dentro(True); K=Cam(); me=O['mesa']; me.location=(0,-.45,0); m=mama(); g=sami(); f=voz('E39'); T0=f[1][0]; b,a=O['t2'],O['t1']; x0=-.20; a.location=(.20,-.02,.726)
     def an(t):
-        k=ss(T0-.35,T0+.35,t); q=V((-.02,-.02,.90)).lerp(V((x0,-.08,.726)),k); b.location=q; vida(m,t); pon(m,.0,.53,0,(20,0,-8),(-.1,-.9),(.6,-.9),(.5,0,.05),z=.032); r=m.root; bpy.context.view_layer.update(); iv=m.tor.matrix_world.inverted(); h=iv@(me.matrix_world@(q+V((-.03,.235,.115)))); m.mano(-1,h,(-1,-.1,-.5)); m.mano(1,(.26,-.20,.22)); vida(g,t,2); pon(g,.98,-.98,-50,(0,0,10-6*k),(-.3,-.5+.9*ss(T0+.5,T0+.9,t)),(.9,-.5),(.6*k,0,.05),{-1:(-.27,-.14,.10),1:(.27,-.14,.10)}); vp[1](t+2); (vp[0](t+3) if k>.95 else None); K.va(t/d,((.25,-4.7,1.6),(.26,.1,1.02),30),((.18,-4.2,1.5),(.27,.1,1.0),31),(0,-.4,.85),4.5,t=t)
+        k=ss(T0-.35,T0+.35,t); q=V((-.02,-.02,.90)).lerp(V((x0,-.08,.726)),k); b.location=q; vida(m,t); pon(m,.0,.53,0,(20,0,-8),(-.1,-.9),(.6,-.9),(.5,0,.05),z=.032); r=m.root; bpy.context.view_layer.update(); iv=m.tor.matrix_world.inverted(); h=iv@(me.matrix_world@(q+V((-.03,.235,.115)))); m.mano(-1,h,(-1,-.1,-.5)); m.mano(1,(.26,-.20,.22)); vida(g,t,2); pon(g,.98,-.98,-50,(0,0,10-6*k),(-.3,-.5+.9*ss(T0+.5,T0+.9,t)),(.9,-.5),(.6*k,0,.05),{-1:(-.27,-.14,.10),1:(.27,-.14,.10)}); K.va(t/d,((.25,-4.7,1.6),(.26,.1,1.02),30),((.18,-4.2,1.5),(.27,.1,1.0),31),(0,-.4,.85),4.5,t=t)
     an.ex=.9; return an
 # ---------------- 12. ya va a llover
 @toma('E40')

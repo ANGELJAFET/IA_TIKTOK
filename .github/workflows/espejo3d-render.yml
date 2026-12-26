@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
-      matrix: {i: [0,1,2,3,4,5]}
+      matrix: {i: [0,1,2,3,4,5,6,7]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,7 +21,7 @@ jobs:
       - run: |
           cd espejo3d/fuente
           RES=$(jq -r .res ../render.json); jq -r '.tomas[]' ../render.json > /tmp/t
-          for v in 1 2 3; do env UMB=.05 REB=3 xargs -P2 -I{} sh -c "timeout 20000 python tomas_e.py {} ../../cuadros/{} --res $RES --parte ${{ matrix.i }}/6 2>&1 | grep -E 'CUADRO|Error|line'" < /tmp/t && break; done || true
+          for v in 1 2 3; do env UMB=.05 REB=3 xargs -P2 -I{} sh -c "timeout 20000 python tomas_e.py {} ../../cuadros/{} --res $RES --parte ${{ matrix.i }}/8 2>&1 | grep -E 'CUADRO|Error|line'" < /tmp/t && break; done || true
           N=$(find ../../cuadros -name "[0-9]*.png" | wc -l); echo cuadros $N; test $N -gt 0
       - uses: actions/upload-artifact@v4
         with: {name: "c${{ matrix.i }}", path: cuadros, retention-days: 3, compression-level: 0}
