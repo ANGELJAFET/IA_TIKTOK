@@ -1,0 +1,24 @@
+name: Sombra 3D - fotos
+# Solo en la rama sombra-3d. Pinta cuadros sueltos en calidad final para revisarlos.
+on:
+  push:
+    branches: [sombra-3d]
+    paths: ["sombra3d/fotos.json"]
+permissions: {contents: read}
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix: {i: [0,1,2,3,4,5,6,7]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: sombra3d/requisitos.txt}
+      - run: sudo apt-get update -q >/dev/null; sudo apt-get install -y -q libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 >/dev/null; pip install -q -r sombra3d/requisitos.txt
+      - run: |
+          cd sombra3d/fuente; S=$(jq -r .spp ../fotos.json); jq -r '.fotos[range(${{ matrix.i }};length;8)]' ../fotos.json | while read T E; do python tomas.py $T ../../fotos/$T --res 1080,1920,$S --en $E 2>&1 | grep -E 'CUADRO|Error|line'; done || true
+          find ../../fotos -name "[0-9]*.png"
+      - uses: actions/upload-artifact@v4
+        with: {name: "f${{ matrix.i }}", path: fotos, retention-days: 2, compression-level: 0}
