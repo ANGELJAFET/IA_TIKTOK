@@ -24,6 +24,7 @@ Se hace en orden: 1, 2, 3, 4. Cada trabajo empieza cuando el anterior dice TERMI
 - cuadros: 2929 en 75 tomas, 1080x1920, 8 muestras
 - rama de clips: sombra-clips (rama nueva; subir el contenido de sombra\clips y avance.txt; conviene en grupos de unas 10 tomas, conforme salgan)
 - clips esperados: 75
+- al terminar: la sesión principal avisa al hilo de La sombra, que arma el video. También avisa si a las 6:30 AM de Honduras este trabajo no ha empezado, para mandarlo a GitHub
 
 ## 3. El hermano del espejo
 - estado: pendiente (todavía sin paquete)
