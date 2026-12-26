@@ -42,7 +42,11 @@ class Act:
     n=0
     def __init__(g,p,nom,suelo=None,contac=True): g.p=p; g.nom=nom; Act.n+=1; g.s=Act.n*3; p.root['de']=nom; marca(p,nom); g.c=contacto([p],suelo) if contac else (lambda:None)
     def __call__(g,T,root,**k):
-        a=k.pop('vida',.7); k['cab']=mas(vivo(T,g.s,a),k.get('cab',(0,0,0))); k['par']=max(parp(T,g.s),k.get('par',0)) if k.get('parpadea',1) else k.get('par',0); k.pop('parpadea',0); k.setdefault('pies',PIES); k.setdefault('R_',CAE(-1)); k.setdefault('L_',CAE(1)); g.p.pon(T,root,**k); g.c()
+        a=k.pop('vida',.7); k['cab']=mas(vivo(T,g.s,a),k.get('cab',(0,0,0))); k['par']=max(parp(T,g.s),k.get('par',0)) if k.get('parpadea',1) else k.get('par',0); k.pop('parpadea',0); k.setdefault('pies',PIES); k.setdefault('R_',CAE(-1)); k.setdefault('L_',CAE(1)); ax=getattr(g.p,'aparta',0)
+        for q in('R_','L_'):
+            p=k[q]
+            if ax and p['pos'][2]<.02 and p['forma']=='suelta' and .15<abs(p['pos'][0])<ax: k[q]=dict(p,pos=((1 if p['pos'][0]>0 else -1)*ax,)+tuple(p['pos'][1:]))   # manos fuera de la falda o el abrigo
+        g.p.pon(T,root,**k); g.c()
     def mano(g,s): return g.p.mw[s]
 def marca(p,nom):
     L=[p.root,p.pe]+[d['m'] for d in p.br.values()]+[z for _,z in p.pier.values()]; O=[o for r in L for o in r.children_recursive]+L+[d[k].o for d in p.br.values() for k in('manga','ante','puno') if d[k]]+[T.o for T,_ in p.pier.values()]

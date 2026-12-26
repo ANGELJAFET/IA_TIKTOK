@@ -35,6 +35,14 @@ for q,a,b,tx,id_ in TI['frases']:
         t0=g[0][0]; fin_=G[i+1][0][0] if i+1<len(G) else min(b+.25,sg); t1=min(fin_,g[-1][0]+1.05) if i+1<len(G) else fin_
         t=' '.join((COL[q]+x[2]+r'{\c&HFFFFFF&}') if lim(x[2]) in FUER else x[2] for x in g); L.append(f"Dialogue: 0,{ts(t0)},{ts(t1)},S,,0,0,0,,{{\\pos(540,{Y})\\fscx82\\fscy82\\t(0,70,\\fscx106\\fscy106)\\t(70,130,\\fscx100\\fscy100)}}{t}")
 def tit(a,b,y,fs,tx,ex='\\fad(120,180)'): L.append(f"Dialogue: 1,{ts(a)},{ts(b)},T,,0,0,0,,{{\\pos(540,{y})\\fs{fs}{ex}}}{tx}")
+# cierre: texto que pidió él, sobre la última toma, debajo de los ojos de la sombra
+A=D-2.30; FIN='\\fscx70\\fscy70\\t(0,110,\\fscx106\\fscy106)\\t(110,190,\\fscx100\\fscy100)'
+def cierre(t0,y,tx): L.append(f"Dialogue: 2,{ts(A+t0)},{ts(D+.1)},S,,0,0,0,,{{\\pos(540,{y})\\fs76{FIN}}}{tx}")
+AM=r'{\c&H4FC8FF&}'; BL=r'{\c&HFFFFFF&}'
+cierre(0,1330,AM+'Suscríbete,'+BL+' dale like'); cierre(.18,1432,'y activa la '+AM+'campana')
+mece=''.join(f"\\t({k*150},{k*150+150},\\frz{v})" for k,v in enumerate((16,-14,12,-10,8,-6,4,0),2))
+camp="m 60 0 b 68 0 74 6 74 14 l 74 20 b 98 28 108 48 108 74 l 108 104 b 108 116 114 124 122 132 l -2 132 b 6 124 12 116 12 104 l 12 74 b 12 48 22 28 46 20 l 46 14 b 46 6 52 0 60 0 m 42 142 l 78 142 b 78 154 70 162 60 162 b 50 162 42 154 42 142"
+L.append(f"Dialogue: 2,{ts(A+.30)},{ts(D+.1)},S,,0,0,0,,{{\\an8\\pos(540,1120)\\org(540,1120)\\c&H3CC4FF&\\bord6\\shad2{mece}\\p1}}{camp}")
 open('subs.ass','w').write(cab+'\n'.join(L)+'\n')
 os.makedirs('/tmp/mt',exist_ok=True); open('/tmp/mt/lista.txt','w').write(''.join(f"file '{os.path.abspath(C)}/{i}.mp4'\n" for i,_,_ in TI['tomas']))
 vf="scale=1080:1920:flags=lanczos,unsharp=5:5:.40:5:5:0,eq=contrast=1.04:saturation=1.10:gamma=1.07,vignette=PI/9,ass=subs.ass:fontsdir=.,format=yuv420p"

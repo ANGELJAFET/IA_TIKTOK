@@ -70,7 +70,7 @@ def pelo_lacio(g,n,sem,largo=.36,raya=.03):
     """pelo largo y lacio en mechones"""
     rg=random.Random(sem); L=[g.casco('PelB',lambda x,y,z:max(sm(.070,.120,z+.10*y),sm(-.03,.03,y)*sm(-.20,-.14,z)),g.pelo,.022)]; W,F,A=g.c['ancho'],g.c['fondo'],g.c['alto']
     for i in range(n):
-        a=R(-30)+R(240)*i/(n-1); d=V((cs(a),sn(a),0)); fr=max(0,-d.y); q=[V((raya*.6+.02*d.x,-.03+.05*d.y,A*1.02)),V((d.x*W*.72,d.y*F*.66-.01,A*.80)),V((d.x*W*1.10,d.y*F*1.10,A*.18)),V((d.x*W*1.14,d.y*F*1.05+.03*fr,-A*.55)),V((d.x*W*1.02,d.y*F*.95+.05*fr+.02,-A*.6-largo*rg.uniform(.80,1.)))]
+        a=R(-30)+R(240)*i/(n-1); d=V((cs(a),sn(a),0)); kb=min(1,max(0,(d.y-.55)/.30)); kb=kb*kb*(3-2*kb); fr=max(0,-d.y); q=[V((raya*.6+.02*d.x,-.03+.05*d.y,A*1.02)),V((d.x*W*.72,d.y*F*.66-.01,A*.80)),V((d.x*W*1.10,d.y*F*1.10,A*.18)),V((d.x*W*(1.10-.14*kb),d.y*F*1.05+.03*fr,-A*.50)),V((d.x*W*(1.0-.30*kb),d.y*F*(.95+.10*kb)+.05*fr+.02,-A*.62-(.045+(largo-.045)*kb)*rg.uniform(.80,1.)))]   # largo solo atrás: a los lados llega arriba del hombro
         L.append(tubo('Mch',q,[.020,.034,.036,.034,.008],g.pelo,g.h,nr=26,nu=8))
     for i in range(9):
         x=-.13+.26*i/8; y=g.sup(x*1.05,.12)-.010; L.append(tubo('Fle',[(x*.45+raya*.6,-.05,A*1.0),(x*.92,y+.030,.178),(x*1.10,g.sup(min(.165,max(-.165,x*1.1)),.105)-.012,.112-.35*max(0,abs(x)-.09))],[.024,.028,.007],g.pelo,g.h,nr=16,nu=8))
@@ -80,9 +80,9 @@ def vera():
     c=base(piel='#c98d63',piel2='#94603f',pelo='#2a1712',iris='#3d6b4a',pestanas=1,ceja_g=.0085,labio='#b5584f',ropa=lambda:mat('CamBl'),tenis=('#222428','#222428'),pantalon=lambda:mat('MediaV','#f2efe6',.8),pierna_r=(.052,.050,.044,.042,.040)); g=Joven('Vera',c); pelo_lacio(g,24,3); cuello_camisa(g,mat('CamBl')); falda(g); lazo(g,'#1c7f86'); return g
 def falda(g):
     m=mat('PanAz','#1d2a4a',.85,bump=.15,bumpe=130); N=72; v=[]
-    for z,r1,r2 in((.03,.142,.118),(-.06,.160,.136),(-.20,.215,.190),(-.33,.262,.236)):
+    for z,r1,r2 in((.03,.142,.118),(-.06,.160,.136),(-.20,.205,.200),(-.33,.248,.250)):
         for i in range(N): b=tau*i/N; k=1+.045*sn(b*18)*max(0,-z*3); v.append((r1*k*cs(b),r2*k*sn(b),z))
-    o=malla('Falda',v,rejilla(N,4),m,g.pe); q=o.modifiers.new('s','SOLIDIFY'); q.thickness=.006
+    g.aparta=.285; o=malla('Falda',v,rejilla(N,4),m,g.pe); q=o.modifiers.new('s','SOLIDIFY'); q.thickness=.006
 def lazo(g,c): m=mat('Lazo'+c,c,.6,bump=.2,bumpe=120); y=superf(g,0,.40,.016); [tubo('Lz',[(0,y,.415),(s*.034,y-.006,.428),(s*.052,y,.405),(s*.02,y,.408)],[.008,.014,.010,.006],m,g.pe,nr=12,nu=8) for s in(-1,1)]; [tubo('Lz2',[(0,y,.41),(s*.022,superf(g,s*.022,.34,.010),.345),(s*.030,superf(g,s*.03,.29,.008),.295)],[.008,.012,.010],m,g.pe,nr=10,nu=8) for s in(-1,1)]; esfera('LzN',(0,y-.004,.413),.011,m,g.pe)
 def bruno():
     c=base(piel='#a96c44',piel2='#74452a',pelo='#0f0b0b',pelo_ro=.35,pelo_coat=.4,iris='#38221a',ancho=.192,fondo=.190,alto=.232,quijada=-.02,menton=.046,cuello=.074,ojo_r=.052,ceja_g=.0155,ceja_w=.050,boca_w=.058,cabezon=1.12,hombro=(.184,0,.405),brazo=(.255,.245),brazo_r=(.066,.054,.042),mano_e=1.08,e=1.10,tenis=('#1b1c20','#d8262e'),
@@ -113,8 +113,8 @@ def ismael(sombrero_=False,guantes=True,n='Ismael'):
     # falda del abrigo, abierta al frente
     N=60; v=[]
     for z,r1,r2 in((-.09,.178,.148),(-.16,.206,.196),(-.32,.244,.250),(-.54,.280,.278)):
-        for i in range(N+1): b=R(-90+16)+R(328)*i/N; k=1+.03*sn(b*7+z*4)*max(0,-z*2); v.append((r1*k*cs(b),r2*k*sn(b),z))
-    o=malla('Fald',v,rejilla(N+1,4,False),ab(),g.pe); q=o.modifiers.new('s','SOLIDIFY'); q.thickness=.012; g.faldon=o
+        for i in range(N+1): b=R(-90+37)+R(286)*i/N; k=1+.03*sn(b*7+z*4)*max(0,-z*2); v.append((r1*k*cs(b),r2*k*sn(b),z))
+    o=malla('Fald',v,rejilla(N+1,4,False),ab(),g.pe); q=o.modifiers.new('s','SOLIDIFY'); q.thickness=.012; g.faldon=o; g.aparta=.31
     loft('Cint',[(-.105,.180,.150,0),(-.060,.184,.154,-.002)],mat('Cinto','#33221a',.5),g.pe,40); pl=mat('Plata','#dfe6ef',.18,metal=1.); caja('Heb',(0,-.158,-.082),(.050,.012,.042),pl,g.pe,.006)
     for s in(-1,1):                                  # solapas anchas y cuello alto
         import elenco; elenco.solapa(g,s,mat('AbrigoP'),.086,.150)

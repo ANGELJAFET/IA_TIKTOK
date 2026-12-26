@@ -4,7 +4,19 @@ from mathutils.bvhtree import BVHTree
 from mathutils import Vector as V
 SUELO=('Arena','Acera','Calz','Piso','Asf','Conc','Zac','Hoja','Hojas','Monte','Rio','Seca','Piedritas','Polvo','Mar','Ramitas','SuK','Hier','Bord','Grieta','Parche')
 FX=('Esp_','Estr','Pluma','Flash','PluV','Onda')
-amb={}
+amb={}; import sys; PROPIO='--propio' in sys.argv
+BRAZO=('Manga','Ante','Puno','Man'); PELO=('Rizos','Lacio','PelI','Barba','PelC','Pel'); ROPA=('Torso','Manga','Ante','Puno','Man','Solapa','Lazo','Corr','Falda','Fald')
+CARA=('Cab','Nariz','Ala','Oreja','OrejaD','Escl','Parp','Rubor','Labio','CejaT')
+def importa(g,h,lado):
+    a,b=g[0],h[0]
+    for (n,i),(m,j) in(((a,g[1]),(b,h[1])),((b,h[1]),(a,g[1]))):
+        if n in BRAZO:
+            if m in BRAZO: return lado[i]!=lado[j]
+            if m in PELO or m in CARA or m in('Fald','Falda','Pierna','Cint','Lazo','Pas','Tab'): return True
+            if m in('Torso','Solapa','Corr','Zip','Bols','Fran'): return n in('Man','Puno','Ante')
+        if n in PELO and m in ROPA: return True
+        if n in('Fald','Falda') and m in('Pierna','Z','Zs'): return True
+    return False
 def tri(o,dg):
     ev=o.evaluated_get(dg); m=ev.to_mesh()
     if not m or not len(m.polygons): ev.to_mesh_clear(); return None
@@ -52,6 +64,20 @@ def revisa(tid,LL,pose,PJ,S,CO):
                 if r is None: continue
                 amb[kk]=BVHTree.FromPolygons(r[0].tolist(),r[1].tolist())
             for d in cerca: g=G[d]; P=g[0].overlap(amb[kk]); rep(d,'lugar',lambda k:g[4][g[3][k]],lambda k:n,P,g[1],g[2])
+        # partes propias: pelo, ropa, manos y brazos contra el mismo cuerpo
+        if PROPIO:
+            for d in ds:
+                T=[(x[0],i,BVHTree.FromPolygons(x[1].tolist(),x[2].tolist()),x[1],x[2],x[1].min(0),x[1].max(0)) for i,x in enumerate(A[d])]
+                if sys.argv[-1]=='lista': print('PARTES',d,[x[0]+str(x[1]) for x in T]); continue
+                lado={}; cu={}
+                for x in T:
+                    if x[0] in BRAZO: cu[x[0]]=cu.get(x[0],0)+1; lado[x[1]]=cu[x[0]]
+                for i,g in enumerate(T):
+                    for h in T[i+1:]:
+                        if (g[5]>h[6]).any() or (h[5]>g[6]).any() or not importa(g,h,lado): continue
+                        P=g[2].overlap(h[2])
+                        if P: tot.setdefault((d+':'+g[0]+str(g[1]),d+':'+h[0]+str(h[1])),[]).extend((f,g[3][g[4][k]].mean(0)) for k,_ in P)
+            continue
         # manos contra el propio cuerpo
         for d in ds:
             L=A[d]; m=[x for x in L if x[0] in('Man','Palma','Dedo','Pulgar')]; c=[x for x in L if x[0] in('Cabeza','Torso','Cab','Nariz','Copete','Copa','Ala','PeloSuelto','FaldaN','OjoE','Tronco','Cara','Orilla','Franja')]

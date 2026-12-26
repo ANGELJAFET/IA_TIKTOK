@@ -56,9 +56,9 @@ def f(i,D):
 # ============ COMEDOR ============
 def mesa_(lamp=1.,padre=True):
     O=comedor(); o={'O':O}; t=tijeras(None,.80,9,(0,1.92,1.62)); O['lamp'][0].data.energy=11*lamp; O['lamp'][1].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value=2.4*lamp; area((0,-2.8,2.2),(0,0,1),34,2,'#9fb0e0'); o['t']=T_(0); o['i']=Act(ismael(),'ismael',0); o['i'].p.faldon.hide_render=True; EX[0]=.62; return o
-MANO_M=lambda s,y=-.30,z=.445:P_((s*.17,y,z),(-s*.45,-.9,-.02),(0,.05,-1),'suelta',(s,.25,.12)); TS_=(-1.28,0,0,68); IS_=(1.33,.06,0,-80)
+MANO_M=lambda s,y=-.36,z=.372:P_((s*.17,y,z),(-s*.45,-.9,.04),(0,.05,-1),'abierta',(s,.25,.12)); TS_=(-1.28,0,0,68); IS_=(1.33,.06,0,-80)
 def tsent(o,T,**k): k.setdefault('R_',MANO_M(-1)); k.setdefault('L_',MANO_M(1)); o['t'](T,TS_,sube=-.262,pies=SENTADO,**{**dict(lean=(8,0,0)),**k})
-def isent(o,T,**k): k.setdefault('R_',MANO_M(-1,-.27,.375)); k.setdefault('L_',MANO_M(1,-.27,.375)); o['i'](T,IS_,sube=-.345,pies=SENTADO,**{**dict(lean=(6,0,0)),**k})
+def isent(o,T,**k): k.setdefault('R_',MANO_M(-1,-.33,.285)); k.setdefault('L_',MANO_M(1,-.33,.285)); o['i'](T,IS_,sube=-.345,pies=SENTADO,**{**dict(lean=(6,0,0)),**k})
 @toma('D1')
 def f(i,D):
     o=mesa_()
@@ -151,7 +151,7 @@ def f(i,D):
     o=careo(ism=False,abierta=False,lam=.5); o['O']['pta'].parent.location.z=.035; q=area((2.7,.12,.35),(1.2,.12,.1),75,.8,'#dfe8ff',.5); EX[0]=.85; bt=[vac('BtS',(2.25,.02,0)),vac('BtS',(2.25,.26,0))]; [caja('BtM',(0,0,.12),(.16,.12,.24),mat('NegB','#0a0a0c',.9),b_,.02) for b_ in bt]
     def p(t,T):
         for k,b_ in enumerate(bt): b_.location=(2.22,-.75+.62*su(min(1,max(0,t*1.1-.15*k)))+.22*k,.05*abs(sn(t*6+k*1.6))*(t<1.2))
-        o['t'](T,(.62,-.72,0,66),sube=-.30,lean=(6,0,0),cab=(-4,0,26*ss(.3,.6,t)),mira=(8*ss(.2,.4,t),2),boca=(.12,-.4,0,0),ceja=(.018,-9),lid=(8,0,0),pies={-1:((-.12,-.18,0),0),1:((.12,-.05,0),0)}); pon_cad(o,T,(-.90,-1.24,0,96),ech=.8,cuello=(.0,.52,.12),oreja=.5*ss(.3,.6,t),cab=(12,0,8),mira=(4,0),ojo=1.05); C(t,D,((.12,-3.15,1.15),(.30,-.10,.86),23),((.20,-2.95,1.08),(.42,-.05,.82),24),foco=(.4,-.7,1.1),ap=7)
+        o['t'](T,(.62,-.72,0,66),sube=-.40,lean=(6,0,0),cab=(-4,0,26*ss(.3,.6,t)),mira=(8*ss(.2,.4,t),2),boca=(.12,-.4,0,0),ceja=(.018,-9),lid=(8,0,0),pies={-1:((-.12,-.22,0),0),1:((.13,.22,0),22)},R_=P_((-.15,-.34,.075),(.1,-.9,-.2),(0,.1,-1),'suelta'),L_=P_((.26,-.12,.02),(.1,-.5,-.8),(-1,0,0),'suelta')); pon_cad(o,T,(-.90,-1.24,0,96),ech=.8,cuello=(.0,.52,.12),oreja=.5*ss(.3,.6,t),cab=(12,0,8),mira=(4,0),ojo=1.05); C(t,D,((.12,-3.15,1.15),(.30,-.10,.86),23),((.20,-2.95,1.08),(.42,-.05,.82),24),foco=(.4,-.7,1.1),ap=7)
     return p
 @toma('H3')
 def f(i,D):
