@@ -1,0 +1,42 @@
+name: Corazones 3D - render mar
+# Solo en la rama corazones-3d y solo cuando se sube corazones3d/render2.json. Gratis (repo público).
+on:
+  push:
+    branches: [corazones-3d]
+    paths: ["corazones3d/render2.json"]
+permissions: {contents: write, actions: read}
+concurrency: {group: corazones3d-render-mar, cancel-in-progress: false}
+jobs:
+  cuadros:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: {i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: corazones3d/requisitos.txt}
+      - run: sudo apt-get update -q >/dev/null; sudo apt-get install -y -q libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 >/dev/null; pip install -q -r corazones3d/requisitos.txt
+      - run: |
+          cd corazones3d/fuente; RES=$(jq -r .res ../render2.json); FINO=$(jq -r .fino ../render2.json); jq -r '.grupos[]' ../render2.json > /tmp/g
+          for v in 1 2 3; do while read G; do timeout 18000 python tomas_t.py ${G%%,*} ../../cuadros --final $G --res $RES --fino $FINO --parte ${{ matrix.i }}/18 --jpg 2>&1 | grep -E 'CUADRO|Error|line' || true; done < /tmp/g; done
+          N=$(find ../../cuadros -name '[0-9]*.jpg' ! -name '*tmp*' | wc -l); echo cuadros $N; test $N -gt 0
+      - uses: actions/upload-artifact@v4
+        with: {name: "m${{ matrix.i }}", path: cuadros, retention-days: 3, compression-level: 0}
+  unir:
+    needs: cuadros
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "m*", path: cuadros, merge-multiple: true}
+      - run: which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          mkdir out; for d in cuadros/*/; do T=$(basename $d)
+            find $d -name '[0-9]*.jpg' ! -name '*tmp*' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt; sed "s#^#file '$PWD/#;s#\$#'#" l.txt > lista.txt
+            ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -frames:v $(wc -l < l.txt) -c:v libx264 -preset slow -crf 12 -pix_fmt yuv420p out/$T.mp4 </dev/null; done
+          ls -la out; cd out && git init -q && git checkout -q -b corazones-3d-clips-mar && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Clips de Los tres corazones" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" corazones-3d-clips-mar

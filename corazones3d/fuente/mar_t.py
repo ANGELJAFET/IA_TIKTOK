@@ -5,8 +5,9 @@ def altura(x,y,t,cal=1.,np_=np):
     z=0
     for L,A,az,k in OLAS: q=2*math.pi/L; w=math.sqrt(9.8*q); f=q*(x*math.cos(R(az))+y*math.sin(R(az)))-w*t*.55+k*5; z=z+A*cal*(np.sin(f)+.22*np.sin(2*f+.6))
     return z
-def mar_abierto(cx,cy,cal=1.,n=460,lejos=1400,fondo=('#0e3b44','#1f6a6c'),bru='#b7cbd8',dens=.16):
-    u=np.linspace(-1,1,n); k=math.asinh(lejos/ (dens*n/2*1.0)); g=np.sinh(u*k)*(dens*n/2)/1.0; g=g/np.abs(g).max()*lejos; X,Y=np.meshgrid(cx+g,cy+g); D_=np.hypot(X-cx,Y-cy); fa=np.clip(1.25-D_/500,.35,1)
+def mar_abierto(cx,cy,cal=1.,n=1001,lejos=1400,fondo=('#0e3b44','#1f6a6c'),bru='#b7cbd8',dens=.05):
+    u=np.linspace(-1,1,n); k=next(q/100 for q in range(200,1500) if lejos*(q/100)*(2/(n-1))/math.sinh(q/100)<=dens); g=np.sinh(u*k)/math.sinh(k)*lejos   # dens = tamaño real del cuadrito junto al personaje
+    X,Y=np.meshgrid(cx+g,cy+g); D_=np.hypot(X-cx,Y-cy); fa=np.clip(1.25-D_/500,.35,1)
     import lugares_real as LR; or_=LR.orilla(Y); or_=np.where(Y>420,or_.min(),or_)
     m=G('MarAb').mueve(); P=m.P; at=m.nd('ShaderNodeUVMap').outputs[0]; cre=m.eje(at,0); cer=m.eje(at,1)
     col=m.mz(m.rg(cre,.35,1.),*fondo); lar=m.ru(m.esc(P,(.05,.05,1)),1,3); col=m.mz(m.rg(lar,.35,.7,0,.45),col,'#2c6f78')
