@@ -247,7 +247,7 @@ def f(i,D):
     return p
 @toma('J2')
 def f(i,D):
-    o=careo(ism=False,cad=False,lam=.6); g=o['t'].p; mc=cicatriz(g,1); EX[0]=.75; som=malla('Tira',np.zeros((44,3)),rejilla(2,22,False),mat('CintaM','#010206',1.),None,None,False); D_mat=bpy.data.materials['CintaM'].node_tree.nodes['Principled BSDF'].inputs['Specular IOR Level']; D_mat.default_value=0; so2=malla('Tir2',np.zeros((44,3)),rejilla(2,22,False),mat('RibeM','#5560ff',.5,em=2.2),None,None,False); fl=mat('Costura','#ffb84a',.4,em=0); co=tubo('CostT',[(0,0,0),(0,.01,0)],.004,fl); m=.42; pl=punto((0,0,0),0,'#ffb04a',.03); area((-.2,-2.2,.5),(.5,-.3,.05),7,.4,'#ffcf9a')
+    o=careo(ism=False,cad=False,lam=.6); g=o['t'].p; mc=cicatriz(g,1); EX[0]=.75; som=malla('Tira',np.zeros((44,3)),rejilla(2,22,False),mat('CintaM','#010206',1.),None,None,False); D_mat=bpy.data.materials['CintaM'].node_tree.nodes['Principled BSDF'].inputs['Specular IOR Level']; D_mat.default_value=0; so2=malla('Tir2',np.zeros((44,3)),rejilla(2,22,False),mat('RibeM','#5560ff',.5,em=2.2),None,None,False); fl=mat('Costura','#ffb84a',.4,em=0); co=tubo('CostT',[(0,0,0),(0,.01,0)],.004,fl); m=.42; pl=punto((0,0,0),0,'#ffb04a',.03); area((-.2,-2.2,.5),(.5,-.3,.05),7,.4,'#ffcf9a'); co.hide_render=True
     def p(t,T):
         o['t'](T,(.55,-.40,0,150)); z=g.pier[1][1]; bpy.context.view_layer.update(); h=z.matrix_world@V((0,.075,.004)); d=(z.matrix_world.to_3x3()@V((0,1,0))).normalized(); s=V((d.y,-d.x,0)); k=ss(0,m,t); q=.16*(1-k)-.035; v=[]
         for j in range(22):

@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
-      matrix: {i: [1,21,41,61]}
+      matrix: {i: [0,1,2,3,4,5]}
     steps:
       - uses: actions/checkout@v4
         with: {ref: sombra-3d}
@@ -22,7 +22,7 @@ jobs:
       - run: |
           cd sombra3d/fuente
           RES=$(jq -r .res ../render4.json); export EX=$(jq -r .extra ../render4.json); jq -r '.tomas[]' ../render4.json > /tmp/t
-          for v in 1 2 3; do xargs -P2 -I{} sh -c "timeout 20000 python tomas.py {} ../../cuadros/{} --res $RES --parte ${{ matrix.i }}/80 $EX 2>&1 | grep -E 'CUADRO|Error|line'" < /tmp/t && break; done || true
+          for v in 1 2 3; do xargs -P2 -I{} sh -c "timeout 20000 python tomas.py {} ../../cuadros/{} --res $RES --parte ${{ matrix.i }}/6 $EX 2>&1 | grep -E 'CUADRO|Error|line'" < /tmp/t && break; done || true
           N=$(find ../../cuadros -name "[0-9]*.png" | wc -l); echo cuadros $N; test $N -gt 0
       - uses: actions/upload-artifact@v4
         with: {name: "c${{ matrix.i }}", path: cuadros, retention-days: 3, compression-level: 0}
