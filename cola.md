@@ -4,13 +4,13 @@ Se hace en orden: 1, 2, 3, 4. Cada trabajo empieza cuando el anterior dice TERMI
 
 ## 1. La hora que nos falta v4
 - estado: lista
-- zip: https://raw.githubusercontent.com/ANGELJAFET/IA_TIKTOK/72db64d9e1efe74402831a1691a949a9b9b5f3fc/hora-v4.zip
-- sha256: 909c310da168c171c46774ef45bd491a3f9f58137f69456cb02ae1c21e7430e5
+- zip: https://raw.githubusercontent.com/ANGELJAFET/IA_TIKTOK/269bb28245e3a6a3b6eced5d471f6dfaf864b4a5/hora-v4.zip
+- sha256: 72a00c51efc6fa7f2b6f4863820f7385eccfd01c8c36019544d6eca751bdad02
 - carpeta: hora (completa; reemplaza los archivos de videos-3d\hora, sin borrar clips)
 - cuándo: al terminar la vuelta que está en marcha, EN LUGAR de la corrección v3. Si la v3 ya se aplicó, sirve igual, encima
 - tomas a repetir: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A19, A20, A21, A22, A23, A24, A25, A26, A27, A28, A29, A30, A31, A32, A33, A34, A35, A36, A37, A38, A39, A40, A41, A42, A43, A44, A45, A46, A47, A48, A49, A50. Son todas menos A17 y A18, que quedan como están. Antes de arrancar se borran solo los clips hora\clips\<toma>.mp4 y las carpetas %LOCALAPPDATA%\videos-3d-cuadros\hora\<toma> de esas 48
 - arranque: Start-Process -FilePath "$b\blender-5.3.1-windows-x64\blender.exe" -ArgumentList '-b','--factory-startup','-P','dibujar.py' -WorkingDirectory "$b\hora" -WindowStyle Hidden   (con $b la carpeta videos-3d)
-- cuadros: 2077 en 50 tomas, 1080x1920, 24 muestras
+- cuadros: 2111 en 50 tomas, 1080x1920, 24 muestras
 - rama de clips: hora-clips (subir los de la v4 en lugar de los A15 y A16 que ya están; conviene subirlos en grupos de unas 10 tomas, conforme salgan)
 - clips esperados: 50
 
