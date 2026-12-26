@@ -1,0 +1,139 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "personajes": {
+  "tito": {
+   "voz": "Algenib",
+   "edge": [
+    "es-HN-CarlosNeural",
+    "-8Hz",
+    "+4%"
+   ],
+   "estilo": "voz grave y rasposa de un viejito tierno, terco y chistoso, español latinoamericano neutro; es una piedra de ochenta años de camino que confiesa su historia de amor en voz baja a un amigo, cercano al micrófono, con humor seco y dicción muy clara; ritmo ágil de historia corta para el celular, sin arrastrar las palabras; 'Es que soy una piedra' lo dice seco, como si fuera obvio; 'Hola' lo dice con mucha ilusión y nervios; 'No había nadie' bajito y triste; las dos últimas frases con picardía; nada de tono de locutor; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "T1",
+     "Llevo ochenta años caminando para decirle hola a alguien."
+    ],
+    [
+     "T2",
+     "Es que soy una piedra."
+    ],
+    [
+     "T3",
+     "Me llamo Tito. Y sí, las piedras de aquí caminamos."
+    ],
+    [
+     "T4",
+     "Pero solo cuando nadie nos ve."
+    ],
+    [
+     "T5",
+     "Ella es Rosa. Vive al otro lado del desierto."
+    ],
+    [
+     "T6",
+     "Un día me guiñó un ojo."
+    ],
+    [
+     "T7",
+     "O le entró arena. No sé."
+    ],
+    [
+     "T8",
+     "Yo salí ese mismo día."
+    ],
+    [
+     "T9",
+     "Pero el viento me va comiendo. Antes yo era así."
+    ],
+    [
+     "T10",
+     "Si me tardo más, llego hecho arena."
+    ],
+    [
+     "T11",
+     "Los científicos pasaron años preguntándose quién nos empuja."
+    ],
+    [
+     "T12",
+     "Dicen que es el hielo: de noche se congela el agua, y de día el viento lo empuja contra nosotras."
+    ],
+    [
+     "T13",
+     "Yo digo que es Rosa."
+    ],
+    [
+     "T14",
+     "Un turista se me sentó encima."
+    ],
+    [
+     "T15",
+     "Un cuervo me hizo cosas peores."
+    ],
+    [
+     "T16",
+     "Una vez parpadeé."
+    ],
+    [
+     "T17",
+     "Y pasaron diez años."
+    ],
+    [
+     "T18",
+     "Pero anoche, por fin, llegué."
+    ],
+    [
+     "T19",
+     "Me peiné. Respiré. Y dije:"
+    ],
+    [
+     "T20",
+     "Hola."
+    ],
+    [
+     "T21",
+     "No había nadie."
+    ],
+    [
+     "T22",
+     "Solo un camino marcado en el suelo."
+    ],
+    [
+     "T23",
+     "Lo seguí con los ojos. Cruzaba todo el desierto."
+    ],
+    [
+     "T24",
+     "Pasaba justo a mi lado."
+    ],
+    [
+     "T25",
+     "El día que parpadeé."
+    ],
+    [
+     "T26",
+     "Y terminaba donde yo empecé."
+    ],
+    [
+     "T27",
+     "Rosa llevaba ochenta años buscándome a mí."
+    ],
+    [
+     "T28",
+     "Así que di la vuelta."
+    ],
+    [
+     "T29",
+     "Y ella... también."
+    ],
+    [
+     "T30",
+     "Si un día pasa por ahí, y ve una piedra rosada... dígale que se quede quieta."
+    ]
+   ]
+  }
+ }
+}
