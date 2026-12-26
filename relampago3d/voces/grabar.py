@@ -24,7 +24,7 @@ def pedir(modelo,texto,p):
 modelos=list(G["modelos"]); log={}
 for k in range(N):
     for n,p in G["personajes"].items():
-        for modelo in list(modelos):
+        for modelo in list(modelos)*3:
             try:
                 b=pedir(modelo,"\n\n".join(t for _,t in p["lineas"]),p); f=sal/f"{n}_g{k}.wav"
                 if b[:4]==b"RIFF": f.write_bytes(b)
@@ -33,7 +33,7 @@ for k in range(N):
                 log[f.stem]=modelo; print(f.stem,"OK",modelo,flush=True); break
             except urllib.error.HTTPError as e:
                 m=e.read().decode(errors="replace"); print(n,modelo,e.code,m[:300],flush=True)
-                if e.code==429 and "per day" in m.lower(): modelos.remove(modelo)
+                if e.code==429 and "per day" in m.lower() and modelo in modelos: modelos.remove(modelo)
             except Exception as e: print(n,modelo,str(e)[:200],flush=True)
 import edge_tts
 async def edge(t,v,f): await edge_tts.Communicate(t,v[0],pitch=v[1],rate=v[2]).save(str(f))

@@ -1,6 +1,5 @@
 {
  "modelos": [
-  "gemini-3.8-flash-tts",
   "gemini-3.1-flash-tts-preview"
  ],
  "personajes": {
@@ -156,25 +155,6 @@
     [
      "L36",
      "Y viene manejando."
-    ]
-   ]
-  },
-  "papa": {
-   "voz": "Achird",
-   "edge": [
-    "es-VE-SebastianNeural",
-    "-8Hz",
-    "+0%"
-   ],
-   "estilo": "papá pescador de pueblo, cálido y chistoso, español latinoamericano; la primera frase la dice con mucho sueño y fastidio, bostezando un poco; la segunda en voz baja, arrepentido y con mucho cariño; dicción muy clara; deja un silencio de dos segundos entre párrafos",
-   "lineas": [
-    [
-     "P1",
-     "¿Otra vaca, Luz?"
-    ],
-    [
-     "P2",
-     "Perdón, hija."
     ]
    ]
   }
