@@ -1,0 +1,15 @@
+name: Corazones 3D - oir
+on:
+  push:
+    branches: [corazones-3d]
+    paths: ["corazones3d/oir/**"]
+permissions: {contents: write}
+jobs:
+  oir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q faster-whisper; python corazones3d/oir.py corazones3d/oir/*.mp3
