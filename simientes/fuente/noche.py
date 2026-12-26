@@ -1,0 +1,4 @@
+def noche(h='#1c2c5c',z='#040817',k=1.,estr=1.,rot=0.,luna=None,neb='#33508f'):
+    """cielo de noche con degradado, estrellas y nubes finas"""
+    w=D.worlds.new('WN'); lib.S.world=w; w.use_nodes=True; t=w.node_tree; g=G.__new__(G); g.t=t; bg=next(x for x in t.nodes if x.type=='BACKGROUND'); d=g.nd('ShaderNodeTexCoord').outputs['Generated']; zz=g.eje(d,2); col=g.mz(g.rg(zz,-.02,.55),h,z); nu=g.ma('MULTIPLY',g.rg(g.ru(g.esc(d,(1.6,1.6,5.)),1.7,7,.6,.4),.48,.72),g.rg(zz,.0,.12,0,.55)); col=g.mz(nu,col,neb)
+    s=g.nd('ShaderNodeTexVoronoi',{'Vector':d,'Scale':150.}); q=g.ma('MULTIPLY',g.rg(s.outputs['Distance'],.075,.02),g.rg(g.eje(s.outputs['Color'],0),.80,.98)); e=g.nd('ShaderNodeVectorMath',{0:lin('#dfe8ff')[:3],3:g.ma('MULTIPLY',q,1.6*estr)},operation='SCALE').outputs[0]; col=g.nd('ShaderNodeVectorMath',{0:col,1:e},operation='ADD').outputs[0]; t.links.new(col,bg.inputs[0]); bg.inputs[1].default_value=k
