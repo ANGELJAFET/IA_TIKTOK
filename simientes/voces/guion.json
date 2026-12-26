@@ -1,0 +1,134 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "personajes": {
+  "nico": {
+   "voz": "Zephyr",
+   "edge": [
+    "es-HN-CarlosNeural",
+    "+30Hz",
+    "+6%"
+   ],
+   "estilo": "voz de un niño centroamericano de doce años, tierno y serio, español latinoamericano neutro; confiesa un secreto en voz baja a un amigo, cercana al micrófono, con intriga y dicción muy clara; ritmo ágil de historia corta para el celular; la frase de la vela es un grito desesperado con la voz quebrada; la última pregunta muy bajito, cómplice; nada de tono de locutor; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "N1",
+     "En mi ciudad, si uno miente... flota."
+    ],
+    [
+     "N2",
+     "Una mentira chiquita te sube un dedo."
+    ],
+    [
+     "N3",
+     "Y la gente dice una o dos al día."
+    ],
+    [
+     "N4",
+     "Las grandes... no te dejan volver."
+    ],
+    [
+     "N5",
+     "Solo bajas cuando alguien dice la verdad."
+    ],
+    [
+     "N6",
+     "Mi papá se fue por el cielo cuando yo tenía seis años."
+    ],
+    [
+     "N7",
+     "La misma noche que se quemó la escuela."
+    ],
+    [
+     "N8",
+     "Todos dijeron: fue él. Por eso flota."
+    ],
+    [
+     "N9",
+     "En el recreo me dicen: el hijo del globo."
+    ],
+    [
+     "N10",
+     "Pero hasta ellos lo admiten: yo jamás me he despegado del suelo."
+    ],
+    [
+     "N11",
+     "Cada noche subo al techo con una lámpara, por si él mira para abajo."
+    ],
+    [
+     "N12",
+     "Anoche cayó algo del cielo. Un zapato."
+    ],
+    [
+     "N13",
+     "Era de él. Adentro venía una nota: no digas nada."
+    ],
+    [
+     "N14",
+     "Entonces fui a la plaza. Y me vacié las bolsas."
+    ],
+    [
+     "N15",
+     "Y empecé a subir."
+    ],
+    [
+     "N16",
+     "Porque esa noche, mi papá me dijo una sola mentira."
+    ],
+    [
+     "N17",
+     "¡La vela la dejé yo!"
+    ],
+    [
+     "N18",
+     "Caí de pie. Nadie habló."
+    ],
+    [
+     "N19",
+     "Y arriba, entre las nubes... algo empezó a bajar."
+    ],
+    [
+     "N20",
+     "Lo abracé. Y vi que el alcalde se tapaba las bolsas."
+    ],
+    [
+     "N21",
+     "Y usted... ¿qué lleva en las suyas?"
+    ],
+    [
+     "N22",
+     "Y ahora, silencio."
+    ]
+   ]
+  },
+  "hombre": {
+   "voz": "Achird",
+   "edge": [
+    "es-HN-CarlosNeural",
+    "-6Hz",
+    "+0%"
+   ],
+   "estilo": "voz de hombre centroamericano, español latinoamericano neutro, dicción muy clara; el primer párrafo es un dormilón que habla por teléfono recién despierto y miente con descaro, muy cómico y apurado; el segundo es un papá que consuela a su hijo pequeño en voz muy baja, con amor y tristeza; el tercero es una burla cantada de patio de escuela; deja dos segundos de silencio entre párrafos",
+   "lineas": [
+    [
+     "H1",
+     "¡Ya voy llegando! ¡Estoy a la vuelta!"
+    ],
+    [
+     "H2",
+     "No fue tu culpa, hijo."
+    ],
+    [
+     "H3",
+     "¡El hijo del globo!"
+    ],
+    [
+     "H4",
+     "Y ahora, silencio."
+    ]
+   ]
+  }
+ }
+}
