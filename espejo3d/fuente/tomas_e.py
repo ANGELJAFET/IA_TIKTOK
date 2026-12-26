@@ -315,7 +315,7 @@ def _(d):
 def _(d):
     noche_(nubes=1.,elev=8); agua((0,-1.55),0.,sem=3.,onda=.004,ani=3,fondo=.04); K=Cam(); n=nino(); T0=voz('E41')[0][1]+.10; go=esfera('Gota',(0,0,-9),(.022,.022,.034),mat('Lagr2','#d8ecfa',.03,coat=1,em=.5)); area((2,-4,3),(0,0,.4),60,1.5,'#a9bcff'); a=area(tuple(V((1.5,-3,1.8))+OFF),tuple(V((0,0,.9))+OFF),95,1.2,'#ffe0b8'); L=Lluvia((0,0),6,260,libre=.95)
     def an(t):
-        z=max(-9,2.4-7.*(t-T0+.34)) if t>T0-.34 else 9; go.location=(0,-1.55,z if z>0 else -9); k=ss(T0,T0+.75,t); AG['radio'].default_value=-.6+2.1*k; anillo(0,(0,-1.55),t,T0,.10*(1-ss(T0+.45,T0+.8,t))); anillo(1,(.8,-2.0),t,T0+.9,.03); anillo(2,(-.9,-1.3),t,T0+1.2,.03); s=ss(T0+.55,T0+.8,t); vida(n,t); pon(n,0,0,0,(4,-6*s,4),(0,-.3),(.7,-.4),(1.25,0,.075),{-1:(-.49,-.25,.32+.07*sn(t*13)*s) if s>0 else (-.33,-.05,.05),1:(.33,-.05,.05)},True); T_(t); L.an(t)
+        z=max(-9,2.4-7.*(t-T0+.34)) if t>T0-.34 else 9; go.location=(0,-1.55,z if z>0 else -9); k=ss(T0,T0+.75,t); AG['radio'].default_value=-.6+2.1*k; anillo(0,(0,-1.55),t,T0,.10*(1-ss(T0+.45,T0+.8,t))); anillo(1,(.8,-2.0),t,T0+.9,.03); anillo(2,(-.9,-1.3),t,T0+1.2,.03); s=ss(T0+.55,T0+.8,t); vida(n,t); pon(n,0,0,0,(4,-6*s,4),(0,-.3),(.7,-.4),(1.25,0,.075),{-1:(-.49,-.25,.32+.07*sn(t*13)*s) if s>0 else (-.33,-.05,.05),1:(.33,-.05,.05)},True,z=.024); T_(t); L.an(t)
         for o in L.O: o.hide_render=t<T0+.35
         K.va(ss(0,d*.8,t),((.0,-4.6,1.9),(0,-1.3,.0),36),((.0,-3.7,1.25),(0,-.45,-.42),38),(0,-.6,-.4),7,t=t,roll=180*ss(T0+.75,T0+1.45,t))
     an.ex=.95; return an

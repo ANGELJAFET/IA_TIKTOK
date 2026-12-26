@@ -138,7 +138,7 @@ def casita(x,y,rz=0,w=3.6,d=2.8,h=2.05,pue='#2c6f9a',sem=1,flor=True,p=None,noch
     paja_(w+.55,L,g,(0,.02,h+al+.02),(an,0,0),sem); paja_(w+.55,L,g,(0,-.02,h+al+.02),(-an,0,math.pi),sem+5) if False else None
     q=vac('Agu2',(0,0,0),g); q.rotation_euler[2]=math.pi; paja_(w+.55,L,q,(0,.02,h+al+.02),(an,0,0),sem+5); tubo('Cumb',[(-w/2-.3,0,h+al+.05),(0,0,h+al+.04),(w/2+.3,0,h+al+.05)],.10,AN_.wm('PajaT',lambda:None),g,nr=8,nu=10)
     y0=-d/2; bl('CPue',(-w*.18,y0-.005,.86),(.86,.08,1.72),pm,g,.015); [bl('CPt',(-w*.18-.29+.29*k,y0-.05,.86),(.25,.03,1.62),pm,g,.01) for k in range(3)]; bl('CDin',(-w*.18,y0-.03,1.80),(1.16,.16,.15),ma,g,.02); [bl('CJam',(-w*.18+s*.48,y0-.02,.88),(.10,.12,1.76),ma,g,.015) for s in(-1,1)]; esfera('CPer',(-w*.18+.32,y0-.085,.88),.03,mat('Laton','#d9a441',.3,metal=.9),g); bl('CUmb',(-w*.18,y0-.17,.05),(1.1,.36,.10),AN_.piedra('PiedR','#968c7a','#b9ad94'),g,.03)
-    vx=w*.27; bl('CVen',(vx,y0-.0,1.22),(.62,.05,.60),mat('LuzN','#ffc46b',.5,em=5) if noche else AN_.vid(),g,.0); [bl('CVm',(vx+s*.33,y0-.03,1.22),(.07,.12,.74),pm,g,.01) for s in(-1,1)]; [bl('CVm',(vx,y0-.03,1.22+s*.33),(.74,.12,.07),pm,g,.01) for s in(-1,1)]; bl('CVm',(vx,y0-.03,1.22),(.04,.06,.62),pm,g,.005); bl('CVr',(vx,y0-.10,.86),(.84,.24,.06),ma,g,.012)
+    vx=w*.27; bl('CVen',(vx,y0-.0,1.22),(.62,.05,.60),mat('LuzN','#ffc46b',.5,em=5) if noche else AN_.vid(),g,.0); [bl('CVm',(vx+s*.33,y0-.03,1.22),(.07,.12,.74),pm,g,.01) for s in(-1,1)]; [bl('CVm',(vx,y0-.03,1.22+s*.33),(.732,.108,.07),pm,g,.01) for s in(-1,1)]; bl('CVm',(vx,y0-.03,1.22),(.04,.06,.62),pm,g,.005); bl('CVr',(vx,y0-.10,.86),(.84,.24,.06),ma,g,.012)
     return g
 def tierra_orilla(y0=3.2,x=60,prof=26):
     """la orilla: tierra seca que entra al agua con una pendiente"""
@@ -192,7 +192,7 @@ def cuarto(noche=False,espejo=False,mesa=True):
     bl('Piso',(0,(Y0+Y1)/2,-.05),(2*X+.4,Y1-Y0+.4,.1),RL.simple('PisoC','#7d5a3e','#a07a55',2.2,.9,None,.5,.015).m,g,0); ma=AN_.mad('Cam','#6b4528','#9c6c42',.3)
     for i in range(6): cil('Viga',(0,Y0+.5+i*1.0,H-.06),.075,2*X,ma,g,rot=(0,R(90),0))
     bl('TecP',(0,(Y0+Y1)/2,H+.06),(2*X+.4,Y1-Y0+.4,.06),AN_.wm('PajaI',lambda:RL.simple('PajaI','#8f6f3c','#c9a65f',18,.95,None,.8,.03).m),g,0)
-    pm=AN_.mad('Pue#2c6f9a','#2c6f9a','#5f9fc4',.5); [bl('VeM',(s*vw,Y1-.02,(vz0+vz1)/2),(.08,.28,vz1-vz0+.16),pm,g,.012) for s in(-1,1)]; [bl('VeM',(0,Y1-.02,z),(2*vw+.16,.28 if z>1.5 else .36,.08),pm,g,.012) for z in(vz0,vz1)]; bl('VeM',(0,Y1+.04,(vz0+vz1)/2),(.05,.06,vz1-vz0),pm,g,.006); bl('VeM',(0,Y1+.04,(vz0+vz1)/2+.08),(2*vw,.06,.045),pm,g,.006)
+    pm=AN_.mad('Pue#2c6f9a','#2c6f9a','#5f9fc4',.5); [bl('VeM',(s*vw,Y1-.02,(vz0+vz1)/2),(.08,.28,vz1-vz0+.16),pm,g,.012) for s in(-1,1)]; [bl('VeM',(0,Y1-.02,z),(2*vw+.152,.268 if z>1.5 else .36,.08),pm,g,.012) for z in(vz0,vz1)]; bl('VeM',(0,Y1+.04,(vz0+vz1)/2),(.05,.06,vz1-vz0),pm,g,.006); bl('VeM',(0,Y1+.04,(vz0+vz1)/2+.08),(2*vw,.050,.045),pm,g,.006)
     s=-1 if espejo else 1; O['mia']=cama(s*1.38,.72,'sami',not espejo,p=g); O['suya']=cama(-s*1.38,.72,'nino',espejo,p=g)
     bl('Alf',(0,-.35,.012),(1.35,1.9,.024),mat('AlfT','#fff',.98,img=T+'aguayo.png',esc=(1.1,1.1),bump=.6,bumpe=50),g,.008)
     if mesa:
