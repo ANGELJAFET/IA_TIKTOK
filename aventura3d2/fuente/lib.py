@@ -123,7 +123,7 @@ class Tubo:
 def tubo(n,pts,r,m,p=None,nr=None,nu=10):
     r=[r]*len(pts) if not hasattr(r,'__len__') else r; return Tubo(n,m,p,nr or max(6,len(pts)*5),nu).pon(pts,r).o
 def texto(n,t,loc,size,m,p=None,ext=.004,rot=(R(90),0,0),font=None,ali='CENTER'):
-    c=D.curves.new(n,'FONT'); c.body=t; c.font=D.fonts.load(font or FUENTE,check_existing=True); c.size=size; c.align_x=ali; c.align_y='CENTER'; c.extrude=ext; c.materials.append(m)
+    c=D.curves.new(n,'FONT'); c.body=t; c.font=D.fonts.load(os.path.abspath(font or FUENTE),check_existing=True); c.size=size; c.align_x=ali; c.align_y='CENTER'; c.extrude=ext; c.materials.append(m)
     o=D.objects.new(n,c); S.collection.objects.link(o); o.location=loc; o.rotation_euler=rot; o.parent=p; return o
 FUENTE=os.path.abspath('letra.ttf')
 def area(loc,al,e,size,c,sy=None):

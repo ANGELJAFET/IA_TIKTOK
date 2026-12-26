@@ -141,7 +141,7 @@ def _(d):
         vida(g,t); k=ss(.30,.52,t); g.root.rotation_euler[2]=R(-92+118*k*.9); g.cab.rotation_euler=(R(-10+10*k),0,R(38*k)); g.cejas(.9*k,-.6*k); g.boc(-.6,.35*k,.04); g.mano(1,V((.33,-.05,.05)).lerp(V((.40,-.12,.42)),k)); gvida(dm,t); dm.root.rotation_euler[2]=R(-85); dm.cab.rotation_euler=(R(-12),0,R(100*k)); K.va(t/d,((2.25,3.0,1.45),(-3.3,3.0,1.45),25),((1.9,3.05,1.4),(-3.3,3.1,1.4),26),(-1.2,3,1),5,t=t)
     return an
 def zt_(x): return 3.25+.35*sn(6*2.3)+.09+(x-2.91)*.364+.150
-TE=(3.45,-1.3,zt_(3.45))
+TE=(3.45,-1.3,zt_(3.45)+.035)
 def en_techo(p,t=0,rz=-68,dz=0):
     pon(p,TE[0],TE[1],rz,TE[2]+dz)
     for s in(-1,1): q=Matrix.Rotation(R(rz),3,'Z')@V((s*.15,-.02,0)); p.pie(s,(s*.15,-.02,q.x*1.2*.364/1.2),0,R(-14))
@@ -176,7 +176,7 @@ def _(d):
 @toma('A16')
 def _(d):
     cama_noche(); K=Cam(); g=lia(); dm=domi(.98,-1.6,-50,.0); r=random.Random(8); N_=[]
-    for i in range(34): a=r.uniform(0,tau); q=r.uniform(.62,1.9); (abs(abs(q*cs(a)*.95)-1.05)<.32 and abs(-1.25+q*sn(a)-.35)<.32) or N_.append(notita(['nota','nota12','nota90'][i%3],(q*cs(a)*.95,-1.25+q*sn(a),.012+.0035*i),r.uniform(-70,70),r.uniform(.24,.32)))
+    for i in range(34): a=r.uniform(0,tau); q=r.uniform(.62,1.9); any(math.hypot(q*cs(a)*.95-hx,-1.25+q*sn(a)-hy)<hr for hx,hy,hr in((.46,-1.28,.40),(.98,-1.62,.44),(0,-1.2,.42))) or (abs(abs(q*cs(a)*.95)-1.05)<.32 and abs(-1.25+q*sn(a)-.35)<.32) or N_.append(notita(['nota','nota12','nota90'][i%3],(q*cs(a)*.95,-1.25+q*sn(a),.012+.0035*i),r.uniform(-70,70),r.uniform(.24,.32)))
     fa=farolito(g,1,(.46,-.26,-.02),60); area((1.2,-3.2,2.4),(0,-1.2,.2),46,.8,'#ffbf80')
     def an(t):
         vida(g,t); pon(g,0,-1.0,0,0,(10,0,20*sn(t*2)),(.5*sn(t*2),-.6),(.9,-.8),(-.4,.3,.04)); g.cad.location[2]=.22; g.pie(-1,(-.20,-.34,0),R(-14)); g.pie(1,(.20,-.34,0),R(14)); g.mano(-1,(-.20,-.36,.14)); g.mano(1,(.40,-.18,.0)); gvida(dm,t); dm.cab.rotation_euler=(R(18),0,R(12*sn(t*3))); K.va(t/d,((.3,-2.9,2.7),(.02,-1.05,.28),27),((.15,-3.1,3.3),(.02,-1.05,.20),27,),(0,-1.1,.6),6)
@@ -256,7 +256,7 @@ def gorro_punto(p): bpy.context.view_layer.update(); return p.cab.matrix_world@V
 def _(d):
     dia_(hora=3.0,luz=.8); taburete(); K=Cam(); p=panadero(); p.parp(1); m=ManoG(2.7); pp=pellizca(m); orienta(m,-6,-108,-6); bpy.context.view_layer.update(); off=m.r.matrix_world.to_3x3()@V(pp); A_,B_=V((-.75,-1.5,.05)),V(TE)
     def an(t):
-        u=ss(d*.10,d*.80,t); q=A_.lerp(B_,u)+V((0,0,2.1*sn(math.pi*u)*(1-.35*u))); vida(p,t,0,0); p.parp(1); w=(1-ss(d*.78,d*.92,t))*ss(d*.05,d*.2,t); pon(p,q.x,q.y,-68*u,q.z); p.root.rotation_euler[1]=R(9*sn(t*9)*w); [p.pie(s,(s*.13,.08*sn(t*11+s)*w,-.03*w)) for s in(-1,1)]; [p.mano(s,(s*(.36+.10*w),-.05,.05+.18*w)) for s in(-1,1)]; h=gorro_punto(p); re=ss(d*.86,d,t); m.r.location=h-off+V((0,0,1.6*re)); (pellizca(m,1-.5*re) if re>0 else 0); K.va(t/d,((-1.6,-6.7,1.5),(.3,-1.2,1.9),24),((-1.5,-6.4,1.7),(2.1,-1.2,3.2),24),(1.8,-1.4,2.5),7,t=t)
+        u=ss(d*.10,d*.80,t); q=A_.lerp(B_,u)+V((0,0,2.1*sn(math.pi*u)*(1-.35*u))); vida(p,t,0,0); p.parp(1); w=(1-ss(d*.78,d*.92,t))*ss(d*.05,d*.2,t); pon(p,q.x,q.y,-68*u,q.z); p.root.rotation_euler[1]=R(9*sn(t*9)*w); [p.pie(s,(s*.13,.08*sn(t*11+s)*w,-.03*w)) for s in(-1,1)]; [p.mano(s,(s*(.36+.10*w),-.05,.05+.18*w)) for s in(-1,1)]; h=gorro_punto(p)+V((0,0,.10)); re=ss(d*.86,d,t); m.r.location=h-off+V((0,0,2.3*re)); (pellizca(m,1-.35*re) if re>0 else 0); K.va(t/d,((-1.6,-6.7,1.5),(.3,-1.2,1.9),24),((-1.5,-6.4,1.7),(2.1,-1.2,3.2),24),(1.8,-1.4,2.5),7,t=t)
     return an
 @toma('A28')
 def _(d):
@@ -267,13 +267,13 @@ def _(d):
     q=Matrix.Rotation(R(52),3,'Y')
     lib.S.view_layers[0].update()
     def an(t):
-        u=ss(-.1,d*.95,t); y=.75+4.3*u; g.location=(X+.66,y,3.12+.10*sn(t*13)); g.rotation_euler=(q@Matrix.Rotation(R(6*cs(t*13)),3,'X')).to_euler()
+        u=ss(-.1,d*.95,t); y=.75+4.3*u; g.location=(X+.80,y,3.25+.03*sn(t*13)); g.rotation_euler=(q@Matrix.Rotation(R(6*cs(t*13)),3,'X')).to_euler()
         for y0,o in PZ: o.hide_render=y0>y+.12
         orienta(m,-6,-108,-4); bpy.context.view_layer.update(); of=m.r.matrix_world.to_3x3()@V((m.tip[0]+m.punta)/2); m.r.location=g.matrix_world@V((0,0,2.35))-of; K.va(t/d,((3.0,1.8,1.3),(-3.3,3.0,2.55),19),((3.0,2.3,1.3),(-3.3,3.0,2.55),19),(-2.8,3,2),6,t=t)
     return an
 @toma('A29')
 def _(d):
-    dia_(hora=3.0,luz=.8); K=Cam(); m=ManoG(2.3); dm=domi(-.24,-3.40,-20,e=1.15); g=pon(lia(),-1.49,-3.75,112); pellizca(m,0); T_=voz('A29')[0][0]+.62; orienta(m,-6,-108,-13)
+    dia_(hora=3.0,luz=.8); [o.location.__setitem__(slice(0,2),(1.15,.1)) for o in lib.S.collection.objects if o.name.split('.')[0]=='Boton']; K=Cam(); m=ManoG(2.3); dm=domi(-.24,-3.40,-20,e=1.15); g=pon(lia(),-1.49,-3.75,112); pellizca(m,0); T_=voz('A29')[0][0]+.62; orienta(m,-6,-108,-13)
     def an(t):
         k=ss(T_-.22,T_,t); p=pellizca(m,k); bpy.context.view_layer.update(); of=m.r.matrix_world.to_3x3()@V(p); s=max(0,t-T_); base=V((-.24,-3.40,.06))+Matrix.Rotation(R(-20),3,'Z')@V((0,.60*1.15,.68*1.15)); q=base+V((-.15*(1-ss(0,T_-.15,t)),0,2.6*(1-ss(0,T_-.15,t))))+V((-.1*s,0,2.1*ss(T_+.05,T_+1.0,t))); m.r.location=q-of
         gvida(dm,t)

@@ -108,13 +108,15 @@ def lia_g(e=E_,y=48,z=-17,x=0):
     for o in g.root.children_recursive:   # de cerca se le verían las aristas
         if o.type=='MESH' and o.name.split('.')[0] in('Fle','Tz','Tp','Laz','Mo','Cj','Nar','Man','Pul','Boca','Cuer','Buf','Rub','Br'): q=o.modifiers.new('sub','SUBSURF'); q.levels=q.render_levels=2
     return g
-def yeso(g,pie=(.74,.02,.17)):
+def yeso(g,pie=(.83,-.21,.17)):
     """pierna izquierda enyesada sobre un banco: yeso de color, pie hacia arriba con los dedos afuera"""
     ye=wm('YesoM',lambda:(lambda q:q.fin(q.mz(q.rg(q.ru(q.P,.5,6),.35,.7),'#58b3b5','#86d0cb'),.95,q.bu(q.ma('ADD',q.ma('MULTIPLY',q.ru(q.P,.6,6),.6),q.ru(q.esc(q.P,(1.1,.1,.1)),1,3)),.7,.5)).m)(G('YesoM'))); bn=mat('VendaB','#f3efe6',.95,bump=.5,bumpe=30); a=V((.115,-.05,.34))+V(g.cad.location)-V((0,0,.40)); b=V(pie); g.pie(1,tuple(b)); u=(b-a).normalized(); q=u.to_track_quat('Z','Y').to_euler()
     tp=[k for k in g.pi if k[0]==1][0]; tp[1].pon([a+V((0,0,.05)),a.lerp(b,.18),a.lerp(b,.40)],[.105,.10,.088]); tp[2].hide_render=True
     t=Tubo('Yeso',ye,g.root,20,26); t.pon([a.lerp(b,.34),a.lerp(b,.55),a.lerp(b,.82),b],[.118,.112,.096,.092]); toro('YesoO',tuple(a.lerp(b,.34)),.112,.024,bn,g.root,q,nu=30,nv=8); toro('YesoO',tuple(a.lerp(b,.68)),.100,.012,bn,g.root,q,nu=30,nv=8)
-    f=vac('PieY',tuple(b+u*.02),g.root); f.rotation_euler=(0,R(12),0); superel('YesoP',(0,0,.10),(.080,.088,.185),ye,f,2.6); toro('YesoO',(-.004,0,.250),.062,.018,bn,f,(0,0,0),nu=26,nv=8,esc=(1.05,1.25,1))
-    for i,(y,r) in enumerate(((-.062,.034),(-.022,.027),(.012,.025),(.044,.023),(.072,.020))): esfera('DedoP',(-.006,y,.292-.006*i),(r*.95,r,r*1.35),g.P,f,nu=16,nv=12)
+    # el pie: planta ancha hacia quien mira, punta abierta y los cinco dedos bien visibles
+    gz=math.atan2(u.y,u.x); f=vac('PieY',tuple(b+u*.03),g.root); f.rotation_euler=(0,R(14),gz-R(34)); superel('YesoP',(0,0,.065),(.088,.118,.172),ye,f,2.8); superel('YesoP',(.012,0,.165),(.068,.134,.090),ye,f,2.6); toro('YesoO',(.010,0,.238),.088,.014,bn,f,(0,0,0),nu=34,nv=8,esc=(.70,1.40,1))
+    for i,(y,r,h) in enumerate(((-.086,.042,.302),(-.032,.031,.300),(.016,.028,.292),(.058,.025,.282),(.093,.023,.270))): esfera('DedoP',(.010,y,h),(r*.95,r,r*1.45),g.P,f,nu=20,nv=14); esfera('UnaP',(-.010-r*.72,y,h+r*.55),(r*.30,r*.62,r*.60),mat('UnaPm','#e9b79c',.25,coat=.6),f,nu=12,nv=8)
+    fl=mat('FlorY','#f4c23c',.6); [esfera('FlY',(.095,.030*cs(tau*k/5),.075+.030*sn(tau*k/5)),(.010,.021,.021),mat('FlorYb','#e8674a',.6),f,nu=12,nv=8) for k in range(5)]; esfera('FlY',(.100,0,.075),(.012,.017,.017),fl,f,nu=12,nv=8)
     co=mat('CoraY','#d8453a',.6); es=mat('EstrY','#f4c23c',.6)
     for k,(w,s,tp_) in enumerate(((.47,.036,0),(.60,.030,1),(.76,.032,0))):
         r=.112-.02*(w-.34)/.5; p=a.lerp(b,w)+V((0,-r,.012)); h=vac('Firma',tuple(p),g.root); h.rotation_euler=(R(12),R(14*(-1)**k),0)

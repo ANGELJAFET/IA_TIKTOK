@@ -2,8 +2,8 @@
 from gente import *
 def zt(x,y,k=4.6): return -k*(math.hypot(x,y)/30)**2.2
 def tex_tablas():
-    from PIL import Image, ImageDraw, ImageFilter
     if os.path.exists(T+'tablas.png'): return
+    from PIL import Image, ImageDraw, ImageFilter
     r=random.Random(3); W=2048; im=Image.new('RGB',(W,W)); d=ImageDraw.Draw(im,'RGBA')
     for i in range(16):
         g=r.uniform(.8,1.12); c=tuple(int(q*g) for q in(156,112,76)); d.rectangle((i*128,0,i*128+128,W),fill=c)
@@ -82,7 +82,7 @@ def sabana(p,loc,R_,alto,seed=0,abre=0):
             a=tau*i/K; r1=R_*1.05; q=min(s/r1,math.pi/2); r=r1*sn(q); z=r1*cs(q); ex=max(0,s-r1*math.pi/2); f=ex/alto; on=sn(11*a+1.3*sn(3*a))*.6+sn(17*a+2)*.25; r+=f*(.35+.26*on)*R_*.62; z-=ex*(.98-.05*f); z=max(z,-alto+.02+.03*on); v.append((r*cs(a),r*sn(a),z)); uv.append((a*2,s*1.0))
     m=mat('Sabana','#fff',.95,img=T+'rayas2.png',esc=(.0001,.22),bump=.2,bumpe=14,sss=0); m=pinta('SabanaB','#efe9dc',.95,.06,2,.35); o=malla('Sab',v,[q[::-1] for q in rejilla(K,J)],m,p,None,True,loc); return o
 def pintado(tx,x,y,size,m,p=None,zf=None,ext=.012,rz=0):
-    c=D.curves.new('Pin','FONT'); c.body=tx; c.font=D.fonts.load('LilitaOne-Regular.ttf',check_existing=True); c.size=size; c.align_x='CENTER'; c.align_y='CENTER'; c.extrude=ext; c.resolution_u=3; o=D.objects.new('Pin',c); lib.S.collection.objects.link(o); bpy.context.view_layer.update(); me=D.meshes.new_from_object(o.evaluated_get(bpy.context.evaluated_depsgraph_get())); D.objects.remove(o); me.materials.clear(); me.materials.append(m); o=D.objects.new('Pint',me); lib.S.collection.objects.link(o); o.parent=p; M_=Matrix.Rotation(rz,3,'Z')
+    c=D.curves.new('Pin','FONT'); c.body=tx; c.font=D.fonts.load(os.path.abspath('LilitaOne-Regular.ttf'),check_existing=True); c.size=size; c.align_x='CENTER'; c.align_y='CENTER'; c.extrude=ext; c.resolution_u=3; o=D.objects.new('Pin',c); lib.S.collection.objects.link(o); bpy.context.view_layer.update(); me=D.meshes.new_from_object(o.evaluated_get(bpy.context.evaluated_depsgraph_get())); D.objects.remove(o); me.materials.clear(); me.materials.append(m); o=D.objects.new('Pint',me); lib.S.collection.objects.link(o); o.parent=p; M_=Matrix.Rotation(rz,3,'Z')
     for q in me.vertices: w=M_@q.co; w=V((w.x+x,w.y+y,q.co.z)); w.z+=(zf or zt)(w.x,w.y)+.012; q.co=w
     return o
 LETRAS=[('AFUERA TODO',9.3,2.0),('ES HIELO.',7.25,2.0),('AQUÍ LES PINTÉ',5.1,1.8),('UN CIELO.',3.0,2.1),('NO TOQUEN',.7,2.3),('LA LUNA',-1.6,2.4),('HASTA QUE',-4.0,2.2),('YO TOQUE',-6.2,2.3),('TRES VECES.',-8.5,2.2)]

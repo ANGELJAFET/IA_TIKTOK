@@ -86,11 +86,16 @@ def torre(B,alto=None,sem=9):
             d=.49
         z+=d; x+=r.uniform(-.06,.06); y+=r.uniform(-.05,.05); k+=1
     return x,y,z,Z
+FINO=('Fle','Tz','Tp','Laz','Mo','Cj','Nar','Man','Pul','Boca','Cuer','Buf','Rub','Br','Cami')
+def fino():
+    """redondea las piezas chicas de los personajes para que de cerca no se vean aristas"""
+    for o in lib.S.collection.objects:
+        if o.type=='MESH' and o.name.split('.')[0] in FINO and not any(q.type=='SUBSURF' for q in o.modifiers): q=o.modifiers.new('fino','SUBSURF'); q.levels=q.render_levels=1
 def main():
     n,out=sys.argv[1:3]; A=sys.argv[3:]; g=lambda k,d: A[A.index(k)+1] if k in A else d
     w,h,sp=map(int,g('--res','360,640,8').split(',')); i,k=map(int,g('--parte','0/1').split('/')); os.makedirs(out,exist_ok=True); NF=round(DU[n]*24); fr=[int(float(q)*(NF-1)) for q in g('--en','').split(',') if q]; fr=fr or [f for f in range(NF) if f%k==i]
     fr=[f for f in fr if not os.path.exists(f'{out}/{f:04d}.png')]
     if not fr: return
-    limpiar(); random.seed(1); an=REG[n](DU[n]); S=lib.S; S.render.use_persistent_data=True; ex=getattr(an,'ex',0)
+    limpiar(); random.seed(1); an=REG[n](DU[n]); fino(); S=lib.S; S.render.use_persistent_data=True; ex=getattr(an,'ex',0)
     for f in fr:
         t=f/24; an(t); bpy.context.view_layer.update(); tmp=f'{out}/tmp{f:04d}.png'; listo(tmp,w,h,sp,ex); os.replace(tmp,f'{out}/{f:04d}.png'); print('CUADRO',n,f,flush=True)
