@@ -1,0 +1,129 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "personajes": {
+  "angel": {
+   "voz": "Achird",
+   "edge": [
+    "es-HN-CarlosNeural",
+    "+6Hz",
+    "+6%"
+   ],
+   "estilo": "voz de un muchacho hondureño de veintitantos años, simpático y expresivo, español latinoamericano de Honduras. Lo que cuenta va bajito y con calma, como un secreto que le confiesa a un amigo, con intriga y cariño; '¡Un pulpo que no nada!' burlándose con risa de amigo; '¡Juanchi!' gritado, pidiendo auxilio desde lejos; 'Nadie me oía' con miedo; 'Despacio' cada vez más lento; 'Y ya no se movió' muy quedito; '¿Y por qué no me lo dijiste?' con la voz quebrada; '¿Cuál se te había parado?' aliviado; las dos últimas con humor seco. Ritmo natural, nada de tono de locutor; deja un silencio largo de dos segundos entre párrafos",
+   "lineas": [
+    [
+     "A1",
+     "Juanchi tiene tres corazones. Y ayer se le paró uno... por mi culpa."
+    ],
+    [
+     "A2",
+     "Los pulpos son así: tres corazones... y sangre azul."
+    ],
+    [
+     "A3",
+     "Él dice que los reparte: uno para el trabajo, uno para la comida... y uno para mí."
+    ],
+    [
+     "A4",
+     "Vive pegado al mar. Pero nunca se mete."
+    ],
+    [
+     "A5",
+     "¡Un pulpo que no nada!"
+    ],
+    [
+     "A6",
+     "Ayer me metí yo. Con mi pato."
+    ],
+    [
+     "A7",
+     "Y el mar se llevó al pato... conmigo encima."
+    ],
+    [
+     "A8",
+     "¡Juanchi!"
+    ],
+    [
+     "A9",
+     "La playa se hizo chiquita. Nadie me oía."
+    ],
+    [
+     "A10",
+     "Y de pronto... algo venía nadando."
+    ],
+    [
+     "A11",
+     "Despacio... Cada vez más despacio."
+    ],
+    [
+     "A12",
+     "Me empujó hasta la arena. Y ya no se movió."
+    ],
+    [
+     "A13",
+     "Cuando un pulpo nada, el corazón grande se le detiene."
+    ],
+    [
+     "A14",
+     "Él lo sabía. Por eso nunca nadaba."
+    ],
+    [
+     "A15",
+     "¿Y por qué no me lo dijiste?"
+    ],
+    [
+     "A16",
+     "¿Cuál se te había parado?"
+    ],
+    [
+     "A17",
+     "Juanchi tiene tres corazones. Desde ayer, dice que los tres... son de la comida."
+    ],
+    [
+     "A18",
+     "Y el pato... sigue en el mar."
+    ]
+   ]
+  },
+  "juanchi": {
+   "voz": "Puck",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "+30Hz",
+    "+10%"
+   ],
+   "estilo": "voz de un personaje animado pequeño y muy simpático, un pulpo sabelotodo, aguda y segura de sí misma, español latinoamericano de Honduras, comedia sana, dicción clara: la primera rápida, inventando una excusa; la segunda débil, cansadito, abriendo un ojo, con picardía; la tercera bajita, tierna y pícara; deja un silencio largo de dos segundos entre párrafos",
+   "lineas": [
+    [
+     "J1",
+     "Es que estoy recién peinado."
+    ],
+    [
+     "J2",
+     "No preguntaste."
+    ],
+    [
+     "J3",
+     "El tuyo."
+    ]
+   ]
+  },
+  "chepe": {
+   "voz": "Algenib",
+   "edge": [
+    "es-HN-CarlosNeural",
+    "-14Hz",
+    "-12%"
+   ],
+   "estilo": "voz de un abuelo hondureño de setenta y cinco años, ronca y cálida, español latinoamericano de Honduras: cuenta latidos con la oreja pegada, muy concentrado y despacio, con una pausa después de cada número, y termina extrañado y preocupado; nada de tono de locutor; deja un silencio largo de dos segundos entre párrafos",
+   "lineas": [
+    [
+     "C1",
+     "Uno... dos... Aquí falta uno."
+    ]
+   ]
+  }
+ }
+}
