@@ -53,11 +53,12 @@ def prepara():
     NEB[0]=1; burbujas((0,.9,0),70,11,.9,.01,.020); L=[o for o in S.collection.objects if o.name.split('.')[0]=='Burb'][-70:]; r=random.Random(3); [NB.append((o,(o.location.x,o.location.y,r.uniform(-1.2,.7)))) for o in L]; ANGEL(); PULPO(); neblina()
 def burb_en(t,cx,cy,cz):
     for i,(o,(x,y,z)) in enumerate(NB): o.location=(cx+x,cy+y*.5+.45,cz+(z+.6*t+1.2)%1.9-1.2)
+RE3=lambda s:(lambda q:dict(q,pos=(q['pos'][0],q['pos'][1],q['pos'][2]+.16)))(RE2(s))
 @toma('T16')
 def _():
-    prepara(); A=ANGEL(); con_pato(A,True); AX,AY=.46,.35
+    prepara(); A=ANGEL(); con_pato(A,True); [setattr(o,'hide_render',True) for q in A.pz if q.name.startswith('PatoH') for o in q.children_recursive]; AX,AY=.46,.35   # la cabeza del pato va fuera del agua
     def g(T,t,f):
-        q=t*tau*1.35-.6; u=t/1.3; p=(-.72+.30*u,-.12,-2.35+.62*u+.05*sn(q)); w=T*5; A.pon(T,(AX,AY,-.715,-25),lean=(2,3,0),cab=(20,0,0),R_=RE2(-1),L_=RE2(1),pies={-1:((-.13,-.12+.14*sn(w),.17),10+10*sn(w)),1:((.11,.0-.14*sn(w),.15),14-10*sn(w))}); nada(T,t,p,(-14,38+4*sn(q),0),q,1,cor=(1.1*lat(t,.6),1,1)); burb_en(t,p[0]-.15,.25,p[2]-.1)
+        q=t*tau*1.35-.6; u=t/1.3; p=(-.72+.30*u,-.12,-2.35+.62*u+.05*sn(q)); w=T*5; A.pon(T,(AX,AY,-.80,-25),lean=(2,3,0),cab=(20,0,0),R_=RE3(-1),L_=RE3(1),pies={-1:((-.13,-.12+.14*sn(w),.17),10+10*sn(w)),1:((.11,.0-.14*sn(w),.15),14-10*sn(w))}); nada(T,t,p,(-14,38+4*sn(q),0),q,1,cor=(1.1*lat(t,.6),1,1)); burb_en(t,p[0]-.15,.25,p[2]-.1)
         luces((p[0]+.3,p[1]-.1,p[2]+.45),-30,75,col='#f0fdff',d=2.0,rel=.55,con=.15); CK(t,(0,1,(-.16,-3.35,-2.35),(-.05,.4,-1.30),31,8,(p[0],p[1],p[2]+.4)),(0,1.4,(-.10,-3.1,-2.15),(-.04,.4,-1.22),31,8,(p[0],p[1],p[2]+.4)))
     return g
 @toma('T17')

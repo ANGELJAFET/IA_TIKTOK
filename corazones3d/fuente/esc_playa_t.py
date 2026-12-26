@@ -1,5 +1,5 @@
 import cedeno2 as C2, mar_t as MT, utiles_t as UT; UT.lib.S=S
-EXG=.10; C2.cedeno2(RAP); MT.de_dia(); cielo(30,-128,.13,.55,1.0,3.4,4.6,'#ffdcb4',est=(.7,1.2,0)); AV=aves(5,-14,60,16,12,.9,5)
+EXG=.10; C2.cedeno2(RAP); MT.de_dia(); cielo(30,-128,.13,.55,1.0,3.4,4.6,'#ffdcb4',est=(.7,1.2,0)); AV=aves(5,-14,60,16,12,.55,5)
 for o in [o for o in S.collection.objects if o.name.split('.')[0]=='Concha' and abs(o.location.x)<1.6 and -2<o.location.y<4]: D.objects.remove(o,do_unlink=True)
 for o in [o for o in S.collection.objects if o.name.split('.')[0]=='Ramitas']:   # la zona de los personajes queda sin ramitas
     n=len(o.data.vertices)//10; c=np.empty(n*30); o.data.vertices.foreach_get('co',c); c=c.reshape(n,10,3); q=c.mean(1); c[(q[:,0]>-1.5)&(q[:,0]<1.8)&(q[:,1]>.1)&(q[:,1]<2.4),:,2]-=2; o.data.vertices.foreach_set('co',c.ravel()); o.data.update()
@@ -74,7 +74,7 @@ _pt=pon_toma
 def pon_toma(i): hielera(); [setattr(o,'hide_render',False) for o in LEO]; _pt(i)
 LEO=[o for o in S.collection.objects if o.name.split('.')[0] in('PaloLe','LetT','Letr')]
 PLATO=lambda k:cosa(f'plato{k}',lambda:UT.plato()); SOMBRI=lambda:cosa('sombri',UT.sombrilla)
-def plato_en(P,k,b,alto=.030,giro=0,ent=True):
+def plato_en(P,k,b,alto=.0085,giro=0,ent=True):
     """pone el plato sobre la punta del tentáculo b (ruta local)"""
     o=PLATO(k); w=P.M@V(tuple(b[-1])); o.location=w+V((0,0,alto)); o.rotation_euler=(0,0,R(giro)); UT.lleno(o,ent); return o
 def B_PLATO(s,t,ab=.55,al=.50): w=.012*sn(t*3+s); return ruta([(s*.25,-.13,.23),(s*.36,-.20,.24),(s*(ab+.02),-.24,.32),(s*(ab+.03),-.25,al-.10+w),(s*(ab-.02),-.25,al-.02+w),(s*(ab-.05),-.25,al+w)])
@@ -113,7 +113,7 @@ def _():
     X,Y=.30,1.30
     def g(T,t,f):
         viento(T); TZ=hielera(X,Y); m=.80; co=ss(m-.05,m,t); ch=.5+.5*sn((t-m)*15); u=ss(.05,.55,t)-.0; b=KB(t,(0,ruta([(-.25,-.13,.23),(-.36,-.22,.22),(-.38,-.36,.24),(-.28,-.46,.25),(-.16,-.50,.25),(-.05,-.50,.25)])),(.15,ruta([(-.25,-.13,.23),(-.36,-.22,.24),(-.38,-.36,.28),(-.28,-.45,.30),(-.16,-.48,.31),(-.05,-.48,.31)]),.5))
-        P=JU(T,t,f,(X,Y-.02,TZ,0),lean=(3-6*co,3*sn(t*9)*co,0),mira=(0,-16*(1-co)),par=max(.0,co*.96),lid=(4,6*co,0),ceja=(.010,-4),boca=(.55*(1-co)*ss(.2,.5,t)+.06*co*ch,.85-.1*ch*co,.1+.5*co*ch,.3*sn(t*8)*co),brazos=((-1,b),(1,KB(t,(0,B_ALTO(T,1,.3)),(m,B_ALTO(T,1,1.),.2)))),suelo=((14,.62,.4,.8),(60,.55,-.6,.7),(120,.55,.6,.7),(166,.62,-.4,.8),(300,.50,.8,.70),(240,.50,-.8,.70))); plato_en(P,0,b,.028,8,t<m); corazones(P,.25,.25,1.3*lat(t)); luces((X,Y-.1,.55+TZ),-32,15,col=LT,d=1.8); CK(t,(0,1,(X-.10,Y-1.45,TZ+.62),(X-.01,Y,TZ+.36),42,4.5,(X,Y-.2,TZ+.4)),(m,.3,(X-.06,Y-1.25,TZ+.60),(X-.01,Y,TZ+.38),42,4.5,(X,Y-.2,TZ+.4)))
+        P=JU(T,t,f,(X,Y-.02,TZ,0),lean=(3-6*co,3*sn(t*9)*co,0),mira=(0,-16*(1-co)),par=max(.0,co*.96),lid=(4,6*co,0),ceja=(.010,-4),boca=(.55*(1-co)*ss(.2,.5,t)+.06*co*ch,.85-.1*ch*co,.1+.5*co*ch,.3*sn(t*8)*co),brazos=((-1,b),(1,KB(t,(0,B_ALTO(T,1,.3)),(m,B_ALTO(T,1,1.),.2)))),suelo=((14,.62,.4,.8),(60,.55,-.6,.7),(120,.55,.6,.7),(166,.62,-.4,.8),(300,.50,.8,.70),(240,.50,-.8,.70))); plato_en(P,0,b,.0175,8,t<m); corazones(P,.25,.25,1.3*lat(t)); luces((X,Y-.1,.55+TZ),-32,15,col=LT,d=1.8); CK(t,(0,1,(X-.10,Y-1.45,TZ+.62),(X-.01,Y,TZ+.36),42,4.5,(X,Y-.2,TZ+.4)),(m,.3,(X-.06,Y-1.25,TZ+.60),(X-.01,Y,TZ+.38),42,4.5,(X,Y-.2,TZ+.4)))
     return g
 @toma('T06')
 def _():
@@ -225,7 +225,7 @@ def final(T,t,f,b):
 def _():
     sombrero_(CHEPE())
     def g(T,t,f):
-        viento(T); A,P,C,X,Y,Z,TZ,tz,SU=final(T,t,f,0); q=sn(t*9); b=B_PLATO(1,T,.55,.46); P.plano=True; P.pon((X+.04,Y-.03,tz,-6),lean=(-3+1.0*q,2*q,0),mira=(0,2),par=.92,lid=(0,10,0),ceja=(.012,-4),boca=(.05+.05*q,.95,.25+.25*q,.2*q),brazos=((-1,B_ALTO(T,-1,1.)),(1,b)),suelo=SU); plato_en(P,0,b,.030,-10,False); latidos(P,t); A.pon(T,(X-.74,Y+.30,su(X-.74,Y+.3),24),lean=vivo(T,2,.6),cab=(3,0,4),mira=(12,-6),par=parp(T,6),lid=(-4,8,0),ceja=(.010,-6),boca=(0,.9,0,0),R_=CAE(-1),L_=CADERA(1)); C.pon(T,(X+.86,Y+.86,su(X+.86,Y+.86),-16),cab=mas(vivo(T,4,.6),(4,0,-6)),mira=(-10,-6),lid=(-10,14,2),ceja=(.013,-2),par=parp(T,8),boca=(.12,1,0,0),R_=CADERA(-1),L_=CADERA(1))
+        viento(T); A,P,C,X,Y,Z,TZ,tz,SU=final(T,t,f,0); q=sn(t*9); b=B_PLATO(1,T,.55,.46); P.plano=True; P.pon((X+.04,Y-.03,tz,-6),lean=(-3+1.0*q,2*q,0),mira=(0,2),par=.92,lid=(0,10,0),ceja=(.012,-4),boca=(.05+.05*q,.95,.25+.25*q,.2*q),brazos=((-1,B_ALTO(T,-1,1.)),(1,b)),suelo=SU); plato_en(P,0,b,.0085,-10,False); latidos(P,t); A.pon(T,(X-.74,Y+.30,su(X-.74,Y+.3),24),lean=vivo(T,2,.6),cab=(3,0,4),mira=(12,-6),par=parp(T,6),lid=(-4,8,0),ceja=(.010,-6),boca=(0,.9,0,0),R_=CAE(-1),L_=CADERA(1)); C.pon(T,(X+.86,Y+.86,su(X+.86,Y+.86),-16),cab=mas(vivo(T,4,.6),(4,0,-6)),mira=(-10,-6),lid=(-10,14,2),ceja=(.013,-2),par=parp(T,8),boca=(.12,1,0,0),R_=CADERA(-1),L_=CADERA(1))
         luces((X-.1,Y,1.0+Z),-25,18,col=LT,d=2.2); CK(t,(0,1,(X-.02,Y-1.75,TZ+.56),(X+.0,Y+.3,TZ+.46),36,5.5,(X,Y,TZ+.4)),(0,2.4,(X-.06,Y-2.15,TZ+.62),(X-.03,Y+.3,TZ+.44),36,5.5,(X,Y,TZ+.4)))
     return g
 @toma('T30')
