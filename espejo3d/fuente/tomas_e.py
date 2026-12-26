@@ -22,8 +22,8 @@ def pon(g,x,y,rz,cab=None,oj=None,cej=None,bo=None,m=None,o=False,z=0):
     return g
 def rodilla(g): g.cad.location[2]=.252; [g.pie(s,(s*.13,.24,.042),R(-s*8),R(35)) for s in(-1,1)]
 class Lluvia:
-    def __init__(s,cen=(0,0),a=7,n=520,H=5.,otro_=True,sem=1,k=1.):
-        r=np.random.default_rng(sem); n=int(n*k); x=cen[0]+r.uniform(-a,a,n); y=cen[1]+r.uniform(-2.0,a,n); z=r.uniform(0,2*H,n); l=r.uniform(.14,.30,n); e=.0028; v=[]
+    def __init__(s,cen=(0,0),a=7,n=520,H=5.,otro_=True,sem=1,k=1.,libre=0.):
+        r=np.random.default_rng(sem); n=int(n*k); x=cen[0]+r.uniform(-a,a,n); y=cen[1]+r.uniform(-2.0,a,n); z=r.uniform(0,2*H,n); l=r.uniform(.14,.30,n); q=(np.abs(x)>libre)|(y>.8); x,y,z,l=x[q],y[q],z[q],l[q]; e=.0028; v=[]  # libre: ninguna gota cae encima ni por delante de los personajes
         for d in((1,0),(0,1)): v.append(np.stack([np.stack([x-e*d[0],y-e*d[1],z],1),np.stack([x+e*d[0],y+e*d[1],z],1),np.stack([x+e*d[0],y+e*d[1],z+l],1),np.stack([x-e*d[0],y-e*d[1],z+l],1)],1))
         z2=np.where(z>H,z-H,z+H); m=mat('Lluv','#e8f2fb',.2,em=.55,alfa=.55); V_=np.concatenate(v).reshape(-1,3); s.o=malla('Lluv',V_,np.arange(len(V_)).reshape(-1,4),m,None,None,False); s.H=H; s.o.visible_shadow=False; s.O=[s.o]
         if otro_: q=s.o.copy(); lib.S.collection.objects.link(q); s.O.append(q)
@@ -45,7 +45,7 @@ def de_la_mano(t,x=.43,k=1.,cie=False):
     """Sami arriba sola; abajo, Sami y el niño de la mano"""
     if not cie: de_la_mano.g=(sami(),sami(),nino()); return
     a,b,c=de_la_mano.g; w=.05*sn(t*2.6)*k; h=1.6*sn(t*2.1)
-    for g,o in((a,0),(b,1)): vida(g,t); pon(g,x,0,4,(-3,h,6+3*sn(t*1.3)),(.1,.3),(.5,-.2),(1.15,0,.07),{-1:(-.38,-.07+w,.04+abs(w)*.3),1:(.33,-.05,.05)},o)
+    for g,o in((a,0),(b,1)): vida(g,t); pon(g,x,0,4,(-3,h,6+3*sn(t*1.3)),(.1,.3),(.5,-.2),(1.15,0,.07),{-1:(-.38,-.07+w,.04+abs(w)*.3),1:(.33,-.05,.05)},o); [setattr(tr,'rotation_euler',(R(34 if q<0 else 14),R(-q*(-24 if q<0 else 0)),0)) for q,tr in g.trenzas]  # la trenza cuelga por detrás, lejos de las manos
     vida(c,t,1.3); pon(c,x-.945,0,-4,(-3,-h,-8-3*sn(t*1.3)),(-.1,.3),(.5,-.2),(1.2,0,.07),{1:(.38,-.07+w,.04+abs(w)*.3),-1:(-.33,-.05,.05)},True)
 # ---------------- 1. gancho
 @toma('E01')
@@ -55,7 +55,7 @@ def _(d):
     an.ex=.3; return an
 @toma('E02')
 def _(d):
-    lluvia_(); agua(ani=4,onda=.016); K=Cam(); de_la_mano(0); doble(montones); L=Lluvia((0,-1)); g=de_la_mano.g
+    lluvia_(); agua(ani=4,onda=.016); K=Cam(); de_la_mano(0); doble(montones); L=Lluvia((0,-1),libre=1.05); g=de_la_mano.g
     def an(t):
         de_la_mano(t+1.4,cie=True); k=ss(.1,.45,t); [q.mano(1,V((.33,-.05,.05)).lerp(V((.40,-.30,.42)),k),V((.4,-.2,-.8))) for q in g[:2]]; [q.mira(.2,.9) for q in g]; [(setattr(q.cab.rotation_euler,'x',R(-3-9*k))) for q in g]; L.an(t); T_(t*2); anillos(t,((-.5,-.8,-.1),(.9,-1.1,.15),(-1.2,-.3,.0),(.35,-1.6,.3)),.10,.8); K.va(t/d,((.0,-4.6,.92),(-.02,0,.16),36),((-.02,-4.2,.88),(-.02,0,.14),36),(0,-.3,.6),6,t=t)
     an.ex=.45; return an
@@ -313,7 +313,7 @@ def _(d):
     an.ex=.75; return an
 @toma('E41')
 def _(d):
-    noche_(nubes=1.,elev=8); agua((0,-1.55),0.,sem=3.,onda=.004,ani=3,fondo=.04); K=Cam(); n=nino(); T0=voz('E41')[0][1]+.10; go=esfera('Gota',(0,0,-9),(.022,.022,.034),mat('Lagr2','#d8ecfa',.03,coat=1,em=.5)); area((2,-4,3),(0,0,.4),60,1.5,'#a9bcff'); a=area(tuple(V((1.5,-3,1.8))+OFF),tuple(V((0,0,.9))+OFF),95,1.2,'#ffe0b8'); L=Lluvia((0,0),6,260)
+    noche_(nubes=1.,elev=8); agua((0,-1.55),0.,sem=3.,onda=.004,ani=3,fondo=.04); K=Cam(); n=nino(); T0=voz('E41')[0][1]+.10; go=esfera('Gota',(0,0,-9),(.022,.022,.034),mat('Lagr2','#d8ecfa',.03,coat=1,em=.5)); area((2,-4,3),(0,0,.4),60,1.5,'#a9bcff'); a=area(tuple(V((1.5,-3,1.8))+OFF),tuple(V((0,0,.9))+OFF),95,1.2,'#ffe0b8'); L=Lluvia((0,0),6,260,libre=.95)
     def an(t):
         z=max(-9,2.4-7.*(t-T0+.34)) if t>T0-.34 else 9; go.location=(0,-1.55,z if z>0 else -9); k=ss(T0,T0+.75,t); AG['radio'].default_value=-.6+2.1*k; anillo(0,(0,-1.55),t,T0,.10*(1-ss(T0+.45,T0+.8,t))); anillo(1,(.8,-2.0),t,T0+.9,.03); anillo(2,(-.9,-1.3),t,T0+1.2,.03); s=ss(T0+.55,T0+.8,t); vida(n,t); pon(n,0,0,0,(4,-6*s,4),(0,-.3),(.7,-.4),(1.25,0,.075),{-1:(-.49,-.25,.32+.07*sn(t*13)*s) if s>0 else (-.33,-.05,.05),1:(.33,-.05,.05)},True); T_(t); L.an(t)
         for o in L.O: o.hide_render=t<T0+.35
