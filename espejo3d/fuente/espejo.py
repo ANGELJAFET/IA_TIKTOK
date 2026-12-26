@@ -100,6 +100,7 @@ def pelo_mama(g):
 def mama():
     g=Muneco('Mama',PIEL,'#1f1718',pinta('CharM','#2f8f86',.95,.12,8,.5),None,'#3b2a26',1.42,1.12,pelo_mama,pinta('PolM','#b03a5b',.9,.12,6,.4),None,None,.95)
     for z,c in((-.20,'#f2c14e'),(-.13,'#7a2744'),(-.075,'#f2c14e')): k=(z+.22)/.22; e=lambda q:1.12*(.37-.10*q)+.007; f=lambda q:1.12*(.33-.10*q)+.007; loft('CinM',[(z-.010,e(k),f(k),0),(z+.010,e(k+.09),f(k+.09),0)],pinta('CinM'+c,c,.8),g.tor,44,tapa=False,exp=.85)
+    esfera('Cue',(0,.01,.475),(.115,.105,.105),g.P,g.tor,nu=28,nv=16)   # cuello, para que la cabeza no quede separada al levantarse
     # aguayo a la espalda, anudado al pecho
     a=mat('Aguayo','#fff',.95,img=T+'aguayo.png',esc=(1,1),bump=.4,bumpe=60); n=40; v=[];uv=[]
     P_=[(.165,-.115,.40),(.10,-.195,.33),(.0,-.232,.265),(-.12,-.225,.18),(-.225,-.14,.10),(-.262,.02,.07),(-.20,.19,.12),(-.05,.26,.24),(.09,.215,.36),(.175,.08,.435),(.19,-.03,.435),(.165,-.115,.40)]
