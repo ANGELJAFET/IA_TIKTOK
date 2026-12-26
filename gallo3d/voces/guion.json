@@ -1,0 +1,142 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "personajes": {
+  "lia": {
+   "voz": "Leda",
+   "edge": [
+    "es-HN-KarlaNeural",
+    "+12Hz",
+    "+6%"
+   ],
+   "estilo": "voz de una niña centroamericana de doce años, curiosa, lista y dulce, español latinoamericano neutro; confiesa un secreto en voz baja a un amigo, cercana al micrófono, con intriga, humor y dicción muy clara; ritmo ágil de historia corta para el celular; '¿Cuál amanecer?' lo dice con picardía, 'Domingo, levántese' con mucha ternura, y las dos últimas frases casi en susurro, conmovida; nada de tono de locutora; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "L1",
+     "Mi gallo se tragó el sol."
+    ],
+    [
+     "L2",
+     "Bueno... eso dijeron todos."
+    ],
+    [
+     "L3",
+     "Ayer el sol bajó... y siguió bajando."
+    ],
+    [
+     "L4",
+     "Llegó a mi calle. Del tamaño de un huevo."
+    ],
+    [
+     "L5",
+     "Domingo lo miró... y se hizo de noche."
+    ],
+    [
+     "L6",
+     "Le dieron hasta el amanecer."
+    ],
+    [
+     "L7",
+     "¿Cuál amanecer?"
+    ],
+    [
+     "L8",
+     "Mientras tanto, le tendieron la ropa."
+    ],
+    [
+     "L9",
+     "Le calentaron las tortillas."
+    ],
+    [
+     "L10",
+     "Y los girasoles... se voltearon a verlo."
+    ],
+    [
+     "L11",
+     "Yo probé con cosquillas. Con un susto. Con pimienta. Nada."
+    ],
+    [
+     "L12",
+     "Pero Domingo andaba raro. No comía. No cantaba."
+    ],
+    [
+     "L13",
+     "Caminaba con las patas juntas. Y se arrancaba las plumas del pecho."
+    ],
+    [
+     "L14",
+     "Y cada hora brillaba menos."
+    ],
+    [
+     "L15",
+     "Lo abracé. Y entonces lo oí."
+    ],
+    [
+     "L16",
+     "No venía del buche. Venía de más abajo."
+    ],
+    [
+     "L17",
+     "Domingo... levántese."
+    ],
+    [
+     "L18",
+     "No se lo había tragado. Lo estaba empollando."
+    ],
+    [
+     "L19",
+     "El sol viejo venía frío. Y alguien tenía que darle calor."
+    ],
+    [
+     "L20",
+     "Hay un pingüino que hace lo mismo: dos meses con el huevo en las patas, sin comer. Y es el papá."
+    ],
+    [
+     "L21",
+     "Y a las tres de la mañana... amaneció."
+    ],
+    [
+     "L22",
+     "No sabía volar. Domingo tampoco. Pero le enseñó."
+    ],
+    [
+     "L23",
+     "Ahora sale todos los días. Los domingos se queda un ratito más."
+    ],
+    [
+     "L24",
+     "Así que si un día amanece tarde... no hagas bulla. Está con su papá."
+    ],
+    [
+     "L25",
+     "Y ahora, silencio."
+    ]
+   ]
+  },
+  "berta": {
+   "voz": "Gacrux",
+   "edge": [
+    "es-GT-MartaNeural",
+    "-6Hz",
+    "+0%"
+   ],
+   "estilo": "señora mayor de pueblo centroamericano, mandona, gruñona y chistosa, español latinoamericano; habla fuerte y exagerada, como en caricatura, con dicción muy clara; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "B1",
+     "¡O lo escupe, o hay sopa!"
+    ],
+    [
+     "B2",
+     "¡Se acabó el tiempo!"
+    ],
+    [
+     "B3",
+     "Y ahora, silencio."
+    ]
+   ]
+  }
+ }
+}
