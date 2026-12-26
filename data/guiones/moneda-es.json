@@ -1,0 +1,431 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Todos la creían muerta",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "La moneda de mi hermana",
+ "titulo": "Mi hermana me dio una moneda en la calle. No me reconoció.",
+ "texto_final": "¿PERDÓN o CÁRCEL?",
+ "voces": {
+  "Ha-eun": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Hermana": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Cuñado": [
+   "es-AR-TomasNeural",
+   "+0Hz"
+  ],
+  "Mamá": [
+   "es-CL-CatalinaNeural",
+   "-6Hz"
+  ],
+  "Doctora": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Guardia": [
+   "es-GT-AndresNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "limpiadora-p3/09.jpg": [
+   [
+    0.07,
+    0.34,
+    0.52,
+    1
+   ],
+   [
+    0.6,
+    0.6,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p2/05.jpg": [
+   [
+    0.2,
+    0.26,
+    0.55,
+    0.93
+   ],
+   [
+    0.54,
+    0.32,
+    0.87,
+    0.96
+   ]
+  ],
+  "limpiadora-p4/06.jpg": [
+   [
+    0,
+    0.27,
+    0.4,
+    1
+   ],
+   [
+    0.55,
+    0.26,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p3/08.jpg": [
+   [
+    0.02,
+    0.29,
+    0.52,
+    1
+   ],
+   [
+    0.62,
+    0.35,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p3/10.jpg": [
+   [
+    0,
+    0.23,
+    0.4,
+    0.95
+   ],
+   [
+    0.33,
+    0.31,
+    0.83,
+    0.98
+   ],
+   [
+    0.72,
+    0.26,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p5/12.jpg": [
+   [
+    0,
+    0.39,
+    0.65,
+    1
+   ],
+   [
+    0.7,
+    0.33,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p1/11.jpg": [
+   [
+    0.33,
+    0.27,
+    0.8,
+    1
+   ]
+  ],
+  "limpiadora-p4/00.jpg": [
+   [
+    0.34,
+    0.27,
+    0.8,
+    1
+   ]
+  ],
+  "limpiadora-p4/08.jpg": [
+   [
+    0.04,
+    0.15,
+    0.9,
+    1
+   ]
+  ],
+  "limpiadora-p2/12.jpg": [
+   [
+    0.04,
+    0.27,
+    0.3,
+    0.96
+   ],
+   [
+    0.32,
+    0.21,
+    0.72,
+    0.96
+   ],
+   [
+    0.62,
+    0.25,
+    0.97,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p3/09.jpg",
+   "foco": [
+    0.76,
+    0.72,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ha-eun",
+     "Anoche mi hermana me dio una moneda en la calle. No me reconoció."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/09.jpg",
+   "foco": [
+    0.5,
+    0.6,
+    1.12
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Hermana",
+     "Vámonos, amor. Esta gente me da lástima."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/05.jpg",
+   "foco": [
+    0.54,
+    0.52,
+    1.08
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ha-eun",
+     "Me llamo Ha-eun. Hace ocho años, ella le dijo a todos que yo estaba muerta."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/06.jpg",
+   "foco": [
+    0.5,
+    0.46,
+    1.08
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Hermana",
+     "Mamá, encontraron su carro en el río. Ha-eun no va a volver."
+    ],
+    [
+     "Mamá",
+     "¡No! ¡Yo quiero verla!"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/08.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Cuñado",
+     "¿Y si un día regresa por su parte?"
+    ],
+    [
+     "Hermana",
+     "Los muertos no regresan."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/10.jpg",
+   "foco": [
+    0.55,
+    0.5,
+    1.08
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Ha-eun",
+     "Fui al banco a decir que estaba viva. Me sacaron como a una loca."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/12.jpg",
+   "foco": [
+    0.6,
+    0.52,
+    1.08
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Doctora",
+     "Yo sí te creo. Y tu sangre no miente."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/11.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.35
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Ha-eun",
+     "Con ese papel en la bolsa, llegué al cumpleaños de mi mamá."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/00.jpg",
+   "foco": [
+    0.52,
+    0.47,
+    1.25
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ha-eun",
+     "Me escondí detrás de una columna. Y oí el brindis."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/08.jpg",
+   "foco": [
+    0.52,
+    0.42,
+    1.2
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Cuñado",
+     "¡Por Ha-eun! Que en paz descanse… y gracias por la casa."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/08.jpg",
+   "foco": [
+    0.83,
+    0.45,
+    1.9
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Hermana",
+     "¿Quién dejó entrar a esa limosnera? ¡Sáquenla de aquí!"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/06.jpg",
+   "foco": [
+    0.27,
+    0.4,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Mamá",
+     "Esa limosnera… tiene los ojos de mi hija."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/12.jpg",
+   "foco": [
+    0.24,
+    0.42,
+    2.0
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Ha-eun",
+     "Buenas noches, hermana. Vine a devolverte tu moneda."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/06.jpg",
+   "foco": [
+    0.78,
+    0.42,
+    1.9
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Hermana",
+     "No… tú estás muerta."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/06.jpg",
+   "foco": [
+    0.27,
+    0.38,
+    2.1
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Mamá",
+     "Ocho años le puse un plato en la mesa. Hoy se lo voy a servir."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/11.jpg",
+   "foco": [
+    0.55,
+    0.48,
+    1.1
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú la perdonabas, o la mandabas a la cárcel? Comenta PERDÓN o CÁRCEL, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Hoy le pide trabajo",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "El niño malo",
+ "titulo": "En la escuela le hice la vida imposible a un niño. Hoy es mi jefe.",
+ "texto_final": "¿Le dabas el trabajo? SÍ o NO",
+ "voces": {
+  "Jae-min": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Si-woo": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Mamá": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Amigo": [
+   "es-CL-LorenzoNeural",
+   "+0Hz"
+  ],
+  "Secretaria": [
+   "es-PE-CamilaNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "papa-p1/11.jpg": [
+   [
+    0.15,
+    0.2,
+    0.95,
+    1
+   ]
+  ],
+  "chofer-p1/03.jpg": [
+   [
+    0,
+    0.12,
+    0.6,
+    1
+   ],
+   [
+    0.38,
+    0.22,
+    1,
+    1
+   ]
+  ],
+  "papa-p1/05.jpg": [
+   [
+    0.28,
+    0.23,
+    0.88,
+    1
+   ]
+  ],
+  "papa-p2/05.jpg": [
+   [
+    0,
+    0.29,
+    0.5,
+    1
+   ],
+   [
+    0.42,
+    0.29,
+    1,
+    1
+   ]
+  ],
+  "chofer-p1/01.jpg": [
+   [
+    0,
+    0.35,
+    0.55,
+    1
+   ],
+   [
+    0.55,
+    0.37,
+    1,
+    1
+   ]
+  ],
+  "mesera-p1/10.jpg": [
+   [
+    0.33,
+    0.22,
+    0.78,
+    0.96
+   ]
+  ],
+  "chofer-p1/09.jpg": [
+   [
+    0.03,
+    0.36,
+    0.6,
+    1
+   ],
+   [
+    0.5,
+    0.28,
+    1,
+    1
+   ]
+  ],
+  "papa-p4/01.jpg": [
+   [
+    0.07,
+    0.25,
+    0.5,
+    1
+   ],
+   [
+    0.58,
+    0.25,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p3/05.jpg": [
+   [
+    0,
+    0.22,
+    0.48,
+    1
+   ],
+   [
+    0.45,
+    0.25,
+    1,
+    1
+   ]
+  ],
+  "papa-p2/11.jpg": [
+   [
+    0,
+    0.2,
+    0.6,
+    1
+   ],
+   [
+    0.57,
+    0.25,
+    1,
+    1
+   ]
+  ],
+  "papa-p4/04.jpg": [
+   [
+    0.27,
+    0.03,
+    0.8,
+    0.42
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "papa-p1/11.jpg",
+   "foco": [
+    0.52,
+    0.4,
+    1.3
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Jae-min",
+     "En la escuela le hice la vida imposible a un niño. Hoy le voy a pedir trabajo."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/03.jpg",
+   "foco": [
+    0.5,
+    0.45,
+    1.08
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Jae-min",
+     "¿Tienes frío, becado? Toma, un cafecito."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p1/05.jpg",
+   "foco": [
+    0.52,
+    0.42,
+    1.25
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Jae-min",
+     "Lo grabé con mi teléfono. Toda la escuela se rió. Yo, más que todos."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/05.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Mamá",
+     "Aquí no llores, Si-woo. Llora en la casa… y mañana regresas."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/01.jpg",
+   "foco": [
+    0.5,
+    0.52,
+    1.08
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Amigo",
+     "Ya pasaron quince años. Capaz ni se acuerda de ti."
+    ],
+    [
+     "Jae-min",
+     "Él sí. El que quiere olvidarlo soy yo."
+    ]
+   ]
+  },
+  {
+   "usar": "mesera-p1/10.jpg",
+   "foco": [
+    0.55,
+    0.48,
+    1.15
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Jae-min",
+     "Debía tres meses de renta. Fui con el único traje que tengo."
+    ]
+   ]
+  },
+  {
+   "usar": "chofer-p1/09.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.08
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Secretaria",
+     "El director lo espera. Dice que ustedes ya se conocen."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/01.jpg",
+   "foco": [
+    0.5,
+    0.46,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Si-woo",
+     "Jae-min. ¿Todavía invitas el café?"
+    ],
+    [
+     "Jae-min",
+     "Señor… yo vine a pedirle perdón."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/05.jpg",
+   "foco": [
+    0.55,
+    0.45,
+    1.15
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Jae-min",
+     "Este es el video de ese día. Nunca tuve el valor de borrarlo. Bórrelo usted."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/05.jpg",
+   "foco": [
+    0.27,
+    0.4,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Si-woo",
+     "No. Lo vamos a usar."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p2/11.jpg",
+   "foco": [
+    0.5,
+    0.47,
+    1.1
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Si-woo",
+     "Este es tu contrato. Léelo antes de darme las gracias."
+    ],
+    [
+     "Jae-min",
+     "¿Quiere que yo… hable en las escuelas?"
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/01.jpg",
+   "foco": [
+    0.27,
+    0.4,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Si-woo",
+     "Mi hijo entra a la escuela el lunes. No quiero que nadie le tire un café."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/04.jpg",
+   "foco": [
+    0.53,
+    0.25,
+    2.15
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Jae-min",
+     "Me llamo Jae-min. Y yo fui el niño malo de mi escuela."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/04.jpg",
+   "foco": [
+    0.5,
+    0.77,
+    2.15
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Narrador",
+     "Nadie habló en una hora. Al final, tres niños se levantaron a pedir perdón."
+    ]
+   ]
+  },
+  {
+   "usar": "papa-p4/01.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú le dabas el trabajo? Comenta SÍ o NO, y sigue la página para la próxima historia."
+    ]
+   ]
+  }
+ ]
+}
