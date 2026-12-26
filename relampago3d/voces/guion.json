@@ -1,0 +1,182 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "personajes": {
+  "luz": {
+   "voz": "Laomedeia",
+   "edge": [
+    "es-VE-PaolaNeural",
+    "+14Hz",
+    "+6%"
+   ],
+   "estilo": "voz de una niña de once años, viva, traviesa y lista, español latinoamericano neutro; le cuenta un secreto a un amigo, cercana al micrófono, con intriga, humor y dicción muy clara; ritmo ágil de historia corta para el celular; 'Era una vaca' y 'Nadando' los dice con pena graciosa; 'el lago se levantó' con asombro, casi en susurro; 'porque estábamos todos aquí' conmovida; 'Y viene manejando' muy seria, como si fuera lo más normal; nada de tono de locutora; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "L1",
+     "Anoche me robé la campana de mi pueblo."
+    ],
+    [
+     "L2",
+     "Y quería que me persiguieran todos."
+    ],
+    [
+     "L3",
+     "Es que aquí los relámpagos no alumbran lo que hay."
+    ],
+    [
+     "L4",
+     "Alumbran lo que va a pasar mañana."
+    ],
+    [
+     "L5",
+     "Y el de anoche alumbró mi pueblo... vacío."
+    ],
+    [
+     "L6",
+     "Vivimos en el lago donde más relampaguea en el mundo."
+    ],
+    [
+     "L7",
+     "Casi trescientas noches al año."
+    ],
+    [
+     "L8",
+     "Los pescadores ven dónde habrá peces."
+    ],
+    [
+     "L9",
+     "Las novias, si llega el novio."
+    ],
+    [
+     "L10",
+     "Doña Chela, si se le va a quemar el arroz."
+    ],
+    [
+     "L11",
+     "A mí ya nadie me cree."
+    ],
+    [
+     "L12",
+     "Una vez grité que venía un monstruo."
+    ],
+    [
+     "L13",
+     "Era una vaca."
+    ],
+    [
+     "L14",
+     "Nadando."
+    ],
+    [
+     "L15",
+     "Así que cuando vi las sillas flotando, sin una luz, sin una persona..."
+    ],
+    [
+     "L16",
+     "grité."
+    ],
+    [
+     "L17",
+     "Y se fueron a dormir."
+    ],
+    [
+     "L18",
+     "Pero en mi pueblo hay algo que nadie perdona:"
+    ],
+    [
+     "L19",
+     "que le toquen la campana."
+    ],
+    [
+     "L20",
+     "Treinta lanchas me siguieron."
+    ],
+    [
+     "L21",
+     "En pijama."
+    ],
+    [
+     "L22",
+     "Furiosos."
+    ],
+    [
+     "L23",
+     "Me alcanzaron en la otra orilla."
+    ],
+    [
+     "L24",
+     "Y mientras me regañaban..."
+    ],
+    [
+     "L25",
+     "el lago se levantó."
+    ],
+    [
+     "L26",
+     "Al amanecer vimos el pueblo."
+    ],
+    [
+     "L27",
+     "Sin una luz. Sin una persona."
+    ],
+    [
+     "L28",
+     "Las sillas flotando."
+    ],
+    [
+     "L29",
+     "Igualito al relámpago."
+    ],
+    [
+     "L30",
+     "Estaba vacío... porque estábamos todos aquí."
+    ],
+    [
+     "L31",
+     "No me enseñó una desgracia."
+    ],
+    [
+     "L32",
+     "Me enseñó que iba a funcionar."
+    ],
+    [
+     "L33",
+     "Esa noche relampagueó otra vez."
+    ],
+    [
+     "L34",
+     "Y todos lo vimos."
+    ],
+    [
+     "L35",
+     "Mañana viene otra vaca."
+    ],
+    [
+     "L36",
+     "Y viene manejando."
+    ]
+   ]
+  },
+  "papa": {
+   "voz": "Achird",
+   "edge": [
+    "es-VE-SebastianNeural",
+    "-8Hz",
+    "+0%"
+   ],
+   "estilo": "papá pescador de pueblo, cálido y chistoso, español latinoamericano; la primera frase la dice con mucho sueño y fastidio, bostezando un poco; la segunda en voz baja, arrepentido y con mucho cariño; dicción muy clara; deja un silencio de dos segundos entre párrafos",
+   "lineas": [
+    [
+     "P1",
+     "¿Otra vaca, Luz?"
+    ],
+    [
+     "P2",
+     "Perdón, hija."
+    ]
+   ]
+  }
+ }
+}
