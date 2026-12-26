@@ -1,0 +1,46 @@
+name: Piedra 3D - render
+# Solo en la rama piedra-3d y solo cuando se sube piedra3d/render.json. Gratis (repo público).
+on:
+  push:
+    branches: [piedra-3d]
+    paths: ["piedra3d/render.json"]
+permissions: {contents: write, actions: read}
+concurrency: {group: piedra3d-render, cancel-in-progress: false}
+jobs:
+  cuadros:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix: {i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: piedra3d/requisitos.txt}
+      - run: sudo apt-get update -q >/dev/null; sudo apt-get install -y -q libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 >/dev/null; pip install -q -r piedra3d/requisitos.txt
+      - name: lo ya dibujado
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          A=$(jq -r '.anterior // ""' piedra3d/render.json); mkdir -p cuadros; if [ -n "$A" ]; then gh run download $A -R $GITHUB_REPOSITORY -n "c${{ matrix.i }}" -D cuadros || true; fi; find cuadros -name '*.jpg' | wc -l
+      - run: |
+          cd piedra3d/fuente; RES=$(jq -r .res ../render.json); export UMB=$(jq -r .umbral ../render.json) REB=$(jq -r .rebotes ../render.json)
+          python final_p.py ${{ matrix.i }} 20 $GITHUB_WORKSPACE/cuadros $RES; find $GITHUB_WORKSPACE/cuadros -name '*.jpg' | wc -l
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "c${{ matrix.i }}", path: cuadros, retention-days: 5, compression-level: 0}
+  unir:
+    needs: cuadros
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "c*", path: cuadros, merge-multiple: true}
+      - run: which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          mkdir out; for d in cuadros/*/; do T=$(basename $d)
+            find $d -name '[0-9]*.jpg' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt; sed "s#^#file '$PWD/#;s#\$#'#" l.txt > lista.txt
+            ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -frames:v $(wc -l < l.txt) -c:v libx264 -preset slow -crf 14 -pix_fmt yuv420p out/$T.mp4 </dev/null; done
+          du -sh out; cd out && git init -q && git checkout -q -b piedra-3d-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Clips de La piedra que camina" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" piedra-3d-clips
