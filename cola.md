@@ -28,14 +28,14 @@ Se hace en orden: 1, 1b, 2, 3, 4. Cada trabajo empieza cuando el anterior dice T
 
 ## 2. La sombra sin dueño
 - estado: lista
-- zip: https://raw.githubusercontent.com/ANGELJAFET/IA_TIKTOK/c8d7c3b57a10375aaa8688a64593a27341e7285b/sombra.zip
-- sha256: 3311b5ddad21eeacb4056fb9ed4ab256d181c94c82c19fec6c904caf2e2294fd
+- zip: https://raw.githubusercontent.com/ANGELJAFET/IA_TIKTOK/c7d1b58e463ca51266375fe3ed9759f321a1500d/sombra.zip
+- sha256: d13b4a0f2da6b3784cefba3913a6330146a509f2d3b27ec09898bf684f5f2d59
 - carpeta: sombra (queda en videos-3d\sombra al descomprimir; no toca hora)
 - tomas a repetir: ninguna
 - arranque: igual que el trabajo 1, con -WorkingDirectory "$b\sombra"
-- cuadros: 1034 en 23 tomas (G1 a G9, H1 a H7, J1 a J7; el paquete ya trae solo esas), 1080x1920, 8 muestras. Las otras 52 (A a F, I) las dibuja GitHub con los mismos ajustes: no hacerlas aquí
+- cuadros: 390 en 9 tomas (G1 a G9; el paquete ya trae solo esas), 1080x1920, 8 muestras. Las otras 66 las dibuja GitHub con los mismos ajustes: no hacerlas aquí
 - rama de clips: sombra-clips (rama nueva; subir el contenido de sombra\clips y avance.txt; conviene en grupos de unas 10 tomas, conforme salgan)
-- clips esperados: 23
+- clips esperados: 9
 - al terminar: la sesión principal avisa al hilo de La sombra, que arma el video
 
 ## 3. El hermano del espejo
