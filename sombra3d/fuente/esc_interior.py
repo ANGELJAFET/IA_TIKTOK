@@ -27,7 +27,7 @@ def f(i,D):
     o=careo(cad=False,lam=.0); o['t'].p.root.location=(0,9,0); pasil=area((3.6,.1,1.7),(1.2,.1,1.),55,.9,'#9fb8ff'); EX[0]=.95
     def p(t,T):
         k=.42+.58*su(min(1,t/.50)); o['O']['pta'].rotation_euler=(0,0,R(-8-150*k)); w,sb,la,_=camina(t,1.5,.13,.05); a=1-ss(1.1,1.4,t); ag=pul(t,.45,1.0,.22); pi=w if a>.01 else PIES
-        xi=2.55-.99*su(max(0,min(1,(t-.30)/.95))); pu=ss(1.66,1.88,xi)*(1-ss(2.6,2.9,xi)); pon_ism(o,t,T,(xi,.12+.085*pu,0,-90),sube=sb*a-.10*ag-.07*pu,lean=(3+8*ag+5*pu,la*a*(1-pu),0),cab=(8+6*ag,0,4),mira=(2,-3),ceja=(-.008,10),lid=(-10,2,0),boca=(0,-.35,0,0),pies=pi,R_=P_((-.215,-.27,.0),(-.05,-.7,-.7),(.8,-.3,0),'toma',(-.6,.6,-.4))); C(t,D,((-.55,-1.05,.60),(1.95,.12,1.18),24),((-.30,-.90,.64),(1.75,.12,1.42),26),foco=(1.6,.12,1.6),ap=5,mano=.008)
+        xi=2.55-.99*su(max(0,min(1,(t-.30)/.95))); pu=ss(1.66,1.88,xi)*(1-ss(2.6,2.9,xi)); pon_ism(o,t,T,(xi,.12+.07*pu,0,-90),sube=sb*a-.10*ag-.07*pu,lean=(3+8*ag+5*pu,la*a*(1-pu),0),cab=(8+6*ag,0,4),mira=(2,-3),ceja=(-.008,10),lid=(-10,2,0),boca=(0,-.35,0,0),pies=pi,R_=P_((-.215,-.27,.0),(-.05,-.7,-.7),(.8,-.3,0),'toma',(-.6,.6,-.4))); C(t,D,((-.55,-1.05,.60),(1.95,.12,1.18),24),((-.30,-.90,.64),(1.75,.12,1.42),26),foco=(1.6,.12,1.6),ap=5,mano=.008)
     return p
 @toma('A2')
 def f(i,D):
@@ -116,7 +116,7 @@ def f(i,D):
     o=dias(.9); pn=pan(None,1.3); Ch=chispas(14,'#d9a05a',(.004,.009))
     def p(t,T):
         m=.42; k=ss(m-.22,m,t)*(1-ss(m+.1,m+.35,t)); o['t'](T,(.62,-.75,0,-70),sube=-.40,lean=(12,0,0),cab=(-6,0,-4),mira=(-4,6),boca=(.25*ss(m,m+.15,t),1,0,0),ceja=(.014,-3),pies={-1:((-.13,-.22,0),0),1:((.13,-.30,0),0)},R_=P_((-.10,-.50,.24),(.1,-1,.1),(0,0,1),'abierta'),L_=P_((.22,-.30,-.02),(0,-1,-.1),(0,0,-1),'suelta')); T_m,de,pal=o['t'].mano(-1); pn.location=T_m+de*.115+pal*.092; esc(pn,t>m)
-        o['c'].pon(T,(-1.02,-1.10,0,84),ech=.72,cab=(16+10*k-7*sn(t*17)*ss(m+.1,m+.2,t),0,0),cuello=(0,-.10*k+.12,-.40+.0*k),boca=.75*ss(.1,.3,t)*(1-ss(m,m+.12,t))+.22*max(0,sn(t*17))*ss(m+.1,m+.2,t),oreja=.2,ojo=1.06,tri=.2,mira=(4,-4),cola=(.6*sn(t*9),.7),agita=2.); vuela(Ch,t-m,pn.location,.9,2.,.6); C(t,D,((.05,-3.15,1.0),(-.10,-.7,.78),24),((.05,-3.0,.98),(-.10,-.7,.80),25),ap=7)
+        o['c'].pon(T,(-1.02,-1.17,0,84),ech=.72,cab=(16+10*k-7*sn(t*17)*ss(m+.1,m+.2,t),0,0),cuello=(0,-.10*k+.12,-.40+.0*k),boca=.75*ss(.1,.3,t)*(1-ss(m,m+.12,t))+.22*max(0,sn(t*17))*ss(m+.1,m+.2,t),oreja=.2,ojo=1.06,tri=.2,mira=(4,-4),cola=(.6*sn(t*9),.7),agita=2.); vuela(Ch,t-m,pn.location,.9,2.,.6); C(t,D,((.05,-3.15,1.0),(-.10,-.7,.78),24),((.05,-3.0,.98),(-.10,-.7,.80),25),ap=7)
     return p
 @toma('F4')
 def f(i,D):
@@ -140,7 +140,7 @@ def f(i,D):
     def p(t,T):
         baja=ss(m+.25,m+.6,t); abre_tij(tj,14*(.5+.5*sn(t*11))*(1-baja)+3); o['t'](T,(.80,-.75,0,-72),cab=(8-8*baja,0,-6),mira=(-2-4*baja,-12+14*baja),boca=(.12*baja,-.4*baja,0,0),ceja=(.004+.014*baja,-9*baja),lean=(4,0,0),R_=K_(t,(0,P_((-.10,-.36,.26),(.5,-.8,.3),(.6,.3,-.6),'toma')),(m+.25,P_((-.20,-.10,-.02),(.0,-.4,-.9),(.8,.2,0),'toma'),.4)),L_=P_((.12,-.36,.30),(-.5,-.6,.6),(-.7,.2,-.2),'toma'))
         coge_tij(tj,o['t'],-1,(50-90*baja,30,-72)); T_m,de,pal=o['t'].mano(1); hj.location=T_m+de*.09+pal*.03+V((-.02,0,.08)); hj.rotation_euler=(R(-15),0,R(-72+90))
-        z=tem(t,1.); o['c'].pon(T,(-1.15,-1.05,0,70),ech=.55,cab=(26+z,0,z),cuello=(0,.34,-.42),oreja=1,tri=1,mira=(5,5),ojo=1.05,cola=(-.4,-.4),agita=.3); 
+        z=tem(t,1.); o['c'].pon(T,(-1.08,-1.13,0,72),ech=.55,cab=(26+z,0,z),cuello=(0,.34,-.42),oreja=1,tri=1,mira=(5,5),ojo=1.05,cola=(-.4,-.4),agita=.3); 
         for k,q in enumerate(L):
             s=-1 if k%2 else 1; u=(t*1.1+k*.27)%1; h=o['c']; w=h.root.matrix_world@h.cz if False else (Matrix.Translation(h.root.location)@Matrix.Rotation(h.root.rotation_euler.z,4,'Z')@Matrix.Scale(.8,4))@(h.cz+h.Mh@V((s*.17,-.26,.02))); q.location=w-V((0,0,.42*u*u+.02)); esc3(q,1.3,1.3,1.6)
         C(t,D,((.14,-3.1,1.14),(.14,-.8,1.02),24),((.10,-2.92,1.10),(.12,-.8,1.0),25),ap=6)
