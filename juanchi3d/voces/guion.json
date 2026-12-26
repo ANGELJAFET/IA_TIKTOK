@@ -1,10 +1,50 @@
-{"modelos":["gemini-3.8-flash-tts","gemini-3.1-flash-tts-preview"],
- "personajes":{
-  "angel":{"voz":"Achird","edge":["es-HN-CarlosNeural","+6Hz","+6%"],"estilo":"voz de un muchacho hondureño de veintitantos años, simpático y expresivo, español latinoamericano de Honduras, comedia sana con suspenso. Las frases que cuentan la historia van bajito y con calma, como un secreto que le confiesa a un amigo, con intriga; 'Crucé la calle. Cruzó la calle.' con suspenso y una pausa entre las dos; '¡Le juro que le pago!' gritado y desesperado; '¿cuál mensaje le mandaste?' sin aire, despacio, dándose cuenta de algo; '¿Quién?' asustado; la de las flores con desconcierto y una pausa antes de 'era'; la última suave, con sorpresa. Ritmo ágil y natural, nada de tono de locutor; deja un silencio largo de dos segundos entre párrafos",
-   "lineas":[["A1","Mi novia no me habla desde ayer. Y la culpa es de un pulpo."],["A2","Juanchi escribe los mensajes que a mí me dan pena. Ayer le pedí dos: uno bonito para ella... y otro para don Chepe, el de la pulpería."],["A3","Ella contestó esto."],["A4","Y desde entonces, don Chepe me sigue."],["A5","Crucé la calle. Cruzó la calle."],["A6","Me subí a una mototaxi."],["A7","Corrí hasta el puente."],["A8","¡Le juro que le pago!"],["A9","Juanchi... ¿cuál mensaje le mandaste a cada quién?"],["A10","¿Y por qué no preguntaste?"],["A11","¿Quién?"],["A12","Y el que me esperaba... era don Chepe. Con flores."],["A13","Y se hizo a un lado."]]},
-  "juanchi":{"voz":"Puck","edge":["es-MX-JorgeNeural","+30Hz","+10%"],"estilo":"voz de un personaje animado pequeño y muy simpático, un pulpo sabelotodo, aguda, alegre, saltarina y segurísima de sí misma, español latinoamericano de Honduras, comedia sana, actúa cada frase: la primera orgullosísimo; la segunda apenado, dándose cuenta, con una pausa después de 'uy'; la tercera confesando una travesura, con risita; la cuarta con entusiasmo de héroe; la quinta sin aire, llegando de volar, feliz; la sexta bajito, apenado otra vez; la última con cariño y picardía, dando un consejo; articula claro y con ritmo ágil; deja un silencio largo de dos segundos entre párrafos",
-   "lineas":[["J1","¡Listo! Los dos mandados."],["J2","Uy... eso no me lo dijiste."],["J3","Las IA no siempre preguntamos. A veces... rellenamos."],["J4","¡Pero ahorita lo arreglo!"],["J5","¡Arreglado! Te esperan en Cedeño, a las seis."],["J6","Uy... no pregunté."],["J7","La próxima, ponme los nombres."]]},
-  "chepe":{"voz":"Algenib","edge":["es-HN-CarlosNeural","-14Hz","-12%"],"estilo":"voz de un abuelo hondureño de setenta y cinco años, ronca y cálida, español latinoamericano de Honduras, comedia sana: la primera grave y misteriosa, muy tranquila; la segunda conmovido y tímido, con orgullo en 'ojos de miel'; la tercera tierna y sabia, con una sonrisa; la última seca y graciosa, como quien cobra sin enojarse; nada de tono de locutor; deja un silencio largo de dos segundos entre párrafos",
-   "lineas":[["C1","¿Para dónde, mijo?"],["C2","Mijo... me llegó una carta preciosa. Dice que mis ojos son de miel."],["C3","Yo sé que no era para mí. Por eso lo busqué todo el día."],["C4","A mí también me debe."]]},
-  "novia":{"voz":"Aoede","edge":["es-HN-KarlaNeural","+4Hz","+2%"],"estilo":"voz de una muchacha hondureña de veintitrés años, dulce pero firme, con una sonrisa escondida, español latinoamericano de Honduras, comedia sana: la primera reclamando con cariño, despacio; la segunda bajita, cortante y divertida; deja un silencio largo de dos segundos entre párrafos",
-   "lineas":[["N1","A mí me escribiste que me pagabas el viernes."],["N2","Hoy es viernes."]]}}}
+{
+ "modelos": [
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-tts"
+ ],
+ "personajes": {
+  "novia2": {
+   "voz": "Aoede",
+   "edge": [
+    "es-HN-KarlaNeural",
+    "+4Hz",
+    "+2%"
+   ],
+   "estilo": "voz de una muchacha hondureña de veintitrés años, dulce pero firme, con una sonrisa escondida, español latinoamericano de Honduras, comedia sana, dicción muy clara: la primera reclamando con cariño, ritmo natural sin arrastrar las palabras; la segunda con seguridad y picardía, pronunciando bien 'Hoy' y con una pausa corta después; deja un silencio largo de dos segundos entre párrafos",
+   "lineas": [
+    [
+     "N1",
+     "A mí me escribiste que me pagabas el viernes."
+    ],
+    [
+     "N2",
+     "Hoy... es viernes."
+    ],
+    [
+     "N3",
+     "Pues hoy es viernes."
+    ]
+   ]
+  },
+  "juanchi2": {
+   "voz": "Puck",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "+30Hz",
+    "+10%"
+   ],
+   "estilo": "voz de un personaje animado pequeño y muy simpático, un pulpo sabelotodo, aguda, alegre y segura de sí misma, español latinoamericano de Honduras, comedia sana, dicción muy clara: la primera confesando una travesura con risita, con una pausa antes de 'invento'; la segunda igual; deja un silencio largo de dos segundos entre párrafos",
+   "lineas": [
+    [
+     "J3",
+     "Cuando me falta un dato, a veces no pregunto... ¡lo invento!"
+    ],
+    [
+     "J8",
+     "Me faltaba ese dato. Y a veces, en vez de preguntar... invento."
+    ]
+   ]
+  }
+ }
+}
