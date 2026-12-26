@@ -198,3 +198,25 @@
 07:45:30 A50: 139 cuadros, 7.9 s cada uno, memoria 2903 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
 07:45:40 Van 50 de 50 tomas, 256 minutos
 07:45:41 TERMINADO, 6 zip en para-enviar
+07:47:00 Empieza: La hora que nos falta, 50 tomas, 2111 cuadros, 1080x1920, 24 muestras. Tarjeta (MB usados, total): [1306, 4096]
+07:51:40 A21: 36 cuadros, 7.7 s cada uno, memoria 2907 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:51:44 Van 20 de 50 tomas, 5 minutos
+07:55:26 A30: 26 cuadros, 8.4 s cada uno, memoria 2899 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:55:29 Van 29 de 50 tomas, 8 minutos
+08:01:37 A35: 49 cuadros, 7.4 s cada uno, memoria 2927 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:01:41 Van 34 de 50 tomas, 15 minutos
+08:06:01 A38: 35 cuadros, 7.3 s cada uno, memoria 2929 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:06:04 Van 37 de 50 tomas, 19 minutos
+08:10:06 A39: 31 cuadros, 7.6 s cada uno, memoria 2939 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:10:09 Van 38 de 50 tomas, 23 minutos
+08:18:35 A40: 66 cuadros, 7.6 s cada uno, memoria 2939 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:18:40 Van 39 de 50 tomas, 32 minutos
+08:23:16 A43: 30 cuadros, 9.0 s cada uno, memoria 2935 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:23:19 Van 42 de 50 tomas, 36 minutos
+08:35:38 A45: 100 cuadros, 7.4 s cada uno, memoria 2929 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:35:45 Van 44 de 50 tomas, 49 minutos
+08:38:42 A49: 21 cuadros, 8.3 s cada uno, memoria 2899 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:38:44 Van 49 de 50 tomas, 52 minutos
+08:57:10 A50: 139 cuadros, 7.9 s cada uno, memoria 2903 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:57:20 Van 50 de 50 tomas, 70 minutos
+08:57:20 TERMINADO, 6 zip en para-enviar
