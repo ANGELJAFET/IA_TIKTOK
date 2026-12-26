@@ -88,7 +88,7 @@ def principal():
     c=S.cycles; S.render.engine='CYCLES'; c.samples=spp; c.use_adaptive_sampling=True; c.adaptive_threshold=.03; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.max_bounces=5; c.diffuse_bounces=2; c.glossy_bounces=3; c.transparent_max_bounces=8; c.transmission_bounces=4; c.caustics_reflective=c.caustics_refractive=False; c.sample_clamp_indirect=4; c.seed=7
     r=S.render; r.use_persistent_data=True; r.resolution_x,r.resolution_y,r.resolution_percentage=w,h,100; S.view_settings.view_transform='AgX'; S.view_settings.look='AgX - High Contrast'; S.view_settings.exposure=0; r.image_settings.file_format='PNG'; r.fps=24
     if '--final' in sys.argv:   # todas las tomas de un lugar en un proceso, repartidas entre k/n equipos
-        k,n=map(int,arg('--parte','0/1').split('/')); TS=arg('--final','').split(','); LT=[(tid,f) for tid in TS for f in range(*next((a,b) for i,a,b in TI['tomas'] if i==tid),int(arg('--paso','1')))][k::n]; ya=None; EXTN='.jpg' if '--jpg' in sys.argv else '.png'
+        k,n=map(int,arg('--parte','0/1').split('/')); TS=arg('--final','').split(','); LT=[(tid,f) for tid in TS for f in range(*next((a,b) for i,a,b in TI['tomas'] if i==tid),int(arg('--paso','1')))][k::n]; ya=None; _x=arg('--sin','').split(','); LT=[q for q in LT if q[0] not in _x]; _j,_m=map(int,arg('--sub','0/1').split('/')); LT=LT[_j::_m]; EXTN='.jpg' if '--jpg' in sys.argv else '.png'
         if EXTN=='.jpg': r.image_settings.file_format='JPEG'; r.image_settings.quality=90
         for tid,f in LT:
             p=os.path.abspath(f'{sal}/{tid}/{f:04d}{EXTN}'); os.makedirs(os.path.dirname(p),exist_ok=True)

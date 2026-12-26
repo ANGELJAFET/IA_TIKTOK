@@ -5,7 +5,7 @@ on:
     branches: [juanchi-3d]
     paths: ["juanchi3d/render.json"]
 permissions: {contents: write}
-concurrency: {group: juanchi3d-render, cancel-in-progress: true}
+concurrency: {group: juanchi3d-render-2, cancel-in-progress: true}
 jobs:
   cuadros:
     runs-on: ubuntu-latest
@@ -22,6 +22,8 @@ jobs:
           cd juanchi3d/fuente
           RES=$(jq -r .res ../render.json); export EX=$(jq -r .extra ../render.json); jq -r '.grupos[]' ../render.json > /tmp/g
           for v in 1 2 3; do while read G; do timeout 20000 python tomas_j.py ${G%%,*} ../../cuadros --final $G --res $RES --parte ${{ matrix.i }}/20 $EX 2>&1 | grep -E 'CUADRO|Error|line' || true; done < /tmp/g; done
+          PF=$(jq -r '.falta.parte // empty' ../render.json); if [ -n "$PF" ]; then SIN=$(jq -r .falta.sin ../render.json); jq -r '.falta.grupos[]' ../render.json > /tmp/gf
+          for v in 1 2; do while read G; do timeout 9000 python tomas_j.py ${G%%,*} ../../cuadros --final $G --res $RES --parte $PF --sin $SIN --sub ${{ matrix.i }}/20 $EX 2>&1 | grep -E 'CUADRO|Error|line' || true; done < /tmp/gf; done; fi
           N=$(find ../../cuadros -name "[0-9]*.??g" ! -name '*tmp*' | wc -l); echo cuadros $N; test $N -gt 0
       - uses: actions/upload-artifact@v4
         with: {name: "c${{ matrix.i }}", path: cuadros, retention-days: 3, compression-level: 0}

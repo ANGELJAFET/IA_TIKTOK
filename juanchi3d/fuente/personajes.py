@@ -38,7 +38,7 @@ def angel(flota=True):
     c=dict(piel='#c4875f',piel2='#925a3a',pelo='#1c120f',pelo_ro=.62,pelo_coat=.0,iris='#5a341a',iris2='#24120a',ancho=.180,fondo=.186,alto=.232,quijada=.055,menton=.030,cachete=.045,cuello=.064,nariz=(.027,.031,.025),nariz_c='#c07f58',rubor='#d9775f',
         ojo_r=.054,ojo_x=.074,ojo_z=.014,ojo_alto=1.10,pest='#1a0f0c',ceja_w=.044,ceja_g=.0115,ceja_z=.090,ceja_max=.014,boca_z=-.116,boca_w=.052,labio='#a86052',labio_g=.0046,
         hombro=(.160,.0,.400),brazo=(.245,.235),brazo_r=(.060,.047,.036),mano_e=1.0,manos=tuple(FORMAS),
-        torso=[(-.13,.160,.128,0),(-.11,.166,.134,-.002),(-.02,.158,.130,-.006),(.10,.152,.126,-.008),(.22,.160,.124,-.006),(.33,.170,.116,.004),(.405,.150,.100,.012),(.455,.100,.082,.012),(.485,.072,.070,.006)],
+        torso=[(-.165,.186,.156,-.002),(-.13,.184,.154,-.003),(-.02,.166,.137,-.006),(.10,.153,.127,-.008),(.22,.160,.124,-.006),(.33,.170,.116,.004),(.405,.150,.100,.012),(.455,.100,.082,.012),(.485,.072,.070,.006)],
         ropa=lambda:mat('Camisa','#f0593a',.85,bump=.12,bumpe=170),manga='corta',puno=lambda:mat('CamisaB','#fff0d8',.85),pantalon=None,zapato=None)
     c['pantalon']=lambda:mat('PielAngel'); c['zapato']=lambda:mat('PielAngel'); g=Humano('Angel',c); pe=g.pelo; so=mat('CamisaB')
     g.casco('Lados',lambda x,y,z:max(sm(-.045,.015,y)*sm(-.115,-.045,z),sm(-.098,-.070,y)*sm(-.030,.015,z),sm(.098,.118,z+.45*min(0,y+.09))),mat('LadoP','#241814',.85,bump=.6,bumpe=90),.012)
@@ -51,7 +51,7 @@ def angel(flota=True):
     for o in L: o.data.materials.clear()
     q=une(L,'Copete',pe,g.h,.0045,7); g.copete=q
     for s in(-1,1): tubo('Patilla',[(s*.166,-.056,.050),(s*.172,-.052,.005),(s*.170,-.054,-.034)],[.012,.012,.003],mat('LadoP'),g.h)
-    toro('Cuell',(0,.006,.478),.070,.011,so,g.pe,(R(10),0,0),esc=(1.02,1,1)); loft('Orilla',[(-.140,.158,.126,0),(-.134,.166,.133,0),(-.116,.168,.136,-.002),(-.110,.165,.133,-.002)],so,g.pe,40,tapa=False)
+    toro('Cuell',(0,.006,.478),.070,.011,so,g.pe,(R(10),0,0),esc=(1.02,1,1)); loft('Orilla',[(-.176,.180,.150,-.002),(-.172,.190,.160,-.002),(-.150,.1905,.1605,-.002),(-.143,.186,.156,-.002)],so,g.pe,60,tapa=False,exp=.92)
     T=suaviza(c['torso'],40); z_=[q[0] for q in T]; P=[]   # franja blanca
     v=[];NU=60
     for z in(.215,.262):

@@ -11,9 +11,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: c
-        run: echo "run=$(jq -r .run juanchi3d/unir.json)" >> $GITHUB_OUTPUT
+        run: echo "run=$(jq -r .run juanchi3d/unir.json)" >> $GITHUB_OUTPUT; echo "run2=$(jq -r '.run2 // empty' juanchi3d/unir.json)" >> $GITHUB_OUTPUT
       - uses: actions/download-artifact@v4
         with: {pattern: "c*", path: cuadros, merge-multiple: true, run-id: "${{ steps.c.outputs.run }}", github-token: "${{ github.token }}"}
+      - if: steps.c.outputs.run2 != ''
+        uses: actions/download-artifact@v4
+        with: {pattern: "c*", path: cuadros2, merge-multiple: true, run-id: "${{ steps.c.outputs.run2 }}", github-token: "${{ github.token }}"}
+      - if: steps.c.outputs.run2 != ''
+        run: |
+          # las tomas corregidas (lista "nuevas") reemplazan a las primeras; el resto se completa
+          for T in $(jq -r '.nuevas[]' juanchi3d/unir.json); do find cuadros -type d -name "$T" -prune -exec rm -r {} +; done
+          cp -r cuadros2/. cuadros/; rm -rf cuadros2
       - run: find cuadros | head -5; find cuadros -name '[0-9]*.??g' | wc -l; which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
