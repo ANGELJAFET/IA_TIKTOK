@@ -20,6 +20,7 @@ jobs:
           CRF=$(jq -r .crf sombra3d/unir.json); mkdir out
           for T in $(jq -r '.tomas[]' sombra3d/unir.json); do
             find cuadros -path "*/$T/*" -name '[0-9]*.png' ! -name '*tmp*' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt
+            test -s l.txt || { rm -f out/$T.txt; continue; }
             sed "s#^#file '$PWD/#;s#\$#'#" l.txt | awk '{print; print "duration 0.0416666667"}' > lista.txt
             ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -vf fps=24 -frames:v $(wc -l < l.txt) -c:v libx264 -preset slow -crf $CRF -pix_fmt yuv420p out/$T.mp4 </dev/null
           done
