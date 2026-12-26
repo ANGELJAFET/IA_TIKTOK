@@ -1,6 +1,6 @@
 # Lista de dibujo de la laptop
 
-Se hace en orden: 1, 2, 3, 4. Cada trabajo empieza cuando el anterior dice TERMINADO en su avance.txt. No se detiene lo que ya se está dibujando. Si una sección dice "pendiente", se salta y se vuelve a mirar al terminar el trabajo siguiente. Después de las 12:00 del mediodía del 26 de diciembre no se empieza ningún trabajo nuevo.
+Se hace en orden: 1, 1b, 2, 3, 4. Cada trabajo empieza cuando el anterior dice TERMINADO en su avance.txt. No se detiene lo que ya se está dibujando. Si una sección dice "pendiente", se salta y se vuelve a mirar al terminar el trabajo siguiente. Después de las 12:00 del mediodía del 26 de diciembre no se empieza ningún trabajo nuevo.
 
 ## 1. La hora que nos falta v4
 - estado: lista
@@ -12,6 +12,18 @@ Se hace en orden: 1, 2, 3, 4. Cada trabajo empieza cuando el anterior dice TERMI
 - arranque: Start-Process -FilePath "$b\blender-5.3.1-windows-x64\blender.exe" -ArgumentList '-b','--factory-startup','-P','dibujar.py' -WorkingDirectory "$b\hora" -WindowStyle Hidden   (con $b la carpeta videos-3d)
 - cuadros: 2111 en 50 tomas, 1080x1920, 24 muestras
 - rama de clips: hora-clips (subir los de la v4 en lugar de los A15 y A16 que ya están; conviene subirlos en grupos de unas 10 tomas, conforme salgan)
+- clips esperados: 50
+
+## 1b. La hora que nos falta: dos tomas (12 minutos)
+- estado: lista
+- cuándo: apenas termine el trabajo 1 (50 clips) y ANTES del trabajo 2
+- zip: https://raw.githubusercontent.com/ANGELJAFET/IA_TIKTOK/211c148bc2178bf6afd43ab199ee32f509277e47/hora-v5.zip
+- sha256: 12f734970b4b719351b5a6ca7206298e3e646e429d998442c93c27dda443607c
+- carpeta: hora (completa; contra la v4 solo cambia tomas_c.py)
+- tomas a repetir: A21, A45. Antes de arrancar se borran solo hora\clips\A21.mp4 y hora\clips\A45.mp4, y sus carpetas de cuadros si existen
+- arranque: igual que el trabajo 1
+- cuadros: 137 en 2 tomas
+- rama de clips: hora-clips (reemplazar A21 y A45)
 - clips esperados: 50
 
 ## 2. La sombra sin dueño
