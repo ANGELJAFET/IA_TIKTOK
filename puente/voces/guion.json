@@ -1,0 +1,109 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "personajes": {
+  "a": {
+   "voz": "Algenib",
+   "edge": [
+    "es-HN-CarlosNeural",
+    "-12Hz",
+    "+18%"
+   ],
+   "estilo": "narrador adulto latinoamericano, voz grave y rasposa, tensión de película de suspenso, como si lo estuviera viendo pasar ahora mismo; ritmo rápido y apretado, casi sin aire entre frases, dicción muy clara; sube la urgencia hasta '¡Salta!'; desde 'Una mano lo agarra' baja la voz, helado, más lento; la última frase casi en susurro, con miedo; nada de tono de locutor ni de cuento infantil; deja medio segundo de silencio entre párrafos",
+   "lineas": [
+    [
+     "0",
+     "A este puente le quedan ocho segundos."
+    ],
+    [
+     "1",
+     "Y Mateo va por la mitad."
+    ],
+    [
+     "2",
+     "Truena un cable. Se caen las tablas."
+    ],
+    [
+     "3",
+     "Corre. No mira atrás."
+    ],
+    [
+     "4",
+     "Tres. Dos. ¡Salta!"
+    ],
+    [
+     "5",
+     "Una mano lo agarra."
+    ],
+    [
+     "6",
+     "La otra… tiene un machete."
+    ],
+    [
+     "7",
+     "Él cortó el puente."
+    ],
+    [
+     "8",
+     "Pero no por Mateo."
+    ],
+    [
+     "9",
+     "Por lo que venía detrás."
+    ]
+   ]
+  },
+  "b": {
+   "voz": "Fenrir",
+   "edge": [
+    "es-HN-CarlosNeural",
+    "-12Hz",
+    "+18%"
+   ],
+   "estilo": "narrador adulto latinoamericano, voz grave y rasposa, tensión de película de suspenso, como si lo estuviera viendo pasar ahora mismo; ritmo rápido y apretado, casi sin aire entre frases, dicción muy clara; sube la urgencia hasta '¡Salta!'; desde 'Una mano lo agarra' baja la voz, helado, más lento; la última frase casi en susurro, con miedo; nada de tono de locutor ni de cuento infantil; deja medio segundo de silencio entre párrafos",
+   "lineas": [
+    [
+     "0",
+     "A este puente le quedan ocho segundos."
+    ],
+    [
+     "1",
+     "Y Mateo va por la mitad."
+    ],
+    [
+     "2",
+     "Truena un cable. Se caen las tablas."
+    ],
+    [
+     "3",
+     "Corre. No mira atrás."
+    ],
+    [
+     "4",
+     "Tres. Dos. ¡Salta!"
+    ],
+    [
+     "5",
+     "Una mano lo agarra."
+    ],
+    [
+     "6",
+     "La otra… tiene un machete."
+    ],
+    [
+     "7",
+     "Él cortó el puente."
+    ],
+    [
+     "8",
+     "Pero no por Mateo."
+    ],
+    [
+     "9",
+     "Por lo que venía detrás."
+    ]
+   ]
+  }
+ }
+}
