@@ -1,27 +1,18 @@
 {
- "voz": "Sulafat",
- "estilo": "voz de un personaje animado cálido y simpático que presenta algo útil a un amigo, español latinoamericano de Honduras, natural, como actriz de película animada, con energía, ritmo ágil y sin pausas largas, nada de tono de locutora",
+ "voz": "Puck",
+ "estilo": "voz de un joven hondureño que le recomienda algo a un amigo, español latinoamericano, natural, cercano y con energía, ritmo ágil y sin pausas largas, nada de tono de locutor",
  "modelos": [
-  "gemini-2.5-flash-preview-tts"
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
  ],
  "tomas": [
   {
-   "id": "d4",
-   "voz": "Autonoe",
-   "estilo": "voz de una doctora joven, alegre y simpática, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, contenta y aliviada, con energía, ritmo rápido y sin pausas largas, nada de tono de locutora ni de anuncio",
-   "texto": "¡Ay, ya es lunes! ¡Y todos los mensajes del fin de semana!\n\n¡Confirmadas!\n\n¡Y mi café sigue caliente!"
+   "id": "p1",
+   "texto": "¿Todavía llevas tu negocio en un cuaderno?\n\nPasa la página. Somos C y C Software, de Choluteca.\n\nCon nuestro sistema de caja cobras rápido, y el inventario se descuenta solo.\n\nNuestro chatbot contesta tu WhatsApp, tu Instagram y tu Messenger, a cualquier hora.\n\nAnota pedidos y citas en tu tienda, tu restaurante, tu clínica, tu salón o tu taller.\n\nY con tu propia página web, tus clientes te encuentran y te escriben con un toque.\n\n¿Qué le hace falta a tu negocio? Síguenos y escríbenos para probar el chatbot."
   },
   {
-   "id": "d5",
-   "voz": "Autonoe",
-   "estilo": "voz de una doctora joven, alegre y simpática, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, contenta y aliviada, con energía, ritmo rápido y sin pausas largas, nada de tono de locutora ni de anuncio",
-   "texto": "¡Ay, ya es lunes! ¡Y todos los mensajes del fin de semana!\n\n¡Confirmadas!\n\n¡Y mi café sigue caliente!"
-  },
-  {
-   "id": "d6",
-   "voz": "Leda",
-   "estilo": "voz de una doctora joven, alegre y simpática, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, contenta y aliviada, con energía, ritmo rápido y sin pausas largas, nada de tono de locutora ni de anuncio",
-   "texto": "¡Ay, ya es lunes! ¡Y todos los mensajes del fin de semana!\n\n¡Confirmadas!\n\n¡Y mi café sigue caliente!"
+   "id": "p2",
+   "texto": "¿Todavía llevas tu negocio en un cuaderno?\n\nPasa la página. Somos C y C Software, de Choluteca.\n\nCon nuestro sistema de caja cobras rápido, y el inventario se descuenta solo.\n\nNuestro chatbot contesta tu WhatsApp, tu Instagram y tu Messenger, a cualquier hora.\n\nAnota pedidos y citas en tu tienda, tu restaurante, tu clínica, tu salón o tu taller.\n\nY con tu propia página web, tus clientes te encuentran y te escriben con un toque.\n\n¿Qué le hace falta a tu negocio? Síguenos y escríbenos para probar el chatbot."
   }
  ]
 }
