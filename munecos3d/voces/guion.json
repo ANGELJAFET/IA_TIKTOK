@@ -1,7 +1,6 @@
 {
  "modelos": [
-  "gemini-3.8-flash-tts",
-  "gemini-3.1-flash-tts-preview"
+  "gemini-3.8-flash-tts"
  ],
  "personajes": {
   "haru": {
@@ -11,7 +10,7 @@
     "+30Hz",
     "+6%"
    ],
-   "estilo": "voz de un niño varón de nueve años, español latinoamericano neutro, tierno, serio y muy inocente; cuenta su vida rarísima como si fuera lo más normal del mundo, muy de cerca, como un secreto a un amigo; humor seco, dicción muy clara, ritmo ágil de historia corta para el celular; 'Muñeco' y 'Muñeca' secos, como quien pasa lista; 'Pero no me lo dijo a mí' y 'Entonces me miré las manos' muy bajito, con el corazón encogido; 'Nunca.' casi en susurro; 'Hasta ese día' valiente; 'Estoy lleno de cartas' con asombro y cariño; 'Sin él.' feliz; 'Casi.' con una sonrisa traviesa; nada de tono de locutor; un segundo de silencio entre párrafos",
+   "estilo": "voz de niño, español latinoamericano neutro, tierna, seria e inocente; cuenta su vida rarísima como si fuera lo más normal del mundo, muy de cerca, como un secreto a un amigo; humor seco, dicción muy clara, ritmo ágil; 'Pero no me lo dijo a mí' y 'Entonces me miré las manos' muy bajito; 'Nunca.' casi en susurro; 'Estoy lleno de cartas' con asombro y cariño; 'Casi.' con una sonrisa; un segundo de silencio entre párrafos",
    "lineas": [
     [
      "L0",
@@ -176,44 +175,6 @@
     [
      "L40",
      "Casi."
-    ]
-   ]
-  },
-  "goro": {
-   "voz": "Orus",
-   "edge": [
-    "es-MX-JorgeNeural",
-    "-6Hz",
-    "+4%"
-   ],
-   "estilo": "señor mayor, mandón y cómico, encargado del pueblo que cuenta todo con una libreta; español latinoamericano; el primer párrafo gritado como una orden ridícula; el segundo seco y práctico, sin maldad, como quien tacha algo de una lista; un segundo de silencio entre párrafos",
-   "lineas": [
-    [
-     "L0",
-     "¡El que sobra, a la bodega!"
-    ],
-    [
-     "L1",
-     "Ya volvió el de verdad. Este sobra."
-    ]
-   ]
-  },
-  "abuela": {
-   "voz": "Gacrux",
-   "edge": [
-    "es-MX-DaliaNeural",
-    "-14Hz",
-    "-6%"
-   ],
-   "estilo": "abuelita de ochenta años, voz suave y un poco temblorosa, español latinoamericano; el primer párrafo es un grito de sorpresa y alegría, con la voz quebrada, a su nieto que vuelve después de muchos años; el segundo en voz muy baja, con pena y ternura, mirando al suelo; un segundo de silencio entre párrafos",
-   "lineas": [
-    [
-     "L0",
-     "¡Haru! ¡Volviste!"
-    ],
-    [
-     "L1",
-     "Era para no molestarte."
     ]
    ]
   }
