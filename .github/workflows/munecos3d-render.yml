@@ -22,26 +22,30 @@ jobs:
       - name: lo ya dibujado
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          A=$(jq -r '.anterior // ""' munecos3d/render.json); mkdir -p cuadros; if [ -n "$A" ]; then gh run download $A -R $GITHUB_REPOSITORY -n "c${{ matrix.i }}" -D cuadros || true; fi; find cuadros -name '*.jpg' | wc -l
+          mkdir -p cuadros nuevos; for A in $(jq -r '.anteriores[]?' munecos3d/render.json); do rm -rf p; gh run download $A -R $GITHUB_REPOSITORY -p 'c*' -D p; for d in p/*/; do cp -r $d. cuadros/; done; done
+          find cuadros -name '*.jpg' | wc -l; sleep 1; touch marca
       - run: |
-          cd munecos3d/fuente; RES=$(jq -r .res ../render.json); export UMB=$(jq -r .umbral ../render.json) REB=$(jq -r .rebotes ../render.json) SOLO=$(jq -r '.solo // ""' ../render.json)
-          python final_m.py ${{ matrix.i }} 40 $GITHUB_WORKSPACE/cuadros $RES; find $GITHUB_WORKSPACE/cuadros -name '*.jpg' | wc -l
+          cd munecos3d/fuente; RES=$(jq -r .res ../render.json); export UMB=$(jq -r .umbral ../render.json) REB=$(jq -r .rebotes ../render.json) REHACER=$(jq -r '.rehacer // ""' ../render.json)
+          python final_m.py ${{ matrix.i }} 40 $GITHUB_WORKSPACE/cuadros $RES
+      - name: solo lo nuevo
+        if: always()
+        run: |
+          cd cuadros; find . -name '[0-9]*.jpg' ! -name '*part*' -newer ../marca -print0 | xargs -0 -r cp --parents -t ../nuevos; find ../nuevos -name '*.jpg' | wc -l
       - uses: actions/upload-artifact@v4
         if: always()
-        with: {name: "c${{ matrix.i }}", path: cuadros, retention-days: 5, compression-level: 0}
+        with: {name: "c${{ matrix.i }}", path: nuevos, retention-days: 5, compression-level: 0}
   unir:
     needs: cuadros
     if: always()
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with: {pattern: "c*", path: cuadros, merge-multiple: true}
       - run: which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          mkdir out; for d in cuadros/*/; do T=$(basename $d)
-            find $d -name '[0-9]*.jpg' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt; sed "s#^#file '$PWD/#;s#\$#'#" l.txt > lista.txt
+          mkdir cuadros out; for A in $(jq -r '.anteriores[]?' munecos3d/render.json) ${{ github.run_id }}; do rm -rf p; gh run download $A -R $GITHUB_REPOSITORY -p 'c*' -D p; for d in p/*/; do cp -r $d. cuadros/; done; done
+          for d in cuadros/*/; do T=$(basename $d)
+            find $d -name '[0-9][0-9][0-9][0-9].jpg' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt; sed "s#^#file '$PWD/#;s#\$#'#" l.txt > lista.txt
             ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -frames:v $(wc -l < l.txt) -c:v libx264 -preset slow -crf 14 -pix_fmt yuv420p out/$T.mp4 </dev/null; done
-          du -sh out; cd out && git init -q && git checkout -q -b munecos-3d-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          cat out/*.txt | wc -l; du -sh out; cd out && git init -q && git checkout -q -b munecos-3d-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
           git add . && git commit -qm "Clips de El pueblo de los munecos" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" munecos-3d-clips
