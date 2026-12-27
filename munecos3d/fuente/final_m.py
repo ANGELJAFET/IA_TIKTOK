@@ -17,4 +17,6 @@ for v in(1,2):
         if r<120: print('SIN TIEMPO',t,a,b,flush=True); continue
         try: subprocess.run([sys.executable,'tomas_m.py',t,f'{out}/{t}','--res',res,'--rango',f'{a},{b}'],timeout=r,stdout=open(f'/tmp/{t}_{a}.log','w'),stderr=subprocess.STDOUT)
         except subprocess.TimeoutExpired: pass
+        n_=sum(not os.path.exists(f'{out}/{t}/{f:04d}.jpg') for f in range(a,b))
+        if n_==b-a: print(open(f'/tmp/{t}_{a}.log').read()[-900:],flush=True); v==1 and sys.exit('NO DIBUJA')
         print(t,a,b,'faltan',sum(not os.path.exists(f'{out}/{t}/{f:04d}.jpg') for f in range(a,b)),round((time.time()-t0)/60,1),'min',flush=True)
