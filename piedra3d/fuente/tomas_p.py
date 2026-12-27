@@ -130,7 +130,7 @@ def p14(D):
     f.suelo=S_; return sale(f,ex)
 @toma('P15')
 def p15(D):
-    ex=luz('hielo',isl=(-150,540,48)); S_,h,q0,(x0,y0)=helada(); t_=tito(); c=Cam(); g=random.Random(3); mh=mat('Astilla','#f2f8ff',.1,coat=.6,alfa=.75); As=[(malla('Astilla',[(-.05,0,0),(.045,-.012,0),(.0,.05,0),(0,.01,.012)],[(0,1,2),(0,1,3),(1,2,3),(2,0,3)],mh,None,None,False,esc=g.uniform(.6,1.5)),-1.15+.29*_,((_*5)%9)/9) for _ in range(9)]
+    ex=luz('hielo',isl=(-150,540,48)); S_,h,q0,(x0,y0)=helada(); t_=tito(); c=Cam(); g=random.Random(3); mh=mat('Astilla','#f2f8ff',.1,coat=.6,alfa=.75); As=[(malla('Astilla',[(-.05,0,0),(.045,-.012,0),(.0,.05,0),(0,.01,.012)],[(0,1,2),(0,1,3),(1,2,3),(2,0,3)],mh,None,None,False,esc=g.uniform(.6,1.5)),(-1 if _%2 else 1)*(.72+.10*_),((_*5)%9)/9) for _ in range(8)]
     def f(t):
         q=q0+tiron(max(0,t-.15),.24,1.2,.6); x,y,r=desliza(S_,0,t_,q,dz=0); S_.avanza([q-.02]); h.location=(x-x0,y-y0,0); k=ss(.2,.6,t); cara(t_,t,a=.02,b=.0,mx=.2+.4*sn(t*2.2),mz=-.35+.5*k,al=.8,en=-.4,son=.7,ab=.15+.4*k,an=.28,zb=.27,pp=(1.7,)); mata(t_,t,1.6)
         for o,a,f0 in As: u=((t*1.1+f0)%1); d=V((sn(a),-cs(a),0)); o.location=(x+d.x*(.50+.35*u),y+d.y*(.46+.35*u),.12+.55*u-.50*u*u) if t>.3 and u<.93 else (0,0,-99); o.rotation_euler=(u*6,a*3,u*4)
@@ -162,6 +162,13 @@ def p17(D):
 @toma('P18')
 def p18(D):
     ex=luz('dia',isl=(150,560,50)); S_=solo(C_,(0,-2.9)); S_.avanza([99]); t_=tito(1.25); t_.mata.location=(.255,.03,t_.arriba(.255,.03)-.004); t_.mata.scale=(.8,)*3; t_.pon(0,-2.6,-.034,0,0,0,1.25); k=cuervo(); k.root.scale=(.92,)*3; cx,cy=-.02,.03; zz=max(t_.arriba(cx+a*.052*.74+b*.03,cy+q) for a in(-1,1) for b in(-1,0,1) for q in(-.07,-.03,0,.03,.06)); k.root.parent=t_.root; k.root.location=(cx,cy,zz+.004); k.root.scale=(.74,)*3; k.root.rotation_euler[2]=R(180)
+    piso_=lambda x,y: [t_.arriba(x+a*.052*.74+b*.022,y+q) for a in(-1,1) for b in(-1,0,1) for q in(-.05,-.015,.02)]
+    cx,cy=min(((x,y) for x in np.arange(-.10,.081,.02) for y in np.arange(-.08,.101,.02)),key=lambda q:max(piso_(*q))-min(piso_(*q))+.02*abs(q[0]+.02))
+    f_=lambda q: BVHTree.FromPolygons([q.matrix_world@v.co for v in q.data.vertices],[tuple(w.vertices) for w in q.data.polygons]); patas=[q for q in k.root.children if q.name.startswith('DeC')]; zz=max(piso_(cx,cy))+.03
+    izq=np.mean(piso_(cx,cy)[:9]); der=np.mean(piso_(cx,cy)[9:]); k.root.rotation_euler[1]=-math.atan2(der-izq,.077)
+    k.root.location=(cx,cy,zz); bpy.context.view_layer.update(); b_=f_(t_.o)
+    while zz>-1 and len({q.name for q in patas if b_.overlap(f_(q))})<4: zz-=.001; k.root.location=(cx,cy,zz); bpy.context.view_layer.update()
+    zz-=.003; k.root.location=(cx,cy,zz); print('CUERVO',cx,cy,round(zz,3),round(max(piso_(cx,cy)),3),round(max(piso_(cx,cy))-min(piso_(cx,cy)),3),R(1) and math.degrees(k.root.rotation_euler[1]),flush=True)
     tp=w_('P18','peores')-.05; N=26; mb=mat('Blanco','#fbfaf2',.35,coat=.5); M=malla('Plop',np.zeros((N*8,3)),rejilla(N,8),mb,t_.g); W,Hh=t_.W,t_.Hh; x0=.02; zt=Hh*.90; c=Cam()
     def plop(u):
         if u<=0: M.hide_render=True; return
@@ -170,7 +177,7 @@ def p18(D):
             for i in range(N): a=tau*i/N; q=(.050+.012*sn(3*a+1)+.008*sn(5*a))*min(1,u*3)*j/7; L_=.085*ss(.1,1,u)*max(0,-sn(a))**2.2*(1 if abs(cs(a))<.75 else 0); X=x0+q*cs(a); Z=zt+q*sn(a)-L_*j/7; v.append((X,t_.sup(X,Z)-.0045*(1-(j/7)**4)-.001,Z))
         M.data.vertices.foreach_set('co',np.array(v).ravel()); M.data.update()
     def f(t):
-        a=ss(tp-.45,tp-.15,t)*(1-ss(tp+.12,tp+.35,t)); k.cu.rotation_euler=(R(-24+26*a),0,0); k.root.location[2]=zz+.004; k.cab.rotation_euler=(R(6*a),0,R(150*0+20*sn(t*1.8)*(t<tp-.5)+18*ss(tp+.3,tp+.5,t))); plop(ss(tp,tp+.8,t)); d=ss(tp+.05,tp+.12,t); e=ss(tp+.55,tp+.8,t)
+        a=ss(tp-.45,tp-.15,t)*(1-ss(tp+.12,tp+.35,t)); k.cu.rotation_euler=(R(-24+26*a),0,0); k.root.location[2]=zz; k.cab.rotation_euler=(R(6*a),0,R(150*0+20*sn(t*1.8)*(t<tp-.5)+18*ss(tp+.3,tp+.5,t))); plop(ss(tp,tp+.8,t)); d=ss(tp+.05,tp+.12,t); e=ss(tp+.55,tp+.8,t)
         cara(t_,t,a=.30-.3*d+.55*e,b=.25,mx=0,mz=.8*(1-d)*ss(.2,.5,t)+.6*d*(1-e)+.0*e,al=-.2+.9*d-1.2*e,en=-.3*d+.2*e,son=-.4-.3*d,an=.26); t_.mata.rotation_euler=(R(8),R(62+3*sn(t*4)),0)
         c.va(t/D,((.0,-5.75,.78),(0,-2,.86),33),((.0,-5.35,.72),(0,-2,.80),34),(0,-3.0,.5),5)
     f.suelo=S_; return sale(f,ex)

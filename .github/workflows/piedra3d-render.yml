@@ -23,7 +23,7 @@ jobs:
         run: |
           A=$(jq -r '.anterior // ""' piedra3d/render.json); mkdir -p cuadros; if [ -n "$A" ]; then gh run download $A -R $GITHUB_REPOSITORY -n "c${{ matrix.i }}" -D cuadros || true; fi; find cuadros -name '*.jpg' | wc -l
       - run: |
-          cd piedra3d/fuente; RES=$(jq -r .res ../render.json); export UMB=$(jq -r .umbral ../render.json) REB=$(jq -r .rebotes ../render.json)
+          cd piedra3d/fuente; RES=$(jq -r .res ../render.json); export UMB=$(jq -r .umbral ../render.json) REB=$(jq -r .rebotes ../render.json) SOLO=$(jq -r '.solo // ""' ../render.json)
           python final_p.py ${{ matrix.i }} 16 $GITHUB_WORKSPACE/cuadros $RES; find $GITHUB_WORKSPACE/cuadros -name '*.jpg' | wc -l
       - uses: actions/upload-artifact@v4
         if: always()
@@ -39,8 +39,8 @@ jobs:
       - run: which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          mkdir out; for d in cuadros/*/; do T=$(basename $d)
+          RAMA=$(jq -r '.rama // "piedra-3d-clips"' piedra3d/render.json); mkdir out; for d in cuadros/*/; do T=$(basename $d)
             find $d -name '[0-9]*.jpg' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt; sed "s#^#file '$PWD/#;s#\$#'#" l.txt > lista.txt
             ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -frames:v $(wc -l < l.txt) -c:v libx264 -preset slow -crf 14 -pix_fmt yuv420p out/$T.mp4 </dev/null; done
-          du -sh out; cd out && git init -q && git checkout -q -b piedra-3d-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
-          git add . && git commit -qm "Clips de La piedra que camina" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" piedra-3d-clips
+          du -sh out; cd out && git init -q && git checkout -q -b $RAMA && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Clips de La piedra que camina" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" $RAMA
