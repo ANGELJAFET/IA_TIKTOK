@@ -3,14 +3,14 @@
   "gemini-3.8-flash-tts"
  ],
  "personajes": {
-  "a": {
-   "voz": "Algenib",
+  "v1": {
+   "voz": "Enceladus",
    "edge": [
     "es-HN-CarlosNeural",
-    "-12Hz",
-    "+18%"
+    "+0Hz",
+    "+15%"
    ],
-   "estilo": "narrador adulto latinoamericano, voz grave y rasposa, tensión de película de suspenso, como si lo estuviera viendo pasar ahora mismo; ritmo rápido y apretado, casi sin aire entre frases, dicción muy clara; sube la urgencia hasta '¡Salta!'; desde 'Una mano lo agarra' baja la voz, helado, más lento; la última frase casi en susurro, con miedo; nada de tono de locutor ni de cuento infantil; deja medio segundo de silencio entre párrafos",
+   "estilo": "hombre joven latinoamericano que susurra pegado al micrófono, como escondido y con miedo de que lo oigan; se le oye la respiración agitada; habla rápido y bajito, natural, como contándole a un amigo algo que está viendo ahora mismo; se le quiebra un poco la voz en '¡salta!'; pausa de miedo antes de 'tiene un machete'; la última frase casi sin aire; nada de locutor; español latinoamericano neutro, dicción clara; deja medio segundo de silencio entre párrafos",
    "lineas": [
     [
      "0",
@@ -22,7 +22,7 @@
     ],
     [
      "2",
-     "Truena un cable. Se caen las tablas."
+     "¡Truena un cable! Se caen las tablas."
     ],
     [
      "3",
@@ -30,7 +30,7 @@
     ],
     [
      "4",
-     "Tres. Dos. ¡Salta!"
+     "Tres… dos… ¡salta!"
     ],
     [
      "5",
@@ -46,22 +46,18 @@
     ],
     [
      "8",
-     "Pero no por Mateo."
-    ],
-    [
-     "9",
      "Por lo que venía detrás."
     ]
    ]
   },
-  "b": {
-   "voz": "Fenrir",
+  "v2": {
+   "voz": "Kore",
    "edge": [
     "es-HN-CarlosNeural",
-    "-12Hz",
-    "+18%"
+    "+0Hz",
+    "+15%"
    ],
-   "estilo": "narrador adulto latinoamericano, voz grave y rasposa, tensión de película de suspenso, como si lo estuviera viendo pasar ahora mismo; ritmo rápido y apretado, casi sin aire entre frases, dicción muy clara; sube la urgencia hasta '¡Salta!'; desde 'Una mano lo agarra' baja la voz, helado, más lento; la última frase casi en susurro, con miedo; nada de tono de locutor ni de cuento infantil; deja medio segundo de silencio entre párrafos",
+   "estilo": "mujer adulta latinoamericana, voz firme y seria, urgencia real de testigo que cuenta lo que está pasando frente a ella; empieza contenida y va subiendo hasta gritar '¡salta!'; después se queda helada, baja la voz y habla lento, con pausas de verdad; la última frase con espanto contenido; natural, como actriz de película, nada de locutora; español latinoamericano neutro, dicción clara; deja medio segundo de silencio entre párrafos",
    "lineas": [
     [
      "0",
@@ -73,7 +69,7 @@
     ],
     [
      "2",
-     "Truena un cable. Se caen las tablas."
+     "¡Truena un cable! Se caen las tablas."
     ],
     [
      "3",
@@ -81,7 +77,7 @@
     ],
     [
      "4",
-     "Tres. Dos. ¡Salta!"
+     "Tres… dos… ¡salta!"
     ],
     [
      "5",
@@ -97,10 +93,53 @@
     ],
     [
      "8",
-     "Pero no por Mateo."
+     "Por lo que venía detrás."
+    ]
+   ]
+  },
+  "v3": {
+   "voz": "Puck",
+   "edge": [
+    "es-HN-CarlosNeural",
+    "+0Hz",
+    "+15%"
+   ],
+   "estilo": "hombre joven latinoamericano, voz viva y nerviosa, como quien graba con el celular mientras ve pasar algo increíble; habla atropellado, con prisa y emoción de verdad, casi se tropieza; grita '¡salta!'; luego se queda sin palabras, confundido, y pregunta casi con la voz al decir 'tiene un machete'; termina asustado, en voz baja; muy natural, nada de locutor; español latinoamericano neutro, dicción clara; deja medio segundo de silencio entre párrafos",
+   "lineas": [
+    [
+     "0",
+     "A este puente le quedan ocho segundos."
     ],
     [
-     "9",
+     "1",
+     "Y Mateo va por la mitad."
+    ],
+    [
+     "2",
+     "¡Truena un cable! Se caen las tablas."
+    ],
+    [
+     "3",
+     "Corre. No mira atrás."
+    ],
+    [
+     "4",
+     "Tres… dos… ¡salta!"
+    ],
+    [
+     "5",
+     "Una mano lo agarra."
+    ],
+    [
+     "6",
+     "La otra… tiene un machete."
+    ],
+    [
+     "7",
+     "Él cortó el puente."
+    ],
+    [
+     "8",
      "Por lo que venía detrás."
     ]
    ]
