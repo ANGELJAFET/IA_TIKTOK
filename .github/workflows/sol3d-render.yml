@@ -27,7 +27,7 @@ jobs:
           cd sol3d/fuente; NU=$(jq -r '.choques // 0' ../render.json); [ "$NU" = 0 ] && exit 0; mkdir -p $GITHUB_WORKSPACE/cuadros/choques
           L=$(python -c "import json;T=[t[0] for t in json.load(open('tiempos.json'))['tomas']];print(' '.join(T[${{ matrix.i }}::20]))"); NU=$NU python choques_s.py $L | grep CHOQUE | tee $GITHUB_WORKSPACE/cuadros/choques/${{ matrix.i }}.txt
       - run: |
-          cd sol3d/fuente; RES=$(jq -r .res ../render.json); export UMB=$(jq -r .umbral ../render.json) REB=$(jq -r .rebotes ../render.json) SOLO=$(jq -r '.solo // ""' ../render.json) PASO=$(jq -r '.paso // 1' ../render.json)
+          cd sol3d/fuente; RES=$(jq -r .res ../render.json); export UMB=$(jq -r .umbral ../render.json) REB=$(jq -r .rebotes ../render.json) SOLO=$(jq -r '.solo // ""' ../render.json) PASO=$(jq -r '.paso // 1' ../render.json) RANGOS=$(jq -r '.rangos // ""' ../render.json) TROZO=$(jq -r '.trozo // 8' ../render.json)
           python final_s.py ${{ matrix.i }} 20 $GITHUB_WORKSPACE/cuadros $RES; find $GITHUB_WORKSPACE/cuadros -name '*.jpg' | wc -l; grep -h LISTO /tmp/*.log | tail -5
       - uses: actions/upload-artifact@v4
         if: always()

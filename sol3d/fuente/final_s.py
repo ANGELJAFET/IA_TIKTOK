@@ -5,6 +5,9 @@ PASO=int(os.environ.get('PASO') or 1); Q=[]; SOLO=[q for q in os.environ.get('SO
 for t,a,b in T:
     if SOLO and t not in SOLO: continue
     N=b-a; c=C.get(t,70.); k=max(1,round(N*c/(1800 if not SOLO else 700))); [Q.append((t,N*j//k,N*(j+1)//k,c*(N*(j+1)//k-N*j//k)+90)) for j in range(k)]
+RG=os.environ.get('RANGOS','')
+if RG:  # trozos sueltos: "S05:20-41,S42:70-94", repartidos parejo de pocos en pocos cuadros
+    K=int(os.environ.get('TROZO') or 8); Q=[(t,x,min(x+K,b),(min(x+K,b)-x)*C.get(t,70.)+90) for r in RG.split(',') for t,ab in [r.split(':')] for a,b in [map(int,ab.split('-'))] for x in range(a,b,K)]
 P=[[0,[]] for _ in range(n)]
 for q in sorted(Q,key=lambda q:-q[3]): p=min(P,key=lambda p:p[0]); p[0]+=q[3]; p[1].append(q)
 if i<0: print([round(p[0]/3600,2) for p in P]); sys.exit()
