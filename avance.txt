@@ -61,3 +61,5 @@
 23:14:29 Van 30 de 45 tomas, 102 minutos
 23:21:17 B31: 83 cuadros, 4.9 s cada uno, memoria 2851 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
 23:21:23 Van 31 de 45 tomas, 109 minutos
+23:25:30 B32: 95 cuadros, 2.6 s cada uno, memoria 2813 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+23:25:36 Van 32 de 45 tomas, 113 minutos
