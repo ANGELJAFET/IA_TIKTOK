@@ -1,0 +1,24 @@
+name: Puente 3D - tres voces aprobadas
+# Usa la clave de PAGO solo para las tres voces que aprobo el dueno (tope 10 centavos). Corre solo si cambia guion.json.
+on:
+  push:
+    branches: [puente-3d]
+    paths: ["puente/pago/guion.json"]
+permissions: {contents: write}
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - env: {CLAVE: "${{ secrets.GEMINI_API_KEY }}"}
+        run: python puente/pago/grabar.py out
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cat > subir.sh <<'S'
+          cd out && rm -rf .git && git init -q && git checkout -q -b puente-3d-voz && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Voces de prueba" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" puente-3d-voz
+          S
+          bash subir.sh && pip install -q faster-whisper && (which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)) && python puente/pago/oir.py out && bash subir.sh

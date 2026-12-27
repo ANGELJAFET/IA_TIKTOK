@@ -1,0 +1,10 @@
+{
+ "aprobado": "27 dic 2026, 4:48 PM: tres voces ya hechas, tope 0.10 dolares, solo la prueba El puente",
+ "modelo": "gemini-3.8-flash-tts",
+ "tope_usd": 0.10,
+ "precio_salida_por_millon_supuesto_usd": 20.0,
+ "precio_entrada_por_millon_supuesto_usd": 1.0,
+ "estilo": "excited, speaking rapidly, telling a friend a wild story",
+ "texto": "A este puente le quedan ocho segundos. Soy Mateo, y esto es Mundo Raro. Y voy por la mitad. ¡Truena un cable! Se caen las tablas. Corro. No miro atrás. Tres… dos… ¡salto! Una mano me agarra. La otra… tiene un machete. Él cortó el puente. Por lo que venía detrás.",
+ "voces": {"p6": "es-419-assistant-9", "p7": "es-419-commercial-12", "p8": "es-419-podcaster-14"}
+}
