@@ -1,0 +1,181 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "personajes": {
+  "liv": {
+   "voz": "Zephyr",
+   "edge": [
+    "es-MX-DaliaNeural",
+    "+14Hz",
+    "+8%"
+   ],
+   "estilo": "voz de una niña de once años, viva, lista, con humor seco; español latinoamericano neutro; cuenta lo más raro del mundo como si fuera normal, de cerca, como a un amigo; ritmo ágil y dicción muy clara; nada de tono de locutora ni de cuento infantil; el primer párrafo directo y seguro; 'se apagó' bajito y seco; las cobijas cada vez más preocupada; 'Le di la vuelta' con suspenso; 'estaba el sol' asombrada; 'nos vendía lo que nos quitaba' con enojo contenido; 'El sol entró en todas las casas' feliz y emocionada; 'Era su sombra' con ternura; el final con picardía; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "0",
+     "Aquí, diez minutos de sol cuestan una moneda."
+    ],
+    [
+     "1",
+     "Los ricos se broncean en plena nieve."
+    ],
+    [
+     "2",
+     "Mi vecino asoleó un calcetín. Le cobraron el par."
+    ],
+    [
+     "3",
+     "Los gatos entran gratis. Nadie sabe cómo."
+    ],
+    [
+     "4",
+     "La montaña nos tapa el sol. Por suerte, don Víctor puso un espejo allá arriba."
+    ],
+    [
+     "5",
+     "Una vez dibujé la sombra de la montaña. Me salió con esquinas."
+    ],
+    [
+     "6",
+     "La maestra me bajó puntos."
+    ],
+    [
+     "7",
+     "Mi abuela ya ni se acuerda de su propia sombra."
+    ],
+    [
+     "8",
+     "Así que ahorré un año. Dos monedas."
+    ],
+    [
+     "9",
+     "La senté en la luz. Cerró los ojos. Sonrió."
+    ],
+    [
+     "10",
+     "Y al minuto cuatro…"
+    ],
+    [
+     "11",
+     "se apagó."
+    ],
+    [
+     "12",
+     "Miré arriba. Ni una nube."
+    ],
+    [
+     "13",
+     "Al otro día costaba el doble."
+    ],
+    [
+     "14",
+     "Y mi abuela tenía cada vez más frío. Cuatro cobijas. Siete. Doce."
+    ],
+    [
+     "15",
+     "Esa noche subí a buscar la nube."
+    ],
+    [
+     "16",
+     "Llegué amaneciendo. El espejo era más alto que la iglesia."
+    ],
+    [
+     "17",
+     "Le di la vuelta."
+    ],
+    [
+     "18",
+     "Y atrás… estaba el sol."
+    ],
+    [
+     "19",
+     "Completito."
+    ],
+    [
+     "20",
+     "Entonces entendí. La montaña nunca tapó nada."
+    ],
+    [
+     "21",
+     "La sombra tenía esquinas… porque era del espejo."
+    ],
+    [
+     "22",
+     "Don Víctor nos vendía lo que nos quitaba."
+    ],
+    [
+     "23",
+     "Y todo colgaba de un solo tornillo."
+    ],
+    [
+     "24",
+     "Me quedaba una moneda."
+    ],
+    [
+     "25",
+     "La metí en la ranura. Y giré."
+    ],
+    [
+     "26",
+     "El sol entró en todas las casas al mismo tiempo."
+    ],
+    [
+     "27",
+     "Mi abuela salió, miró al suelo y preguntó:"
+    ],
+    [
+     "28",
+     "Era su sombra."
+    ],
+    [
+     "29",
+     "La maestra me devolvió los puntos."
+    ],
+    [
+     "30",
+     "Y don Víctor ahora vende sombra. Diez minutos, una moneda."
+    ],
+    [
+     "31",
+     "Solo llegan los gatos. Y no pagan."
+    ]
+   ]
+  },
+  "viktor": {
+   "voz": "Algenib",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "-6Hz",
+    "+4%"
+   ],
+   "estilo": "señor rico y presumido de sesenta años, voz grave, español latinoamericano; el primer párrafo aburrido y descarado, como un vendedor que no piensa devolver el dinero; el segundo gritando asustado y sin aliento desde lejos; silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "0",
+     "Se nubló. No hay devoluciones."
+    ],
+    [
+     "1",
+     "¡Niña! ¡Eso no se toca!"
+    ]
+   ]
+  },
+  "abuela": {
+   "voz": "Vindemiatrix",
+   "edge": [
+    "es-MX-DaliaNeural",
+    "-14Hz",
+    "-6%"
+   ],
+   "estilo": "abuelita de ochenta años, dulce y chistosa, español latinoamericano; mira al suelo extrañada y un poco ofendida, con mucha naturalidad",
+   "lineas": [
+    [
+     "0",
+     "¿Y esa vieja quién es?"
+    ]
+   ]
+  }
+ }
+}
