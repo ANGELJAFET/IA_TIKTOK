@@ -1,9 +1,10 @@
 """final_f.py i n carpeta [ancho,alto,muestras]: la parte i de n del dibujo final. Se puede cortar y seguir. Reparte por costo."""
 import json,sys,subprocess,time,os
 i,n=int(sys.argv[1]),int(sys.argv[2]); out=sys.argv[3]; res=sys.argv[4] if len(sys.argv)>4 else '1080,1920,8'; T=json.load(open('tiempos.json'))['tomas']; C=json.load(open('costos.json')) if os.path.exists('costos.json') else {}
-Q=[]
+Q=[]; SOLO=[q for q in os.environ.get('SOLO','').split(',') if q]
 for t,a,b in T:
-    N=b-a; c=C.get(t,70.); k=max(1,round(N*c/1800)); [Q.append((t,N*j//k,N*(j+1)//k,c*(N*(j+1)//k-N*j//k)+90)) for j in range(k)]
+    if SOLO and t not in SOLO: continue
+    N=b-a; c=C.get(t,70.); k=max(1,round(N*c/(1800 if not SOLO else 700))); [Q.append((t,N*j//k,N*(j+1)//k,c*(N*(j+1)//k-N*j//k)+90)) for j in range(k)]
 P=[[0,[]] for _ in range(n)]
 for q in sorted(Q,key=lambda q:-q[3]): p=min(P,key=lambda p:p[0]); p[0]+=q[3]; p[1].append(q)
 if i<0: print([round(p[0]/3600,2) for p in P]); sys.exit()

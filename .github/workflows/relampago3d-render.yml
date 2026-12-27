@@ -12,7 +12,6 @@ jobs:
     timeout-minutes: 355
     strategy:
       fail-fast: false
-      max-parallel: 18
       matrix: {i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}
     steps:
       - uses: actions/checkout@v4
@@ -24,7 +23,7 @@ jobs:
         run: |
           A=$(jq -r '.anterior // ""' relampago3d/render.json); mkdir -p cuadros; if [ -n "$A" ]; then gh run download $A -R $GITHUB_REPOSITORY -n "c${{ matrix.i }}" -D cuadros || true; fi; find cuadros -name '*.jpg' | wc -l
       - run: |
-          cd relampago3d/fuente; RES=$(jq -r .res ../render.json); export UMB=$(jq -r .umbral ../render.json) REB=$(jq -r .rebotes ../render.json)
+          cd relampago3d/fuente; RES=$(jq -r .res ../render.json); export UMB=$(jq -r .umbral ../render.json) REB=$(jq -r .rebotes ../render.json) SOLO=$(jq -r '.solo // ""' ../render.json)
           python final_r.py ${{ matrix.i }} 20 $GITHUB_WORKSPACE/cuadros $RES; find $GITHUB_WORKSPACE/cuadros -name '*.jpg' | wc -l
       - uses: actions/upload-artifact@v4
         if: always()
@@ -43,5 +42,5 @@ jobs:
           mkdir out; for d in cuadros/*/; do T=$(basename $d)
             find $d -name '[0-9]*.jpg' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt; sed "s#^#file '$PWD/#;s#\$#'#" l.txt > lista.txt
             ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -frames:v $(wc -l < l.txt) -c:v libx264 -preset slow -crf 14 -pix_fmt yuv420p out/$T.mp4 </dev/null; done
-          du -sh out; cd out && git init -q && git checkout -q -b relampago-3d-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
-          git add . && git commit -qm "Clips de El relampago de manana" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" relampago-3d-clips
+          du -sh out; cd out && git init -q && git checkout -q -b relampago-3d-clips2 && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Clips de El relampago de manana" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" relampago-3d-clips2

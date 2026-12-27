@@ -87,7 +87,7 @@ def _(d):   # el pueblo vivo; con el relámpago, vacío
         e=ci.an(t); fu=t>=T0; ci.fijo=None
         if fu: ci.fijo=max(.62,ci.f(t)); e=ci.an(t)
         else: ci.fijo=None
-        ver(A_,not fu); ver(N_,fu); ag.an(t); [b.an(t) for b in B]; [o.rotation_euler.__setitem__(0,R(SILLAS[i][2]+4*sn(t*1.6+i))) for o,i in SI]
+        ver(A_,not fu); ver(N_,fu); ag.an(t); [b.an(t) for b in B]; [b.o.location.__setitem__(0,400) for b in B if fu]; [o.rotation_euler.__setitem__(0,R(SILLAS[i][2]+4*sn(t*1.6+i))) for o,i in SI]
         if not fu: [vida(v,t,i) for v,i in V_]; [v.parp(0) for v,i in V_ if False]
         u=ss(T0,T0+.35,t); pon(g,.62,-3.45,sup(0),172,cab=(-4-6*u,0,6-10*u)); vida(g,t); [g.mano(s,(s*(.40+.07*u),-.12+.07*u,.05+.57*u),(s,.2,-.1)) for s in(-1,1)]; cola_(g,t,1)
         K.va(t/d,((-.25,-8.9,3.15),(.10,14,2.75),28.5),((-.22,-8.1,3.10),(.10,14,2.75),29.5),(.6,-3.4,2.2),9,t=t,mano=.006); return .1
@@ -140,7 +140,7 @@ def _(d):
     def fut(): H['b']=Lancha(ag,1.25,3.4,80,1,bancas=(),sem=4); H['n']=novio(); H['n'].root.parent=H['b'].o
     _,F=nuevo(fut); llave((1.3,3.8,1.),150,'#d8ceff',(-.6,-3.,1.),1.2)
     def an(t):
-        e=ci.an(t); ag.an(t); fu=T0+.02<=t<T0+.80; ver(F,fu); b,n=H['b'],H['n']; b.an(t,y=3.4+1.3*(t-T0),pr=4); pon(n,.1,0,-.040,-70+0*t,cab=(4,0,14),oj=(-.3,-.2),cej=(1.,-.9),bo=(-.8,.5,.07)); n.mano(1,(.44,-.18,.55+.04*sn(t*14)),(1,.2,-.2)); n.mano(-1,(-.42,-.08,.06))
+        e=ci.an(t); ag.an(t); fu=T0+.02<=t<T0+.80; ver(F,fu); b,n=H['b'],H['n']; b.an(t,y=3.4+1.3*(t-T0),pr=4); b.o.location[0]+=0 if fu else 400; pon(n,.1,0,-.040,-70+0*t,cab=(4,0,14),oj=(-.3,-.2),cej=(1.,-.9),bo=(-.8,.5,.07)); n.mano(1,(.44,-.18,.55+.04*sn(t*14)),(1,.2,-.2)); n.mano(-1,(-.42,-.08,.06))
         q=t-T0-.80; u=ss(0,.3,q); pon(g,-.55,-3.55,sup(0),mezcla((14,),(-8,),u)[0],cab=(0,0,10-16*u),oj=(.3-.3*u,.1),cej=(.4-.9*u,-.3+1.7*u),bo=(1.-2.2*u,0,.07)); vida(g,t); [g.mano(s,(s*.10,-.40,.02),(s,.1,-.5)) for s in(-1,1)]; K.va(t/d,((.15,-8.0,3.05),(.12,1.5,1.72),33),((.10,-7.6,3.0),(.12,1.5,1.75),33.5),(-.4,-3.5,2.2),8,t=t,mano=.005); return .15+.1*e
     return an
 def humo(p,c='#39353c',n=30):
@@ -180,7 +180,7 @@ def _(d):   # se ven solo unos cuernos contra la luz
         if o.type=='MESH': o.data.materials[0]=osc
     def an(t):
         ci.an(t); ag.an(t); q=1-ss(0,1.6,t); v.root.location=(.42,-1.95+.0*t,-1.34+.30*ss(.1,1.4,t)+ag.z(.4,-2)); v.root.rotation_euler[2]=R(180); v.cab.rotation_euler=(R(3*sn(t*2)),0,R(5*sn(t*1.3))); u=ss(.25,.55,t)
-        pon(g,-.25-.10*u,1.45+.12*u,sup(0),4,cab=(16+2*sn(t*20)*u,0,8),oj=(.35,-.9),cej=(.4+.7*u,-.9),bo=(-.2,(1.2+.2*sn(t*9))*u,.115)); vida(g,t,0,0); cola_(g,t,1.6); fz=.52+.02*sn(t*6); g.mano(-1,(-.46,-.24,fz),(-1,.3,-.3)); fa.location=(-.475,-.40,fz-.12); g.mano(1,V((.40,-.10,.08)).lerp(V((.33,-.44,.30)),u),(1,.1,-.4))
+        pon(g,-.25-.10*u,1.45+.12*u,sup(0),4,cab=(16+2*sn(t*20)*u,0,8),oj=(.35,-.9),cej=(.4+.7*u,-.9),bo=(-.2,(1.2+.2*sn(t*9))*u,.115)); bocota(g,(.80+.12*sn(t*9))*u+.02,.085); vida(g,t,0,0); cola_(g,t,1.6); fz=.52+.02*sn(t*6); g.mano(-1,(-.46,-.24,fz),(-1,.3,-.3)); fa.location=(-.475,-.40,fz-.12); g.mano(1,V((.40,-.10,.08)).lerp(V((.33,-.44,.30)),u),(1,.1,-.4))
         K.va(t/d,((.26,-4.9,.98),(.02,1.5,1.50),33),((.18,-4.5,.98),(-.02,1.5,1.52),35),(-.2,1.4,2.),4.5,t=t,mano=.012*u+.004); return .15
     return an
 @toma('R14')
@@ -219,7 +219,7 @@ def _(d):
 @toma('R18')
 def _(d):
     ag=Lago(0,2,360); [palafito(x,y,0,4.,3.,CASAS[i],sem=i+20,luz=False) for i,(x,y) in enumerate(((-4.6,8),(.2,9),(5,8)))]; dique(); ci=Cielo([(.0,-20,200,9,1.1)],-6,20,1.05); g=luz(); K=Cam(); llave((.1,-3.6,2.3),150,'#e6dcff',(-.9,-3.,1.),1.4)
-    def an(t): ci.an(t); ag.an(t); pon(g,.1,-3.7,sup(0),0,cab=(-8+2*sn(t*37),2*sn(t*31),0),oj=(0,.3),cej=(1.1,-1.),bo=(-.2,1.5,.150)); vida(g,t,0,0); cola_(g,t*2,1.4); [g.mano(s,(s*.47,-.05,.62),(s,.2,-.1)) for s in(-1,1)]; K.va(t/d,((.1,-6.6,2.35),(.1,0,2.40),42),((.1,-5.6,2.35),(.1,0,2.42),42),(.1,-3.7,2.2),5,t=t,mano=.03); return .2
+    def an(t): ci.an(t); ag.an(t); pon(g,.1,-3.7,sup(0),0,cab=(-8+2*sn(t*37),2*sn(t*31),0),oj=(0,.3),cej=(1.1,-1.),bo=(-.2,1.5,.150)); bocota(g,.94+.06*sn(t*31)); vida(g,t,0,0); cola_(g,t*2,1.4); [g.mano(s,(s*.47,-.05,.62),(s,.2,-.1)) for s in(-1,1)]; K.va(t/d,((.1,-6.6,2.35),(.1,0,2.40),42),((.1,-5.6,2.35),(.1,0,2.42),42),(.1,-3.7,2.2),5,t=t,mano=.03); return .2
     return an
 @toma('R19')
 def _(d):

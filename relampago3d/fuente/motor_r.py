@@ -54,6 +54,18 @@ class Cielo:
 def cola_(g,t,k=1.,vx=0.,vy=0.,ab=0.):
     """la cola de Luz se mece; vy>0 la lleva hacia atrás, ab la separa de la espalda"""
     s=.035*k*sn(t*3.1); q=.05*k*sn(t*2.3+1); y=vy*(1+.12*sn(t*9)); g.colaL.pon([(0,.20,.66),(0,.40,.76),(s*.5+vx*.3,.56+y*.4,.60+y*.15),(.02+s+vx*.7,.60+y*.9+ab*.5,.32+y*.30),(.05+s*1.8+vx,.55+y*1.35+q*.5+ab,.04+y*.55),(.03+s*2.2+vx*1.15,.52+y*1.6+q+ab,-.08+y*.70)],[.075,.105,.135,.130,.090,.012])
+def bocota(g,k=1.,an=.098,h=.088):
+    """grito: boca grande pegada a la curva de la cara, con lengua"""
+    c=getattr(g,'_boc',None)
+    if c is None:
+        o=next(q for q in g.cab.children if q.name.split('.')[0]=='Cab'); m=np.array(o.matrix_basis.inverted())
+        def f(z):
+            from mathutils.bvhtree import BVHTree
+            if not hasattr(g,'_bvh'): g._bvh=BVHTree.FromPolygons([tuple(o.matrix_basis@q.co) for q in o.data.vertices],[tuple(q.vertices) for q in o.data.polygons])
+            r=g._bvh.ray_cast(V((0,-2,z)),V((0,1,0)))[0]; return r.y if r else -.29
+        g._boc=c=f; g._len=esfera('BLen',(0,-.42,-.50),(.62,.62,.46),mat('Lengua','#e0707a',.45),g.bint,nu=24,nv=14)
+    hh=max(.004,h*k); z0=.190; z1=z0-2*hh; y0,y1=c(z0),c(z1); g.bint.location=(0,c((z0+z1)/2)+.006,(z0+z1)/2); g.bint.scale=(an*(.75+.25*k),.030,hh); g.bint.rotation_euler=(math.atan2(y1-y0,z0-z1),0,0); g._len.hide_render=k<.3
+    g.boca.pon([(x*an*1.12,y0-.006+.10*(x*an)**2*8,z0-.014-.012*x*x) for x in np.linspace(-1,1,7)],[.004,.009,.011,.011,.011,.009,.004])
 def animo(g,t,s=0.,k=1.):
     vida(g,t,s,k)
     if hasattr(g,'colaL'): cola_(g,t+s)
