@@ -2,23 +2,20 @@
  "voz": "Sulafat",
  "estilo": "voz de un personaje animado cálido y simpático que presenta algo útil a un amigo, español latinoamericano de Honduras, natural, como actriz de película animada, con energía, ritmo ágil y sin pausas largas, nada de tono de locutora",
  "modelos": [
-  "gemini-3.8-flash-tts",
   "gemini-3.1-flash-tts-preview"
  ],
  "tomas": [
   {
-   "id": "k1",
-   "texto": "¿Tu clínica ya cerró? ¡Yo no!\n\nSoy Cici, el chatbot de C y C Software.\n\nContesto tu WhatsApp, tu Instagram y tu Messenger, a cualquier hora.\n\nPregunto el servicio, el día y la hora, y anoto la cita.\n\n¡Tranquila, doctora! Ya los contesté.\n\nTú solo confirmas las citas.\n\n¿Lo quieres en tu clínica? ¡Síguenos y escríbenos para probarlo!"
-  },
-  {
-   "id": "k2",
-   "texto": "¿Tu clínica ya cerró? ¡Yo no!\n\nSoy Cici, el chatbot de C y C Software.\n\nContesto tu WhatsApp, tu Instagram y tu Messenger, a cualquier hora.\n\nPregunto el servicio, el día y la hora, y anoto la cita.\n\n¡Tranquila, doctora! Ya los contesté.\n\nTú solo confirmas las citas.\n\n¿Lo quieres en tu clínica? ¡Síguenos y escríbenos para probarlo!"
-  },
-  {
-   "id": "d1",
+   "id": "d2",
    "voz": "Autonoe",
-   "estilo": "voz de una doctora joven, simpática y un poco dormida de lunes, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, ritmo ágil, nada de tono de locutora ni de anuncio",
+   "estilo": "voz de una doctora joven, alegre y simpática, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, contenta y aliviada, con energía, ritmo rápido y sin pausas largas, nada de tono de locutora ni de anuncio",
    "texto": "¡Lunes! ¡Y todos los mensajes del fin de semana!\n\n¡Confirmadas! ¡Y mi café sigue caliente!"
+  },
+  {
+   "id": "d3",
+   "voz": "Autonoe",
+   "estilo": "voz de una doctora joven, alegre y simpática, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, contenta y aliviada, con energía, ritmo rápido y sin pausas largas, nada de tono de locutora ni de anuncio",
+   "texto": "¡Confirmadas! ¡Y mi café sigue caliente!"
   }
  ]
 }
