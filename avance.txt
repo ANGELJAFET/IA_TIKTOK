@@ -30,3 +30,34 @@
 16:03:16 Van 14 de 93 tomas, 18 minutos
 16:09:02 A09b: 71 cuadros, 4.8 s cada uno, memoria 2869 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
 16:09:07 Van 15 de 93 tomas, 24 minutos
+16:17:24 A10: 95 cuadros, 5.2 s cada uno, memoria 2869 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+16:17:31 Van 16 de 93 tomas, 32 minutos
+16:21:27 B01: 50 cuadros, 4.7 s cada uno, memoria 2867 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+16:21:31 Van 17 de 93 tomas, 36 minutos
+16:29:44 B02: 102 cuadros, 4.8 s cada uno, memoria 2865 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+16:29:51 Van 18 de 93 tomas, 45 minutos
+16:32:40 B03: 33 cuadros, 5.0 s cada uno, memoria 2859 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+16:32:43 Van 19 de 93 tomas, 48 minutos
+16:37:59 B03b: 77 cuadros, 4.1 s cada uno, memoria 2871 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+16:38:04 Van 20 de 93 tomas, 53 minutos
+16:41:17 B04: 45 cuadros, 4.2 s cada uno, memoria 2859 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+16:41:20 Van 21 de 93 tomas, 56 minutos
+16:44:32 B05: 42 cuadros, 4.5 s cada uno, memoria 2861 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+16:44:39 Van 22 de 93 tomas, 60 minutos
+16:49:28 B06: 61 cuadros, 4.6 s cada uno, memoria 2861 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+16:49:38 Van 23 de 93 tomas, 65 minutos
+16:54:55 B07: 75 cuadros, 4.1 s cada uno, memoria 2863 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+16:55:00 Van 24 de 93 tomas, 70 minutos
+16:59:48 B08: 77 cuadros, 3.7 s cada uno, memoria 2821 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+16:59:53 Van 25 de 93 tomas, 75 minutos
+17:04:40 B09: 78 cuadros, 3.6 s cada uno, memoria 2821 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+17:04:46 Van 26 de 93 tomas, 80 minutos
+17:08:55 B10: 74 cuadros, 3.3 s cada uno, memoria 2861 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+17:09:00 Van 27 de 93 tomas, 84 minutos
+17:11:17 B11: 42 cuadros, 3.2 s cada uno, memoria 2861 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+17:11:20 Van 28 de 93 tomas, 86 minutos
+17:24:07 Empieza: Alguien se robó mi casa, 93 tomas, 6082 cuadros, 1920x1080, 12 muestras. Tarjeta (MB usados, total): [1306, 4096]
+17:25:12 B12: 16 cuadros, 3.8 s cada uno, memoria 2861 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+17:25:15 Van 29 de 93 tomas, 1 minutos
+17:29:27 C01: 55 cuadros, 4.5 s cada uno, memoria 2873 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+17:29:32 Van 30 de 93 tomas, 5 minutos
