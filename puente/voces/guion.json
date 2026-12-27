@@ -1,17 +1,16 @@
 {
  "modelos": [
-  "gemini-3.8-flash-tts",
-  "gemini-3.1-flash-tts-preview"
+  "gemini-3.8-flash-tts"
  ],
  "personajes": {
-  "v4": {
+  "v6": {
    "voz": "Sadachbia",
    "edge": [
     "es-MX-JorgeNeural",
     "+0Hz",
     "+15%"
    ],
-   "estilo": "narrador joven de videos animados de YouTube, voz masculina brillante y clara de unos veinticinco años; le cuenta la historia a un amigo, con complicidad y ganas; ritmo rápido y parejo, unas 170 palabras por minuto, sin dejar caer la tensión; energía 7 de 10 todo el tiempo; pausas secas y muy cortas entre frases, nada de silencios largos; deja el final de cada frase arriba, abierto, para que uno quiera oír la siguiente, y remata con firmeza la última palabra; articula muy definido; español latinoamericano neutro; se oye que sonríe al hablar aunque la cosa se ponga fea, un poco burlón; en 'tres, dos, salta' aprieta la voz y acelera; en 'tiene un machete' suena de verdad sorprendido, como quien no se la cree; el final, 'por lo que venía detrás', lo dice con picardía y susto a la vez, corte limpio",
+   "estilo": "muchacho que cuenta lo que le pasó a él mismo, como los narradores jóvenes de videos animados de YouTube,, voz masculina brillante y clara de unos veinticinco años; le cuenta su propia aventura a un amigo, con complicidad y ganas; ritmo rápido y parejo, unas 170 palabras por minuto, sin dejar caer la tensión; energía 7 de 10 todo el tiempo; pausas secas y muy cortas entre frases, nada de silencios largos; deja el final de cada frase arriba, abierto, para que uno quiera oír la siguiente, y remata con firmeza la última palabra; articula muy definido; español latinoamericano neutro; se oye que sonríe al hablar aunque la cosa se ponga fea, un poco burlón; en 'tres, dos, salto' aprieta la voz y acelera; en 'tiene un machete' suena de verdad sorprendido, como quien no se la cree; el final, 'por lo que venía detrás', lo dice con picardía y susto a la vez, corte limpio; 'Soy Mateo, y esto es Mundo Raro' lo dice rápido, simpático y orgulloso, como quien se presenta mirando a la cámara mientras corre, y de ahí vuelve de golpe a la prisa",
    "lineas": [
     [
      "0",
@@ -19,81 +18,38 @@
     ],
     [
      "1",
-     "Y Mateo va por la mitad."
+     "Soy Mateo, y esto es Mundo Raro."
     ],
     [
      "2",
-     "¡Truena un cable! Se caen las tablas."
+     "Y voy por la mitad."
     ],
     [
      "3",
-     "Corre. No mira atrás."
-    ],
-    [
-     "4",
-     "Tres… dos… ¡salta!"
-    ],
-    [
-     "5",
-     "Una mano lo agarra."
-    ],
-    [
-     "6",
-     "La otra… tiene un machete."
-    ],
-    [
-     "7",
-     "Él cortó el puente."
-    ],
-    [
-     "8",
-     "Por lo que venía detrás."
-    ]
-   ]
-  },
-  "v5": {
-   "voz": "Fenrir",
-   "edge": [
-    "es-US-AlonsoNeural",
-    "+0Hz",
-    "+15%"
-   ],
-   "estilo": "narrador joven de videos animados de YouTube, voz masculina brillante y clara de unos veinticinco años; le cuenta la historia a un amigo, con complicidad y ganas; ritmo rápido y parejo, unas 170 palabras por minuto, sin dejar caer la tensión; energía 7 de 10 todo el tiempo; pausas secas y muy cortas entre frases, nada de silencios largos; deja el final de cada frase arriba, abierto, para que uno quiera oír la siguiente, y remata con firmeza la última palabra; articula muy definido; español latinoamericano neutro; más tenso que burlón: urgencia contenida, como si él también fuera corriendo por el puente; en 'tres, dos, salta' sube de golpe; en 'tiene un machete' se le escapa la sorpresa; en 'por lo que venía detrás' baja apenas el tono y corta seco",
-   "lineas": [
-    [
-     "0",
-     "A este puente le quedan ocho segundos."
-    ],
-    [
-     "1",
-     "Y Mateo va por la mitad."
-    ],
-    [
-     "2",
      "¡Truena un cable! Se caen las tablas."
     ],
     [
-     "3",
-     "Corre. No mira atrás."
-    ],
-    [
      "4",
-     "Tres… dos… ¡salta!"
+     "Corro. No miro atrás."
     ],
     [
      "5",
-     "Una mano lo agarra."
+     "Tres… dos… ¡salto!"
     ],
     [
      "6",
-     "La otra… tiene un machete."
+     "Una mano me agarra."
     ],
     [
      "7",
-     "Él cortó el puente."
+     "La otra… tiene un machete."
     ],
     [
      "8",
+     "Él cortó el puente."
+    ],
+    [
+     "9",
      "Por lo que venía detrás."
     ]
    ]
