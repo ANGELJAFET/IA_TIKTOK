@@ -24,7 +24,7 @@ def pedir(modelo,texto,p):
 modelos=list(G["modelos"]); log={}
 for k in range(N):
     for n,p in G["personajes"].items():
-        for modelo in list(modelos)*2:
+        for modelo in list(modelos):
             try:
                 b=pedir(modelo,"\n\n".join(t for _,t in p["lineas"]),p); f=sal/f"{n}_g{k}.wav"
                 if b[:4]==b"RIFF": f.write_bytes(b)

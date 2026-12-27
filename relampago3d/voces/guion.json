@@ -1,6 +1,6 @@
 {
  "modelos": [
-  "gemini-3.1-flash-tts-preview"
+  "gemini-3.8-flash-tts"
  ],
  "personajes": {
   "luz": {
