@@ -2,20 +2,26 @@
  "voz": "Sulafat",
  "estilo": "voz de un personaje animado cálido y simpático que presenta algo útil a un amigo, español latinoamericano de Honduras, natural, como actriz de película animada, con energía, ritmo ágil y sin pausas largas, nada de tono de locutora",
  "modelos": [
-  "gemini-3.1-flash-tts-preview"
+  "gemini-2.5-flash-preview-tts"
  ],
  "tomas": [
   {
-   "id": "d2",
+   "id": "d4",
    "voz": "Autonoe",
    "estilo": "voz de una doctora joven, alegre y simpática, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, contenta y aliviada, con energía, ritmo rápido y sin pausas largas, nada de tono de locutora ni de anuncio",
-   "texto": "¡Lunes! ¡Y todos los mensajes del fin de semana!\n\n¡Confirmadas! ¡Y mi café sigue caliente!"
+   "texto": "¡Ay, ya es lunes! ¡Y todos los mensajes del fin de semana!\n\n¡Confirmadas!\n\n¡Y mi café sigue caliente!"
   },
   {
-   "id": "d3",
+   "id": "d5",
    "voz": "Autonoe",
    "estilo": "voz de una doctora joven, alegre y simpática, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, contenta y aliviada, con energía, ritmo rápido y sin pausas largas, nada de tono de locutora ni de anuncio",
-   "texto": "¡Confirmadas! ¡Y mi café sigue caliente!"
+   "texto": "¡Ay, ya es lunes! ¡Y todos los mensajes del fin de semana!\n\n¡Confirmadas!\n\n¡Y mi café sigue caliente!"
+  },
+  {
+   "id": "d6",
+   "voz": "Leda",
+   "estilo": "voz de una doctora joven, alegre y simpática, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, contenta y aliviada, con energía, ritmo rápido y sin pausas largas, nada de tono de locutora ni de anuncio",
+   "texto": "¡Ay, ya es lunes! ¡Y todos los mensajes del fin de semana!\n\n¡Confirmadas!\n\n¡Y mi café sigue caliente!"
   }
  ]
 }
