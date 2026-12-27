@@ -1,0 +1,425 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "personajes": {
+  "lia_a": {
+   "voz": "Leda",
+   "edge": [
+    "es-HN-KarlaNeural",
+    "+12Hz",
+    "+6%"
+   ],
+   "estilo": "voz de una niña centroamericana de doce años, curiosa, lista y dulce, español latinoamericano neutro; le cuenta un secreto a un amigo, cercana al micrófono, con intriga, humor seco y dicción muy clara; ritmo ágil; nada de tono de locutora; deja un silencio de un segundo entre párrafos; el primer párrafo casi en susurro, divertida y con miedo; lo de su abuelo, con cariño y un poco de nostalgia; lo demás con naturalidad y picardía",
+   "lineas": [
+    [
+     "H01.0",
+     "Estoy fingiendo que duermo."
+    ],
+    [
+     "H02.0",
+     "Porque el que se roba las casas…"
+    ],
+    [
+     "H03.0",
+     "me está arropando."
+    ],
+    [
+     "H04.0",
+     "Y esa es la última que nos queda."
+    ],
+    [
+     "A01.0",
+     "El lunes amanecí en mi cama."
+    ],
+    [
+     "A02.0",
+     "En media calle."
+    ],
+    [
+     "A03.0",
+     "Mi casa ya no estaba."
+    ],
+    [
+     "A04.0",
+     "Mis cosas, sí. En fila. De la más grande a la más chica."
+    ],
+    [
+     "A05.0",
+     "Hasta mi gallo estaba tapado. Con una servilleta."
+    ],
+    [
+     "A06.1",
+     "Eso mismo digo yo."
+    ],
+    [
+     "A07.0",
+     "La hizo mi abuelo. Y cada cumpleaños me medía en la puerta."
+    ],
+    [
+     "A08.0",
+     "Ahora anda lejos, trabajando. Pero me dejó las rayitas."
+    ],
+    [
+     "A09.0",
+     "Los zapatos también me los dio él. Me aprietan."
+    ],
+    [
+     "A09b.0",
+     "No me los quito. Quiero que me encuentre igual."
+    ],
+    [
+     "A10.0",
+     "Yo quería mi casa de vuelta. Sobre todo, la puerta."
+    ],
+    [
+     "B01.0",
+     "El martes se llevaron la del panadero."
+    ],
+    [
+     "B02.0",
+     "El miércoles, la de don Chente. Se estaba bañando."
+    ],
+    [
+     "B03b.0",
+     "El jueves, otra. El viernes, otra."
+    ],
+    [
+     "B04.0",
+     "Yo hice guardia con café."
+    ],
+    [
+     "B05.0",
+     "Amanecí arropada."
+    ],
+    [
+     "B06.0",
+     "Regué harina para verle las huellas."
+    ],
+    [
+     "B07.0",
+     "No eran pies. Eran puntitos."
+    ],
+    [
+     "B08.0",
+     "Domingo no ayudaba. Se había hecho amigo de una lata."
+    ],
+    [
+     "B09.0",
+     "Le daba maíz. Y el maíz desaparecía."
+    ],
+    [
+     "B10.0",
+     "Entonces hice la cuenta. La mía era la más chica."
+    ],
+    [
+     "B11.0",
+     "Y cada noche, una más grande."
+    ],
+    [
+     "B12.0",
+     "Solo quedaba una."
+    ]
+   ]
+  },
+  "lia_b": {
+   "voz": "Leda",
+   "edge": [
+    "es-HN-KarlaNeural",
+    "+12Hz",
+    "+6%"
+   ],
+   "estilo": "voz de una niña centroamericana de doce años, curiosa, lista y dulce, español latinoamericano neutro; le cuenta un secreto a un amigo, cercana al micrófono, con intriga, humor seco y dicción muy clara; ritmo ágil; nada de tono de locutora; deja un silencio de un segundo entre párrafos; '¡Ladrón!' lo grita con todas sus fuerzas; 'La mía' con asombro; lo de la puerta que se partió, muy triste y despacio; en la playa, con asombro y ternura",
+   "lineas": [
+    [
+     "C03.0",
+     "Todos la vimos feo. Yo también."
+    ],
+    [
+     "C05.0",
+     "¿Y esa llave?"
+    ],
+    [
+     "C07.0",
+     "Esa noche dormimos todos en la misma casa."
+    ],
+    [
+     "C08.0",
+     "Menos yo. Yo amarré todas las ollas del pueblo."
+    ],
+    [
+     "C09.0",
+     "Y me hice la dormida."
+    ],
+    [
+     "D01.0",
+     "Algo nos sacó. Uno por uno. Con cuidado."
+    ],
+    [
+     "D02.0",
+     "Nos puso en fila."
+    ],
+    [
+     "D03.0",
+     "Y me arropó."
+    ],
+    [
+     "D04.0",
+     "¡Ladrón!"
+    ],
+    [
+     "D06.0",
+     "Era un cangrejo. Más alto que las casas."
+    ],
+    [
+     "D07.0",
+     "Y el que se asustó… fue él."
+    ],
+    [
+     "D08.0",
+     "En la espalda traía una casa."
+    ],
+    [
+     "D08.1",
+     "La mía."
+    ],
+    [
+     "D09.0",
+     "La venía a devolver."
+    ],
+    [
+     "D11.0",
+     "La puerta se partió. Justo en las rayitas."
+    ],
+    [
+     "D12.0",
+     "Él la cuidó toda la semana. Yo la quebré en un segundo."
+    ],
+    [
+     "E01.0",
+     "Lo seguí. Quería pedirle perdón."
+    ],
+    [
+     "E02.0",
+     "Ahí estaban todas. En fila. Y barridas."
+    ],
+    [
+     "E04.0",
+     "Y enfrente… otra fila."
+    ],
+    [
+     "E05.0",
+     "La lata."
+    ],
+    [
+     "E06.0",
+     "El primero no cabía en su concha."
+    ],
+    [
+     "E07.0",
+     "No se robaba las casas. Se las estaba probando."
+    ],
+    [
+     "E08.0",
+     "Y todas le quedaban chicas."
+    ],
+    [
+     "E09.0",
+     "Los cangrejos ermitaños crecen. Su casa, no."
+    ],
+    [
+     "E10.0",
+     "Por eso hacen fila. Cuando el primero se cambia… se cambian todos. En segundos."
+    ],
+    [
+     "E11.0",
+     "Pero si el primero no suelta la suya, nadie se mueve."
+    ],
+    [
+     "E13.0",
+     "Y esa no iba a aguantar otro día de sol."
+    ]
+   ]
+  },
+  "lia_c": {
+   "voz": "Leda",
+   "edge": [
+    "es-HN-KarlaNeural",
+    "+12Hz",
+    "+6%"
+   ],
+   "estilo": "voz de una niña centroamericana de doce años, curiosa, lista y dulce, español latinoamericano neutro; le cuenta un secreto a un amigo, cercana al micrófono, con intriga, humor seco y dicción muy clara; ritmo ágil; nada de tono de locutora; deja un silencio de un segundo entre párrafos; 'Doña Berta' lo dice como un ruego; lo de los zapatos de su abuelo, conmovida; 'Y se cambiaron todos' contenta; las últimas frases, tranquila, y 'Estoy fingiendo que duermo' casi en susurro, sonriendo",
+   "lineas": [
+    [
+     "F01.0",
+     "Necesita una casa alta."
+    ],
+    [
+     "F03.0",
+     "Doña Berta…"
+    ],
+    [
+     "F06.0",
+     "Pero él no soltaba la vieja. Yo sabía por qué."
+    ],
+    [
+     "F07.0",
+     "Me quité los zapatos que me dio mi abuelo."
+    ],
+    [
+     "G02.0",
+     "Y se trabó."
+    ],
+    [
+     "G03.0",
+     "Entonces el más chiquito… empujó."
+    ],
+    [
+     "G05.0",
+     "Y se cambiaron todos."
+    ],
+    [
+     "G09.0",
+     "En cinco segundos."
+    ],
+    [
+     "G10.0",
+     "Y sobró una lata."
+    ],
+    [
+     "I01.0",
+     "Antes del desayuno, ya todos teníamos casa."
+    ],
+    [
+     "I02.0",
+     "Y nosotros… también hicimos fila."
+    ],
+    [
+     "I03.0",
+     "Los míos le quedaron perfectos a Nina."
+    ],
+    [
+     "I04.0",
+     "Cuando mi abuelo vuelva, me va a encontrar más alta."
+    ],
+    [
+     "I05.0",
+     "Y a él lo mido yo. Cada cumpleaños."
+    ],
+    [
+     "I06.0",
+     "Ahora la campana sale a pasear."
+    ],
+    [
+     "I07.0",
+     "Domingo no quiso devolver la lata."
+    ],
+    [
+     "I08.0",
+     "Y una noche al año, dormimos en la calle."
+    ],
+    [
+     "I09.0",
+     "Por si a alguien ya no le queda la suya."
+    ],
+    [
+     "I10.0",
+     "Estoy fingiendo que duermo."
+    ]
+   ]
+  },
+  "berta": {
+   "voz": "Gacrux",
+   "edge": [
+    "es-GT-MartaNeural",
+    "-6Hz",
+    "+0%"
+   ],
+   "estilo": "señora mayor de pueblo centroamericano, mandona, gruñona y chistosa, español latinoamericano, con dicción muy clara; seca y orgullosa; 'No' y 'El campanario, no' cortantes; 'Cuarenta años… Ya me dolía el brazo' ablandada, con cariño; '¡No vean! ¡Que está desnudo!' escandalizada, a gritos; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "A06.0",
+     "¿Y su casa, niña?"
+    ],
+    [
+     "C02.0",
+     "Porque la mía la barro."
+    ],
+    [
+     "C04.0",
+     "Pues duerman aquí. A ver si me la robo yo sola."
+    ],
+    [
+     "C05.1",
+     "La del campanario. Cuarenta años tocando esa campana."
+    ],
+    [
+     "E03.0",
+     "Mejor que yo."
+    ],
+    [
+     "F02.0",
+     "No."
+    ],
+    [
+     "F03.1",
+     "El campanario, no."
+    ],
+    [
+     "F05.0",
+     "Cuarenta años…"
+    ],
+    [
+     "F05.1",
+     "Ya me dolía el brazo."
+    ],
+    [
+     "G01.0",
+     "¡No vean! ¡Que está desnudo!"
+    ],
+    [
+     "I04.1",
+     "No se pare de puntillas, tramposa."
+    ]
+   ]
+  },
+  "panadero": {
+   "voz": "Achird",
+   "edge": [
+    "es-HN-CarlosNeural",
+    "-4Hz",
+    "+0%"
+   ],
+   "estilo": "hombre gordito de pueblo centroamericano, panadero, desconfiado y medio dormido, español latinoamericano, dicción clara",
+   "lineas": [
+    [
+     "C01.0",
+     "¿Y por qué la suya sigue ahí?"
+    ]
+   ]
+  },
+  "chente": {
+   "voz": "Algenib",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "-8Hz",
+    "+0%"
+   ],
+   "estilo": "viejito de pueblo, tranquilísimo y cortés, saluda desde la bañera como si nada, español latinoamericano",
+   "lineas": [
+    [
+     "B03.0",
+     "Buenas."
+    ],
+    [
+     "B03.1",
+     "Buenas."
+    ],
+    [
+     "B03.2",
+     "Buenas tardes."
+    ]
+   ]
+  }
+ }
+}
