@@ -1,0 +1,6 @@
+17:13:36 Empieza: El puente, cuarta versión, 4 tomas, 418 cuadros, 1080x1920, 8 muestras. Tarjeta (MB usados, total): [1306, 4096]
+17:13:42 P1: van 3 de 104, 1.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+17:14:14 P1: van 30 de 104, 1.2 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+17:15:57 P1: 104 cuadros, 1.3 s cada uno, memoria 2791 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+17:16:03 Van 1 de 4 tomas, 2 minutos
+17:16:10 P2: van 3 de 105, 1.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
