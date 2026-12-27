@@ -4,14 +4,61 @@
   "gemini-3.1-flash-tts-preview"
  ],
  "personajes": {
-  "v3": {
-   "voz": "Puck",
+  "v4": {
+   "voz": "Sadachbia",
    "edge": [
-    "es-HN-CarlosNeural",
+    "es-MX-JorgeNeural",
     "+0Hz",
     "+15%"
    ],
-   "estilo": "hombre joven latinoamericano, voz viva y nerviosa, como quien graba con el celular mientras ve pasar algo increíble; habla atropellado, con prisa y emoción de verdad, casi se tropieza; grita '¡salta!'; luego se queda sin palabras, confundido, y pregunta casi con la voz al decir 'tiene un machete'; termina asustado, en voz baja; muy natural, nada de locutor; español latinoamericano neutro, dicción clara; deja medio segundo de silencio entre párrafos",
+   "estilo": "narrador joven de videos animados de YouTube, voz masculina brillante y clara de unos veinticinco años; le cuenta la historia a un amigo, con complicidad y ganas; ritmo rápido y parejo, unas 170 palabras por minuto, sin dejar caer la tensión; energía 7 de 10 todo el tiempo; pausas secas y muy cortas entre frases, nada de silencios largos; deja el final de cada frase arriba, abierto, para que uno quiera oír la siguiente, y remata con firmeza la última palabra; articula muy definido; español latinoamericano neutro; se oye que sonríe al hablar aunque la cosa se ponga fea, un poco burlón; en 'tres, dos, salta' aprieta la voz y acelera; en 'tiene un machete' suena de verdad sorprendido, como quien no se la cree; el final, 'por lo que venía detrás', lo dice con picardía y susto a la vez, corte limpio",
+   "lineas": [
+    [
+     "0",
+     "A este puente le quedan ocho segundos."
+    ],
+    [
+     "1",
+     "Y Mateo va por la mitad."
+    ],
+    [
+     "2",
+     "¡Truena un cable! Se caen las tablas."
+    ],
+    [
+     "3",
+     "Corre. No mira atrás."
+    ],
+    [
+     "4",
+     "Tres… dos… ¡salta!"
+    ],
+    [
+     "5",
+     "Una mano lo agarra."
+    ],
+    [
+     "6",
+     "La otra… tiene un machete."
+    ],
+    [
+     "7",
+     "Él cortó el puente."
+    ],
+    [
+     "8",
+     "Por lo que venía detrás."
+    ]
+   ]
+  },
+  "v5": {
+   "voz": "Fenrir",
+   "edge": [
+    "es-US-AlonsoNeural",
+    "+0Hz",
+    "+15%"
+   ],
+   "estilo": "narrador joven de videos animados de YouTube, voz masculina brillante y clara de unos veinticinco años; le cuenta la historia a un amigo, con complicidad y ganas; ritmo rápido y parejo, unas 170 palabras por minuto, sin dejar caer la tensión; energía 7 de 10 todo el tiempo; pausas secas y muy cortas entre frases, nada de silencios largos; deja el final de cada frase arriba, abierto, para que uno quiera oír la siguiente, y remata con firmeza la última palabra; articula muy definido; español latinoamericano neutro; más tenso que burlón: urgencia contenida, como si él también fuera corriendo por el puente; en 'tres, dos, salta' sube de golpe; en 'tiene un machete' se le escapa la sorpresa; en 'por lo que venía detrás' baja apenas el tono y corta seco",
    "lineas": [
     [
      "0",
