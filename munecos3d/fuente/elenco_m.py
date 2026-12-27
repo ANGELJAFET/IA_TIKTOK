@@ -23,7 +23,7 @@ def en_cara(g,x,z,off=.0):
 def boton(p,loc,r,c,rz=0,hc='#2a1a16'):
     q=vac('Bot_',loc,p); q.rotation_euler[2]=rz; m=mat('Boton'+c,c,.25,coat=.9); cil('BtC',(0,0,0),r,.022,m,q,rot=(R(90),0,0),nu=26,bev=.008); toro('BtA',(0,-.012,0),r*.82,r*.14,m,q,(R(90),0,0),nu=26,nv=8); [tubo('BtH',[(-a*r*.30,-.012,-r*.30),(0,-.022,0),(a*r*.30,-.012,r*.30)],r*.085,HIL(hc),q,nu=6) for a in(-1,1)]; return q
 def pelo_haru(g):
-    Pe=g.Pe; superel('Cas',(0,.045,.385),(.372,.320,.325),Pe,g.cab,2.5,f=lambda q:np.array([q[0],q[1] if q[1]>-.25 else -.25+(q[1]+.25)*.25*(1 if q[2]<.45 else 1),max(q[2],-.42)]))
+    Pe=g.Pe; superel('Cas',(0,.045,.385),(.372,.320,.325),Pe,g.cab,2.5,f=lambda q:np.array([q[0],q[1] if q[1]>-.25 else -.25+(q[1]+.25)*.25*(1 if q[2]<.45 else 1),max(q[2],-.42-.50*min(1,max(0,q[1]-.12)/.28))]))
     for x,a,z in((-.27,.0,.545),(-.17,-.02,.56),(-.06,.03,.515),(.06,-.02,.49),(.17,.03,.51),(.27,-.02,.50)): tubo('Fle',[(x*.60,-.02,.705),(x*.90,-.205,.655),(x*1.02+a*.4,-.292+.45*x*x,.565),(x*1.04+a,-.312+.60*x*x,z)],[.05,.072,.066,.006],Pe,g.cab,nr=16,nu=12)
     tubo('Rem',[(.02,.02,.69),(.05,.0,.80),(.12,-.02,.85),(.19,-.02,.82)],[.05,.036,.022,.004],Pe,g.cab,nr=14,nu=10); tubo('Rem',[(-.01,.04,.69),(-.02,.05,.79),(.02,.06,.86)],[.045,.028,.004],Pe,g.cab,nr=10,nu=10)
 def bufanda(g,c='#c8322a',colas=True):
@@ -87,7 +87,7 @@ def abuela(n='Abuela'):
 def pelo_hombre(g): pelo_haru(g); [esfera('Pat',(s*.335,-.02,.25),(.045,.085,.10),g.Pe,g.cab,nu=16,nv=10) for s in(-1,1)]
 def hombre(n='Hombre'):
     g=Muneco(n,'#e0ae84','#241a18',pinta('Abri','#36485e',.9,.12,4,.4),None,'#33261f',1.44,1.02,pelo_hombre,None,None,None,.95); m=pinta('Abri','#36485e'); loft('AbF',[(-.27,.300,.250,0),(-.25,.312,.260,0),(-.05,.278,.232,0),(.08,.262,.215,0)],m,g.tor,40,exp=.85); pa=pinta('PanH','#4a4440',.9,.1,4,.4)
-    [t.o.data.materials.__setitem__(0,pa) for s,t,b in g.pi]; k=pinta('AbriC','#2a394b',.9); [tubo('Sol_',[(s*.10,-.10,.45),(s*.115,-.165,.36),(s*.055,-.205,.22),(s*.02,-.222,.12)],[.030,.042,.036,.012],k,g.tor,nr=14,nu=8) for s in(-1,1)]; [esfera('BtH',(.035,-.226-.012*i,.08-.10*i),(.017,.008,.017),mat('BotN','#1f1a18',.4),g.tor,nu=12,nv=8) for i in range(3)]; loft('CamI',[(.28,.09,.186,0),(.36,.085,.165,0),(.44,.08,.135,0)],pinta('CamB','#efe9dc',.9),g.tor,20)
+    [t.o.data.materials.__setitem__(0,pa) for s,t,b in g.pi]; k=pinta('AbriC','#2a394b',.9); [tubo('Sol_',[(s*.10,-.10,.45),(s*.115,-.165,.36),(s*.055,-.205,.22),(s*.02,-.222,.12)],[.030,.042,.036,.012],k,g.tor,nr=14,nu=8) for s in(-1,1)]; [esfera('BtH',(.035,-.226-.012*i,.08-.10*i),(.017,.008,.017),mat('BotN','#1f1a18',.4),g.tor,nu=12,nv=8) for i in range(3)]; loft('CamI',[(.28,.09,.126,-.06),(.36,.085,.110,-.055),(.44,.08,.090,-.045)],pinta('CamB','#efe9dc',.9),g.tor,20)
     A=[en_cara(g,-.170,.520,.004),en_cara(g,-.128,.425,.004)]; tubo('Cic',[A[0],(A[0]+A[1])/2+V((0,-.003,0)),A[1]],[.004,.0095,.004],mat('CicH','#c46a58',.5,sss=.1),g.cab,nr=10,nu=6); [tubo('Cic',[(A[0].lerp(A[1],u))+V((-.014,.002,.004)),(A[0].lerp(A[1],u))+V((0,-.004,0)),(A[0].lerp(A[1],u))+V((.014,.002,-.004))],.0045,mat('CicH','#c46a58',.5,sss=.1),g.cab,nr=5,nu=6) for u in(.22,.5,.78)]
     g.cejas(.1,-.3); g.boc(.1); return g
 def maleta(p=None,loc=(0,0,0),e=1.):
