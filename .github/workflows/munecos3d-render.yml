@@ -25,7 +25,7 @@ jobs:
           mkdir -p cuadros nuevos; for A in $(jq -r '.anteriores[]?' munecos3d/render.json); do rm -rf p; gh run download $A -R $GITHUB_REPOSITORY -p 'c*' -D p; for d in p/*/; do cp -r $d. cuadros/; done; done
           find cuadros -name '*.jpg' | wc -l; sleep 1; touch marca
       - run: |
-          cd munecos3d/fuente; RES=$(jq -r .res ../render.json); export UMB=$(jq -r .umbral ../render.json) REB=$(jq -r .rebotes ../render.json) REHACER=$(jq -r '.rehacer // ""' ../render.json)
+          cd munecos3d/fuente; RES=$(jq -r .res ../render.json); export UMB=$(jq -r .umbral ../render.json) REB=$(jq -r .rebotes ../render.json) REHACER=$(jq -r '.rehacer // ""' ../render.json) BORRAR=$(jq -r '.borrar // ""' ../render.json) TROZO=$(jq -r '.trozo // "22"' ../render.json)
           python final_m.py ${{ matrix.i }} 40 $GITHUB_WORKSPACE/cuadros $RES
       - name: solo lo nuevo
         if: always()

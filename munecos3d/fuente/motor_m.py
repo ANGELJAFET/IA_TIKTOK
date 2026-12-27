@@ -79,6 +79,7 @@ def dibuja(n,out,w,h,sp,fr):
     os.makedirs(out,exist_ok=True); limpiar(); lib._M.clear(); random.seed(1); an=REG[n](DU[n]); S=lib.S; S.render.use_persistent_data=True
     if S.world: S.world.cycles.sampling_method='MANUAL'; S.world.cycles.sample_map_resolution=256
     if os.environ.get('HILOS'): S.render.threads_mode='FIXED'; S.render.threads=int(os.environ['HILOS'])
+    an(max(0,fr[0]-1)/24); UP()
     for f in fr:
         t=f/24; r=an(t); ex=r if isinstance(r,(int,float)) else .1; UP(); tmp=f'{out}/tmp{f:04d}.png'; listo(tmp,w,h,sp,ex,'AgX - Punchy'); brillo(tmp,f'{out}/{f:04d}.part.jpg'); os.replace(f'{out}/{f:04d}.part.jpg',f'{out}/{f:04d}.jpg'); os.remove(tmp); print('CUADRO',n,f,flush=True)
 def main():

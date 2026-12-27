@@ -52,7 +52,7 @@ def bolsa(g):
     b=pinta('BolC','#7a4a2c',.6,.12,4,.3); loft('BoB',[(-.16,.13,.05,0),(-.14,.15,.06,0),(.06,.15,.06,0),(.08,.14,.05,0)],b,g.tor,24,loc=(-.385,-.02,-.02),rot=(0,0,R(82))); return b
 @toma('M06')
 def _(d):
-    calle(parada_=False,hojas=260); buzon(.62,.55,-10); m=munequito(0,'CarMun'); m.root.location=(-.38,.45,0); m.root.rotation_euler[2]=R(8); con_carta(m); UP(); s=sobre(m.tor,(.30,-.405,.27),(R(74),0,R(-6)),.95); K=Cam(); luz_calle((0,.4,1.1),190); T0=palabra('M06','muñ')-.02; P=bocanada((-.38,.35,.35),[T0],10,'#e9dcc0',.13,3,.7,.2); hv=hojas_vuelan(8)
+    calle(parada_=False,hojas=260); buzon(.62,.55,-10); m=munequito(0,'CarMun'); m.root.location=(-.38,.45,0); m.root.rotation_euler[2]=R(8); con_carta(m); UP(); s=sobre(m.tor,(.30,-.405,.27),(R(74),0,R(-6)),.95); K=Cam(); luz_calle((0,.4,1.1),190); T0=palabra('M06','muñ')-.02; P=lambda t:0; hv=hojas_vuelan(8)
     def an(t): aparece(m.root,t,T0,m.alto); P(t); hv(t); z=ss(T0-.02,T0+.12,t); K.va(t/d,((.30,-3.5,1.32),(.08,.5,1.08),33),((.22,-3.3,1.32),(.05,.5,1.08),33),(0,.4,1.1),4.5,t=t,mano=.004); K.c.lens+=4*z; return .1
     return an
 def yatai(x,y,rz=0):
@@ -64,7 +64,7 @@ def yatai(x,y,rz=0):
     esfera('YaL',(1.12,-.45,1.72),(.14,.14,.19),mat('Farol_r','#e8452f',.7,em=.7),g); [cil('YaK',(1.12,-.45,z),.07,.03,mat('LbN','#222',.6),g,nu=16) for z in(1.53,1.91)]; return g
 @toma('M07')
 def _(d):
-    calle(parada_=False,hojas=260); yatai(.05,.9,4); punto((.05,-.35,1.15),16,'#ffe6c4',.25); m=munequito(1,'FidMun'); m.root.location=(.08,1.56,0); m.root.rotation_euler[2]=R(4); m.mano(1,(.30,-.40,.46),(1,.1,-.4)); m.mano(-1,(-.30,-.40,.46),(-1,.1,-.4)); K=Cam(); luz_calle((0,.4,1.2),200); T0=palabra('M07','muñ')-.02; P=bocanada((.08,.9,.95),[T0],9,'#e9dcc0',.13,3,.7,.2); va=[bocanada((x,.60,.98),np.arange(-1,d,.42),2,'#f4f1ea',.07,5,.12,.42) for x in(-.60,.64)]
+    calle(parada_=False,hojas=260); yatai(.05,.9,4); punto((.05,-.35,1.15),16,'#ffe6c4',.25); m=munequito(1,'FidMun'); m.root.location=(.08,1.56,0); m.root.rotation_euler[2]=R(4); m.mano(1,(.30,-.40,.46),(1,.1,-.4)); m.mano(-1,(-.30,-.40,.46),(-1,.1,-.4)); K=Cam(); luz_calle((0,.4,1.2),200); T0=palabra('M07','muñ')-.02; P=lambda t:0; va=[]
     def an(t): aparece(m.root,t,T0,m.alto*1.10); P(t); [q(t) for q in va]; z=ss(T0-.02,T0+.12,t); K.va(t/d,((-.34,-3.4,1.52),(.05,.8,1.28),33),((-.26,-3.2,1.52),(.05,.8,1.28),33),(0,.6,1.2),4.5,t=t,mano=.004); K.c.lens+=4*z; return .1
     return an
 CASAS=((-5.0,6.6,62,4.4,3.2),(5.9,8.6,-58,4.4,3.2),(-6.6,15.6,40,4.4,3.2),(7.8,17.4,-46,4.4,3.2),(-5.6,23.0,24,4.4,3.2),(4.2,26,-16,4.2,3.0))
@@ -162,7 +162,7 @@ def _(d):
     cielo_m(); fondo_m(cedros=60); calle_m_(casas=False,pasto=False,hojas=200); pu=bodega(); g=goro(); f=voz('M15')[-1][1]; T0=f-.05
     A=[(6,-.80,2.20,8,.03),(1,.02,2.28,-3,.03),(3,.83,2.16,-10,.03),(4,-.44,3.05,3,.65),(7,.46,3.08,-6,.65)]; [caja('Caj_',(x*1.4,3.12,.33),(.58,.46,.60),mad_m('#6b4a34'),None,.01) for x in(-.32,.34)]
     for k,x,y,rz,z in A: m=munequito(k,'BodMun'); regazo(m,-.31,.05); m.root.location=(x,y,z); m.root.rotation_euler[2]=R(rz); m.alto=.84; m.root.scale=(.84,)*3
-    K=Cam(); llave((0,1.,1.2),240,'#ffe2bc',(-1.4,-3.4,1.4),1.6); punto((0,1.9,2.4),26,'#ffdca8',.2); P=bocanada((-.95,1.35,.1),[T0+.17],9,'#cbb892',.12,3,.5,.3)
+    K=Cam(); llave((0,1.,1.2),240,'#ffe2bc',(-1.4,-3.4,1.4),1.6); punto((0,1.9,2.4),26,'#ffdca8',.2); P=lambda t:0
     def an(t):
         u=ss(T0-.05,T0+.17,t)**1.0; pu.location[0]=2.02*(1-u); v=hb('M15',t,'goro'); k=.02*math.exp(-max(0,t-T0-.17)*8)*sn((t-T0-.17)*50)*(t>T0+.17); x=1.42-.62*u if False else 1.30; pon(g,1.52-.80*u,.62,0,10,(-4+3*sn(t*9)*v,0,14-22*u),(.0,.1),(-.4,1.3),(-.5,.2+1.0*v,.085)); vida(g,t,.4); UP(); g.mano(-1,(-.55,-.10,.06),(-1,.2,-.3)); a_mano(g,1,(pu.location[0]+.84 if False else g.root.location[0]+.62,.98,1.10),(1,.3,-.4)); g.mano(-1,(-.50,-.36,.62) if v>0 or t<f else (-.52,-.10,.06),(-1,.0,-.2)); P(t); K.va(t/d,((.42,-4.5,1.50),(.46,1.3,1.30),31),((.10,-3.7,1.50),(.18,1.3,1.30),31),(.3,1.,1.3),6,t=t,mano=.004); K.o.location[2]+=k; return .1
     return an

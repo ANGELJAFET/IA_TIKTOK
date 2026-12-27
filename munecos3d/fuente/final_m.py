@@ -2,10 +2,12 @@
 import json,sys,subprocess,time,os
 i,n=int(sys.argv[1]),int(sys.argv[2]); out=sys.argv[3]; res=sys.argv[4] if len(sys.argv)>4 else '1080,1920,8'; T=json.load(open('tiempos.json'))['tomas']; mx=int(os.environ.get('TROZO','22'))
 esta=lambda t,f: os.path.exists(f'{out}/{t}/{f:04d}.jpg') and os.path.getsize(f'{out}/{t}/{f:04d}.jpg')>1000
+BO={}
+for q in [q for q in os.environ.get('BORRAR','').split(',') if q]: t_,a_,b_=q.split(':'); BO.setdefault(t_,set()).update(range(int(a_),int(b_)))
 REH=set(q for q in os.environ.get('REHACER','').replace(',',' ').split()); Q=[]
 for t,a,b in T:
     r=[]; L=[]
-    for f in [f for f in range(b-a) if t in REH or not esta(t,f)]:
+    for f in [f for f in range(b-a) if t in REH or f in BO.get(t,()) or not esta(t,f)]:
         if r and f==r[-1]+1: r.append(f)
         else:
             if r: L.append(r)
@@ -17,7 +19,7 @@ for t,a,b in sorted(Q,key=lambda q:q[1]-q[2]): p=min(P,key=lambda p:p[0]); p[0]+
 print('faltan',sum(b-a for _,a,b in Q),'aquí',P[i][1],flush=True)
 if i<0: sys.exit()
 t0=time.time(); lim=float(os.environ.get('LIMITE','19800')); mal=0
-for t in REH:
+for t in REH|set(BO):
     for q in [q for q in P[i][1] if q[0]==t]: [os.remove(f'{out}/{t}/{f:04d}.jpg') for f in range(q[1],q[2]) if os.path.exists(f'{out}/{t}/{f:04d}.jpg')]
 for t,a,b in P[i][1]:
     for v in(1,2):

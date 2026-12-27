@@ -83,10 +83,10 @@ class Caida:
 def tcaida(): return math.log(88/3.2+1)/4.1
 @toma('M31')
 def _(d):
-    cuadro(1.,hojas=420); C=Caida(-.62,-.2,8); h=C.h; K=Cam(); luz_calle((-.2,-.2,1.),190,'#ffcf96'); bus(.6,6.6); f=voz('M31')[-1][1]; T0=f+.12; T1=T0+tcaida(); P=bocanada((.55,-.35,.10),[T1],12,'#e2d2ae',.14,3,.8,.3); hv=hojas_vuelan(8); hs=[poly('HojV',[(0,.045),(.016,.016),(.044,.014),(.02,-.006),(.026,-.036),(0,-.02),(-.026,-.036),(-.02,-.006),(-.044,.014),(-.016,.016)],.0025,mat('HojV%d'%(i%3),['#d9482b','#f0a23a','#e2702e'][i%3],.6),b=0) for i in range(12)]; r=random.Random(3); vh=[(r.uniform(-1,1),r.uniform(-1,.6),r.uniform(1.2,2.4),r.uniform(0,6)) for _ in hs]
+    cuadro(1.,hojas=420); C=Caida(-.62,-.2,8); h=C.h; K=Cam(); luz_calle((-.2,-.2,1.),190,'#ffcf96'); bus(.6,6.6); f=voz('M31')[-1][1]; T0=f+.12; T1=T0+tcaida(); P=lambda t:0; hv=hojas_vuelan(8); hs=[poly('HojV',[(0,.045),(.016,.016),(.044,.014),(.02,-.006),(.026,-.036),(0,-.02),(-.026,-.036),(-.02,-.006),(-.044,.014),(-.016,.016)],.0025,mat('HojV%d'%(i%3),['#d9482b','#f0a23a','#e2702e'][i%3],.6),b=0) for i in range(12)]; r=random.Random(3); vh=[(R(-200+220*k/11),r.uniform(.5,1.1),r.uniform(1.0,1.9),r.uniform(0,6)) for k,_ in enumerate(hs)]
     def an(t):
         q=t-T0; C.an(q); tr=.7*sn(t*46)*ss(.15,f,t)*(q<0); C.p.rotation_euler[1]+=R(tr); hv(t); P(t); w=t-T1
-        for o,(a,b,c,e) in zip(hs,vh): o.location=(.55+a*.9*w,-.35+b*.7*w,max(.01,c*w-2.4*w*w)) if w>0 else (0,0,-9); o.rotation_euler=(e+w*5,e+w*4,w*3)
+        for o,(a,b,c,e) in zip(hs,vh): o.location=(.42+cs(a)*(.80+b*w),-.38+sn(a)*(.62+b*w),max(.012,c*w-2.4*w*w)) if w>0 else (0,0,-9); o.rotation_euler=(e+w*5,e+w*4,w*3)
         k=.03*math.exp(-max(0,w)*7)*sn(w*48)*(w>0); u=ss(T0+.1,T1,t); K.va(t/d,((.12,-3.75,1.05),(-.42,-.2,.98),32),((.16,-3.65,1.0),(-.22,-.2,.86),32),(-.3,-.5,.9),4.,t=t,mano=.003); K.o.location[2]+=k; K.o.rotation_euler[0]-=R(9)*u; K.o.rotation_euler[2]-=R(9)*u; return .1
     return an
 # ------------------------------------------------ las cartas
