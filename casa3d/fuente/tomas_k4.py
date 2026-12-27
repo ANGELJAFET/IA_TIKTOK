@@ -81,7 +81,7 @@ def _(d):
             kv(k,q,0,0); k.root.rotation_euler[2]=R(10); k.mira(-.9,.5); k.boc(.2,.10); w=.05*sn(q*5); k.pinza(-1,(-.92,-.40,.42+w),(-.10,-.05,1),44); k.pinza(1,(.54,-.56,-.10),(.1,-.8,.5),20); bpy.context.view_layer.update(); k.hh.location=k.cu.matrix_world@V((-1.01,-.12,1.20+w)); k.hh.rotation_euler=(0,R(5*sn(q*5)),R(10))
         if i==2:
             w=sn(q*13); k.root.rotation_euler[2]=R(-64+7*w); kv(k,q,0,.4); k.mira(-.9,.1); k.boc(-.8,.11); k.pinza(-1,(-.66,-.52,.10),(-.4,-.6,.7),30); k.pinza(1,(.62,-.52,.06),(.4,-.6,.7),30); bpy.context.view_layer.update(); k.hh.location=k.cu.matrix_world@V((0,.62,-.34)); k.hh.location[2]=zp(0,3)+.32+.05*w; k.hh.rotation_euler=(R(8),0,R(-64+7*w))
-        K.va(0,((.4,-9.2,2.4),(.0,3,2.75),43),((.4,-9.2,2.4),(.0,3,2.75),43),(0,1.8,2.4),8,t=t,mano=.005)
+        z_=(((.4,-9.2,2.4),(.0,3,2.75),43),((-.6,-9.6,2.0),(-1.0,3,3.35),38),((.4,-9.2,2.2),(.6,3,1.9),42))[i]; K.va(0,z_,z_,(0,1.8,2.4),8,t=t,mano=.005)
     return an
 @toma('E08')
 def _(d):
@@ -100,7 +100,7 @@ def _(d):
     def an(t):
         kfila(KK,t,(.3,-.2)); pos_ab(KK[0])
         for i,k in enumerate(KK): j=pul(t,3.0+.13*i,3.08+.13*i,.10,.16); k.cu.location[2]+=.10*j; k.mira(.3-1.0*ss(2.7,2.9,t)*(i>0),-.2+.3*j)
-        u=ss(.1,d-.7,t); x=-7.6+12.4*u; ds=8.6-6.4*u**.9; K.va(0,((x+.3,3.0-ds,2.3-1.72*u),(x,3.2-1.5*u,1.75-1.45*u),39),((x+.3,3.0-ds,2.3-1.72*u),(x,3.2-1.5*u,1.75-1.45*u),39),(x,2.4-1.2*u,1.2),6,t=t,mano=.004)
+        u=ss(.1,d-.7,t); x=-7.6+13.15*u; ds=8.6-5.6*u**.9; K.va(0,((x+.3,3.0-ds,2.3-1.72*u),(x-.10*u,3.2-1.7*u,1.75-1.42*u),39+9*u),((x+.3,3.0-ds,2.3-1.72*u),(x-.10*u,3.2-1.7*u,1.75-1.42*u),39+9*u),(x,2.4-1.2*u,1.2),6,t=t,mano=.004)
     return an
 def cerca_grande(d,ex=1.0,rot=-6):
     PLAYA(ex=ex); K=Cam(); k=grande(3.3,0,3,rot); rell(.6); spot((-3,-7,3.2),(-.2,2,1.9),720,'#ffc79a',40,.6); return K,k
