@@ -1,0 +1,15 @@
+name: Casa 3D - prueba de oido
+on:
+  push:
+    branches: [casa-3d]
+    paths: ["casa3d/oir2/**"]
+jobs:
+  oir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q faster-whisper; which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - run: python casa3d/oir2/oye.py
