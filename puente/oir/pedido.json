@@ -6,17 +6,17 @@
   "gemini-2.5-flash"
  ],
  "partes": {
-  "voz6": {
-   "audio": "voz-6.mp3",
-   "pregunta": "Escucha esta grabación nuestra, sin acelerar. Es la voz que narrará un video corto animado de suspenso y humor para jóvenes. Contesta en español, en líneas cortas y sin adornos: EDAD QUE APARENTA; TIPO DE VOZ en palabras sencillas; ACENTO; ENERGÍA de 0 a 10; ¿SUENA A UN AMIGO QUE CUENTA O A LOCUTOR?; ¿SUENA ACELERADA O ROBÓTICA? (sí o no, y dónde); PRONUNCIACIÓN de 'truena', 'cable' y 'machete' (bien o mal, y cómo suena cada una); PALABRAS MAL DICHAS O CORTADAS; 'SOY MATEO, Y ESTO ES MUNDO RARO' (¿natural?); LO MEJOR; LO PEOR; NOTA de 0 a 10 para un narrador joven, rápido y cómplice, como los de videos animados de YouTube. Si algo no lo oyes con seguridad, dilo."
+  "mezcla": {
+   "audio": "mezcla-seca.mp3",
+   "pregunta": "Escucha con atención SOLO la calidad técnica de la voz del narrador en esta grabación nuestra. Contesta en español, en líneas cortas: ¿TIENE ECO, REVERBERACIÓN O SENSACIÓN DE CUARTO? (no / leve / clara; en qué palabras); ¿SUENA LEJOS O CERCA DEL MICRÓFONO?; ¿METÁLICA, DOBLADA, DISTORSIONADA O CON RUIDO? (dónde); ¿SE OYE SOPLIDO O RESPIRACIÓN SUBIDA EN LAS PAUSAS?; ¿ALGO LA TAPA?; QUÉ CORREGIRÍAS PRIMERO para que suene limpia, cercana y agradable en un teléfono. No rellenes: si no oyes un problema, di que no."
   },
-  "voz7": {
+  "sola": {
+   "audio": "voz-sola.mp3",
+   "pregunta": "Escucha con atención SOLO la calidad técnica de la voz del narrador en esta grabación nuestra. Contesta en español, en líneas cortas: ¿TIENE ECO, REVERBERACIÓN O SENSACIÓN DE CUARTO? (no / leve / clara; en qué palabras); ¿SUENA LEJOS O CERCA DEL MICRÓFONO?; ¿METÁLICA, DOBLADA, DISTORSIONADA O CON RUIDO? (dónde); ¿SE OYE SOPLIDO O RESPIRACIÓN SUBIDA EN LAS PAUSAS?; ¿ALGO LA TAPA?; QUÉ CORREGIRÍAS PRIMERO para que suene limpia, cercana y agradable en un teléfono. No rellenes: si no oyes un problema, di que no."
+  },
+  "original": {
    "audio": "voz-7.mp3",
-   "pregunta": "Escucha esta grabación nuestra, sin acelerar. Es la voz que narrará un video corto animado de suspenso y humor para jóvenes. Contesta en español, en líneas cortas y sin adornos: EDAD QUE APARENTA; TIPO DE VOZ en palabras sencillas; ACENTO; ENERGÍA de 0 a 10; ¿SUENA A UN AMIGO QUE CUENTA O A LOCUTOR?; ¿SUENA ACELERADA O ROBÓTICA? (sí o no, y dónde); PRONUNCIACIÓN de 'truena', 'cable' y 'machete' (bien o mal, y cómo suena cada una); PALABRAS MAL DICHAS O CORTADAS; 'SOY MATEO, Y ESTO ES MUNDO RARO' (¿natural?); LO MEJOR; LO PEOR; NOTA de 0 a 10 para un narrador joven, rápido y cómplice, como los de videos animados de YouTube. Si algo no lo oyes con seguridad, dilo."
-  },
-  "voz8": {
-   "audio": "voz-8.mp3",
-   "pregunta": "Escucha esta grabación nuestra, sin acelerar. Es la voz que narrará un video corto animado de suspenso y humor para jóvenes. Contesta en español, en líneas cortas y sin adornos: EDAD QUE APARENTA; TIPO DE VOZ en palabras sencillas; ACENTO; ENERGÍA de 0 a 10; ¿SUENA A UN AMIGO QUE CUENTA O A LOCUTOR?; ¿SUENA ACELERADA O ROBÓTICA? (sí o no, y dónde); PRONUNCIACIÓN de 'truena', 'cable' y 'machete' (bien o mal, y cómo suena cada una); PALABRAS MAL DICHAS O CORTADAS; 'SOY MATEO, Y ESTO ES MUNDO RARO' (¿natural?); LO MEJOR; LO PEOR; NOTA de 0 a 10 para un narrador joven, rápido y cómplice, como los de videos animados de YouTube. Si algo no lo oyes con seguridad, dilo."
+   "pregunta": "Escucha con atención SOLO la calidad técnica de la voz del narrador en esta grabación nuestra. Contesta en español, en líneas cortas: ¿TIENE ECO, REVERBERACIÓN O SENSACIÓN DE CUARTO? (no / leve / clara; en qué palabras); ¿SUENA LEJOS O CERCA DEL MICRÓFONO?; ¿METÁLICA, DOBLADA, DISTORSIONADA O CON RUIDO? (dónde); ¿SE OYE SOPLIDO O RESPIRACIÓN SUBIDA EN LAS PAUSAS?; ¿ALGO LA TAPA?; QUÉ CORREGIRÍAS PRIMERO para que suene limpia, cercana y agradable en un teléfono. No rellenes: si no oyes un problema, di que no."
   }
  }
 }
