@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 355
     strategy:
       fail-fast: false
-      matrix: {i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}
+      matrix: {i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,7 +24,7 @@ jobs:
           A=$(jq -r '.anterior // ""' piedra3d/render.json); mkdir -p cuadros; if [ -n "$A" ]; then gh run download $A -R $GITHUB_REPOSITORY -n "c${{ matrix.i }}" -D cuadros || true; fi; find cuadros -name '*.jpg' | wc -l
       - run: |
           cd piedra3d/fuente; RES=$(jq -r .res ../render.json); export UMB=$(jq -r .umbral ../render.json) REB=$(jq -r .rebotes ../render.json)
-          python final_p.py ${{ matrix.i }} 20 $GITHUB_WORKSPACE/cuadros $RES; find $GITHUB_WORKSPACE/cuadros -name '*.jpg' | wc -l
+          python final_p.py ${{ matrix.i }} 16 $GITHUB_WORKSPACE/cuadros $RES; find $GITHUB_WORKSPACE/cuadros -name '*.jpg' | wc -l
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: "c${{ matrix.i }}", path: cuadros, retention-days: 5, compression-level: 0}
