@@ -12,7 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - env: {GEMINI_API_KEY_FREE: "${{ secrets.GEMINI_API_KEY_FREE }}"}
-        run: python3 puente/oir/describir.py out
+        run: |
+          if [ -f puente/oir/pedido.json ]; then python3 puente/oir/describir.py out; else python3 puente/oir/voces.py out; fi
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           cd out && git init -q && git checkout -q -b puente-3d-oido && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
