@@ -1,0 +1,462 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Temporada 2, parte 4 (final)",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "oficina-p8/08.jpg": [
+   [
+    0.66,
+    0.29,
+    0.775,
+    0.4
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "El Heredero en el Piso 3 (Temporada 2)",
+ "titulo": "El Heredero en el Piso 3, temporada 2, parte 4: el tercer hijo.",
+ "texto_final": "¿Quién debe mandar?",
+ "voces": {
+  "Do-hyun": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Ji-woo": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Joon": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Presidente Lee": [
+   "es-GT-AndresNeural",
+   "-8Hz"
+  ],
+  "Tae-min": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ],
+  "Director Choi": [
+   "es-AR-TomasNeural",
+   "+0Hz"
+  ],
+  "Doctor": [
+   "es-CL-LorenzoNeural",
+   "-8Hz"
+  ]
+ },
+ "figuras": {
+  "oficina-p7/02.jpg": [
+   [
+    0.15,
+    0.25,
+    0.45,
+    0.9
+   ],
+   [
+    0.42,
+    0.41,
+    1,
+    0.95
+   ]
+  ],
+  "oficina-p1/05.jpg": [
+   [
+    0.12,
+    0.3,
+    0.65,
+    0.7
+   ],
+   [
+    0.55,
+    0.3,
+    1,
+    0.75
+   ]
+  ],
+  "oficina-p2/07.jpg": [
+   [
+    0.05,
+    0.26,
+    0.72,
+    1
+   ],
+   [
+    0.7,
+    0.3,
+    1,
+    1
+   ]
+  ],
+  "oficina-p8/03.jpg": [
+   [
+    0,
+    0.23,
+    0.65,
+    1
+   ],
+   [
+    0.66,
+    0.21,
+    1,
+    1
+   ]
+  ],
+  "oficina-p2/01.jpg": [
+   [
+    0.1,
+    0.34,
+    0.5,
+    1
+   ],
+   [
+    0.55,
+    0.3,
+    0.98,
+    1
+   ]
+  ],
+  "oficina-p5/04.jpg": [
+   [
+    0.02,
+    0.28,
+    0.5,
+    1
+   ],
+   [
+    0.42,
+    0.27,
+    1,
+    1
+   ]
+  ],
+  "oficina-p5/05.jpg": [
+   [
+    0.12,
+    0.29,
+    0.48,
+    1
+   ],
+   [
+    0.52,
+    0.3,
+    0.88,
+    1
+   ]
+  ],
+  "oficina-p7/04.jpg": [
+   [
+    0.08,
+    0.25,
+    0.52,
+    1
+   ],
+   [
+    0.48,
+    0.23,
+    1,
+    1
+   ]
+  ],
+  "oficina-p8/00.jpg": [
+   [
+    0.05,
+    0.27,
+    0.8,
+    0.95
+   ]
+  ],
+  "oficina-p8/08.jpg": [
+   [
+    0.36,
+    0.31,
+    0.96,
+    0.78
+   ]
+  ],
+  "oficina-p2/11.jpg": [
+   [
+    0.05,
+    0.3,
+    0.6,
+    0.98
+   ],
+   [
+    0.65,
+    0.17,
+    1,
+    1
+   ]
+  ],
+  "oficina-p7/08.jpg": [
+   [
+    0.13,
+    0.36,
+    0.72,
+    0.82
+   ],
+   [
+    0.75,
+    0.35,
+    1,
+    0.85
+   ]
+  ],
+  "oficina-p4/06.jpg": [
+   [
+    0.05,
+    0.27,
+    0.48,
+    1
+   ],
+   [
+    0.6,
+    0.26,
+    1,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "oficina-p7/02.jpg",
+   "foco": [
+    0.6,
+    0.5,
+    1.15
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Mi papá tiene un tercer hijo. Y ya lo corrimos de la empresa."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p1/05.jpg",
+   "foco": [
+    0.52,
+    0.45,
+    1.12
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Ji-woo",
+     "Mira el registro del hospital. La mamá de Joon tuvo gemelos."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p2/07.jpg",
+   "foco": [
+    0.58,
+    0.46,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Aquí dice que uno murió, doctor."
+    ],
+    [
+     "Doctor",
+     "No murió. Me pagaron para escribir eso."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p8/03.jpg",
+   "foco": [
+    0.5,
+    0.46,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Director Choi",
+     "¡Yo le pagué! ¡Tu papá me quitó la empresa, y yo le quité un hijo!"
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p2/01.jpg",
+   "foco": [
+    0.3,
+    0.45,
+    1.6
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Te acuerdas de Tae-min? Decía que era su hermano. Creía que mentía… y era verdad."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p5/04.jpg",
+   "foco": [
+    0.52,
+    0.48,
+    1.08
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Tae-min",
+     "¡Me llamaste ladrón delante de todos!"
+    ],
+    [
+     "Do-hyun",
+     "Me equivoqué. Hermano."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p5/05.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.12
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Joon",
+     "Entonces… ¿tú y yo nacimos el mismo día?"
+    ],
+    [
+     "Tae-min",
+     "Y tú te quedaste con mamá."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p7/04.jpg",
+   "foco": [
+    0.52,
+    0.47,
+    1.08
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Director Choi",
+     "¡Tae-min! ¡Hijo, contéstame!"
+    ],
+    [
+     "Do-hyun",
+     "No le va a contestar. Ya sabe quién es."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p8/00.jpg",
+   "foco": [
+    0.52,
+    0.45,
+    1.25
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Director Choi",
+     "Pero yo le enseñé a caminar…"
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p8/08.jpg",
+   "foco": [
+    0.62,
+    0.5,
+    1.2
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Narrador",
+     "Se lo llevaron por el pasillo del piso tres. Tae-min fue el único que lloró."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p2/11.jpg",
+   "foco": [
+    0.52,
+    0.48,
+    1.05
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Presidente Lee",
+     "Perdónenme los tres. No les pido que me digan papá."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p7/08.jpg",
+   "foco": [
+    0.5,
+    0.55,
+    1.3
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Narrador",
+     "Al otro día, los tres hermanos entraron juntos. Por el piso tres."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p4/06.jpg",
+   "foco": [
+    0.5,
+    0.47,
+    1.08
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Joon",
+     "¿Y ahora quién saca las copias?"
+    ],
+    [
+     "Tae-min",
+     "Hoy me toca a mí."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p7/08.jpg",
+   "foco": [
+    0.45,
+    0.52,
+    1.7
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "Fin de la temporada dos. ¿Quién debe ser el presidente: Do-hyun, Joon o Tae-min? Comenta su nombre, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}

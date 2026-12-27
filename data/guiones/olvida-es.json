@@ -1,0 +1,437 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Él la olvida cada noche",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "Mucho gusto",
+ "titulo": "Todos los días, mi esposo me conoce por primera vez.",
+ "texto_final": "¿Te quedabas? SÍ o NO",
+ "voces": {
+  "Su-bin": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Hyun-woo": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Papá": [
+   "es-AR-TomasNeural",
+   "+0Hz"
+  ],
+  "Amigo": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "oficina-p8/09.jpg": [
+   [
+    0.08,
+    0.25,
+    0.6,
+    1
+   ],
+   [
+    0.55,
+    0.35,
+    1,
+    1
+   ]
+  ],
+  "oficina-p2/10.jpg": [
+   [
+    0.05,
+    0.3,
+    0.62,
+    0.76
+   ],
+   [
+    0.58,
+    0.24,
+    1,
+    0.95
+   ]
+  ],
+  "oficina-p5/10.jpg": [
+   [
+    0.03,
+    0.3,
+    0.52,
+    1
+   ],
+   [
+    0.5,
+    0.3,
+    1,
+    1
+   ]
+  ],
+  "oficina-p2/02.jpg": [
+   [
+    0,
+    0.31,
+    0.3,
+    1
+   ],
+   [
+    0.28,
+    0.27,
+    0.82,
+    1
+   ],
+   [
+    0.76,
+    0.26,
+    1,
+    0.9
+   ]
+  ],
+  "oficina-p1/04.jpg": [
+   [
+    0.02,
+    0.38,
+    0.52,
+    1
+   ],
+   [
+    0.58,
+    0.27,
+    1,
+    0.95
+   ]
+  ],
+  "oficina-p2/04.jpg": [
+   [
+    0,
+    0.2,
+    0.45,
+    0.8
+   ],
+   [
+    0.48,
+    0.33,
+    1,
+    0.77
+   ]
+  ],
+  "oficina-p4/07.jpg": [
+   [
+    0.12,
+    0.25,
+    0.5,
+    0.9
+   ],
+   [
+    0.55,
+    0.33,
+    0.9,
+    0.95
+   ]
+  ],
+  "oficina-p5/08.jpg": [
+   [
+    0.05,
+    0.29,
+    0.5,
+    1
+   ],
+   [
+    0.64,
+    0.37,
+    0.98,
+    1
+   ]
+  ],
+  "oficina-p5/03.jpg": [
+   [
+    0.08,
+    0.23,
+    0.6,
+    0.78
+   ],
+   [
+    0.55,
+    0.2,
+    1,
+    0.8
+   ]
+  ],
+  "oficina-p8/02.jpg": [
+   [
+    0.05,
+    0.31,
+    0.5,
+    0.8
+   ],
+   [
+    0.35,
+    0.27,
+    1,
+    0.85
+   ]
+  ],
+  "oficina-p5/01.jpg": [
+   [
+    0.14,
+    0.3,
+    0.58,
+    1
+   ],
+   [
+    0.5,
+    0.4,
+    0.83,
+    1
+   ]
+  ],
+  "oficina-p6/07.jpg": [
+   [
+    0,
+    0.24,
+    0.5,
+    0.95
+   ],
+   [
+    0.47,
+    0.17,
+    1,
+    0.95
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "oficina-p8/09.jpg",
+   "foco": [
+    0.8,
+    0.46,
+    1.55
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Su-bin",
+     "Todos los días, mi esposo me conoce por primera vez."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p2/10.jpg",
+   "foco": [
+    0.5,
+    0.47,
+    1.08
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Hyun-woo",
+     "Qué raro. Siento que ya te conozco."
+    ],
+    [
+     "Su-bin",
+     "¿Ah, sí? Mucho gusto. Me llamo Su-bin."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p5/10.jpg",
+   "foco": [
+    0.52,
+    0.52,
+    1.08
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Su-bin",
+     "Un accidente en el metro le borró la memoria. Cada noche se duerme… y me borra a mí."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p2/02.jpg",
+   "foco": [
+    0.52,
+    0.48,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Papá",
+     "¡Ya déjalo, hija! ¡Ese hombre ni sabe quién eres!"
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p1/04.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.08
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Su-bin",
+     "Entonces entré a trabajar en su oficina. Para verlo todas las mañanas."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p2/04.jpg",
+   "foco": [
+    0.52,
+    0.45,
+    1.08
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Hyun-woo",
+     "Oye, ¿y cómo adivinaste mi contraseña?"
+    ],
+    [
+     "Su-bin",
+     "Suerte. Es la fecha de nuestra boda, pero eso no se lo dije."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p6/07.jpg",
+   "foco": [
+    0.45,
+    0.45,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Amigo",
+     "Búscate a otro, Su-bin. Él no va a volver."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p4/07.jpg",
+   "foco": [
+    0.52,
+    0.5,
+    1.12
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Su-bin",
+     "Cada tarde se enamoraba de mí. Y cada mañana…"
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p5/08.jpg",
+   "foco": [
+    0.52,
+    0.5,
+    1.05
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Hyun-woo",
+     "Disculpe, señorita. ¿Usted trabaja aquí?"
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p5/03.jpg",
+   "foco": [
+    0.5,
+    0.47,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hyun-woo",
+     "Encontré este cuaderno debajo de mi almohada. Y es mi letra."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p5/03.jpg",
+   "foco": [
+    0.33,
+    0.42,
+    1.8
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Su-bin",
+     "Dice: si una mujer te dice mucho gusto, y se le llenan los ojos de agua… es tu esposa."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p8/02.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.08
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Su-bin",
+     "¿Desde cuándo lo escribes?"
+    ],
+    [
+     "Hyun-woo",
+     "No sé. Pero hay trescientas páginas."
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p5/01.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hyun-woo",
+     "No me acuerdo de nuestra boda. ¿Te casas conmigo otra vez?"
+    ]
+   ]
+  },
+  {
+   "usar": "oficina-p8/09.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "¿Tú te quedabas con alguien que te olvida cada noche? Comenta SÍ o NO, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}

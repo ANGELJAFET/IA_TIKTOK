@@ -1,0 +1,398 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "No sabe quién es ella",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "La señora del mercado",
+ "titulo": "Me pagaron por echar a una señora del mercado. Y ella me dio de cenar.",
+ "texto_final": "¿FIRMAR o RENUNCIAR?",
+ "voces": {
+  "Min-jae": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Abuela": [
+   "es-CL-CatalinaNeural",
+   "-10Hz"
+  ],
+  "Jefa": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Hermana": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Abogada": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "limpiadora-p2/07.jpg": [
+   [
+    0.02,
+    0.3,
+    0.52,
+    1
+   ],
+   [
+    0.55,
+    0.36,
+    1,
+    0.78
+   ]
+  ],
+  "limpiadora-p4/01.jpg": [
+   [
+    0.1,
+    0.23,
+    0.47,
+    1
+   ],
+   [
+    0.55,
+    0.29,
+    0.95,
+    1
+   ]
+  ],
+  "limpiadora-p5/03.jpg": [
+   [
+    0.32,
+    0.27,
+    0.47,
+    0.78
+   ]
+  ],
+  "limpiadora-p5/11.jpg": [
+   [
+    0,
+    0.25,
+    0.35,
+    1
+   ],
+   [
+    0.45,
+    0.29,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p6/10.jpg": [
+   [
+    0,
+    0.3,
+    0.55,
+    1
+   ],
+   [
+    0.4,
+    0.27,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p1/10.jpg": [
+   [
+    0.2,
+    0.28,
+    0.78,
+    0.68
+   ],
+   [
+    0.6,
+    0.33,
+    1,
+    0.75
+   ]
+  ],
+  "limpiadora-p3/11.jpg": [
+   [
+    0,
+    0.22,
+    0.6,
+    1
+   ],
+   [
+    0.5,
+    0.34,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p1/08.jpg": [
+   [
+    0.03,
+    0.27,
+    0.48,
+    1
+   ],
+   [
+    0.45,
+    0.37,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p3/04.jpg": [
+   [
+    0.08,
+    0.29,
+    0.52,
+    1
+   ],
+   [
+    0.6,
+    0.31,
+    0.95,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p2/07.jpg",
+   "foco": [
+    0.4,
+    0.45,
+    1.35
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Min-jae",
+     "Me pagaron por echar a esta señora de su puesto. Y ella me dio de cenar."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/01.jpg",
+   "foco": [
+    0.52,
+    0.48,
+    1.08
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Jefa",
+     "El viernes tumbamos ese mercado. Que la vieja firme hoy."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/03.jpg",
+   "foco": [
+    0.45,
+    0.48,
+    1.2
+   ],
+   "camara": "derecha",
+   "lineas": [
+    [
+     "Min-jae",
+     "Yo necesitaba ese trabajo. Con eso pagaba la escuela de mi hermana."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/07.jpg",
+   "foco": [
+    0.72,
+    0.52,
+    1.7
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Abuela",
+     "¡Cuarenta años vendo sopa aquí! ¿Y tú quién eres?"
+    ],
+    [
+     "Min-jae",
+     "Señora… solo necesito su firma."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/07.jpg",
+   "foco": [
+    0.78,
+    0.5,
+    1.95
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Abuela",
+     "¡Tienes cara de hambre! ¡Siéntate a comer! Con hambre nadie piensa bien."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/11.jpg",
+   "foco": [
+    0.6,
+    0.47,
+    1.15
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hermana",
+     "¿Ibas a echar a una abuelita… por mí?"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/10.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.1
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Hermana",
+     "Fíjate en ese papel viejo que tiene en la pared. Tiene un sello."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/10.jpg",
+   "foco": [
+    0.55,
+    0.46,
+    1.15
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Hermana",
+     "Mira. El terreno del mercado está a nombre de ella."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/11.jpg",
+   "foco": [
+    0.5,
+    0.47,
+    1.08
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Min-jae",
+     "¿Todo el terreno?"
+    ],
+    [
+     "Hermana",
+     "Todo. Y el edificio de tu jefa también."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/07.jpg",
+   "foco": [
+    0.78,
+    0.5,
+    1.95
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Abuela",
+     "¡Si yo no sé leer, hijo! ¡Por eso nunca le firmé nada a nadie!"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/08.jpg",
+   "foco": [
+    0.5,
+    0.48,
+    1.05
+   ],
+   "camara": "subir",
+   "lineas": [
+    [
+     "Min-jae",
+     "A la mañana siguiente, subimos al último piso."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/01.jpg",
+   "foco": [
+    0.72,
+    0.42,
+    1.8
+   ],
+   "camara": "golpe",
+   "lineas": [
+    [
+     "Jefa",
+     "¿Ya firmó la vieja?"
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/01.jpg",
+   "foco": [
+    0.3,
+    0.38,
+    1.9
+   ],
+   "camara": "empuje",
+   "lineas": [
+    [
+     "Min-jae",
+     "No. Pero le manda este recibo. Usted le debe doce años de renta."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/04.jpg",
+   "foco": [
+    0.55,
+    0.46,
+    1.08
+   ],
+   "camara": "izquierda",
+   "lineas": [
+    [
+     "Abogada",
+     "Revisé los papeles tres veces. La dueña… es la señora de la sopa."
+    ]
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/07.jpg",
+   "foco": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "camara": "alejar",
+   "lineas": [
+    [
+     "Narrador",
+     "El mercado sigue abierto. ¿Tú firmabas, o renunciabas? Comenta FIRMAR o RENUNCIAR, y sigue la página."
+    ]
+   ]
+  }
+ ]
+}
