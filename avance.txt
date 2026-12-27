@@ -1,0 +1,6 @@
+15:33:34 Empieza: Prueba del puente, 4 tomas, 412 cuadros, 1080x1920, 8 muestras. Tarjeta (MB usados, total): [0, 4096]
+15:33:41 P1: van 3 de 107, 1.6 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+15:34:26 P1: van 30 de 107, 1.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+15:36:34 P1: 107 cuadros, 1.7 s cada uno, memoria 1483 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+15:36:41 Van 1 de 4 tomas, 3 minutos
+15:36:49 P2: van 3 de 99, 1.9 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
