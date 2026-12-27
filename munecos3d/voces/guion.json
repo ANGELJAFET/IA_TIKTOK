@@ -1,0 +1,221 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview"
+ ],
+ "personajes": {
+  "haru": {
+   "voz": "Autonoe",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "+30Hz",
+    "+6%"
+   ],
+   "estilo": "voz de un niño varón de nueve años, español latinoamericano neutro, tierno, serio y muy inocente; cuenta su vida rarísima como si fuera lo más normal del mundo, muy de cerca, como un secreto a un amigo; humor seco, dicción muy clara, ritmo ágil de historia corta para el celular; 'Muñeco' y 'Muñeca' secos, como quien pasa lista; 'Pero no me lo dijo a mí' y 'Entonces me miré las manos' muy bajito, con el corazón encogido; 'Nunca.' casi en susurro; 'Hasta ese día' valiente; 'Estoy lleno de cartas' con asombro y cariño; 'Sin él.' feliz; 'Casi.' con una sonrisa traviesa; nada de tono de locutor; un segundo de silencio entre párrafos",
+   "lineas": [
+    [
+     "L0",
+     "Mi abuela me lleva a la escuela en carretilla."
+    ],
+    [
+     "L1",
+     "Y soy el mejor alumno."
+    ],
+    [
+     "L2",
+     "Nunca hablo en clase."
+    ],
+    [
+     "L3",
+     "Es que aquí, por cada persona que se va,"
+    ],
+    [
+     "L4",
+     "mi abuela cose un muñeco."
+    ],
+    [
+     "L5",
+     "¿Se fue el cartero?"
+    ],
+    [
+     "L6",
+     "Muñeco."
+    ],
+    [
+     "L7",
+     "¿Se fue la de los fideos?"
+    ],
+    [
+     "L8",
+     "Muñeca."
+    ],
+    [
+     "L9",
+     "Quedan veintisiete personas. Y como trescientos muñecos."
+    ],
+    [
+     "L10",
+     "Y yo soy el único niño."
+    ],
+    [
+     "L11",
+     "Me peina. Me amarra la bufanda."
+    ],
+    [
+     "L12",
+     "Y si llueve, me mete a mí antes que a la ropa."
+    ],
+    [
+     "L13",
+     "Cuando me abraza, me cruje la panza."
+    ],
+    [
+     "L14",
+     "Yo digo que es hambre."
+    ],
+    [
+     "L15",
+     "Pero don Goro dice que ya no caben más."
+    ],
+    [
+     "L16",
+     "Un lunes llegó el bus. El primero en años."
+    ],
+    [
+     "L17",
+     "Y bajó un hombre."
+    ],
+    [
+     "L18",
+     "Tenía una cicatriz en la ceja."
+    ],
+    [
+     "L19",
+     "Igualita a la mía."
+    ],
+    [
+     "L20",
+     "A mi abuela se le cayó la canasta."
+    ],
+    [
+     "L21",
+     "Pero no me lo dijo a mí."
+    ],
+    [
+     "L22",
+     "Entonces me miré las manos."
+    ],
+    [
+     "L23",
+     "Por eso no hablo en clase."
+    ],
+    [
+     "L24",
+     "Él se fue a los nueve años. Y esa misma noche, ella me cosió a mí."
+    ],
+    [
+     "L25",
+     "Pero él tampoco se quedaba. El bus salía a las seis."
+    ],
+    [
+     "L26",
+     "Mi abuela no le pidió nada. Nunca pide."
+    ],
+    [
+     "L27",
+     "Solo me abrazó a mí. Y me crujió la panza."
+    ],
+    [
+     "L28",
+     "Y ahí supe que no era hambre."
+    ],
+    [
+     "L29",
+     "Yo nunca me había movido."
+    ],
+    [
+     "L30",
+     "Nunca."
+    ],
+    [
+     "L31",
+     "Hasta ese día."
+    ],
+    [
+     "L32",
+     "No estoy lleno de algodón."
+    ],
+    [
+     "L33",
+     "Estoy lleno de cartas."
+    ],
+    [
+     "L34",
+     "Todas las que ella le escribió. Y nunca mandó."
+    ],
+    [
+     "L35",
+     "Y el bus se fue."
+    ],
+    [
+     "L36",
+     "Sin él."
+    ],
+    [
+     "L37",
+     "Ahora la carretilla la empuja él."
+    ],
+    [
+     "L38",
+     "Y a don Goro ya le cosieron el suyo. Por si acaso."
+    ],
+    [
+     "L39",
+     "Yo sigo sin hablar en clase."
+    ],
+    [
+     "L40",
+     "Casi."
+    ]
+   ]
+  },
+  "goro": {
+   "voz": "Orus",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "-6Hz",
+    "+4%"
+   ],
+   "estilo": "señor mayor, mandón y cómico, encargado del pueblo que cuenta todo con una libreta; español latinoamericano; el primer párrafo gritado como una orden ridícula; el segundo seco y práctico, sin maldad, como quien tacha algo de una lista; un segundo de silencio entre párrafos",
+   "lineas": [
+    [
+     "L0",
+     "¡El que sobra, a la bodega!"
+    ],
+    [
+     "L1",
+     "Ya volvió el de verdad. Este sobra."
+    ]
+   ]
+  },
+  "abuela": {
+   "voz": "Gacrux",
+   "edge": [
+    "es-MX-DaliaNeural",
+    "-14Hz",
+    "-6%"
+   ],
+   "estilo": "abuelita de ochenta años, voz suave y un poco temblorosa, español latinoamericano; el primer párrafo es un grito de sorpresa y alegría, con la voz quebrada, a su nieto que vuelve después de muchos años; el segundo en voz muy baja, con pena y ternura, mirando al suelo; un segundo de silencio entre párrafos",
+   "lineas": [
+    [
+     "L0",
+     "¡Haru! ¡Volviste!"
+    ],
+    [
+     "L1",
+     "Era para no molestarte."
+    ]
+   ]
+  }
+ }
+}
