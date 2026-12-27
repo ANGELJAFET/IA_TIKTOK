@@ -43,7 +43,7 @@ def frasco(p,loc,n=1,r=.13,h=.30):
     for i in range(n): m=moneda(g,.075); m.location=(.012*(i%2*2-1),0,.050+.031*i); m.rotation_euler=(R(90),0,R(20*i)); M.append(m)
     return g
 def baston(p=None):
-    g=vac('Baston',(0,0,0),p); m=madera('MadB','#7a4a2c'); tubo('BaP',[(0,0,.0),(0,0,.45),(0,0,.72),(0,-.05,.80),(0,-.13,.80),(0,-.17,.73)],[.018,.018,.018,.018,.018,.016],m,g,nr=26,nu=10); return g
+    g=vac('Baston',(0,0,0),p); m=madera('MadB','#7a4a2c'); tubo('BaP',[(0,0,.0),(0,0,.45),(0,0,.72),(0,-.05,.80),(0,-.13,.80),(0,-.17,.73)],[.018,.018,.018,.018,.018,.016],m,g,nr=26,nu=10); g.scale=(1,1,.78); return g
 def sillon(x,y,rz=0,z=0):
     """sillón bajito de madera con cojín; ella se sienta a la orilla"""
     g=vac('Sillon',(x,y,z)); g.rotation_euler[2]=R(rz); m=madera('MadS','#9a6238'); c=pinta('CojS','#c8443a',.95,.08,8,.5); W=.52

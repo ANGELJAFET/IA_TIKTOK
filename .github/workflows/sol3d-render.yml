@@ -21,7 +21,7 @@ jobs:
       - name: lo ya dibujado
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          A=$(jq -r '.anterior // ""' sol3d/render.json); mkdir -p cuadros; if [ -n "$A" ]; then gh run download $A -R $GITHUB_REPOSITORY -n "c${{ matrix.i }}" -D cuadros || true; fi; find cuadros -name '*.jpg' | wc -l
+          A=$(jq -r '.anterior // ""' sol3d/render.json); mkdir -p cuadros; if [ -n "$A" ]; then gh run download $A -R $GITHUB_REPOSITORY -n "c${{ matrix.i }}" -D cuadros || true; fi; for T in $(jq -r '.rehacer // ""' sol3d/render.json); do rm -rf cuadros/$T; done; find cuadros -name '*.jpg' | wc -l
       - name: choques
         run: |
           cd sol3d/fuente; NU=$(jq -r '.choques // 0' ../render.json); [ "$NU" = 0 ] && exit 0; mkdir -p $GITHUB_WORKSPACE/cuadros/choques

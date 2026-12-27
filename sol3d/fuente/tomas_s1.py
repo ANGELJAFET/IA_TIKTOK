@@ -89,7 +89,7 @@ def taza_(p):
 def s11(d):
     O=plaza_n(z1=48); g=abuela(); pon(g,.05,-1.8,-6); b=baston(); C=Cam(); O.cop=nevada(70); llave((0,-1.8,.9),40,'#d3e0ff',(-1.6,-3.4,1.8)); vh=vaho((0,0,0))
     def an(t):
-        aire(O,t); vida(g,t); z=kf(t,(0,-16),(.75,20,.4),(1.55,-4,.35)); cab(g,20-8*ss(1.6,1.9,t),0,z); g.mira(z/30,-.9+.7*ss(1.6,1.9,t)); g.cejas(.5,-1.2); g.boc(-.6,0,.055); w=V((.52,-2.02,.0)); b.location=w; b.rotation_euler[2]=R(0); toca(g,1,w+V((.0,-.035,.845))); g.mano(-1,(-.40,-.12,.02)); vh(t,(.2,1.4),(.02,-2.16,.80)); C.va(t/d,((.15,-4.7,1.45),(.05,-1,.98),35),((.10,-4.2,1.10),(.05,-1,.88),36),(0,-2,.9),3.); return .35
+        aire(O,t); vida(g,t); z=kf(t,(0,-16),(.75,20,.4),(1.55,-4,.35)); cab(g,20-8*ss(1.6,1.9,t),0,z); g.mira(z/30,-.9+.7*ss(1.6,1.9,t)); g.cejas(.5,-1.2); g.boc(-.6,0,.055); w=V((.52,-2.02,.0)); b.location=w; b.rotation_euler[2]=R(0); toca(g,1,w+V((.0,-.045,.665))); g.mano(-1,(-.40,-.12,.02)); vh(t,(.2,1.4),(.02,-2.16,.80)); C.va(t/d,((.15,-4.7,1.45),(.05,-1,.98),35),((.10,-4.2,1.10),(.05,-1,.88),36),(0,-2,.9),3.); return .35
     return an
 @toma('S12')
 def s12(d):
@@ -148,7 +148,7 @@ def s19(d):
     return an
 @toma('S20')
 def s20(d):
-    O=base_n((.6,1.5),1.7,det=False); p,_,ag=parq(); p.location=(-.12,-1.0,0); C=Cam(); q=vac('Cart2',(-.12,-1.070,2.085)); v=viktor(); pon(v,1.20,-.50,-34); g,_=cartel_n(q,(0,-.0,-.115),(('2 MONEDAS',1.),),.80,.20,'#ffd23c','#b3231c',tam=.145); [esfera('Clv',(s*.36,-.035,-.03),.016,mat('Acero','#aab4bd',.3,metal=.9),q,nu=10,nv=7) for s in(-1,1)]; llave((0,-1,1.8),50,'#dce6ff',(-1.4,-3.6,1.8)); v.boc(1.1)
+    O=base_n((.6,1.5),1.7,det=False); p,_,ag=parq(); p.location=(-.12,-1.0,0); C=Cam(); q=vac('Cart2',(-.12,-1.088,2.085)); v=viktor(); pon(v,1.20,-.50,-34); g,_=cartel_n(q,(0,-.0,-.115),(('2 MONEDAS',1.),),.80,.20,'#ffd23c','#b3231c',tam=.145); [esfera('Clv',(s*.36,-.035,-.03),.016,mat('Acero','#aab4bd',.3,metal=.9),q,nu=10,nv=7) for s in(-1,1)]; llave((0,-1,1.8),50,'#dce6ff',(-1.4,-3.6,1.8)); v.boc(1.1)
     def an(t):
         aire(O,t); vida(v,t); t0=.42; u=max(0,t-t0); q.location[2]=2.085+(1.4*(1-ss(0,.16,u))); q.rotation_euler[0]=R(-28*math.exp(-6*u)*cs(20*u))*(u>0); q.rotation_euler[0]=-abs(q.rotation_euler[0]); ver(q.children_recursive,t>t0-.02); toca(v,-1,(.40,-1.26,1.70 if t>t0 else 1.9),(-1,-.1,-.9)); v.mano(1,(.42,-.08,.05)); cab(v,-4,0,-16); cejv(v,.8,0); C.va(t/d,((.05,-3.85,1.95),(.18,-1,1.86),36),((.05,-3.25,2.05),(.12,-1,1.95),37),(-.1,-1.1,2),4.); return .35
     return an

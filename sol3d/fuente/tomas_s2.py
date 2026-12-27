@@ -129,13 +129,13 @@ def s38(d):
         aire(O,t); vida(g,t); e=1.55; u=min(1,t/e); x,y=-2.35+1.75*u,.9-2.3*u; pon(g,x,y,37 if u<1 else 37-37*ss(e,e+.35,t)); 
         if u<1: camina(g,t,2.6,.13,.07,manos=False)
         else: [g.pie(s,(s*.13,0,0)) for s in(-1,1)]; g.cad.location[2]=.40; g.tor.rotation_euler=(0,0,0)
-        z=ss(e+.05,e+.5,t); g.mano(-1,(-.40,-.12,.02)); w=g.root.matrix_world; upd(); q=g.root.matrix_world@V((.46,-.20,0)); q.z=.035*abs(sn(t*8))*(u<1); b.location=q; b.rotation_euler[2]=g.root.rotation_euler[2]; toca(g,1,q+V((0,0,.840))+(g.root.matrix_world.to_3x3()@V((-.0,-.035,.005)))); cab(g,-6+30*z,0,6*z); g.mira(.1*z,-.9*z); g.cejas(.8,-.4+.8*z); g.boc(.8-.9*z); C.va(t/d,((-.10,-6.2,1.65),(-1.0,1,1.05),31),((.05,-5.0,1.55),(-.45,0,.72),33),(-.8,-1,.8),4.5); return .85
+        z=ss(e+.05,e+.5,t); g.mano(-1,(-.40,-.12,.02)); w=g.root.matrix_world; upd(); q=g.root.matrix_world@V((.46,-.20,0)); q.z=.035*abs(sn(t*8))*(u<1); b.location=q; b.rotation_euler[2]=g.root.rotation_euler[2]; toca(g,1,q+V((0,0,.660))+(g.root.matrix_world.to_3x3()@V((-.0,-.045,.005)))); cab(g,-6+30*z,0,6*z); g.mira(.1*z,-.9*z); g.cejas(.8,-.4+.8*z); g.boc(.8-.9*z); C.va(t/d,((-.10,-6.2,1.65),(-1.0,1,1.05),31),((.05,-5.0,1.55),(-.45,0,.72),33),(-.8,-1,.8),4.5); return .85
     return an
 @toma('S39')
 def s39(d):
     O=plaza_sol(det=False); sol_atras(); g=abuela(); pon(g,-.55,-1.4,2); C=Cam(); llave((-.5,-1.4,.9),64,'#ffe9c8',(1.0,-4,1.4),2.); b=baston(); f=voz('S39')
     def an(t):
-        aire(O,t); vida(g,t); q=V((-.09,-1.60,0)); b.location=q; toca(g,1,q+V((0,-.035,.845))); k=ss(.9,1.2,t); g.mano(-1,(-.40+.12*k,-.14-.20*k,.02+.10*k)); cab(g,20+3*sn(t*3),4*sn(t*2.1),5-12*k); g.mira(.1,-.9); dice(g,'S39',t,1.05,.066,-.1); g.cejas(.3,.9); C.va(t/d,((-.10,-4.4,1.12),(-.36,0,.80),34),((-.14,-3.9,1.02),(-.38,0,.82),35),(-.5,-1.7,.9),3.4); return .85
+        aire(O,t); vida(g,t); q=V((-.09,-1.60,0)); b.location=q; toca(g,1,q+V((0,-.045,.665))); k=ss(.9,1.2,t); g.mano(-1,(-.40+.12*k,-.14-.20*k,.02+.10*k)); cab(g,20+3*sn(t*3),4*sn(t*2.1),5-12*k); g.mira(.1,-.9); dice(g,'S39',t,1.05,.066,-.1); g.cejas(.3,.9); C.va(t/d,((-.10,-4.4,1.12),(-.36,0,.80),34),((-.14,-3.9,1.02),(-.38,0,.82),35),(-.5,-1.7,.9),3.4); return .85
     return an
 @toma('S40')
 def s40(d):
