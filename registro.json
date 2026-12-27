@@ -1,0 +1,87 @@
+{
+ "p6": {
+  "voz": "es-419-assistant-9",
+  "modelo": "gemini-3.8-flash-tts",
+  "estilo": "excited, speaking rapidly, telling a friend a wild story",
+  "segundos": 16.03,
+  "uso": {
+   "total_tokens": 476,
+   "total_input_tokens": 79,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 79
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 397,
+   "output_tokens_by_modality": [
+    {
+     "modality": "audio",
+     "tokens": 397
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 79
+  },
+  "gasto_maximo_usd": 0.0107
+ },
+ "p7": {
+  "voz": "es-419-commercial-12",
+  "modelo": "gemini-3.8-flash-tts",
+  "estilo": "excited, speaking rapidly, telling a friend a wild story",
+  "segundos": 16.5,
+  "uso": {
+   "total_tokens": 488,
+   "total_input_tokens": 79,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 79
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 409,
+   "output_tokens_by_modality": [
+    {
+     "modality": "audio",
+     "tokens": 409
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 79
+  },
+  "gasto_maximo_usd": 0.011
+ },
+ "p8": {
+  "voz": "es-419-podcaster-14",
+  "modelo": "gemini-3.8-flash-tts",
+  "estilo": "excited, speaking rapidly, telling a friend a wild story",
+  "segundos": 16.75,
+  "uso": {
+   "total_tokens": 494,
+   "total_input_tokens": 79,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 79
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_output_tokens": 415,
+   "output_tokens_by_modality": [
+    {
+     "modality": "audio",
+     "tokens": 415
+    }
+   ],
+   "total_tool_use_tokens": 0,
+   "total_thought_tokens": 0,
+   "initial_input_tokens": 79
+  },
+  "gasto_maximo_usd": 0.0111
+ },
+ "total_maximo_usd": 0.0327
+}
