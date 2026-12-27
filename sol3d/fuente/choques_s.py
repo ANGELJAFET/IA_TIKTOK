@@ -45,7 +45,7 @@ for id_ in A_:
                     p,q=bv(x[1]),bv(y[1]); ov=p.overlap(q) if p and q else []; k=len(ov)
                     if k and 'Bra' in(x[0],y[0]) and ((x[0] if y[0]=='Bra' else y[0]) in ASA): # dentro del guante no se ve
                         H=[(h[2]+h[3])/2 for h in G_.get(a,[])+G_.get(b,[]) if h[0]=='Man']; k=sum(min(np.linalg.norm(cen(x[1],i)-h) for h in H)>.10 for i,_ in ov) if H else k
-                    if k>2 and not (id_=='S22' and a=='Abuela' and b.startswith('Cob') and x[0] in DEB): z=T.setdefault((a,x[0],b,y[0]),[t,t,0]); z[1]=t; z[2]=max(z[2],k)
+                    if k>2 and not (id_=='S22' and a=='Abuela' and b.startswith('Cob') and x[0] in DEB and x[0]!='Boc'): z=T.setdefault((a,x[0],b,y[0]),[t,t,0]); z[1]=t; z[2]=max(z[2],k)
         bb={g:(np.min([q[2] for q in L],0),np.max([q[3] for q in L],0)) for g,L in G_.items()}; P=[g for g in G_ if per(g.split('.')[0])]; vis=set()
         for a in P:
             for b in G_:

@@ -39,7 +39,7 @@ def solazo(rot=-14,el=8.5,D=2100,r=190):
     p=V((sn(R(rot))*cs(R(el)),cs(R(rot))*cs(R(el)),sn(R(el))))*D; m=mat('SolE','#ffd27a',.5,em=9.); o=esfera('SolE',p,r,m,nu=48,nv=30); o.visible_shadow=o.visible_diffuse=o.visible_glossy=False; h,f=halo(p*.93,r*4.2,'#ffb45a',1.0,(0,0,1.5),n='HaloE'); return o,f
 @toma('S28')
 def s28(d):
-    O=cumbre('atras',tapa=0.,el=13.5,rot=-1,tin='#ffd0a0',hal=1.8,fz=.16); solazo(-1,13.5,2100,215); l=liv(); C=Cam(); pon(l,-.42,8.2,186,SU(-.42,8.2)); bp=nevada(30,(0,9,2),(6,6,4),7)
+    O=cumbre('atras',tapa=0.,el=13.5,rot=-1,tin='#ff9a4a',hal=3.2,fz=.19); solazo(-1,13.5,2100,215); l=liv(); C=Cam(); pon(l,-.42,8.2,186,SU(-.42,8.2)); bp=nevada(30,(0,9,2),(6,6,4),7); BR=bpy.data.materials['Copo']; [setattr(q.inputs['Emission Strength'],'default_value',2.2) for q in BR.node_tree.nodes if q.type=='BSDF_PRINCIPLED']; [setattr(q.inputs['Emission Color'],'default_value',(1,.72,.36,1)) for q in BR.node_tree.nodes if q.type=='BSDF_PRINCIPLED']; llave((-.42,8.2,.9),60,'#ffc890',(-1.6,-4.0,2.0),2.)
     def an(t): vida(l,t); bp(t); k=ss(.05,.6,t); [l.mano(s,(s*(.36+.10*k),-.08,.05+.38*k),(s,.1,-.4)) for s in(-1,1)]; cab(l,-10*k,0,0); C.va(t/d,((.35,3.6,1.05),(-.15,20,2.75),29),((.30,3.0,1.25),(-.12,20,3.05),28),(-.4,8,1),7); return .15
     return an
 @toma('S29')
@@ -148,7 +148,7 @@ def s41(d):
     mundo('#b9ccf5',.75); sol((.45,.55,-.8),3.6,'#ffd9a0',1.2); area((-1.2,-.6,2.2),(0,0,0),18,.7,'#ffe2b4'); t_=AMAD('Pup','#9a6238','#c08a56'); [bl('Pu',(0,-1.2+.32*i,-.02),(2.6,.313,.04),t_,None,.006) for i in range(9)]; P=[papel(i,.60,None,(0,0,.030),(R(-90),0,R(-5))) for i in(2,3)]; lp=lapiz(None,'#1f9a4a',.30,.016); C=Cam(); es=vac('EstP',(-.255,-.32,.034)); es.rotation_euler=(R(-90),0,R(-12)); q=estrella((0,0,0),.048,mat('OroM','#eeb63c',.20,metal=1.),es); ms=[moneda(None,.05) for _ in range(2)]
     for i,m in enumerate(ms): m.location=(.45+.05*i,.12+.110*i,.0125); m.rotation_euler=(R(90),0,0)
     def an(t):
-        k=t>.70; ver(P[0].children,not k); ver(P[1].children,k); sh=.010*math.exp(-9*max(0,t-1.1))*sn(60*(t-1.1))*(t>1.1); Q=[V((.10,-.24,.040)),V((.26,-.36,.040)),V((.10,-.30,.040)),V((.30,-.22,.040))]; u=min(2.999,max(0,t/.68*3)); i=int(u); w=Q[i].lerp(Q[i+1],u-i)+V((.012*sn(t*50),.010*sn(t*43),0)); w=w.lerp(V((.60,-.50,.34)),ss(.72,1.0,t)); lp.location=w; lp.rotation_euler=V((.55,-.45,.75)).to_track_quat('Z','Y').to_euler(); e=ss(.98,1.1,t); es.location[2]=.045+.8*(1-e); ver([q],t>.95); C.va(t/d,((.0+sh,-.30,1.42),(0,.0,0),30),((.02+sh,-.20,1.16),(.02,-.03,0),30),None,8); return .35
+        k=t>.70; ver(P[0].children,not k); ver(P[1].children,k); sh=.010*math.exp(-9*max(0,t-1.1))*sn(60*(t-1.1))*(t>1.1); Q=[V((.10,-.24,.040)),V((.26,-.36,.040)),V((.10,-.30,.040)),V((.30,-.22,.040))]; u=min(2.999,max(0,t/.68*3)); i=int(u); w=Q[i].lerp(Q[i+1],u-i)+V((.012*sn(t*50),.010*sn(t*43),0)); w=w.lerp(V((.60,-.50,.34)),ss(.72,1.0,t)); lp.location=w; lp.rotation_euler=V((.55,-.45,.75)).to_track_quat('Z','Y').to_euler(); e=ss(.98,1.1,t); es.location[2]=.045+.8*(1-e); ver([q],t>.95); C.va(t/d,((.0+sh,-.44,1.42),(0,-.14,0),30),((.02+sh,-.34,1.22),(.02,-.17,0),30),None,8); return .35
     return an
 def sombrilla(p=None):
     g=vac('Sombri',(0,0,0),p); cil('SbP',(0,0,1.43),.035,2.86,mat('Acero','#aab4bd',.3,metal=.9),g); n=12; K=[pinta('SbA','#3d5fa8',.85,.05,4,.2),pinta('SbB','#fff3dc',.85,.05,4,.2)]; Rr,h0,h1=1.55,2.36,2.92
@@ -160,7 +160,7 @@ def sombrilla(p=None):
         o=malla('SbT',v,rejilla(5,8,False),K[i%2],g); s=o.modifiers.new('s','SOLIDIFY'); s.thickness=.014
     esfera('SbC',(0,0,h1+.03),(.06,.06,.05),mat('OroM','#eeb63c',.20,metal=1.),g); return g
 def puesto(gatos=False):
-    O=plaza_sol(det=True); sol((.35,.15,-.95),6.6,'#ffd59a',.7); s=sombrilla(); s.location=(-.12,.55,0); v=viktor(); pon(v,.57,.32,-6); p,_,ag=parq(None,(('SOMBRA',1.05),('10 MIN',.95),('1 MONEDA',.80)),True); p.location=(-1.44,-.85,0); p.rotation_euler[2]=R(8); return O,v,p
+    O=plaza_sol(det=True); sol((.35,.15,-.95),6.6,'#ffd59a',.7); s=sombrilla(); s.location=(-.12,.55,0); v=viktor(); pon(v,.57,.32,-6); p,_,ag=parq(None,(('SOMBRA',1.05),('10 MIN',.95),('1 MONEDA',.80)),True); p.location=(-.94,-1.25,0); p.rotation_euler[2]=R(8); return O,v,p
 @toma('S42')
 def s42(d):
     O,v,p=puesto(); C=Cam(); F=[vecino_n(i,x,y,0,rz) for i,x,y,rz in((1,-2.5,1.75,70),(3,2.7,2.75,-60))]; f=voz('S42'); llave((.4,0,1.2),60,'#ffe9cf',(-.6,-4,1.6),2.)
