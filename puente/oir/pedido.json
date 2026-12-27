@@ -1,0 +1,20 @@
+{
+ "modelos": [
+  "gemini-3.8-flash",
+  "gemini-flash-latest",
+  "gemini-3.5-flash",
+  "gemini-2.5-flash"
+ ],
+ "partes": {
+  "referencia": {
+   "video": "https://www.youtube.com/watch?v=6ftPwJZHuuk",
+   "de": "0s",
+   "a": "60s",
+   "pregunta": "Escucha SOLO la voz que narra (no los personajes ni la música). No la identifiques ni la imites: describe cómo narra, para dirigir a otro locutor distinto. Contesta en español, en líneas cortas con estos títulos: IDIOMA; ESCENA (en una línea, qué se ve entre el segundo 5 y el 25, si hay imagen); EDAD Y TIPO DE VOZ; TONO; VELOCIDAD (palabras por minuto aproximadas); PAUSAS (dónde y de cuánto); EMOCIÓN Y ENERGÍA (0 a 10, y cómo cambia); ACENTO; CONVERSACIÓN O LOCUTOR; FRASES CLAVE (qué hace con la voz en el remate, el chiste y la sorpresa); MUSICALIDAD (sube o baja al final de frase); TRES INSTRUCCIONES para que otro narrador cuente así una historia de suspenso de 15 segundos. Sé concreto y di si algo no lo puedes oír con seguridad."
+  },
+  "voz3": {
+   "audio": "voz-3.mp3",
+   "pregunta": "Escucha SOLO la voz que narra (no los personajes ni la música). No la identifiques ni la imites: describe cómo narra, para dirigir a otro locutor distinto. Contesta en español, en líneas cortas con estos títulos: IDIOMA; ESCENA (en una línea, qué se ve entre el segundo 5 y el 25, si hay imagen); EDAD Y TIPO DE VOZ; TONO; VELOCIDAD (palabras por minuto aproximadas); PAUSAS (dónde y de cuánto); EMOCIÓN Y ENERGÍA (0 a 10, y cómo cambia); ACENTO; CONVERSACIÓN O LOCUTOR; FRASES CLAVE (qué hace con la voz en el remate, el chiste y la sorpresa); MUSICALIDAD (sube o baja al final de frase); TRES INSTRUCCIONES para que otro narrador cuente así una historia de suspenso de 15 segundos. Sé concreto y di si algo no lo puedes oír con seguridad."
+  }
+ }
+}
