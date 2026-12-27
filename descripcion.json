@@ -1,0 +1,14 @@
+{
+ "mezcla": {
+  "modelo": "gemini-3.5-flash",
+  "texto": "- **¿TIENE ECO, REVERBERACIÓN O SENSACIÓN DE CUARTO?**: No (es una voz muy seca).\n- **¿SUENA LEJOS O CERCA DEL MICRÓFONO?**: Cerca (voz directa y frontal).\n- **¿METÁLICA, DOBLADA, DISTORSIONADA O CON RUIDO?**: No.\n- **¿SE OYE SOPLIDO O RESPIRACIÓN SUBIDA EN LAS PAUSAS?**: No.\n- **¿ALGO LA TAPA?**: No.\n- **QUÉ CORREGIRÍAS PRIMERO**: Reducir la compresión/agresividad en los medios-altos para que no resulte estridente en altavoces de teléfono."
+ },
+ "sola": {
+  "modelo": "gemini-flash-latest",
+  "texto": "* **¿Tiene eco, reverberación o sensación de cuarto?:** No (está muy seca y bien aislada).\n* **¿Suena lejos o cerca del micrófono?:** Cerca (buena presencia y proximidad).\n* **¿Metálica, doblada, distorsionada o con ruido?:** No.\n* **¿Se oye soplido o respiración subida en las pausas?:** No hay soplido; las respiraciones audibles son jadeos actuados de la interpretación, no ruido técnico.\n* **¿Algo la tapa?:** No.\n* **Qué corregirías primero:** Suavizar ligeramente los jadeos más intensos con compresión o automatización de volumen para que no saturen en el altavoz de un teléfono."
+ },
+ "original": {
+  "modelo": "gemini-3.8-flash",
+  "texto": "- **¿Tiene eco, reverberación o sensación de cuarto?:** No (acústica muy seca).\n- **¿Suena lejos o cerca del micrófono?:** Muy cerca (efecto de proximidad evidente).\n- **¿Metálica, doblada, distorsionada o con ruido?:** No.\n- **¿Se oye soplido o respiración subida en las pausas?:** Sí, jadeos y respiraciones muy marcadas en casi todas las pausas (0:04, 0:07, 0:09, 0:11).\n- **¿Algo la tapa?:** No.\n- **Qué corregirías primero:** Atenuar el volumen de las respiraciones/jadeos entre frases (o usar un filtro antipop/de-breath) para que no saturen el auricular del teléfono."
+ }
+}
