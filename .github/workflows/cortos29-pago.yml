@@ -1,0 +1,26 @@
+name: Cortos 29 - voces aprobadas
+# Usa la clave de PAGO solo para las voces que aprobo el dueno el 27 dic (tope 10 centavos). Corre solo si cambia pago/guion.json.
+on:
+  push:
+    branches: [cortos-29]
+    paths: ["cortos29/pago/guion.json"]
+permissions: {contents: write}
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q faster-whisper
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - env: {CLAVE: "${{ secrets.GEMINI_API_KEY }}"}
+        run: python cortos29/pago/grabar.py out
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cat > subir.sh <<'S'
+          cd out && rm -rf .git && git init -q && git checkout -q -b cortos-29-voz && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Voces" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cortos-29-voz
+          S
+          bash subir.sh && python cortos29/voces/oir.py out && bash subir.sh
