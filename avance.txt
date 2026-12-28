@@ -121,3 +121,33 @@
 19:20:07 Van 59 de 93 tomas, 116 minutos
 19:25:48 E10: 132 cuadros, 2.6 s cada uno, memoria 2795 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
 19:25:56 Van 60 de 93 tomas, 122 minutos
+19:29:18 E11: 90 cuadros, 2.2 s cada uno, memoria 2791 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:29:24 Van 61 de 93 tomas, 125 minutos
+19:31:05 E12: 46 cuadros, 2.2 s cada uno, memoria 2823 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:31:08 Van 62 de 93 tomas, 127 minutos
+19:33:41 E13: 72 cuadros, 2.1 s cada uno, memoria 2785 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:33:45 Van 63 de 93 tomas, 130 minutos
+19:35:51 F01: 62 cuadros, 2.0 s cada uno, memoria 2825 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:35:55 Van 64 de 93 tomas, 132 minutos
+19:37:00 F02: 29 cuadros, 2.2 s cada uno, memoria 2825 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:37:02 Van 65 de 93 tomas, 133 minutos
+19:39:10 F03: 61 cuadros, 2.1 s cada uno, memoria 2825 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:39:14 Van 66 de 93 tomas, 135 minutos
+19:41:26 F04: 57 cuadros, 2.3 s cada uno, memoria 2829 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:41:30 Van 67 de 93 tomas, 137 minutos
+19:44:37 F05: 85 cuadros, 2.2 s cada uno, memoria 2827 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:44:42 Van 68 de 93 tomas, 141 minutos
+19:47:53 F06: 84 cuadros, 2.2 s cada uno, memoria 2831 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:47:58 Van 69 de 93 tomas, 144 minutos
+19:50:37 F07: 75 cuadros, 2.1 s cada uno, memoria 2825 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:50:42 Van 70 de 93 tomas, 147 minutos
+19:52:26 F08: 46 cuadros, 2.2 s cada uno, memoria 2823 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:52:29 Van 71 de 93 tomas, 148 minutos
+19:54:34 F09: 57 cuadros, 2.2 s cada uno, memoria 2829 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:54:38 Van 72 de 93 tomas, 151 minutos
+19:57:36 G01: 62 cuadros, 2.8 s cada uno, memoria 2847 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:57:41 Van 73 de 93 tomas, 154 minutos
+19:59:27 G02: 42 cuadros, 2.5 s cada uno, memoria 2845 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:59:30 Van 74 de 93 tomas, 155 minutos
+20:03:08 G03: 85 cuadros, 2.5 s cada uno, memoria 2787 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:03:13 Van 75 de 93 tomas, 159 minutos
