@@ -122,7 +122,7 @@ def final_(d,t0=0.,D_=7.6):
         t=t_+t0; P_.pon(t,-.055+-.02+vaiven(t,4,.03),(8.4-.35*t,.07,.6)); y=y0+v*t; k=ss(0,1,1)
         for q,x,ld,li,e,L in X: q.root.location=(x,y,zaf(x,y)+.004); q.root.rotation_euler[2]=R(180); vida(q,t,e); pasos(q,t,v,f,.7)
         for o,tq in H_: o.hide_render=t<tq
-        h=.03*sn(t*1.6); mir(g,t,1.1,cab=(-2,0,10+8*sn(t*.7)),cej=(.5,-.5),bo=(.9,0,.06)); mir(a,t,.4,cab=(-2,-3,-12+6*sn(t*.7)),cej=(.5,-.5),bo=(.9,0,.06)); pie_=None
+        h=.03*sn(t*1.6); mir(g,t,1.1,cab=(-2,0,10+8*sn(t*.7)),cej=(.5,-.5),bo=(.9,0,.06)); mir(a,t,.4,cab=(-2,7,-12+6*sn(t*.7)),cej=(.5,-.5),bo=(.9,0,.06)); pie_=None
         for q,s_ in((g,1),(a,-1)): q.tor.rotation_euler=(R(2),0,R(2*cs(t*f*math.pi)))
         g.mano(1,(.14,-.37,.16),(1.1,.1,-.6)); a.mano(-1,(-.345,-.17,.335),(-.7,.5,-.7)); cola_(a,t); u=(t)/(D_); K.va(min(1,u),((.0,-5.2,4.4),(.0,.6,.35),30),((.0,-6.6,5.2),(.0,2.6,.75),30),(0,.6,.8),8,t=t,mano=.004)
     return an
