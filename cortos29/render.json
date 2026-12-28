@@ -1,27 +1,16 @@
 {
- "anteriores": [
-  52201176871
- ],
+ "anteriores": [],
  "proyectos": {
-  "tren": {
-   "tipo": "plano",
-   "fuente": "t",
-   "guion": "tomas_t.py",
+  "zap": {
+   "tipo": "3d",
+   "fuente": "z",
+   "guion": "tomas_z.py",
    "res": [
     1080,
     1920,
     8
-   ]
-  },
-  "ola": {
-   "tipo": "plano",
-   "fuente": "o",
-   "guion": "tomas_o.py",
-   "res": [
-    1080,
-    1920,
-    8
-   ]
+   ],
+   "trozo": 16
   }
  }
 }
