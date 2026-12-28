@@ -10,6 +10,8 @@ repetir la corrida NO las vuelve a pagar. Voces gratis (edge-tts).
 Escena: {"usar": "mesera-p2/11.jpg" | "nueva": "pasillo", "prompt": "...", "ref": ["mesera-p2/11.jpg"],
          "foco": [cx, cy, zoom]  (encuadre: centro en fracción de la imagen y cuánto acercar), "lineas": [["Quien", "texto"]]}
       "camara": "empuje|golpe|alejar|izquierda|derecha|subir|orbita" (movimiento con profundidad, pipeline/camara.py)
+      "tomas": [{"foco": [...], "camara": "...", "usar": "otra.jpg", "en": "palabra"}, ...] varios encuadres en la misma escena;
+      cada corte cae al empezar una palabra ("en" = la palabra, "en": "carta#2" = la segunda vez; sin "en" se reparten parejo).
 Opcional en el guion: "borrar": {"imagen": [[x0, y0, x1, y1], ...]} difumina letreros con letras; "tapar": {igual} rellena
 restos blancos dentro del rectángulo; "figuras": {igual} dónde hay personas (para dar profundidad al movimiento).
 """
@@ -124,6 +126,32 @@ def encuadrar(origen: Path, foco, destino: Path, borrar=(), tapar=()) -> Path:
     return destino
 
 
+def inicios_tomas(tomas, palabras, dur):
+    """Segundo en que empieza cada toma, siempre al inicio de una palabra."""
+    import re
+    lim = lambda x: re.sub(r"[^\wáéíóúñü]", "", x.lower())
+    ini = [0.0] + [None] * (len(tomas) - 1)
+    for j, t in enumerate(tomas):
+        if j and t.get("en"):
+            p, _, n = t["en"].partition("#"); veces = [a for a, _, x in palabras if lim(p) in [lim(y) for y in x.split()]]
+            if len(veces) < int(n or 1):
+                sys.exit(f"No encuentro la palabra {t['en']!r} en: {' '.join(x for *_, x in palabras)}")
+            ini[j] = max(veces[int(n or 1) - 1] - .04, 0)
+    j = 0
+    while j < len(ini):  # las que no tienen palabra se reparten parejo entre las que sí
+        if ini[j] is None:
+            k = next((k for k in range(j, len(ini)) if ini[k] is not None), len(ini)); a, b = ini[j - 1], ini[k] if k < len(ini) else dur
+            for m in range(j, k):
+                quiere = a + (b - a) * (m - j + 1) / (k - j + 1)
+                ini[m] = min([x for x, *_ in palabras if a + .5 < x < b - .5] or [quiere], key=lambda x: abs(x - quiere))
+            j = k
+        else:
+            j += 1
+    if ini != sorted(ini):
+        sys.exit(f"Tomas en desorden: {ini}")
+    return ini
+
+
 def fase_video(g: dict, cfg: dict, banco: Path, salida: Path):
     from pipeline import montaje, voz
     original = voz.narrar
@@ -141,25 +169,38 @@ def fase_video(g: dict, cfg: dict, banco: Path, salida: Path):
     cfg["cta"] = {**cfg.get("cta", {}), **g.get("cta", {})}
     t = salida / g["id"]; t.mkdir(parents=True, exist_ok=True)
     narr, vel = g.get("narrador", cfg["voz"]["nombre"]), g.get("velocidad", cfg["voz"]["velocidad"])
-    escenas = []
+    escenas, tiempos = [], []
     for i, e in enumerate(g["escenas"]):
         org, clave = ruta(banco, g["id"], e), e.get("usar") or e.get("nueva")
-        img = encuadrar(org, e.get("foco"), t / f"img{i:02d}.jpg", g.get("borrar", {}).get(clave), g.get("tapar", {}).get(clave))
         mp3 = t / f"voz{i:02d}.mp3"
         for q, _ in e["lineas"]:
             if q != "Narrador" and q not in g["voces"]:
                 sys.exit(f"Falta la voz de {q}")
         pal = voz.narrar_escena([{"quien": q, "texto": x} for q, x in e["lineas"]], g["voces"], narr, vel, mp3)
-        esc = {"imagen": img, "tipo": "imagen", "audio": mp3, "palabras": pal}
-        if e.get("camara"):  # las figuras vienen en fracción de la imagen original: se pasan al encuadre
-            W, H = Image.open(org).size; x, y, w, h = recorte(W, H, e.get("foco"))
+        def toma(clave, org, foco, nombre):
+            img = encuadrar(org, foco, t / nombre, g.get("borrar", {}).get(clave), g.get("tapar", {}).get(clave))
+            W, H = Image.open(org).size; x, y, w, h = recorte(W, H, foco)  # las figuras vienen en fracción de la imagen original
             figs = [[(a * W - x) / w, (b * H - y) / h, (c * W - x) / w, (d * H - y) / h] for a, b, c, d in g.get("figuras", {}).get(clave, [])]
-            esc["camara"], esc["figuras"] = e["camara"], [f for f in figs if f[2] > .08 and f[0] < .92 and f[3] > .1 and f[1] < .95]
+            return img, [f for f in figs if f[2] > .08 and f[0] < .92 and f[3] > .1 and f[1] < .95]
+        if e.get("tomas"):
+            ini = inicios_tomas(e["tomas"], pal, montaje.duracion(mp3) + .1); esc = {"audio": mp3, "palabras": pal, "tomas": []}
+            for j, to in enumerate(e["tomas"]):
+                c = to.get("usar") or clave
+                img, figs = toma(c, banco / c if to.get("usar") else org, to.get("foco"), f"img{i:02d}_{j:02d}.jpg")
+                esc["tomas"].append({"imagen": img, "figuras": figs, "camara": to.get("camara", "empuje"), "ini": ini[j]})
+            tiempos.append([round(b - a, 2) for a, b in zip(ini, ini[1:] + [montaje.duracion(mp3) + .1])])
+        else:
+            img, figs = toma(clave, org, e.get("foco"), f"img{i:02d}.jpg")
+            esc = {"imagen": img, "tipo": "imagen", "audio": mp3, "palabras": pal}
+            if e.get("camara"):
+                esc["camara"], esc["figuras"] = e["camara"], figs
         if e.get("avance"):
             esc["avance"] = e["avance"]
         escenas.append(esc)
     final = montaje.montar(t, escenas, cfg, RAIZ / "assets" / "musica", texto_inicio=g.get("texto_inicio", ""),
                            texto_final=g.get("texto_final", ""))
+    if tiempos:
+        print("▶ Segundos por toma:", tiempos)
     destino = salida / f"{g['id']}.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(final), "-c:v", "copy", "-af", "loudnorm=I=-15:TP=-1.5:LRA=11",
                     "-ar", "44100", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(destino)], check=True)

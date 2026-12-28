@@ -60,6 +60,28 @@ def segmento_camara(imagen: Path, audio: Path, destino: Path, cfg_video: dict, c
     return dur
 
 
+def segmento_tomas(tomas: list[dict], audio: Path, destino: Path, cfg_video: dict, idx: int) -> float:
+    """Una escena con varios encuadres. tomas: [{'imagen', 'camara', 'figuras', 'ini'}], 'ini' en segundos."""
+    from pipeline.camara import mover
+    fps, dur = cfg_video["fps"], duracion(audio) + 0.1
+    N = int(round(dur * fps)); cortes = [round(t["ini"] * fps) for t in tomas] + [N]; cortes[0] = 0
+    partes = []
+    for j, t in enumerate(tomas):
+        d = (cortes[j + 1] - cortes[j]) / fps
+        if d <= 0:
+            continue
+        p = destino.with_name(f"{destino.stem}_t{j:02d}.mp4")
+        mover(t["imagen"], p, d, fps, t["camara"], t.get("figuras"), idx * 20 + j, min(1, max(.45, d / 3.6)))
+        partes.append(p)
+    lista = destino.with_suffix(".tomas.txt")
+    lista.write_text("".join(f"file '{p.name}'\n" for p in partes))
+    _run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lista.name, "-i", str(audio.resolve()), "-filter_complex", "[1:a]apad,aresample=44100[a]",
+          "-map", "0:v", "-map", "[a]", "-t", f"{N / fps:.3f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ac", "2", destino.name], cwd=destino.parent)
+    for p in partes:
+        p.unlink()
+    return N / fps
+
+
 def segmento_video(clip: Path, audio: Path, destino: Path, cfg_video: dict) -> float:
     """Escena a partir de un clip (Veo o stock): recorta a vertical, lo ralentiza un poco si la voz
     dura más (hasta 1.6x) o lo repite si hace falta; quita el audio original del clip."""
@@ -142,6 +164,8 @@ def montar(trabajo: Path, escenas: list[dict], cfg: dict, carpeta_musica: Path,
         seg = trabajo / f"seg_{i:02d}.mp4"
         if e.get("tipo") == "video":
             dur = segmento_video(e["imagen"], e["audio"], seg, v)
+        elif e.get("tomas"):
+            dur = segmento_tomas(e["tomas"], e["audio"], seg, v, i)
         elif e.get("camara"):
             dur = segmento_camara(e["imagen"], e["audio"], seg, v, e["camara"], e.get("figuras"), i)
         else:

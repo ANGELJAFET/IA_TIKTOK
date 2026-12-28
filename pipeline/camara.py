@@ -51,11 +51,14 @@ def _suave(p):  # arranca y frena sin tirones
     return p * p * (3 - 2 * p)
 
 
-def mover(imagen: Path, destino: Path, dur: float, fps: int, camara: str = "empuje", figuras=None, semilla: int = 0):
+def mover(imagen: Path, destino: Path, dur: float, fps: int, camara: str = "empuje", figuras=None, semilla: int = 0, fuerza: float = 1):
     im = cv2.imread(str(imagen))
     if im.shape[:2] != (H, W):
         im = cv2.resize(im, (W, H), interpolation=cv2.INTER_LANCZOS4)
     z0, z1, x0, x1, y0, y1, prof = CAMARAS[camara]
+    if fuerza != 1:  # tomas cortas: menos recorrido, para que no maree
+        zm = min(z0, z1); z0, z1 = zm + (z0 - zm) * fuerza, zm + (z1 - zm) * fuerza
+        x0, x1, y0, y1, prof = (v * fuerza for v in (x0, x1, y0, y1, prof))
     # el mapa se calcula a un cuarto de tamaño (es suave) y se amplía: mucho más rápido e igual de fino
     q = 4; cerca = cv2.resize(mascara(im, figuras), (W // q, H // q), interpolation=cv2.INTER_AREA) - .5
     gy, gx = np.mgrid[0:H // q, 0:W // q].astype(np.float32); gx = (gx + .5) * q - .5 - W / 2; gy = (gy + .5) * q - .5 - H / 2
