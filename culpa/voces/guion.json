@@ -1,54 +1,10 @@
 {
  "modelos": [
-  "gemini-3.8-flash-tts"
+  "gemini-2.5-flash-preview-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-tts"
  ],
  "personajes": {
-  "mateo_e": {
-   "voz": "es-419-commercial-12",
-   "estilo": "excited, speaking rapidly, telling a friend a wild story",
-   "junta": "\n\n",
-   "lineas": [
-    [
-     "n01",
-     "¿Estás bien, mi amor?"
-    ],
-    [
-     "n02",
-     "Le doy la mano para salir, y… ¡ras! Otra vez."
-    ],
-    [
-     "n03",
-     "Le pongo sandía fría en el chichón."
-    ],
-    [
-     "n04",
-     "Pero… yo te pregunté si ya habías subido el vestido."
-    ],
-    [
-     "n05",
-     "Arrancamos otra vez. El vestido, arriba. Todo bien."
-    ]
-   ]
-  },
-  "nati_e": {
-   "voz": "Kore",
-   "estilo": "young Latin American woman, indignant, scolding her boyfriend, funny, loud and clear",
-   "junta": "\n\n",
-   "lineas": [
-    [
-     "c01",
-     "¡Tu culpa!"
-    ],
-    [
-     "c02",
-     "¡Pues me hubieras preguntado dos veces!"
-    ],
-    [
-     "c03",
-     "¡También tu culpa!"
-    ]
-   ]
-  },
   "nati_f": {
    "voz": "Kore",
    "estilo": "young Latin American woman, perfectly calm, smug and sweet, deadpan, to her boyfriend",
