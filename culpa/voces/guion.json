@@ -1,0 +1,132 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "personajes": {
+  "mateo": {
+   "voz": "es-419-commercial-12",
+   "estilo": "excited, speaking rapidly, telling a friend a wild story",
+   "lineas": [
+    [
+     "m00",
+     "Llevo dos cuadras hablándole a mi novia. Y mi novia… ya no viene."
+    ],
+    [
+     "m01",
+     "Soy Mateo, y esto es Mundo Raro."
+    ],
+    [
+     "m02",
+     "Aquí, la culpa pesa. De verdad."
+    ],
+    [
+     "m03",
+     "Íbamos a cenar. Y se le trabó el vestido en la moto."
+    ],
+    [
+     "m04",
+     "¡Ras! Nati cayó en un puesto de sandías."
+    ],
+    [
+     "m05",
+     "Se levantó con un chichón. Y con una cara…"
+    ],
+    [
+     "m06",
+     "Tres piedras. Y la moto ya no sube."
+    ],
+    [
+     "m07",
+     "Se va para atrás. ¡No frena! Y abajo… el mar."
+    ],
+    [
+     "m08",
+     "Entonces me acuerdo. Yo le pregunté: «¿Ya subiste el vestido?»"
+    ],
+    [
+     "m09",
+     "¡Fue tu culpa!"
+    ],
+    [
+     "m10",
+     "¡Tú no viste!"
+    ],
+    [
+     "m11",
+     "Y cada vez pesa más."
+    ],
+    [
+     "m12",
+     "Le veo el chichón. Y se me sale: «Perdón. Arranqué sin ver.»"
+    ],
+    [
+     "m13",
+     "Crac. A la mitad… ya no pesa."
+    ],
+    [
+     "m14",
+     "Y la moto se para. En la última tabla."
+    ],
+    [
+     "m15",
+     "Por fin, la cena. Y ella me dice, bajito:"
+    ],
+    [
+     "m16",
+     "Yo pensé que la traías tú."
+    ]
+   ],
+   "junta": "\n"
+  },
+  "nati_a": {
+   "voz": "Kore",
+   "estilo": "young Latin American woman, indignant, scolding her boyfriend, funny, loud and clear",
+   "lineas": [
+    [
+     "a00",
+     "¡Fue tu culpa!"
+    ],
+    [
+     "a01",
+     "¡Te dije que despacio!"
+    ],
+    [
+     "a02",
+     "¡Y era mi vestido nuevo!"
+    ],
+    [
+     "a03",
+     "¡Tú arrancaste!"
+    ],
+    [
+     "a04",
+     "¡Tú tampoco!"
+    ]
+   ],
+   "junta": "\n\n"
+  },
+  "nati_b": {
+   "voz": "Kore",
+   "estilo": "young Latin American woman, soft and natural, talking close to her boyfriend; first line distracted, last lines sweet and a little worried",
+   "lineas": [
+    [
+     "b00",
+     "Sí, sí."
+    ],
+    [
+     "b01",
+     "Perdón. Yo dije que sí… sin ver."
+    ],
+    [
+     "b02",
+     "Mi amor… ¿y mi cartera?"
+    ],
+    [
+     "b03",
+     "Yo pensé que la traías tú."
+    ]
+   ],
+   "junta": "\n\n"
+  }
+ }
+}
