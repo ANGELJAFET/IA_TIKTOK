@@ -1,0 +1,775 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Todos lloraron… menos ella",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "arqui-p4/05.jpg": [
+   [
+    0.2,
+    0.185,
+    0.36,
+    0.245
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "La caja vacía",
+ "titulo": "Hace un año enterramos a mi esposo. Solo yo sé que la caja iba vacía.",
+ "texto_final": "¿Guardabas el secreto? SÍ o NO",
+ "voces": {
+  "Min-seo": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Do-yun": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Visitante": [
+   "es-GT-AndresNeural",
+   "-6Hz"
+  ]
+ },
+ "figuras": {
+  "arqui-p6/11.jpg": [
+   [
+    0,
+    0.13,
+    0.6,
+    1
+   ],
+   [
+    0.58,
+    0.25,
+    1,
+    1
+   ]
+  ],
+  "arqui-p8/08.jpg": [
+   [
+    0.08,
+    0.3,
+    0.7,
+    0.75
+   ],
+   [
+    0.5,
+    0.25,
+    1,
+    0.72
+   ]
+  ],
+  "arqui-p8/10.jpg": [
+   [
+    0,
+    0.25,
+    0.42,
+    1
+   ],
+   [
+    0.35,
+    0.05,
+    1,
+    1
+   ]
+  ],
+  "arqui-p4/05.jpg": [
+   [
+    0.12,
+    0.32,
+    0.42,
+    0.72
+   ],
+   [
+    0.48,
+    0.32,
+    1,
+    1
+   ]
+  ],
+  "arqui-p2/12.jpg": [
+   [
+    0,
+    0.29,
+    0.6,
+    0.95
+   ],
+   [
+    0.45,
+    0.29,
+    1,
+    0.85
+   ]
+  ],
+  "arqui-p3/11.jpg": [
+   [
+    0,
+    0,
+    0.75,
+    1
+   ]
+  ],
+  "arqui-p1/11.jpg": [
+   [
+    0.1,
+    0.25,
+    0.85,
+    1
+   ]
+  ],
+  "arqui-p3/10.jpg": [
+   [
+    0.0,
+    0.32,
+    0.35,
+    0.75
+   ],
+   [
+    0.28,
+    0.37,
+    0.65,
+    0.85
+   ],
+   [
+    0.75,
+    0.25,
+    1,
+    0.65
+   ]
+  ],
+  "arqui-p8/11.jpg": [
+   [
+    0,
+    0,
+    0.65,
+    1
+   ],
+   [
+    0.76,
+    0.38,
+    0.98,
+    0.72
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "arqui-p6/11.jpg",
+   "lineas": [
+    [
+     "Min-seo",
+     "Hace un año enterramos a mi esposo. Solo yo sé… que la caja iba vacía."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.8,
+      0.423,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.41,
+      0.455,
+      2.2
+     ],
+     "camara": "izquierda",
+     "en": "enterramos",
+     "usar": "arqui-p8/08.jpg"
+    },
+    {
+     "foco": [
+      0.78,
+      0.41,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "solo"
+    },
+    {
+     "foco": [
+      0.5,
+      0.469,
+      1.1
+     ],
+     "camara": "alejar",
+     "en": "caja"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p8/08.jpg",
+   "lineas": [
+    [
+     "Min-seo",
+     "Do-yun tenía un taller. Pidió prestado para salvarlo. Y le debía a un hombre que no perdona."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.527,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.45,
+      0.74,
+      2
+     ],
+     "camara": "izquierda",
+     "en": "prestado"
+    },
+    {
+     "foco": [
+      0.68,
+      0.405,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "salvarlo"
+    },
+    {
+     "foco": [
+      0.17,
+      0.455,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "hombre",
+     "usar": "arqui-p1/11.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p8/10.jpg",
+   "lineas": [
+    [
+     "Do-yun",
+     "Si no pago el viernes, vienen por ti."
+    ],
+    [
+     "Min-seo",
+     "Entonces el viernes… te mueres."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.72,
+      0.33,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.7,
+      0.62,
+      2
+     ],
+     "camara": "golpe",
+     "en": "vienen"
+    },
+    {
+     "foco": [
+      0.24,
+      0.425,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "entonces"
+    },
+    {
+     "foco": [
+      0.72,
+      0.322,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "te"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p6/11.jpg",
+   "lineas": [
+    [
+     "Min-seo",
+     "Le di todos mis ahorros, y un nombre nuevo. Le dije: vete lejos, y no me escribas."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.595,
+      2.2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.31,
+      0.317,
+      2.1
+     ],
+     "camara": "derecha",
+     "en": "nombre"
+    },
+    {
+     "foco": [
+      0.78,
+      0.415,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "dije"
+    },
+    {
+     "foco": [
+      0.5,
+      0.5,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "no"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p4/05.jpg",
+   "lineas": [
+    [
+     "Do-yun",
+     "Esa tarde leí en el periódico la hora de mi propio entierro."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.557,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.62,
+      0.675,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "periódico"
+    },
+    {
+     "foco": [
+      0.85,
+      0.487,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "propio"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p2/12.jpg",
+   "lineas": [
+    [
+     "Min-seo",
+     "Mi suegra le lleva flores todos los domingos. Yo la acompaño. Y lloro con ella."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.72,
+      0.467,
+      1.8
+     ],
+     "camara": "izquierda"
+    },
+    {
+     "foco": [
+      0.88,
+      0.392,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "flores"
+    },
+    {
+     "foco": [
+      0.78,
+      0.412,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "acompaño",
+     "usar": "arqui-p6/11.jpg"
+    },
+    {
+     "foco": [
+      0.72,
+      0.452,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "lloro"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p3/11.jpg",
+   "lineas": [
+    [
+     "Min-seo",
+     "Hasta que anoche… alguien abrió la puerta de mi casa."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.42,
+      0.48,
+      1.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.93,
+      0.417,
+      2.1
+     ],
+     "camara": "izquierda",
+     "en": "alguien"
+    },
+    {
+     "foco": [
+      0.4,
+      0.443,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "puerta"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p2/12.jpg",
+   "lineas": [
+    [
+     "Do-yun",
+     "Soy yo. No aguanté más. Mira… ya junté todo el dinero."
+    ],
+    [
+     "Min-seo",
+     "¡Escóndelo debajo del piso!"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.43,
+      0.465,
+      2.2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.52,
+      1.2
+     ],
+     "camara": "derecha",
+     "en": "aguanté"
+    },
+    {
+     "foco": [
+      0.55,
+      0.86,
+      2
+     ],
+     "camara": "empuje",
+     "en": "junté"
+    },
+    {
+     "foco": [
+      0.72,
+      0.455,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "escóndelo"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p1/11.jpg",
+   "lineas": [
+    [
+     "Min-seo",
+     "Ya era tarde. Detrás de la ventana… había otro hombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.62,
+      0.46,
+      2.0
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.65,
+      0.88,
+      2
+     ],
+     "camara": "derecha",
+     "en": "detrás"
+    },
+    {
+     "foco": [
+      0.17,
+      0.455,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "había"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p3/10.jpg",
+   "lineas": [
+    [
+     "Visitante",
+     "Señora. Yo sé que su esposo está vivo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.87,
+      0.43,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.3,
+      0.507,
+      1.8
+     ],
+     "camara": "izquierda",
+     "en": "sé"
+    },
+    {
+     "foco": [
+      0.44,
+      0.5,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "está"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p8/11.jpg",
+   "lineas": [
+    [
+     "Visitante",
+     "Soy el hijo del que les prestó. Mi papá murió. Vengo a devolverles… lo que él les robó."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.85,
+      0.577,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.3,
+      0.48,
+      1.5
+     ],
+     "camara": "golpe",
+     "en": "papá"
+    },
+    {
+     "foco": [
+      0.44,
+      0.505,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "vengo",
+     "usar": "arqui-p3/10.jpg"
+    },
+    {
+     "foco": [
+      0.7,
+      0.62,
+      2
+     ],
+     "camara": "golpe",
+     "en": "lo",
+     "usar": "arqui-p8/10.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p8/10.jpg",
+   "lineas": [
+    [
+     "Do-yun",
+     "Está todo. Hasta los intereses."
+    ],
+    [
+     "Min-seo",
+     "¿Y ahora… cómo le decimos a tu mamá?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.627,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.72,
+      0.325,
+      2.2
+     ],
+     "camara": "derecha",
+     "en": "intereses"
+    },
+    {
+     "foco": [
+      0.24,
+      0.422,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "ahora"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p8/08.jpg",
+   "lineas": [
+    [
+     "Min-seo",
+     "El domingo, Do-yun le llevó las flores él mismo. Su mamá se desmayó. Y después… le pegó con el zapato."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.41,
+      0.457,
+      2.1
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.88,
+      0.392,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "flores",
+     "usar": "arqui-p2/12.jpg"
+    },
+    {
+     "foco": [
+      0.68,
+      0.405,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "mamá"
+    },
+    {
+     "foco": [
+      0.24,
+      0.425,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "desmayó",
+     "usar": "arqui-p8/10.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.527,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "después"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p6/11.jpg",
+   "lineas": [
+    [
+     "Min-seo",
+     "¿Tú le guardabas un secreto así a tu esposo? Comenta SÍ o NO, y sigue la página."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.78,
+      0.412,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.507,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    }
+   ]
+  }
+ ]
+}

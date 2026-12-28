@@ -1,0 +1,673 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "En su oficina dice que es soltero",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "arqui-p5/06.jpg": [
+   [
+    0.59,
+    0.44,
+    0.79,
+    0.478
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "En su oficina, mi esposo es soltero",
+ "titulo": "Hoy despidieron a mi esposo. La orden la firmé yo.",
+ "texto_final": "¿DESPEDIDO o PERDONADO?",
+ "voces": {
+  "Hana": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Tae-oh": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ],
+  "Compañera": [
+   "es-AR-ElenaNeural",
+   "+4Hz"
+  ]
+ },
+ "figuras": {
+  "arqui-p5/06.jpg": [
+   [
+    0,
+    0.2,
+    0.5,
+    1
+   ],
+   [
+    0.48,
+    0.14,
+    1,
+    1
+   ]
+  ],
+  "arqui-p2/09.jpg": [
+   [
+    0.05,
+    0.28,
+    0.8,
+    1
+   ],
+   [
+    0.62,
+    0.34,
+    0.96,
+    0.76
+   ]
+  ],
+  "arqui-p1/04.jpg": [
+   [
+    0.02,
+    0.22,
+    0.36,
+    1
+   ],
+   [
+    0.3,
+    0.22,
+    0.78,
+    1
+   ],
+   [
+    0.72,
+    0.24,
+    1,
+    1
+   ]
+  ],
+  "arqui-p6/07.jpg": [
+   [
+    0.4,
+    0.03,
+    0.95,
+    0.5
+   ],
+   [
+    0.3,
+    0.54,
+    0.9,
+    1
+   ]
+  ],
+  "arqui-p2/05.jpg": [
+   [
+    0.08,
+    0.28,
+    0.6,
+    0.75
+   ],
+   [
+    0.5,
+    0.44,
+    1,
+    1
+   ]
+  ],
+  "arqui-p4/09.jpg": [
+   [
+    0.05,
+    0.14,
+    1,
+    0.75
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "arqui-p5/06.jpg",
+   "lineas": [
+    [
+     "Hana",
+     "Hoy despidieron a mi esposo. Y la orden… la firmé yo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.333,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.24,
+      0.365,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "esposo"
+    },
+    {
+     "foco": [
+      0.68,
+      0.525,
+      2.2
+     ],
+     "camara": "izquierda",
+     "en": "orden"
+    },
+    {
+     "foco": [
+      0.7,
+      0.32,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "firmé"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p2/09.jpg",
+   "lineas": [
+    [
+     "Hana",
+     "En su oficina, todos creen que es soltero."
+    ],
+    [
+     "Compañera",
+     "Tae-oh, ¿cenamos hoy?"
+    ],
+    [
+     "Tae-oh",
+     "Claro. A mí nadie me espera en la casa."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.45,
+      0.507,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.42,
+      0.44,
+      2
+     ],
+     "camara": "empuje",
+     "en": "creen"
+    },
+    {
+     "foco": [
+      0.82,
+      0.442,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "tae-oh"
+    },
+    {
+     "foco": [
+      0.42,
+      0.432,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "claro"
+    },
+    {
+     "foco": [
+      0.7,
+      0.32,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "espera",
+     "usar": "arqui-p5/06.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p1/04.jpg",
+   "lineas": [
+    [
+     "Hana",
+     "El lunes llegó la nueva directora. Nadie sabía quién era. Nadie… menos él."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.363,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.352,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "nueva"
+    },
+    {
+     "foco": [
+      0.2,
+      0.325,
+      2.2
+     ],
+     "camara": "derecha",
+     "en": "nadie"
+    },
+    {
+     "foco": [
+      0.66,
+      0.63,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "menos",
+     "usar": "arqui-p6/07.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p6/07.jpg",
+   "lineas": [
+    [
+     "Tae-oh",
+     "¿Qué haces aquí?"
+    ],
+    [
+     "Hana",
+     "Trabajar, señor Tae-oh."
+    ],
+    [
+     "Tae-oh",
+     "Por favor… no digas que estamos casados."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.72,
+      0.17,
+      2.4
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.6,
+      0.25,
+      2.4
+     ],
+     "camara": "empuje",
+     "en": "trabajar"
+    },
+    {
+     "foco": [
+      0.62,
+      0.75,
+      2
+     ],
+     "camara": "izquierda",
+     "en": "favor"
+    },
+    {
+     "foco": [
+      0.43,
+      0.75,
+      2.4
+     ],
+     "camara": "empuje",
+     "en": "digas"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p6/07.jpg",
+   "lineas": [
+    [
+     "Hana",
+     "Y no dije nada. Ni cuando presentó, como suyo, el proyecto que yo escribí en la mesa de la cocina."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.43,
+      0.75,
+      2.4
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.42,
+      0.397,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "presentó",
+     "usar": "arqui-p2/05.jpg"
+    },
+    {
+     "foco": [
+      0.23,
+      0.23,
+      2.4
+     ],
+     "camara": "derecha",
+     "en": "proyecto"
+    },
+    {
+     "foco": [
+      0.5,
+      0.355,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "mesa",
+     "usar": "arqui-p1/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p2/05.jpg",
+   "lineas": [
+    [
+     "Tae-oh",
+     "Lo hice yo solo, jefe. En mi casa nadie me ayuda."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.42,
+      0.395,
+      2.2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.8,
+      0.557,
+      2.1
+     ],
+     "camara": "izquierda",
+     "en": "jefe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.55,
+      1.2
+     ],
+     "camara": "derecha",
+     "en": "nadie"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p5/06.jpg",
+   "lineas": [
+    [
+     "Hana",
+     "Entonces abrí su expediente. Y ahí estaba, con su letra: estado civil… soltero."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.68,
+      0.525,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.7,
+      0.327,
+      2.1
+     ],
+     "camara": "derecha",
+     "en": "ahí"
+    },
+    {
+     "foco": [
+      0.42,
+      0.435,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "soltero",
+     "usar": "arqui-p2/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p4/09.jpg",
+   "lineas": [
+    [
+     "Tae-oh",
+     "¿Despedido? ¿Por mentir en un papel?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.37,
+      2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.362,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "mentir"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p5/06.jpg",
+   "lineas": [
+    [
+     "Tae-oh",
+     "¡No me puedes hacer esto! ¡Eres mi esposa!"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.24,
+      0.37,
+      2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.24,
+      0.36,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "eres"
+    },
+    {
+     "foco": [
+      0.82,
+      0.442,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "esposa",
+     "usar": "arqui-p2/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p2/09.jpg",
+   "lineas": [
+    [
+     "Compañera",
+     "¿Tu… qué?"
+    ],
+    [
+     "Hana",
+     "Toda la oficina se quedó callada."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.82,
+      0.447,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.507,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "toda"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p1/04.jpg",
+   "lineas": [
+    [
+     "Hana",
+     "Lo gritó él solito. Yo nunca dije nada."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.85,
+      0.335,
+      2.2
+     ],
+     "camara": "izquierda"
+    },
+    {
+     "foco": [
+      0.5,
+      0.352,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "yo"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p5/06.jpg",
+   "lineas": [
+    [
+     "Hana",
+     "En su papel decía soltero. Yo solo lo ayudé… a que fuera verdad."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.24,
+      0.365,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.68,
+      0.525,
+      2.2
+     ],
+     "camara": "derecha",
+     "en": "solo"
+    },
+    {
+     "foco": [
+      0.7,
+      0.32,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "que"
+    }
+   ]
+  },
+  {
+   "usar": "arqui-p5/06.jpg",
+   "lineas": [
+    [
+     "Hana",
+     "¿Tú lo despedías, o lo perdonabas? Comenta DESPEDIDO o PERDONADO, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.325,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.24,
+      0.365,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "lo#2"
+    },
+    {
+     "foco": [
+      0.5,
+      0.509,
+      1.1
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.7,
+      0.322,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "sigue"
+    }
+   ]
+  }
+ ]
+}
