@@ -21,11 +21,11 @@ def pedir(modelo,texto,p):
     j=json.load(urllib.request.urlopen(r,timeout=170)); b=audio(j)
     if not b: raise RuntimeError("sin audio "+json.dumps(j)[:500])
     return b
-modelos=list(G["modelos"]); log={}
+modelos=list(G["modelos"]); log={}; GASTADO=set()
 for k in range(N):
     for n,p in G["personajes"].items():
         if G.get("solo") and n not in G["solo"]: continue
-        for modelo in list(modelos):
+        for modelo in [m for m in (p.get("modelos") or modelos) if m not in GASTADO]:
             try:
                 b=pedir(modelo,p.get("junta","\n\n").join(t for _,t in p["lineas"]),p); f=sal/f"{n}_g{k}.wav"
                 if b[:4]==b"RIFF": f.write_bytes(b)
@@ -35,7 +35,7 @@ for k in range(N):
             except urllib.error.HTTPError as e:
                 time.sleep(21)
                 m=e.read().decode(errors="replace"); print(n,modelo,e.code,m[:300],flush=True)
-                if e.code==429 and "per day" in m.lower() and modelo in modelos: modelos.remove(modelo)
+                if e.code==429 and "per" in m.lower() and "day" in m.lower(): GASTADO.add(modelo)
             except Exception as e: print(n,modelo,str(e)[:600],flush=True)
 json.dump(log,open(sal/"modelos.json","w"))
 print("FALTAN",[n for n in G["personajes"] if f"{n}_g0" not in log])
