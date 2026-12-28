@@ -30,3 +30,15 @@
 12:51:01 B08: 27 cuadros, 3.6 s cada uno, memoria 1477 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
 12:51:03 Van 8 de 11 tomas, 14 minutos
 12:51:15 B09: van 3 de 41, 3.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:52:28 B09: van 30 de 41, 2.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:52:57 B09: 41 cuadros, 2.7 s cada uno, memoria 1479 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:53:00 Van 9 de 11 tomas, 16 minutos
+12:53:11 B10: van 3 de 51, 2.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:54:16 B10: van 30 de 51, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:55:08 B10: 51 cuadros, 2.5 s cada uno, memoria 1467 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:55:12 Van 10 de 11 tomas, 18 minutos
+12:55:26 B11: van 3 de 100, 4.1 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:57:10 B11: van 30 de 100, 3.9 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:02:29 B11: 100 cuadros, 4.3 s cada uno, memoria 1491 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:02:36 Van 11 de 11 tomas, 26 minutos
+13:02:36 TERMINADO, 2 zip en para-enviar
