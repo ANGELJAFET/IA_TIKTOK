@@ -1,6 +1,6 @@
 {
  "modelos": [
-  "gemini-3.8-flash-tts"
+  "gemini-3.1-flash-tts-preview"
  ],
  "personajes": {
   "mateo_t": {
@@ -632,5 +632,14 @@
     ]
    ]
   }
- }
+ },
+ "solo": [
+  "abril_a",
+  "abril_b",
+  "el",
+  "lia_a",
+  "lia_b",
+  "berta",
+  "julian"
+ ]
 }
