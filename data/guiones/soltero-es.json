@@ -6,7 +6,8 @@
  "texto_inicio": "En su oficina dice que es soltero",
  "estilo": "",
  "cta": {
-  "mitad": "Comenta qué harías tú"
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
  },
  "video": {
   "duracion_minima": 63
@@ -500,19 +501,10 @@
     {
      "foco": [
       0.24,
-      0.37,
-      2
+      0.367,
+      2.1
      ],
      "camara": "golpe"
-    },
-    {
-     "foco": [
-      0.24,
-      0.36,
-      2.4
-     ],
-     "camara": "golpe",
-     "en": "eres"
     },
     {
      "foco": [
@@ -651,18 +643,18 @@
     },
     {
      "foco": [
-      0.5,
-      0.509,
-      1.1
+      0.24,
+      0.294,
+      1.9
      ],
-     "camara": "alejar",
+     "camara": "derecha",
      "en": "comenta"
     },
     {
      "foco": [
       0.7,
-      0.322,
-      2.3
+      0.256,
+      2.1
      ],
      "camara": "empuje",
      "en": "sigue"

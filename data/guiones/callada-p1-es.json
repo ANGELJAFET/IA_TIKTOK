@@ -6,7 +6,8 @@
  "texto_inicio": "Capítulo 1: Tres años callada",
  "estilo": "",
  "cta": {
-  "mitad": "Comenta qué harías tú"
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
  },
  "video": {
   "duracion_minima": 70
@@ -240,7 +241,7 @@
       2
      ],
      "camara": "derecha",
-     "en": "camina"
+     "en": "desde"
     },
     {
      "foco": [
@@ -638,7 +639,7 @@
       2
      ],
      "camara": "subir",
-     "en": "bajó"
+     "en": "del"
     },
     {
      "foco": [
@@ -680,21 +681,12 @@
     },
     {
      "foco": [
-      0.5,
-      0.24,
-      2.4
-     ],
-     "camara": "golpe",
-     "en": "esposo"
-    },
-    {
-     "foco": [
       0.45,
       0.67,
       2
      ],
      "camara": "empuje",
-     "en": "recibe",
+     "en": "esposo",
      "usar": "arqui-p5/11.jpg"
     }
    ]
@@ -887,7 +879,7 @@
       2.4
      ],
      "camara": "golpe",
-     "en": "tiene"
+     "en": "so-ra"
     },
     {
      "foco": [
@@ -896,7 +888,7 @@
       2.4
      ],
      "camara": "empuje",
-     "en": "abrigo"
+     "en": "tiene"
     }
    ]
   },
@@ -943,17 +935,17 @@
     {
      "foco": [
       0.48,
-      0.337,
-      2.1
+      0.26,
+      2
      ],
      "camara": "empuje",
      "en": "comenta"
     },
     {
      "foco": [
-      0.5,
-      0.509,
-      1.1
+      0.56,
+      0.34,
+      1.6
      ],
      "camara": "alejar",
      "en": "sigue"

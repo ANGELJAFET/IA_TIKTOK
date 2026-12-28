@@ -6,7 +6,8 @@
  "texto_inicio": "Todos lloraron… menos ella",
  "estilo": "",
  "cta": {
-  "mitad": "Comenta qué harías tú"
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
  },
  "video": {
   "duracion_minima": 63
@@ -186,7 +187,7 @@
       2.2
      ],
      "camara": "izquierda",
-     "en": "enterramos",
+     "en": "esposo",
      "usar": "arqui-p8/08.jpg"
     },
     {
@@ -715,21 +716,12 @@
     },
     {
      "foco": [
-      0.68,
-      0.405,
-      2.2
-     ],
-     "camara": "empuje",
-     "en": "mamá"
-    },
-    {
-     "foco": [
       0.24,
       0.425,
       2.2
      ],
      "camara": "golpe",
-     "en": "desmayó",
+     "en": "mamá",
      "usar": "arqui-p8/10.jpg"
     },
     {
@@ -755,16 +747,16 @@
     {
      "foco": [
       0.78,
-      0.412,
-      2.3
+      0.36,
+      2.2
      ],
      "camara": "empuje"
     },
     {
      "foco": [
-      0.5,
-      0.507,
-      1.12
+      0.54,
+      0.28,
+      1.4
      ],
      "camara": "alejar",
      "en": "comenta"
