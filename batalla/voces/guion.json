@@ -3,7 +3,7 @@
   "gemini-3.8-flash-tts"
  ],
  "personajes": {
-  "mateo_b": {
+  "mateo_d": {
    "voz": "es-419-commercial-12",
    "estilo": "excited, speaking rapidly, telling a friend a wild story",
    "junta": "\n",
@@ -13,32 +13,175 @@
      "Si parpadeo, esta ola nos cae encima."
     ],
     [
+     "o01",
+     "Soy Mateo, y esto es Mundo Raro."
+    ],
+    [
+     "o02",
+     "Aquí alguien siempre la está viendo. Hoy me toca a mí."
+    ],
+    [
+     "o03",
+     "Mi relevo no llega. Y viene un mosquito."
+    ],
+    [
+     "o04",
+     "No. No… ¡no!"
+    ],
+    [
      "o05",
      "¡PUM! Diez metros más cerca."
+    ],
+    [
+     "o06",
+     "Me cae sal en los ojos."
+    ],
+    [
+     "o07",
+     "Tengo que avisarles. Pero si me volteo… se cae."
     ],
     [
      "o08",
      "¡El espejo de la moto! Lo arranco. ¡Corro!"
     ],
     [
-     "m1",
-     "¡Hola, soy Mateo! ¡Y hoy pasaron cosas extrañas!"
+     "o09",
+     "La veo para atrás. ¡Funciona!"
     ],
     [
-     "m2",
-     "¡Estuve en la batalla de la que todos están hablando! ¡Yo era el de atrás!"
+     "m00",
+     "¡Hola, soy Mateo!"
     ],
     [
-     "m3",
-     "¡Miré morir a Koki! ¡El que maneja el multiverso desde un árbol!"
+     "m01",
+     "¡Y hoy pasaron cosas extrañas!"
     ],
     [
-     "m4",
-     "¡Llegó otro tipo! ¡Con una máscara toda rasguñada! ¡Y le sacó el corazón!"
+     "m02",
+     "¡Estuve en la batalla!"
     ],
     [
-     "m5",
-     "¡Y me fui a buscar a mi amigo! ¡El hombre hormiga! ¡Al mundo cuántico!"
+     "m03",
+     "¡De la que todos están hablando!"
+    ],
+    [
+     "m04",
+     "Yo era el de atrás."
+    ],
+    [
+     "m05",
+     "¡Miré morir a Koki!"
+    ],
+    [
+     "m06",
+     "El que maneja el multiverso desde un árbol."
+    ],
+    [
+     "m07",
+     "¡Llegó otro tipo!"
+    ],
+    [
+     "m08",
+     "Con una máscara toda rasguñada."
+    ],
+    [
+     "m09",
+     "¡Y le sacó el corazón!"
+    ],
+    [
+     "m10",
+     "¡Y me fui a buscar a mi amigo!"
+    ],
+    [
+     "m11",
+     "El hombre hormiga."
+    ],
+    [
+     "m12",
+     "¡Al mundo cuántico!"
+    ]
+   ]
+  },
+  "mateo_e": {
+   "voz": "es-419-commercial-12",
+   "estilo": "excited, speaking rapidly, telling a friend a wild story",
+   "junta": "\n",
+   "lineas": [
+    [
+     "o00",
+     "Si parpadeo, esta ola nos cae encima."
+    ],
+    [
+     "o01",
+     "Soy Mateo, y esto es Mundo Raro."
+    ],
+    [
+     "o02",
+     "Aquí alguien siempre la está viendo. Hoy me toca a mí."
+    ],
+    [
+     "o03",
+     "Mi relevo no llega. Y viene un mosquito."
+    ],
+    [
+     "o04",
+     "No. No… ¡no!"
+    ],
+    [
+     "o05",
+     "¡PUM! Diez metros más cerca."
+    ],
+    [
+     "o06",
+     "Me cae sal en los ojos."
+    ],
+    [
+     "o07",
+     "Tengo que avisarles. Pero si me volteo… se cae."
+    ],
+    [
+     "o08",
+     "¡El espejo de la moto! Lo arranco. ¡Corro!"
+    ],
+    [
+     "o09",
+     "La veo para atrás. ¡Funciona!"
+    ],
+    [
+     "m00",
+     "Hola, soy Mateo. ¡Y hoy pasaron cosas extrañas!"
+    ],
+    [
+     "m01",
+     "Estuve en la batalla. ¡De la que todos están hablando!"
+    ],
+    [
+     "m02",
+     "Yo era… el de atrás."
+    ],
+    [
+     "m03",
+     "Miré morir a Koki."
+    ],
+    [
+     "m04",
+     "¡El que maneja el multiverso! Desde un árbol."
+    ],
+    [
+     "m05",
+     "Llegó otro tipo. ¡Con una máscara toda rasguñada!"
+    ],
+    [
+     "m06",
+     "¡Y le sacó el corazón!"
+    ],
+    [
+     "m07",
+     "Y me fui a buscar a mi amigo. El hombre hormiga."
+    ],
+    [
+     "m08",
+     "¡Al mundo cuántico!"
     ]
    ]
   }
