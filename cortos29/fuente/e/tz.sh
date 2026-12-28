@@ -1,0 +1,1 @@
+for xy in "0 24" "14 28" "-14 28" "30 20" "-30 26" "0 36"; do for i in $@; do echo $xy $i; done; done | xargs -P 4 -L1 sh -c 'export TX=$0 TY=$1; NI=5 ../v/bin/python choques_p.py $2 2>&1 | grep "^CHOQUE" | sed "s/^/$0 $1 /" | cut -c1-330'

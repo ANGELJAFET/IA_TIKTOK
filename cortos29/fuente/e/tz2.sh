@@ -1,0 +1,1 @@
+for j in "$@"; do for xy in "24 28" "34 24" "34 34" "44 20" "20 36" "10 26"; do echo $xy $j; done; done | xargs -P 4 -L1 sh -c 'export TX=$0 TY=$1; export NI=5; a=$(../v/bin/python choques_p.py $2 2>&1 | grep "^CHOQUE"; ../v/bin/python choques_g.py $2 2>&1 | grep "^CHOQUE"); echo $0 $1 $a | cut -c1-420'

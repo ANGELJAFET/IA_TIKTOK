@@ -1,0 +1,25 @@
+# Lía barre el cielo sobre la plaza de Comayagua
+from pueblo import *
+W=int(sys.argv[2]); N=int(sys.argv[3])
+limpiar(); mundo('#cfe3f2',.62); pueblo()
+sol((-.55,.62,-.62),3.6,'#ffe3b8',5)
+L=(1.0,-1.3); H=zc(*L); escalera((L[0]+.15,L[1]-1.5,0),(L[0],L[1]+.38,H-.35),.62)
+g=lia(); g.root.location=(L[0]-.02,L[1]-.06,H-2.05); g.root.rotation_euler=(R(4),0,R(-30)); g.cab.rotation_euler=(R(-9),R(-10),R(10)); g.tor.rotation_euler=(R(-6),R(-8),0)
+g.pie(-1,(-.13,.05,0)); g.pie(1,(.13,.10,.30)); g.mira(-.5,.9); g.cejas(.6,-.2); g.boc(.9,.7,.07)
+E=escoba(); bpy.context.view_layer.update(); iv=g.tor.matrix_world.inverted(); fin=V((L[0]-1.08,L[1]-.50,zc(*L)-.05)); ag=V((L[0]-.58,L[1]-.58,H-1.25)); d=(fin-ag).normalized(); E.location=fin-d*.98; E.rotation_mode='QUATERNION'; E.rotation_quaternion=d.to_track_quat('Z','Y'); g.mano(1,iv@(fin-d*1.58)); g.mano(-1,iv@(fin-d*1.28),V((-1,-.2,-.6)))
+for s,t in g.trenzas: t.rotation_euler=(R(20),R(-10*s),0)
+do=Domingo(); do.root.location=(L[0]+.24,L[1]-.80,H-2.95); do.root.scale=(1.15,)*3; do.root.rotation_euler[2]=R(-20); do.cab.rotation_euler=(R(-22),0,R(-16)); do.mira(-.5,.9)
+bl('Tabla',(L[0]+.24,L[1]-.80,H-2.98),(.62,.4,.05),madera(),None,.02)
+for i,(x,y,z,e) in enumerate([(-3.3,1.4,.95,.75),(4.4,5.2,1.3,1.3),(.55,5.0,1.25,.9),(7.6,10,1.6,1.5),(2.6,13,1.4,1.4),(-1.7,13,1.5,1.3)]): nube((x,y,zc(x,y)-z),e,i+1)
+for x,y,c in((-1.15,.9,'#e8564c'),(-2.9,4.4,'#f2b63c'),(4.9,1.6,'#4aa39a'),(3.0,7.5,'#f2b63c'),(1.9,4.2,'#7a6bb5')): globo(x,y,c)
+ropa((-.25,5.0,zc(0,5)-1.35),(1.35,5.0,zc(0,5)-1.35))
+# polvo que cae y telaraña
+r=random.Random(5); po=mat('Polvo','#a8977c',1)
+for i in range(60): q=r.random(); esfera('Po',tuple(fin+V((r.gauss(0,.22),r.gauss(0,.16),-.05-q*q*1.3))),r.uniform(.005,.015),po,nu=8,nv=6)
+hi=mat('Seda','#ffffff',.6,em=.5); c0=fin+V((-.75,.25,.02))
+for k in range(7):
+    a=-.2+k*.5; tubo('S',[c0+V((0,0,-.12)),c0+V((.5*cs(a),.5*sn(a),.03))],.004,hi,nr=2,nu=5)
+for q in(.2,.45,.7,.95): tubo('S',[c0+V((.5*q*cs(-.2+k*.25),.5*q*sn(-.2+k*.25),-.12+.15*q-(.02 if k%2 else 0))) for k in range(13)],.0035,hi,nu=5)
+spot((L[0]-1.6,L[1]-2.6,H-3.4),(L[0]-.3,L[1]+.2,H),420,'#ffe2ba',60,.07)
+cam((-.35,-5.6,7.95),(.42,1.0,9.35),24,(L[0],L[1],H-1),4)
+listo(sys.argv[1],W,W*16//9,N,.1)

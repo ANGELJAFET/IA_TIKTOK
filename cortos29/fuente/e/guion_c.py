@@ -1,0 +1,126 @@
+"""Alguien se robó mi casa: tomas, voz y tiempos estimados. python guion_c.py -> guion.md y tiempos_estimados.json"""
+import re,json
+L,B,P,C='lia','berta','panadero','chente'
+# (parte) o (id, lugar, acción, [(quién,texto)], pausa después)
+G=[
+('AVANCE','calle, noche'),
+('H01','PRIMERA IMAGEN: Lía en su cama, en media calle, con los ojos apretados. La cobija le sube sola hasta la barbilla y una sombra enorme la cubre.',[(L,'Estoy fingiendo que duermo.')],.35),
+('H02','De cerca: abre un ojo, apenas, y lo cierra.',[(L,'Porque el que se roba las casas…')],.25),
+('H03','Detalle: algo, fuera de cuadro, remete la orilla de la cobija. Dos palmaditas.',[(L,'también me arropa.')],.55),
+('H04','Ancho: los vecinos dormidos en sus camas, en fila. Atrás queda una sola casa, y una sombra enorme se inclina sobre ella.',[(L,'Y esa es la última que nos queda.')],.5),
+('H05','La sombra tapa la luna. Todo negro. TÍTULO: Alguien se robó mi casa.',[],1.8),
+('LUNES','calle, día'),
+('A01','De día. Lía despierta en su cama y se estira.',[(L,'El lunes amanecí en mi cama.')],.2),
+('A02','La cámara se aleja: la cama está en media calle.',[(L,'En media calle.')],.55),
+('A03','El lote: solo queda la marca en la tierra y un poco de arena mojada.',[(L,'Mi casa ya no estaba.')],.35),
+('A04','Sus cosas en fila sobre el empedrado: ropero, mesa, repisa, silla, olla, maceta. La repisa pasa cerca de la cámara con su estrella, su martillo, su botón rojo y su cascarón dorado; nadie la explica.',[(L,'Mis cosas, sí. En fila. De la más grande a la más chica.')],.3),
+('A05','Al final de la fila, Domingo, tapado con una servilleta. A su lado, una lata oxidada. (PISTA: nadie habla de la lata)',[(L,'Hasta mi gallo estaba tapado. Con una servilleta.')],.4),
+('A06','Doña Berta, con la escoba, mira el lote y mira a Lía.',[(B,'¿Y su casa, niña?'),(L,'Eso mismo digo yo.')],.4),
+('A07','RECUERDO, luz dorada: el marco de una puerta. La mano del abuelo le hace una rayita a lápiz sobre la cabeza a una Lía más pequeña.',[(L,'La hizo mi abuelo. Y cada cumpleaños me medía en la puerta.')],.3),
+('A08','De cerca: seis rayitas. La última, más oscura.',[(L,'Ahora anda lejos, trabajando. Pero me dejó las rayitas.')],.5),
+('A09','Los zapatos rojos de Lía. Los dedos empujan la punta.',[(L,'Los zapatos también me los dio él. Me aprietan.')],.3),
+('A09b','Su cara, de cerca, muy seria.',[(L,'No me los quito. Quiero que me encuentre igual.')],.4),
+('A10','Lía, sola en el lote, parada donde iba la puerta.',[(L,'Yo quería mi casa de vuelta. Sobre todo, la puerta.')],.6),
+('CADA NOCHE, OTRA','calle, día y noche'),
+('B01','El panadero despierta en la calle, junto a su horno y sus panes en fila.',[(L,'El martes se llevaron la del panadero.')],.25),
+('B02','Don Chente en su bañera, con espuma hasta el cuello, en media calle.',[(L,'El miércoles, la de don Chente. Se estaba bañando.')],.15),
+('B03','Don Chente saluda con el cepillo.',[(C,'Buenas.')],.4),
+('B03b','Cinco lotes vacíos, uno tras otro, y los vecinos desayunando en la calle como si nada.',[(L,'El jueves, otra. El viernes, otra.')],.35),
+('B04','Noche. Lía de guardia, con una taza y los ojos muy abiertos.',[(L,'Yo hice guardia con café.')],.2),
+('B05','Amanece: Lía dormida de pie, envuelta en una cobija, con la taza en la mano.',[(L,'Amanecí arropada.')],.5),
+('B06','Lía riega harina en la calle.',[(L,'Regué harina para verle las huellas.')],.2),
+('B07','De cerca, con luz de la mañana: hileras de hoyitos que bajan hacia el mar.',[(L,'No eran pies. Eran puntitos.')],.5),
+('B08','Domingo le pone granos de maíz a la lata y se queda esperando.',[(L,'Domingo no ayudaba. Se había hecho amigo de una lata.')],.2),
+('B09','De cerca: un grano se mete solo a la lata. Domingo le cacarea contento.',[(L,'Le daba maíz. Y el maíz desaparecía.')],.5),
+('B10','Lía dibuja casas con tiza en el suelo, de la más chica a la más grande.',[(L,'Entonces hice la cuenta. La mía era la más chica.')],.15),
+('B11','La tiza dibuja una más grande, y otra.',[(L,'Y cada noche, una más grande.')],.3),
+('B12','Lía levanta la vista: al fondo queda una sola casa, la más grande, y doña Berta barriendo la entrada.',[(L,'Solo quedaba una.')],.6),
+('LA ÚLTIMA','frente a la casa de doña Berta, tarde y noche'),
+('C01','Los vecinos, en piyama, frente a doña Berta.',[(P,'¿Y por qué la suya sigue ahí?')],.3),
+('C02','Doña Berta deja de barrer. Se voltea despacio.',[(B,'Porque la mía la barro.')],.45),
+('C03','Lía baja la mirada.',[(L,'Todos la vimos feo. Yo también.')],.35),
+('C04','Doña Berta abre su puerta de par en par.',[(B,'Pues duerman aquí. A ver si me la robo yo sola.')],.35),
+('C05','De cerca: su manojo de llaves. Una es enorme. (SEMBRADO)',[(L,'¿Y esa llave?'),(B,'La del campanario. Cuarenta años tocando esa campana.')],.35),
+('C06','Atrás, el campanario, al final de la calle, junto al mar. Una campanada.',[],1.3),
+('C07','Noche. La única casa, con la ventana encendida y todas las cabezas acomodadas por tamaño.',[(L,'Esa noche dormimos todos en la misma casa.')],.3),
+('C08','Lía amarra una cuerda larga a una hilera de ollas.',[(L,'Menos yo. Yo amarré todas las ollas del pueblo.')],.25),
+('C09','La punta de la cuerda en su mano, debajo de la cobija. Cierra los ojos.',[(L,'Y me hice la dormida.')],.7),
+('LA MITAD','calle, noche'),
+('D01','Una cama sale por la puerta, deslizándose sola. El panadero ni se despierta.',[(L,'Algo nos sacó. Uno por uno. Con cuidado.')],.25),
+('D02','Las camas van quedando en fila, de la más grande a la más chica.',[(L,'Nos puso en fila.')],.3),
+('D03','La cobija le sube a Lía hasta la barbilla. La misma imagen del inicio.',[(L,'Y me arropó.')],.6),
+('D04','Lía abre los ojos y jala.',[(L,'¡Ladrón!')],.2),
+('D05','Las ollas caen por toda la calle. Se encienden los faroles.',[],1.3),
+('D06','LA IMAGEN GRANDE: la luz sube por unas patas, una pinza que todavía sostiene la cobija, y dos ojos allá arriba.',[(L,'Era un cangrejo. Más alto que las casas.')],.4),
+('D07','La cara del cangrejo, con los ojos enormes. Se encoge.',[(L,'Y el que se asustó… fue él.')],.4),
+('D08','La cámara sube: en la espalda trae una casita.',[(L,'En la espalda traía una casa.'),(L,'La mía.')],.45),
+('D09','La casita, ladeada, sobre el lote de Lía. Le faltaba un palmo para llegar al suelo.',[(L,'La venía a devolver.')],.35),
+('D10','Otra olla cae. El cangrejo brinca. La casa se resbala. Todo negro. (crac)',[],1.1),
+('D11','El marco de la puerta, partido en dos sobre las piedras.',[(L,'La puerta se partió. Justo en las rayitas.')],.6),
+('D12','Lía, de rodillas, junta los dos pedazos y no calzan.',[(L,'Él la cuidó toda la semana. Yo la quebré en un segundo.')],.9),
+('LA PLAYA','playa, noche de luna'),
+('E01','Los puntitos en la arena, y Lía caminando a la par con un farol. Atrás, doña Berta y Domingo.',[(L,'Lo seguí. Quería pedirle perdón.')],.4),
+('E02','LA OTRA IMAGEN GRANDE: todas las casas en la playa, en fila, de la más grande a la más chica, con la luna atrás.',[(L,'Ahí estaban todas. En fila. Y barridas.')],.3),
+('E03','Doña Berta pasa el dedo por una cornisa.',[(B,'Mejor que yo.')],.45),
+('E04','La cámara baja: enfrente hay otra fila. Un tubo, un tinaco, un barril, una olla. Debajo de cada uno, dos ojos.',[(L,'Y enfrente… otra fila.')],.4),
+('E05','Al final, la lata. Salen dos ojitos. Domingo se le acerca.',[(L,'La lata.')],.6),
+('E06','El grande, el primero de la fila, trata de meterse en un caracol rajado que le queda chico. No cabe.',[(L,'El primero no cabía en su concha.')],.4),
+('E07','Recuerdo rápido: se prueba una casa de sombrero. Se prueba otra en una pinza. Otra se le atora atrás.',[(L,'No se robaba las casas. Se las estaba probando.')],.3),
+('E08','El grande, con la casa más grande encima, como un gorrito. Mira al suelo.',[(L,'Y todas le quedaban chicas.')],.55),
+('E09','Vista desde arriba: la fila completa, por tamaño.',[(L,'Los cangrejos ermitaños crecen. Su casa, no.')],.2),
+('E10','La cámara recorre la fila del grande al chiquito.',[(L,'Por eso hacen fila. Cuando el primero se cambia… se cambian todos. En segundos.')],.3),
+('E11','La cámara vuelve al grande, que abraza su caracol viejo.',[(L,'Pero si el primero no suelta la suya, nadie se mueve.')],.5),
+('E12','Lía baja la vista a sus zapatos. (sin voz)',[],1.6),
+('E13','El cielo se aclara en el horizonte. La rajadura del caracol avanza.',[(L,'Y esa no iba a aguantar otro día de sol.')],.5),
+('LO QUE CUESTA','playa, antes de amanecer'),
+('F01','Lía mira hacia el pueblo: el campanario, alto, contra el cielo.',[(L,'Necesita una casa alta.')],.3),
+('F02','Doña Berta aprieta las llaves.',[(B,'No.')],.4),
+('F03','Las dos, de cerca.',[(L,'Doña Berta…'),(B,'El campanario, no.')],.4),
+('F04','El chiquito de la lata agarra una hoja de palmera y barre la arena delante de ella. Shh, shh.',[],2.0),
+('F05','A doña Berta se le ablanda la cara. Suelta la llave grande.',[(B,'Cuarenta años…'),(B,'Ya me dolía el brazo.')],.5),
+('F06','El grande, frente al portal del campanario, sin soltar su caracol.',[(L,'Pero él no soltaba la vieja. Yo sabía por qué.')],.5),
+('F07','Lía se sienta en la arena y se quita un zapato. Luego el otro.',[(L,'Me quité los zapatos que me dio mi abuelo.')],.5),
+('F08','Los zapatos en la arena, juntos. Los deditos de Lía, por fin, se mueven. (sin voz)',[],1.6),
+('F09','El grande mira los zapatos. Mira a Lía. Suelta el caracol.',[],2.0),
+('EL PUNTO MÁS ALTO','el campanario, amanecer'),
+('G01','Doña Berta voltea a todos de espaldas y le tapa los ojos a Domingo.',[(B,'¡No vean! ¡Que está desnudo!')],.4),
+('G02','La fila de vecinos, de espaldas. Atrás se oye que empujan. El campanario tiembla.',[(L,'Y se trabó.')],.6),
+('G03','El chiquito de la lata camina hasta el grande y lo empuja. Con una pinza. Con todo.',[(L,'Entonces el más chiquito… empujó.')],.5),
+('G04','¡Plop! Polvo. La campana suena sola: DONG. Dos ojos se asoman por el portal.',[],1.9),
+('G05','El del tubo, en el caracol. Tac.',[(L,'Y se cambiaron todos.')],.1),
+('G06','El del tinaco, en el tubo. Tac.',[],.7),
+('G07','El del barril, en el tinaco. Tac.',[],.7),
+('G08','El de la olla, en el barril. Tac.',[],.7),
+('G09','El chiquito, en la olla. Tac. Se ve orgulloso.',[(L,'En cinco segundos.')],.4),
+('G10','La lata, vacía, rueda y se detiene en las patas de Domingo.',[(L,'Y sobró una lata.')],.7),
+('FINAL','pueblo, día, atardecer y noche'),
+('I01','De mañana: los cangrejos suben por la calle, cada uno con una casa encima.',[(L,'Antes del desayuno, ya todos teníamos casa.')],.3),
+('I02','Los vecinos hacen fila, del más grande al más chico, y cada uno le pasa sus zapatos al que sigue.',[(L,'Y nosotros… también hicimos fila.')],.3),
+('I03','Una niña más pequeña, con los zapatos rojos. Da un brinco.',[(L,'Los míos le quedaron perfectos a Nina.')],.4),
+('I04','La puerta, remendada con dos tablitas. Doña Berta le hace a Lía una rayita nueva, más arriba. Atrás, la repisa, con una cosa más: un pedacito de caracol.',[(L,'Cuando mi abuelo vuelva, me va a encontrar más alta.'),(B,'No se pare de puntillas, tramposa.')],.4),
+('I05','En el portal del campanario, Lía le hace una rayita al cangrejo.',[(L,'Y a él lo mido yo. Cada cumpleaños.')],.4),
+('I06','Atardecer: el campanario camina despacio por la orilla del mar. Dong.',[(L,'Ahora la campana sale a pasear.')],.9),
+('I07','Domingo metido en la lata. Lía jala de la lata. Domingo no sale.',[(L,'Domingo no quiso devolver la lata.')],.5),
+('I08','Noche: todas las camas en la calle, los vecinos dormidos, y las casas vacías con la puerta abierta.',[(L,'Y una noche al año, dormimos en la calle.')],.2),
+('I09','La luna sobre la calle. A lo lejos, dong.',[(L,'Por si a alguien ya no le queda la suya.')],.5),
+('I10','LA PRIMERA IMAGEN, CAMBIADA: Lía en su cama, con los ojos cerrados. La cobija le sube sola hasta la barbilla. Ella sonríe.',[(L,'Estoy fingiendo que duermo.')],1.3),
+('I11','Domingo, dormido en su lata, con su servilleta. Texto: «Suscríbete, dale like y activa la campana». (dong)',[],4.2),
+]
+def dur(tx): return sum(.10+.052*len(re.sub(r'\W','',w)) for w in tx.split())+.10*tx.count('.')+.12*tx.count('…')
+def calcula(k=1.12):
+    t=0; R=[]
+    for q in G:
+        if len(q)==2: R.append(('PARTE',q[0],q[1],t)); continue
+        i,ac,V,p=q; d=.10+sum(dur(x)*k for _,x in V)+.24*max(0,len(V)-1)+p; d=max(d,1.3); d=round(d*24)/24; R.append((i,ac,V,t,d)); t+=d
+    return R,t
+f=lambda t:'%d:%02d'%(int(t+.5)//60,int(t+.5)%60)
+if __name__=='__main__':
+    R,T=calcula(); N={'berta':'Doña Berta','panadero':'Panadero','chente':'Don Chente'}; o=[]
+    PA=[(r,(R+[('PARTE','','',T)])[k+1:]) for k,r in enumerate(R) if r[0]=='PARTE']; n=0
+    for k,r in enumerate(R):
+        if r[0]=='PARTE': n+=1; fin=next((q[3] for q in R[k+1:] if q[0]=='PARTE'),T); o.append(f'\n## {n}. {r[1].capitalize()}: {r[2]} ({f(r[3])} a {f(fin)}, {round(100*r[3]/T)} a {round(100*fin/T)}%)'); continue
+        i,ac,V,t,d=r; v=' '.join(('' if q=='lia' else N[q]+': ')+f'«{x}»' for q,x in V); 
+        if 'Doña' in v or 'Panadero' in v or 'Chente:' in v: v=' '.join((('Lía: ' if q=='lia' and len(V)>1 and any(z!='lia' for z,_ in V) else '') if q=='lia' else N[q]+': ')+f'«{x}»' for q,x in V)
+        o.append(f'- **{i}** ({f(t)}) {ac} {v}')
+    W=sum(len(x.split()) for q in G if len(q)>2 for _,x in q[2]); to=[r for r in R if r[0]!='PARTE']; print(f(T),len(to),'tomas',W,'palabras')
+    m=[(b[3]-a[3],a[0]) for a,b in zip(to,to[1:]) ]; print('toma mas larga',max(m)); open('tomas.md','w').write('\n'.join(o)); json.dump(dict(dur=T,tomas=[(r[0],r[3],r[4]) for r in to]),open('tiempos_estimados.json','w'))
