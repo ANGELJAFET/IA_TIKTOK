@@ -13,6 +13,14 @@
   "duracion_minima": 70
  },
  "borrar": {
+  "arqui-p1/09.jpg": [
+   [
+    0.29,
+    0.655,
+    0.42,
+    0.69
+   ]
+  ],
   "arqui-p3/01.jpg": [
    [
     0,
@@ -51,7 +59,7 @@
   ]
  },
  "figuras": {
-  "arqui-p4/00.jpg": [
+  "arqui-p4/00b.jpg": [
    [
     0.03,
     0.24,
@@ -218,7 +226,7 @@
  },
  "escenas": [
   {
-   "usar": "arqui-p4/00.jpg",
+   "usar": "arqui-p4/00b.jpg",
    "lineas": [
     [
      "So-ra",
@@ -649,7 +657,7 @@
      ],
      "camara": "empuje",
      "en": "qué",
-     "usar": "arqui-p4/00.jpg"
+     "usar": "arqui-p4/00b.jpg"
     }
    ]
   },
@@ -930,7 +938,7 @@
      ],
      "camara": "empuje",
      "en": "miento",
-     "usar": "arqui-p4/00.jpg"
+     "usar": "arqui-p4/00b.jpg"
     },
     {
      "foco": [

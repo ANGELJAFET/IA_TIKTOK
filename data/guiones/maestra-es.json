@@ -125,7 +125,7 @@
     1
    ]
   ],
-  "arqui-p8/07.jpg": [
+  "arqui-p8/07b.jpg": [
    [
     0,
     0.2,
@@ -540,7 +540,7 @@
    ]
   },
   {
-   "usar": "arqui-p8/07.jpg",
+   "usar": "arqui-p8/07b.jpg",
    "lineas": [
     [
      "Da-on",
@@ -585,7 +585,7 @@
    ]
   },
   {
-   "usar": "arqui-p8/07.jpg",
+   "usar": "arqui-p8/07b.jpg",
    "lineas": [
     [
      "Eun-bi",

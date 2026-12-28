@@ -55,7 +55,7 @@
     1
    ]
   ],
-  "arqui-p2/09.jpg": [
+  "arqui-p2/09b.jpg": [
    [
     0.05,
     0.28,
@@ -69,7 +69,7 @@
     0.76
    ]
   ],
-  "arqui-p1/04.jpg": [
+  "arqui-p1/04b.jpg": [
    [
     0.02,
     0.22,
@@ -174,7 +174,7 @@
    ]
   },
   {
-   "usar": "arqui-p2/09.jpg",
+   "usar": "arqui-p2/09b.jpg",
    "lineas": [
     [
      "Hana",
@@ -238,7 +238,7 @@
    ]
   },
   {
-   "usar": "arqui-p1/04.jpg",
+   "usar": "arqui-p1/04b.jpg",
    "lineas": [
     [
      "Hana",
@@ -320,17 +320,17 @@
     },
     {
      "foco": [
-      0.62,
-      0.75,
-      2
+      0.68,
+      0.65,
+      2.4
      ],
      "camara": "izquierda",
      "en": "favor"
     },
     {
      "foco": [
-      0.43,
-      0.75,
+      0.57,
+      0.25,
       2.4
      ],
      "camara": "empuje",
@@ -349,11 +349,12 @@
    "tomas": [
     {
      "foco": [
-      0.43,
-      0.75,
-      2.4
+      0.5,
+      0.357,
+      2.1
      ],
-     "camara": "empuje"
+     "camara": "empuje",
+     "usar": "arqui-p1/04b.jpg"
     },
     {
      "foco": [
@@ -382,7 +383,7 @@
      ],
      "camara": "empuje",
      "en": "mesa",
-     "usar": "arqui-p1/04.jpg"
+     "usar": "arqui-p1/04b.jpg"
     }
    ]
   },
@@ -457,7 +458,7 @@
      ],
      "camara": "golpe",
      "en": "soltero",
-     "usar": "arqui-p2/09.jpg"
+     "usar": "arqui-p2/09b.jpg"
     }
    ]
   },
@@ -514,12 +515,12 @@
      ],
      "camara": "golpe",
      "en": "esposa",
-     "usar": "arqui-p2/09.jpg"
+     "usar": "arqui-p2/09b.jpg"
     }
    ]
   },
   {
-   "usar": "arqui-p2/09.jpg",
+   "usar": "arqui-p2/09b.jpg",
    "lineas": [
     [
      "Compañera",
@@ -551,7 +552,7 @@
    ]
   },
   {
-   "usar": "arqui-p1/04.jpg",
+   "usar": "arqui-p1/04b.jpg",
    "lineas": [
     [
      "Hana",
