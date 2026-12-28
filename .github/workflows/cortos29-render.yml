@@ -22,7 +22,7 @@ jobs:
       - name: lo ya dibujado
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          mkdir -p cuadros nuevos; for A in $(jq -r '.anteriores[]?' cortos29/render.json); do rm -rf p; gh run download $A -R $GITHUB_REPOSITORY -p 'c*' -D p; for d in p/*/; do cp -r $d. cuadros/; done; done
+          mkdir -p cuadros nuevos; for A in $(jq -r '.anteriores[]?' cortos29/render.json); do rm -rf p; gh run download $A -R $GITHUB_REPOSITORY -p 'c*' -D p || mkdir -p p; for d in p/*/; do cp -r $d. cuadros/ || true; done; done
           find cuadros -name '*.jpg' | wc -l; sleep 1; touch marca
       - run: |
           python cortos29/dibuja.py ${{ matrix.i }} 20 cuadros
@@ -42,9 +42,10 @@ jobs:
       - run: which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          mkdir cuadros out; for A in $(jq -r '.anteriores[]?' cortos29/render.json) ${{ github.run_id }}; do rm -rf p; gh run download $A -R $GITHUB_REPOSITORY -p 'c*' -D p; for d in p/*/; do cp -r $d. cuadros/; done; done
+          mkdir cuadros out; for A in $(jq -r '.anteriores[]?' cortos29/render.json) ${{ github.run_id }}; do rm -rf p; gh run download $A -R $GITHUB_REPOSITORY -p 'c*' -D p || mkdir -p p; for d in p/*/; do cp -r $d. cuadros/ || true; done; done
           for d in cuadros/*/; do T=$(basename $d)
-            find $d -name '[0-9][0-9][0-9][0-9].jpg' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt; sed "s#^#file '$PWD/#;s#\$#'#" l.txt > lista.txt
-            ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -frames:v $(wc -l < l.txt) -c:v libx264 -preset medium -crf 10 -pix_fmt yuv420p out/$T.mp4 </dev/null; done
+            find $d -name '[0-9][0-9][0-9][0-9].jpg' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt; rm -f pz_*; split -d -a 2 -l 240 l.txt pz_
+            for z in pz_*; do N=out/$T.mp4; [ $(ls pz_* | wc -l) -gt 1 ] && N=out/${T}__${z#pz_}.mp4; sed "s#^#file '$PWD/#;s#\$#'#" $z > lista.txt
+            ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -frames:v $(wc -l < $z) -c:v libx264 -preset medium -crf 12 -pix_fmt yuv420p $N </dev/null; done; done
           cat out/*.txt | wc -l; du -sh out; cd out && git init -q && git checkout -q -b cortos-29-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
           git add . && git commit -qm "Clips de los cortos" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cortos-29-clips
