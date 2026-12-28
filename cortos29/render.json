@@ -1,10 +1,10 @@
 {
  "anteriores": [],
  "proyectos": {
-  "zap": {
+  "eco": {
    "tipo": "3d",
-   "fuente": "z",
-   "guion": "tomas_z.py",
+   "fuente": "e",
+   "guion": "tomas_e.py",
    "res": [
     1080,
     1920,

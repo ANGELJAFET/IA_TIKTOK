@@ -8,9 +8,9 @@ def _(d):
     TARDE(3.2); K=Cam(); g=L_(-.62,-3.2,-8); o=Letras(['¡HOLA!'],.74,60); ga=voz('E01')[1][0]; bs=[tr for _,tr in g.trenzas]
     def an(t):
         y=lerp((0,9.5,0),(0,-6.2,0),ss(-.9,d+.5,t)).y; u=ss(ga-.15,ga+.25,t); mir(g,t,0,cab=(-6*u,6*sn(t*1.3)*(1-u),-6+30*u*(1-ss(ga+1.0,ga+1.5,t))),oj=(.5*u,.35*u),cej=(.9*u,-.3),bo=(.7,hb('E01',t),.06)); g.root.rotation_euler[2]=R(-8+12*u)
-        manos(g,(-.30,-.20,.02),lerp((.31,-.10,.03),(.34,-.30,.26),u)); o.pon(t,.92,y,1.72,1.,0,1.); w=math.exp(-((y+3.2)/1.4)**2)
+        manos(g,(-.30,-.20,.02),lerp((.31,-.10,.03),(.27,-.42,.20),u)); o.pon(t,.92,y,1.72,1.,0,1.); w=math.exp(-((y+3.2)/1.4)**2)
         K.va(t/d,((.20,-7.6,1.25),(.06,-2,1.38),27),((.16,-7.2,1.22),(.06,-2.6,1.32),27),(-.55,-3.4,1.1),4,t=t,mano=.006); an.w=w
-        for q,tr in g.trenzas: tr.rotation_euler=(R(-40*w+6*sn(t*17)*w+4*sn(t*2)),R(-q*4+(-22)*w+5*sn(t*19+q)*w),0)
+        for q,tr in g.trenzas: tr.rotation_euler=(R(-40*w+6*sn(t*17)*w+4*sn(t*2)),R(-q*12+(-22)*w+5*sn(t*19+q)*w),0)
     an.fijas=[g]; return an
 @toma('E02')
 def _(d):

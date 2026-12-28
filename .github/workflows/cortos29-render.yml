@@ -48,4 +48,4 @@ jobs:
             for z in pz_*; do N=out/$T.mp4; [ $(ls pz_* | wc -l) -gt 1 ] && N=out/${T}__${z#pz_}.mp4; sed "s#^#file '$PWD/#;s#\$#'#" $z > lista.txt
             ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -frames:v $(wc -l < $z) -c:v libx264 -preset medium -crf 12 -pix_fmt yuv420p $N </dev/null; done; done
           cat out/*.txt | wc -l; du -sh out; cd out && git init -q && git checkout -q -b cortos-29-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
-          git add . && git commit -qm "Clips de los cortos" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cortos-29-clips
+          git add . && git commit -qm "Clips de los cortos" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cortos-29-clips:cortos-29-clips-$(jq -r '.proyectos|keys[0]' ../cortos29/render.json)
