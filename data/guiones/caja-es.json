@@ -12,24 +12,7 @@
  "video": {
   "duracion_minima": 63
  },
- "borrar": {
-  "arqui-p8/08.jpg": [
-   [
-    0.47,
-    0.655,
-    0.66,
-    0.69
-   ]
-  ],
-  "arqui-p4/05.jpg": [
-   [
-    0.2,
-    0.185,
-    0.36,
-    0.245
-   ]
-  ]
- },
+ "borrar": {},
  "tapar": {},
  "serie": "La caja vacía",
  "titulo": "Hace un año enterramos a mi esposo. Solo yo sé que la caja iba vacía.",
@@ -49,130 +32,190 @@
   ]
  },
  "figuras": {
-  "arqui-p6/11.jpg": [
+  "ecos-p3/04.jpg": [
    [
-    0,
-    0.13,
-    0.6,
+    0.1,
+    0.14,
+    0.42,
     1
-   ],
-   [
-    0.58,
-    0.25,
-    1,
-    1
-   ]
-  ],
-  "arqui-p8/08.jpg": [
-   [
-    0.08,
-    0.3,
-    0.7,
-    0.75
    ],
    [
     0.5,
-    0.25,
+    0.44,
     1,
-    0.72
+    0.82
    ]
   ],
-  "arqui-p8/10.jpg": [
+  "ecos-p4/05.jpg": [
    [
-    0,
-    0.25,
-    0.42,
-    1
-   ],
-   [
-    0.35,
     0.05,
-    1,
-    1
-   ]
-  ],
-  "arqui-p4/05.jpg": [
-   [
-    0.12,
-    0.32,
-    0.42,
-    0.72
-   ],
-   [
     0.48,
-    0.32,
-    1,
-    1
-   ]
-  ],
-  "arqui-p2/12.jpg": [
-   [
-    0,
-    0.29,
-    0.6,
+    0.75,
     0.95
    ],
    [
-    0.45,
-    0.29,
+    0.55,
+    0.14,
     1,
-    0.85
-   ]
-  ],
-  "arqui-p3/11.jpg": [
-   [
-    0,
-    0,
-    0.75,
     1
    ]
   ],
-  "arqui-p1/11.jpg": [
+  "ecos-p3/03.jpg": [
    [
-    0.1,
-    0.25,
+    0,
+    0,
     0.85,
     1
    ]
   ],
-  "arqui-p3/10.jpg": [
+  "ecos-p8/02.jpg": [
    [
-    0.0,
-    0.32,
-    0.35,
-    0.75
+    0,
+    0.26,
+    0.6,
+    0.95
    ],
    [
-    0.28,
-    0.37,
-    0.65,
-    0.85
-   ],
-   [
-    0.75,
-    0.25,
+    0.52,
+    0.3,
     1,
-    0.65
+    0.8
    ]
   ],
-  "arqui-p8/11.jpg": [
+  "ecos-p6/02.jpg": [
    [
-    0,
-    0,
-    0.65,
+    0.2,
+    0.08,
+    1,
+    1
+   ]
+  ],
+  "ecos-p6/05.jpg": [
+   [
+    0.05,
+    0.26,
+    0.52,
     1
    ],
    [
-    0.76,
+    0.6,
+    0.25,
+    0.9,
+    0.78
+   ]
+  ],
+  "ecos-p5/02.jpg": [
+   [
+    0.2,
+    0.52,
+    0.95,
+    1
+   ]
+  ],
+  "ecos-p7/05.jpg": [
+   [
+    0.05,
+    0.27,
+    0.5,
+    1
+   ],
+   [
+    0.66,
+    0.29,
+    0.95,
+    0.95
+   ]
+  ],
+  "ecos-p1/02.jpg": [
+   [
+    0.05,
+    0.19,
+    1,
+    0.85
+   ]
+  ],
+  "ecos-p3/05.jpg": [
+   [
+    0,
+    0.24,
+    0.6,
+    1
+   ],
+   [
     0.38,
-    0.98,
-    0.72
+    0.32,
+    1,
+    1
+   ]
+  ],
+  "ecos-p5/03.jpg": [
+   [
+    0,
+    0.35,
+    0.75,
+    0.95
+   ],
+   [
+    0.55,
+    0.38,
+    1,
+    0.75
+   ]
+  ],
+  "ecos-p4/03.jpg": [
+   [
+    0,
+    0.14,
+    0.6,
+    1
+   ],
+   [
+    0.55,
+    0.31,
+    1,
+    1
+   ]
+  ],
+  "ecos-p5/05.jpg": [
+   [
+    0.0,
+    0.31,
+    0.72,
+    1
+   ],
+   [
+    0.68,
+    0.32,
+    1,
+    1
+   ]
+  ],
+  "ecos-p2/05.jpg": [
+   [
+    0.1,
+    0.25,
+    0.62,
+    1
+   ],
+   [
+    0.52,
+    0.36,
+    0.9,
+    1
+   ]
+  ],
+  "ecos-p5/04.jpg": [
+   [
+    0.26,
+    0.24,
+    0.78,
+    1
    ]
   ]
  },
  "escenas": [
   {
-   "usar": "arqui-p6/11.jpg",
+   "usar": "ecos-p3/03.jpg",
    "lineas": [
     [
      "Min-seo",
@@ -182,27 +225,27 @@
    "tomas": [
     {
      "foco": [
-      0.8,
-      0.423,
-      1.9
+      0.22,
+      0.351,
+      1.7
      ],
      "camara": "empuje"
     },
     {
      "foco": [
-      0.41,
-      0.455,
-      2.2
+      0.48,
+      0.447,
+      2.1
      ],
-     "camara": "izquierda",
-     "en": "esposo",
-     "usar": "arqui-p8/08.jpg"
+     "camara": "derecha",
+     "en": "enterramos",
+     "usar": "ecos-p1/02.jpg"
     },
     {
      "foco": [
-      0.78,
-      0.41,
-      2.4
+      0.2,
+      0.335,
+      2.2
      ],
      "camara": "golpe",
      "en": "solo"
@@ -210,16 +253,17 @@
     {
      "foco": [
       0.5,
-      0.469,
-      1.1
+      0.42,
+      1.12
      ],
-     "camara": "alejar",
-     "en": "caja"
+     "camara": "empuje",
+     "en": "caja",
+     "usar": "ecos-p6/05.jpg"
     }
    ]
   },
   {
-   "usar": "arqui-p8/08.jpg",
+   "usar": "ecos-p6/02.jpg",
    "lineas": [
     [
      "Min-seo",
@@ -230,43 +274,34 @@
     {
      "foco": [
       0.5,
-      0.527,
-      1.12
+      0.42,
+      1.15
      ],
      "camara": "derecha"
     },
     {
      "foco": [
-      0.45,
-      0.74,
-      2
+      0.55,
+      0.383,
+      1.9
      ],
-     "camara": "izquierda",
+     "camara": "empuje",
      "en": "prestado"
     },
     {
      "foco": [
-      0.68,
-      0.405,
-      2.2
-     ],
-     "camara": "empuje",
-     "en": "salvarlo"
-    },
-    {
-     "foco": [
-      0.17,
-      0.455,
+      0.74,
+      0.345,
       2.2
      ],
      "camara": "golpe",
      "en": "hombre",
-     "usar": "arqui-p1/11.jpg"
+     "usar": "ecos-p4/05.jpg"
     }
    ]
   },
   {
-   "usar": "arqui-p8/10.jpg",
+   "usar": "ecos-p3/05.jpg",
    "lineas": [
     [
      "Do-yun",
@@ -280,35 +315,35 @@
    "tomas": [
     {
      "foco": [
-      0.72,
-      0.33,
-      2
+      0.45,
+      0.505,
+      1.6
      ],
      "camara": "empuje"
     },
     {
      "foco": [
-      0.7,
-      0.62,
-      2
+      0.65,
+      0.557,
+      2.1
      ],
      "camara": "golpe",
      "en": "vienen"
     },
     {
      "foco": [
-      0.24,
-      0.425,
-      2.2
+      0.65,
+      0.552,
+      2.3
      ],
      "camara": "empuje",
      "en": "entonces"
     },
     {
      "foco": [
-      0.72,
-      0.322,
-      2.3
+      0.42,
+      0.475,
+      2.2
      ],
      "camara": "golpe",
      "en": "te"
@@ -316,7 +351,7 @@
    ]
   },
   {
-   "usar": "arqui-p6/11.jpg",
+   "usar": "ecos-p8/02.jpg",
    "lineas": [
     [
      "Min-seo",
@@ -326,16 +361,16 @@
    "tomas": [
     {
      "foco": [
-      0.5,
-      0.595,
-      2.2
+      0.55,
+      0.557,
+      2.1
      ],
      "camara": "golpe"
     },
     {
      "foco": [
-      0.31,
-      0.317,
+      0.33,
+      0.447,
       2.1
      ],
      "camara": "derecha",
@@ -343,8 +378,8 @@
     },
     {
      "foco": [
-      0.78,
-      0.415,
+      0.72,
+      0.485,
       2.2
      ],
      "camara": "empuje",
@@ -353,7 +388,7 @@
     {
      "foco": [
       0.5,
-      0.5,
+      0.42,
       1.2
      ],
      "camara": "alejar",
@@ -362,7 +397,7 @@
    ]
   },
   {
-   "usar": "arqui-p4/05.jpg",
+   "usar": "ecos-p5/04.jpg",
    "lineas": [
     [
      "Do-yun",
@@ -373,33 +408,33 @@
     {
      "foco": [
       0.5,
-      0.557,
-      1.12
+      0.42,
+      1.1
      ],
-     "camara": "derecha"
+     "camara": "subir"
     },
     {
      "foco": [
-      0.62,
-      0.675,
-      2.2
+      0.5,
+      0.373,
+      1.9
      ],
-     "camara": "golpe",
+     "camara": "empuje",
      "en": "periódico"
     },
     {
      "foco": [
-      0.85,
-      0.487,
-      2.1
+      0.5,
+      0.36,
+      2.4
      ],
-     "camara": "empuje",
+     "camara": "golpe",
      "en": "propio"
     }
    ]
   },
   {
-   "usar": "arqui-p2/12.jpg",
+   "usar": "ecos-p1/02.jpg",
    "lineas": [
     [
      "Min-seo",
@@ -409,44 +444,44 @@
    "tomas": [
     {
      "foco": [
-      0.72,
-      0.467,
-      1.8
+      0.5,
+      0.42,
+      1.15
      ],
-     "camara": "izquierda"
+     "camara": "derecha"
     },
     {
      "foco": [
-      0.88,
-      0.392,
-      2.3
+      0.3,
+      0.76,
+      2
      ],
-     "camara": "empuje",
+     "camara": "izquierda",
      "en": "flores"
     },
     {
      "foco": [
-      0.78,
-      0.412,
-      2.3
+      0.48,
+      0.447,
+      2.1
      ],
      "camara": "empuje",
-     "en": "acompaño",
-     "usar": "arqui-p6/11.jpg"
+     "en": "acompaño"
     },
     {
      "foco": [
-      0.72,
-      0.452,
-      2.3
+      0.575,
+      0.717,
+      2.1
      ],
      "camara": "golpe",
-     "en": "lloro"
+     "en": "lloro",
+     "usar": "ecos-p5/02.jpg"
     }
    ]
   },
   {
-   "usar": "arqui-p3/11.jpg",
+   "usar": "ecos-p6/05.jpg",
    "lineas": [
     [
      "Min-seo",
@@ -456,112 +491,113 @@
    "tomas": [
     {
      "foco": [
-      0.42,
-      0.48,
-      1.2
+      0.38,
+      0.447,
+      1.8
      ],
      "camara": "empuje"
     },
     {
      "foco": [
-      0.93,
-      0.417,
-      2.1
+      0.74,
+      0.4,
+      2
      ],
-     "camara": "izquierda",
+     "camara": "golpe",
      "en": "alguien"
     },
     {
      "foco": [
-      0.4,
-      0.443,
-      1.9
+      0.5,
+      0.42,
+      1.15
      ],
-     "camara": "golpe",
+     "camara": "alejar",
      "en": "puerta"
     }
    ]
   },
   {
-   "usar": "arqui-p2/12.jpg",
+   "usar": "ecos-p2/05.jpg",
    "lineas": [
     [
      "Do-yun",
-     "Soy yo. No aguanté más. Mira… ya junté todo el dinero."
+     "Soy yo. No aguanté más. Ya junté todo el dinero."
     ],
     [
      "Min-seo",
-     "¡Escóndelo debajo del piso!"
+     "¡Cierra la puerta! ¡Que nadie te vea!"
     ]
    ],
    "tomas": [
     {
      "foco": [
-      0.43,
-      0.465,
-      2.2
+      0.74,
+      0.392,
+      2.3
      ],
-     "camara": "golpe"
+     "camara": "golpe",
+     "usar": "ecos-p6/05.jpg"
     },
     {
      "foco": [
-      0.5,
-      0.52,
-      1.2
+      0.46,
+      0.43,
+      2
      ],
      "camara": "derecha",
      "en": "aguanté"
     },
     {
      "foco": [
-      0.55,
-      0.86,
-      2
-     ],
-     "camara": "empuje",
-     "en": "junté"
-    },
-    {
-     "foco": [
-      0.72,
-      0.455,
+      0.64,
+      0.495,
       2.2
      ],
      "camara": "golpe",
-     "en": "escóndelo"
+     "en": "cierra"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "nadie"
     }
    ]
   },
   {
-   "usar": "arqui-p1/11.jpg",
+   "usar": "ecos-p3/04.jpg",
    "lineas": [
     [
      "Min-seo",
-     "Ya era tarde. Detrás de la ventana… había otro hombre."
+     "Ya era tarde. Detrás de la puerta… había otro hombre."
     ]
    ],
    "tomas": [
     {
      "foco": [
-      0.62,
-      0.46,
-      2.0
+      0.75,
+      0.563,
+      1.9
      ],
      "camara": "empuje"
     },
     {
      "foco": [
-      0.65,
-      0.88,
-      2
+      0.5,
+      0.42,
+      1.15
      ],
      "camara": "derecha",
      "en": "detrás"
     },
     {
      "foco": [
-      0.17,
-      0.455,
+      0.23,
+      0.305,
       2.2
      ],
      "camara": "golpe",
@@ -570,7 +606,7 @@
    ]
   },
   {
-   "usar": "arqui-p3/10.jpg",
+   "usar": "ecos-p7/05.jpg",
    "lineas": [
     [
      "Visitante",
@@ -580,34 +616,35 @@
    "tomas": [
     {
      "foco": [
-      0.87,
-      0.43,
-      2
+      0.79,
+      0.427,
+      1.8
      ],
      "camara": "empuje"
     },
     {
      "foco": [
-      0.3,
-      0.507,
-      1.8
+      0.34,
+      0.427,
+      2.1
      ],
-     "camara": "izquierda",
+     "camara": "golpe",
      "en": "sé"
     },
     {
      "foco": [
-      0.44,
-      0.5,
-      2.4
+      0.78,
+      0.475,
+      2.2
      ],
-     "camara": "golpe",
-     "en": "está"
+     "camara": "empuje",
+     "en": "está",
+     "usar": "ecos-p5/05.jpg"
     }
    ]
   },
   {
-   "usar": "arqui-p8/11.jpg",
+   "usar": "ecos-p7/05.jpg",
    "lineas": [
     [
      "Visitante",
@@ -617,45 +654,44 @@
    "tomas": [
     {
      "foco": [
-      0.85,
-      0.577,
+      0.79,
+      0.417,
       2.1
      ],
      "camara": "empuje"
     },
     {
      "foco": [
-      0.3,
-      0.48,
-      1.5
+      0.5,
+      0.42,
+      1.15
      ],
-     "camara": "golpe",
+     "camara": "izquierda",
      "en": "papá"
     },
     {
      "foco": [
-      0.44,
-      0.505,
-      2.2
+      0.68,
+      0.467,
+      1.8
      ],
      "camara": "empuje",
      "en": "vengo",
-     "usar": "arqui-p3/10.jpg"
+     "usar": "ecos-p5/05.jpg"
     },
     {
      "foco": [
-      0.7,
-      0.62,
-      2
+      0.79,
+      0.412,
+      2.3
      ],
      "camara": "golpe",
-     "en": "lo",
-     "usar": "arqui-p8/10.jpg"
+     "en": "lo"
     }
    ]
   },
   {
-   "usar": "arqui-p8/10.jpg",
+   "usar": "ecos-p4/03.jpg",
    "lineas": [
     [
      "Do-yun",
@@ -669,16 +705,16 @@
    "tomas": [
     {
      "foco": [
-      0.7,
-      0.627,
+      0.4,
+      0.417,
       1.8
      ],
      "camara": "empuje"
     },
     {
      "foco": [
-      0.72,
-      0.325,
+      0.4,
+      0.405,
       2.2
      ],
      "camara": "derecha",
@@ -686,9 +722,9 @@
     },
     {
      "foco": [
-      0.24,
-      0.422,
-      2.3
+      0.72,
+      0.537,
+      2.1
      ],
      "camara": "golpe",
      "en": "ahora"
@@ -696,7 +732,7 @@
    ]
   },
   {
-   "usar": "arqui-p8/08.jpg",
+   "usar": "ecos-p5/03.jpg",
    "lineas": [
     [
      "Min-seo",
@@ -706,45 +742,43 @@
    "tomas": [
     {
      "foco": [
-      0.41,
-      0.457,
-      2.1
+      0.5,
+      0.42,
+      1.12
      ],
      "camara": "derecha"
     },
     {
      "foco": [
-      0.88,
-      0.392,
-      2.3
+      0.33,
+      0.487,
+      2.1
      ],
      "camara": "empuje",
-     "en": "flores",
-     "usar": "arqui-p2/12.jpg"
-    },
-    {
-     "foco": [
-      0.24,
-      0.425,
-      2.2
-     ],
-     "camara": "golpe",
-     "en": "mamá",
-     "usar": "arqui-p8/10.jpg"
+     "en": "mismo"
     },
     {
      "foco": [
       0.5,
-      0.527,
-      1.12
+      0.4,
+      1.35
      ],
      "camara": "alejar",
+     "en": "desmayó"
+    },
+    {
+     "foco": [
+      0.76,
+      0.517,
+      2.1
+     ],
+     "camara": "golpe",
      "en": "después"
     }
    ]
   },
   {
-   "usar": "arqui-p6/11.jpg",
+   "usar": "ecos-p8/02.jpg",
    "lineas": [
     [
      "Min-seo",
@@ -754,17 +788,17 @@
    "tomas": [
     {
      "foco": [
-      0.78,
-      0.36,
-      2.2
+      0.72,
+      0.42,
+      2.1
      ],
      "camara": "empuje"
     },
     {
      "foco": [
-      0.54,
-      0.28,
-      1.4
+      0.5,
+      0.38,
+      1.3
      ],
      "camara": "alejar",
      "en": "comenta"

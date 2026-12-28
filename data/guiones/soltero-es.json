@@ -13,12 +13,28 @@
   "duracion_minima": 63
  },
  "borrar": {
-  "arqui-p5/06.jpg": [
+  "repa-p5/03.jpg": [
    [
-    0.59,
-    0.44,
-    0.79,
-    0.478
+    0.4,
+    0.64,
+    0.585,
+    0.71
+   ]
+  ],
+  "repa-p6/03.jpg": [
+   [
+    0.52,
+    0.655,
+    0.68,
+    0.7
+   ]
+  ],
+  "repa-p2/01.jpg": [
+   [
+    0.36,
+    0.655,
+    0.45,
+    0.7
    ]
   ]
  },
@@ -41,94 +57,108 @@
   ]
  },
  "figuras": {
-  "arqui-p5/06.jpg": [
+  "repa-p2/02.jpg": [
    [
-    0,
+    0.0,
     0.2,
-    0.5,
+    0.52,
     1
    ],
    [
     0.48,
-    0.14,
+    0.31,
     1,
     1
    ]
   ],
-  "arqui-p2/09b.jpg": [
+  "repa-p5/03.jpg": [
    [
-    0.05,
-    0.28,
-    0.8,
+    0.04,
+    0.19,
+    0.6,
     1
    ],
    [
-    0.62,
-    0.34,
-    0.96,
-    0.76
+    0.6,
+    0.31,
+    1,
+    1
    ]
   ],
-  "arqui-p1/04b.jpg": [
+  "repa-p7/01.jpg": [
    [
-    0.02,
+    0.03,
+    0.24,
+    0.55,
+    1
+   ],
+   [
+    0.52,
+    0.3,
+    0.98,
+    1
+   ]
+  ],
+  "repa-p2/03.jpg": [
+   [
+    0.0,
+    0.32,
+    0.58,
+    0.9
+   ],
+   [
+    0.38,
+    0.4,
+    0.9,
+    0.85
+   ]
+  ],
+  "repa-p6/03.jpg": [
+   [
+    0.0,
+    0.39,
+    0.52,
+    0.87
+   ],
+   [
+    0.68,
+    0.03,
+    0.98,
+    0.84
+   ]
+  ],
+  "repa-p2/01.jpg": [
+   [
+    0.04,
+    0.3,
+    0.38,
+    1
+   ],
+   [
+    0.42,
+    0.27,
+    0.86,
+    0.97
+   ]
+  ],
+  "repa-p6/01.jpg": [
+   [
+    0.03,
     0.22,
     0.36,
     1
    ],
    [
-    0.3,
-    0.22,
-    0.78,
-    1
-   ],
-   [
-    0.72,
-    0.24,
-    1,
-    1
-   ]
-  ],
-  "arqui-p6/07.jpg": [
-   [
-    0.4,
-    0.03,
-    0.95,
-    0.5
-   ],
-   [
-    0.3,
-    0.54,
-    0.9,
-    1
-   ]
-  ],
-  "arqui-p2/05.jpg": [
-   [
-    0.08,
+    0.42,
     0.28,
-    0.6,
-    0.75
-   ],
-   [
-    0.5,
-    0.44,
     1,
     1
-   ]
-  ],
-  "arqui-p4/09.jpg": [
-   [
-    0.05,
-    0.14,
-    1,
-    0.75
    ]
   ]
  },
  "escenas": [
   {
-   "usar": "arqui-p5/06.jpg",
+   "usar": "repa-p2/01.jpg",
    "lineas": [
     [
      "Hana",
@@ -138,35 +168,35 @@
    "tomas": [
     {
      "foco": [
-      0.7,
-      0.333,
-      1.9
+      0.56,
+      0.46,
+      2
      ],
      "camara": "empuje"
     },
     {
      "foco": [
-      0.24,
-      0.365,
-      2.2
+      0.66,
+      0.412,
+      2.3
      ],
      "camara": "golpe",
      "en": "esposo"
     },
     {
      "foco": [
-      0.68,
-      0.525,
-      2.2
+      0.5,
+      0.42,
+      1.15
      ],
-     "camara": "izquierda",
+     "camara": "alejar",
      "en": "orden"
     },
     {
      "foco": [
-      0.7,
-      0.32,
-      2.4
+      0.2,
+      0.442,
+      2.3
      ],
      "camara": "golpe",
      "en": "firmé"
@@ -174,7 +204,7 @@
    ]
   },
   {
-   "usar": "arqui-p2/09b.jpg",
+   "usar": "repa-p2/03.jpg",
    "lineas": [
     [
      "Hana",
@@ -192,34 +222,34 @@
    "tomas": [
     {
      "foco": [
-      0.45,
-      0.507,
+      0.5,
+      0.42,
       1.12
      ],
      "camara": "derecha"
     },
     {
      "foco": [
-      0.42,
-      0.44,
-      2
+      0.68,
+      0.557,
+      2.1
      ],
      "camara": "empuje",
      "en": "creen"
     },
     {
      "foco": [
-      0.82,
-      0.442,
-      2.3
+      0.48,
+      0.455,
+      2.2
      ],
      "camara": "golpe",
      "en": "tae-oh"
     },
     {
      "foco": [
-      0.42,
-      0.432,
+      0.68,
+      0.552,
       2.3
      ],
      "camara": "empuje",
@@ -227,18 +257,18 @@
     },
     {
      "foco": [
-      0.7,
-      0.32,
-      2.4
+      0.68,
+      0.442,
+      2.3
      ],
      "camara": "golpe",
      "en": "espera",
-     "usar": "arqui-p5/06.jpg"
+     "usar": "repa-p2/02.jpg"
     }
    ]
   },
   {
-   "usar": "arqui-p1/04b.jpg",
+   "usar": "repa-p2/02.jpg",
    "lineas": [
     [
      "Hana",
@@ -249,43 +279,42 @@
     {
      "foco": [
       0.5,
-      0.363,
-      1.9
+      0.42,
+      1.15
      ],
      "camara": "empuje"
     },
     {
      "foco": [
-      0.5,
-      0.352,
-      2.3
+      0.68,
+      0.447,
+      2.1
      ],
      "camara": "golpe",
      "en": "nueva"
     },
     {
      "foco": [
-      0.2,
-      0.325,
-      2.2
+      0.68,
+      0.465,
+      1.6
      ],
-     "camara": "derecha",
+     "camara": "izquierda",
      "en": "nadie"
     },
     {
      "foco": [
-      0.66,
-      0.63,
-      2.4
+      0.33,
+      0.385,
+      2.2
      ],
      "camara": "golpe",
-     "en": "menos",
-     "usar": "arqui-p6/07.jpg"
+     "en": "menos"
     }
    ]
   },
   {
-   "usar": "arqui-p6/07.jpg",
+   "usar": "repa-p5/03.jpg",
    "lineas": [
     [
      "Tae-oh",
@@ -303,43 +332,43 @@
    "tomas": [
     {
      "foco": [
-      0.72,
-      0.17,
-      2.4
+      0.33,
+      0.357,
+      2.1
      ],
      "camara": "golpe"
     },
     {
      "foco": [
-      0.6,
-      0.25,
-      2.4
+      0.72,
+      0.457,
+      2.1
      ],
      "camara": "empuje",
      "en": "trabajar"
     },
     {
      "foco": [
-      0.68,
-      0.65,
-      2.4
+      0.33,
+      0.352,
+      2.3
      ],
-     "camara": "izquierda",
+     "camara": "derecha",
      "en": "favor"
     },
     {
      "foco": [
-      0.57,
-      0.25,
-      2.4
+      0.55,
+      0.36,
+      1.4
      ],
-     "camara": "empuje",
+     "camara": "alejar",
      "en": "digas"
     }
    ]
   },
   {
-   "usar": "arqui-p6/07.jpg",
+   "usar": "repa-p7/01.jpg",
    "lineas": [
     [
      "Hana",
@@ -349,56 +378,54 @@
    "tomas": [
     {
      "foco": [
-      0.5,
-      0.357,
-      2.1
+      0.68,
+      0.445,
+      2.2
      ],
      "camara": "empuje",
-     "usar": "arqui-p1/04b.jpg"
+     "usar": "repa-p2/02.jpg"
     },
     {
      "foco": [
-      0.42,
-      0.397,
-      2.1
+      0.31,
+      0.4,
+      2
      ],
      "camara": "golpe",
-     "en": "presentó",
-     "usar": "arqui-p2/05.jpg"
+     "en": "presentó"
     },
     {
      "foco": [
-      0.23,
-      0.23,
-      2.4
+      0.45,
+      0.561,
+      1.9
      ],
-     "camara": "derecha",
+     "camara": "izquierda",
      "en": "proyecto"
     },
     {
      "foco": [
-      0.5,
-      0.355,
+      0.72,
+      0.435,
       2.2
      ],
      "camara": "empuje",
-     "en": "mesa",
-     "usar": "arqui-p1/04b.jpg"
+     "en": "mesa"
     }
    ]
   },
   {
-   "usar": "arqui-p2/05.jpg",
+   "usar": "repa-p7/01.jpg",
    "lineas": [
     [
      "Tae-oh",
-     "Lo hice yo solo, jefe. En mi casa nadie me ayuda."
+     "Lo hice yo solo, directora. En mi casa nadie me ayuda."
     ]
    ],
    "tomas": [
     {
      "foco": [
-      0.42,
+      0.31,
       0.395,
       2.2
      ],
@@ -406,26 +433,26 @@
     },
     {
      "foco": [
-      0.8,
-      0.557,
-      2.1
+      0.72,
+      0.432,
+      2.3
      ],
-     "camara": "izquierda",
-     "en": "jefe"
+     "camara": "empuje",
+     "en": "directora"
     },
     {
      "foco": [
       0.5,
-      0.55,
-      1.2
+      0.36,
+      1.35
      ],
-     "camara": "derecha",
+     "camara": "alejar",
      "en": "nadie"
     }
    ]
   },
   {
-   "usar": "arqui-p5/06.jpg",
+   "usar": "repa-p6/01.jpg",
    "lineas": [
     [
      "Hana",
@@ -435,35 +462,34 @@
    "tomas": [
     {
      "foco": [
-      0.68,
-      0.525,
-      2.2
+      0.5,
+      0.42,
+      1.15
      ],
-     "camara": "empuje"
+     "camara": "derecha"
     },
     {
      "foco": [
-      0.7,
-      0.327,
-      2.1
+      0.71,
+      0.42,
+      2
      ],
-     "camara": "derecha",
+     "camara": "empuje",
      "en": "ahí"
     },
     {
      "foco": [
-      0.42,
-      0.435,
+      0.25,
+      0.375,
       2.2
      ],
      "camara": "golpe",
-     "en": "soltero",
-     "usar": "arqui-p2/09b.jpg"
+     "en": "soltero"
     }
    ]
   },
   {
-   "usar": "arqui-p4/09.jpg",
+   "usar": "repa-p5/03.jpg",
    "lineas": [
     [
      "Tae-oh",
@@ -473,17 +499,17 @@
    "tomas": [
     {
      "foco": [
-      0.5,
-      0.37,
-      2
+      0.33,
+      0.355,
+      2.2
      ],
      "camara": "golpe"
     },
     {
      "foco": [
-      0.5,
-      0.362,
-      2.3
+      0.72,
+      0.455,
+      2.2
      ],
      "camara": "empuje",
      "en": "mentir"
@@ -491,7 +517,7 @@
    ]
   },
   {
-   "usar": "arqui-p5/06.jpg",
+   "usar": "repa-p6/01.jpg",
    "lineas": [
     [
      "Tae-oh",
@@ -501,26 +527,25 @@
    "tomas": [
     {
      "foco": [
-      0.24,
-      0.367,
-      2.1
+      0.25,
+      0.38,
+      2
      ],
      "camara": "golpe"
     },
     {
      "foco": [
-      0.82,
-      0.442,
+      0.71,
+      0.412,
       2.3
      ],
      "camara": "golpe",
-     "en": "esposa",
-     "usar": "arqui-p2/09b.jpg"
+     "en": "esposa"
     }
    ]
   },
   {
-   "usar": "arqui-p2/09b.jpg",
+   "usar": "repa-p6/03.jpg",
    "lineas": [
     [
      "Compañera",
@@ -534,25 +559,25 @@
    "tomas": [
     {
      "foco": [
-      0.82,
-      0.447,
-      2.1
+      0.2,
+      0.25,
+      2.4
      ],
-     "camara": "empuje"
+     "camara": "golpe"
     },
     {
      "foco": [
-      0.5,
-      0.507,
-      1.12
+      0.55,
+      0.22,
+      2.3
      ],
-     "camara": "alejar",
+     "camara": "derecha",
      "en": "toda"
     }
    ]
   },
   {
-   "usar": "arqui-p1/04b.jpg",
+   "usar": "repa-p2/01.jpg",
    "lineas": [
     [
      "Hana",
@@ -562,17 +587,17 @@
    "tomas": [
     {
      "foco": [
-      0.85,
-      0.335,
-      2.2
+      0.56,
+      0.457,
+      2.1
      ],
-     "camara": "izquierda"
+     "camara": "empuje"
     },
     {
      "foco": [
-      0.5,
-      0.352,
-      2.3
+      0.2,
+      0.447,
+      2.1
      ],
      "camara": "empuje",
      "en": "yo"
@@ -580,7 +605,7 @@
    ]
   },
   {
-   "usar": "arqui-p5/06.jpg",
+   "usar": "repa-p2/01.jpg",
    "lineas": [
     [
      "Hana",
@@ -590,25 +615,26 @@
    "tomas": [
     {
      "foco": [
-      0.24,
-      0.365,
+      0.25,
+      0.375,
       2.2
      ],
-     "camara": "empuje"
+     "camara": "empuje",
+     "usar": "repa-p6/01.jpg"
     },
     {
      "foco": [
-      0.68,
-      0.525,
-      2.2
+      0.6,
+      0.431,
+      1.7
      ],
-     "camara": "derecha",
+     "camara": "golpe",
      "en": "solo"
     },
     {
      "foco": [
-      0.7,
-      0.32,
+      0.2,
+      0.44,
       2.4
      ],
      "camara": "golpe",
@@ -617,7 +643,7 @@
    ]
   },
   {
-   "usar": "arqui-p5/06.jpg",
+   "usar": "repa-p5/03.jpg",
    "lineas": [
     [
      "Hana",
@@ -627,38 +653,40 @@
    "tomas": [
     {
      "foco": [
-      0.7,
-      0.325,
-      2.2
+      0.72,
+      0.46,
+      2
      ],
      "camara": "empuje"
     },
     {
      "foco": [
-      0.24,
-      0.365,
-      2.2
+      0.33,
+      0.357,
+      2.1
      ],
      "camara": "golpe",
      "en": "lo#2"
     },
     {
      "foco": [
-      0.24,
-      0.294,
-      1.9
+      0.68,
+      0.365,
+      2
      ],
      "camara": "derecha",
-     "en": "comenta"
+     "en": "comenta",
+     "usar": "repa-p2/02.jpg"
     },
     {
      "foco": [
-      0.7,
-      0.256,
-      2.1
+      0.2,
+      0.375,
+      2
      ],
      "camara": "empuje",
-     "en": "sigue"
+     "en": "sigue",
+     "usar": "repa-p2/01.jpg"
     }
    ]
   }
