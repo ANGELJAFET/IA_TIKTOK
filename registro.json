@@ -1,0 +1,38 @@
+{
+ "lia_a": {
+  "segundos": 44.58,
+  "tokens": 1311,
+  "gasto_usd": 0.0101
+ },
+ "lia_b": {
+  "segundos": 55.65,
+  "tokens": 1573,
+  "gasto_usd": 0.0126
+ },
+ "abril_a": {
+  "segundos": 56.05,
+  "tokens": 1619,
+  "gasto_usd": 0.0127
+ },
+ "abril_b": {
+  "segundos": 46.64,
+  "tokens": 1331,
+  "gasto_usd": 0.0106
+ },
+ "berta": {
+  "segundos": 10.16,
+  "tokens": 280,
+  "gasto_usd": 0.0023
+ },
+ "julian": {
+  "segundos": 2.93,
+  "tokens": 80,
+  "gasto_usd": 0.0007
+ },
+ "el": {
+  "segundos": 8.23,
+  "tokens": 222,
+  "gasto_usd": 0.0019
+ },
+ "total_usd": 0.0509
+}
