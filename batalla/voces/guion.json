@@ -3,7 +3,7 @@
   "gemini-3.8-flash-tts"
  ],
  "personajes": {
-  "mateo_a": {
+  "mateo_b": {
    "voz": "es-419-commercial-12",
    "estilo": "excited, speaking rapidly, telling a friend a wild story",
    "junta": "\n",
@@ -22,23 +22,23 @@
     ],
     [
      "m1",
-     "¡Hola, soy Mateo, y hoy pasaron cosas extrañas!"
+     "¡Hola, soy Mateo! ¡Y hoy pasaron cosas extrañas!"
     ],
     [
      "m2",
-     "¡Estuve en la batalla de la que todos están hablando! Yo era el de atrás."
+     "¡Estuve en la batalla de la que todos están hablando! ¡Yo era el de atrás!"
     ],
     [
      "m3",
-     "¡Miré morir a Koki, el que maneja el multiverso desde un árbol!"
+     "¡Miré morir a Koki! ¡El que maneja el multiverso desde un árbol!"
     ],
     [
      "m4",
-     "¡Llegó otro tipo, con una máscara toda rasguñada, y le sacó el corazón!"
+     "¡Llegó otro tipo! ¡Con una máscara toda rasguñada! ¡Y le sacó el corazón!"
     ],
     [
      "m5",
-     "¡Y me fui a buscar a mi amigo, el hombre hormiga, al mundo cuántico!"
+     "¡Y me fui a buscar a mi amigo! ¡El hombre hormiga! ¡Al mundo cuántico!"
     ]
    ]
   }
