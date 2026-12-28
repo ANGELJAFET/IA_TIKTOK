@@ -1,0 +1,17 @@
+12:36:46 Empieza: Mateo en la batalla, 11 tomas, 523 cuadros, 1080x1920, 24 muestras. Tarjeta (MB usados, total): [0, 4096]
+12:36:59 B01: van 3 de 72, 2.2 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:37:48 B01: van 30 de 72, 1.8 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:38:57 B01: 72 cuadros, 1.7 s cada uno, memoria 1467 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:39:02 Van 1 de 11 tomas, 2 minutos
+12:39:11 B02: van 3 de 59, 2.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:40:02 B02: van 30 de 59, 1.9 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:40:54 B02: 59 cuadros, 1.9 s cada uno, memoria 1477 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:40:58 Van 2 de 11 tomas, 4 minutos
+12:41:07 B03: van 3 de 31, 2.1 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:41:53 B03: van 30 de 31, 1.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:41:55 B03: 31 cuadros, 1.7 s cada uno, memoria 1475 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:41:57 Van 3 de 11 tomas, 5 minutos
+12:42:10 B04: van 3 de 35, 3.6 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:43:28 B04: van 30 de 35, 2.9 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:43:43 B04: 35 cuadros, 2.9 s cada uno, memoria 1477 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:43:45 Van 4 de 11 tomas, 7 minutos
