@@ -3,69 +3,22 @@
   "gemini-3.8-flash-tts"
  ],
  "personajes": {
-  "mateo_c": {
+  "mateo_d": {
    "voz": "es-419-commercial-12",
    "estilo": "excited, speaking rapidly, telling a friend a wild story",
    "junta": "\n\n",
    "lineas": [
     [
-     "m20",
-     "¡Tu vestido!"
+     "m30",
+     "Nos subimos a la moto. Y seguimos."
     ],
     [
-     "m21",
-     "¡Tu labial!"
+     "m31",
+     "Solté el manubrio, para pelear con las dos manos."
     ],
     [
-     "m22",
-     "¡Tu mamá!"
-    ],
-    [
-     "m23",
-     "Ahí pesó el doble."
-    ],
-    [
-     "m24",
-     "Y se acabó el muelle."
-    ],
-    [
-     "m25",
-     "Yo salí en la llanta. Ella, en media sandía. Y seguimos."
-    ],
-    [
-     "m26",
-     "¡Tu culpa!"
-    ]
-   ]
-  },
-  "nati_c": {
-   "voz": "Kore",
-   "estilo": "young Latin American woman, indignant, scolding her boyfriend, funny, loud and clear",
-   "junta": "\n\n",
-   "lineas": [
-    [
-     "a05",
-     "¡Tu moto!"
-    ],
-    [
-     "a06",
-     "¡Tus frenos!"
-    ],
-    [
-     "a07",
-     "¡Tu peinado!"
-    ],
-    [
-     "a08",
-     "¿¡Mi mamá!?"
-    ],
-    [
-     "a09",
-     "¿Y mi cartera?"
-    ],
-    [
-     "a10",
-     "¡Tu culpa!"
+     "m32",
+     "Nadie iba viendo la calle."
     ]
    ]
   }
