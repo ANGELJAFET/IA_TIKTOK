@@ -66,3 +66,27 @@
 13:30:07 C18: 26 cuadros, 2.2 s cada uno, memoria 1483 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
 13:30:09 Van 18 de 24 tomas, 26 minutos
 13:30:18 C19: van 3 de 32, 2.4 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:31:13 C19: van 30 de 32, 2.1 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:31:17 C19: 32 cuadros, 2.1 s cada uno, memoria 1485 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:31:20 Van 19 de 24 tomas, 27 minutos
+13:31:30 C20: van 3 de 32, 2.6 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:32:29 C20: van 30 de 32, 2.2 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:32:33 C20: 32 cuadros, 2.2 s cada uno, memoria 1487 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:32:36 Van 20 de 24 tomas, 28 minutos
+13:32:47 C21: van 3 de 67, 2.8 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:33:49 C21: van 30 de 67, 2.4 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:35:11 C21: 67 cuadros, 2.3 s cada uno, memoria 1483 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:35:16 Van 21 de 24 tomas, 31 minutos
+13:35:26 C22: van 3 de 33, 2.8 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:36:26 C22: van 30 de 33, 2.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:36:32 C22: 33 cuadros, 2.3 s cada uno, memoria 1485 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:36:35 Van 22 de 24 tomas, 32 minutos
+13:36:44 C23: van 3 de 90, 2.2 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:37:32 C23: van 30 de 90, 1.8 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:39:16 C23: 90 cuadros, 1.8 s cada uno, memoria 1481 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:39:22 Van 23 de 24 tomas, 35 minutos
+13:39:33 C24: van 3 de 121, 2.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:40:32 C24: van 30 de 121, 2.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:43:49 C24: 121 cuadros, 2.2 s cada uno, memoria 1485 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+13:43:57 Van 24 de 24 tomas, 40 minutos
+13:43:57 TERMINADO, 2 zip en para-enviar
