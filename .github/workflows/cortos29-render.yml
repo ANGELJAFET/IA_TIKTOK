@@ -1,0 +1,50 @@
+name: Cortos 29 - render
+# Solo en la rama cortos-29 y solo cuando se sube cortos29/render.json. Gratis (repo público).
+on:
+  push:
+    branches: [cortos-29]
+    paths: ["cortos29/render.json"]
+permissions: {contents: write, actions: read}
+concurrency: {group: cortos29-render, cancel-in-progress: false}
+jobs:
+  cuadros:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix: {i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: cortos29/requisitos.txt}
+      - run: sudo apt-get update -q >/dev/null; sudo apt-get install -y -q libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 >/dev/null; pip install -q -r cortos29/requisitos.txt
+      - name: lo ya dibujado
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          mkdir -p cuadros nuevos; for A in $(jq -r '.anteriores[]?' cortos29/render.json); do rm -rf p; gh run download $A -R $GITHUB_REPOSITORY -p 'c*' -D p; for d in p/*/; do cp -r $d. cuadros/; done; done
+          find cuadros -name '*.jpg' | wc -l; sleep 1; touch marca
+      - run: |
+          python cortos29/dibuja.py ${{ matrix.i }} 20 cuadros
+      - name: solo lo nuevo
+        if: always()
+        run: |
+          cd cuadros; find . -name '[0-9]*.jpg' ! -name '*part*' -newer ../marca -print0 | xargs -0 -r cp --parents -t ../nuevos; find ../nuevos -name '*.jpg' | wc -l
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "c${{ matrix.i }}", path: nuevos, retention-days: 5, compression-level: 0}
+  unir:
+    needs: cuadros
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          mkdir cuadros out; for A in $(jq -r '.anteriores[]?' cortos29/render.json) ${{ github.run_id }}; do rm -rf p; gh run download $A -R $GITHUB_REPOSITORY -p 'c*' -D p; for d in p/*/; do cp -r $d. cuadros/; done; done
+          for d in cuadros/*/; do T=$(basename $d)
+            find $d -name '[0-9][0-9][0-9][0-9].jpg' | sort > l.txt; sed 's#.*/##' l.txt > out/$T.txt; sed "s#^#file '$PWD/#;s#\$#'#" l.txt > lista.txt
+            ffmpeg -v error -y -r 24 -f concat -safe 0 -i lista.txt -frames:v $(wc -l < l.txt) -c:v libx264 -preset medium -crf 10 -pix_fmt yuv420p out/$T.mp4 </dev/null; done
+          cat out/*.txt | wc -l; du -sh out; cd out && git init -q && git checkout -q -b cortos-29-clips && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Clips de los cortos" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cortos-29-clips

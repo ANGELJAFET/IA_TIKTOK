@@ -1,0 +1,3 @@
+{"anteriores": [], "proyectos": {
+ "tren": {"tipo": "plano", "fuente": "t", "guion": "tomas_t.py", "res": [1080,1920,8]},
+ "ola": {"tipo": "plano", "fuente": "o", "guion": "tomas_o.py", "res": [1080,1920,8]}}}
