@@ -1,0 +1,18 @@
+09:47:23 Empieza: Se le trabó el vestido, 16 tomas, 1013 cuadros, 1080x1920, 8 muestras. Tarjeta (MB usados, total): [0, 4096]
+09:47:35 C01: van 3 de 69, 2.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+09:48:34 C01: van 30 de 69, 2.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+09:49:54 C01: 69 cuadros, 2.1 s cada uno, memoria 1479 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+09:50:00 Van 1 de 16 tomas, 3 minutos
+09:50:09 C02: van 3 de 54, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+09:51:04 C02: van 30 de 54, 2.1 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+09:51:52 C02: 54 cuadros, 2.0 s cada uno, memoria 1481 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+09:51:56 Van 2 de 16 tomas, 5 minutos
+09:52:05 C03: van 3 de 71, 2.4 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+09:53:02 C03: van 30 de 71, 2.1 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+09:54:23 C03: 71 cuadros, 2.0 s cada uno, memoria 1485 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+09:54:28 Van 3 de 16 tomas, 7 minutos
+09:54:37 C04: van 3 de 80, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+09:55:35 C04: van 30 de 80, 2.2 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+09:57:32 C04: 80 cuadros, 2.3 s cada uno, memoria 1483 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+09:57:37 Van 4 de 16 tomas, 10 minutos
+09:57:48 C05: van 3 de 52, 2.8 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
