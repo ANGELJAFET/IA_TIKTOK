@@ -1,0 +1,636 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "personajes": {
+  "mateo_t": {
+   "voz": "es-419-commercial-12",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "+0Hz",
+    "+15%"
+   ],
+   "estilo": "excited, speaking rapidly, telling a friend a wild story",
+   "lineas": [
+    [
+     "t00",
+     "Hay un tipo afuera del tren, gritándome que salte. Y soy yo."
+    ],
+    [
+     "t01",
+     "Soy Mateo, y esto es Mundo Raro."
+    ],
+    [
+     "t02",
+     "Aquí, el tren siempre pasa dos veces."
+    ],
+    [
+     "t03",
+     "Él trae lodo y un solo zapato. Yo, los dos. Así que me siento."
+    ],
+    [
+     "t04",
+     "Se va la luz. Corro a la cabina. Nadie maneja."
+    ],
+    [
+     "t05",
+     "Y adelante… no hay puente."
+    ],
+    [
+     "t06",
+     "¡La puerta! Se me cierra en el pie."
+    ],
+    [
+     "t07",
+     "Jalo. ¡Jalo! Se queda con mi zapato."
+    ],
+    [
+     "t08",
+     "Me miro el pie. Ah… Ya soy él."
+    ],
+    [
+     "t09",
+     "¡Salto!"
+    ],
+    [
+     "t10",
+     "Lodo. En toda la cara."
+    ],
+    [
+     "t11",
+     "El tren cae al vacío. Silencio."
+    ],
+    [
+     "t12",
+     "Y oigo… otro tren."
+    ],
+    [
+     "t13",
+     "En la ventana voy yo. Limpiecito."
+    ],
+    [
+     "t14",
+     "«¡SALTA!»"
+    ],
+    [
+     "t15",
+     "Y el muy terco… se sienta."
+    ]
+   ],
+   "junta": "\n"
+  },
+  "mateo_o": {
+   "voz": "es-419-commercial-12",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "+0Hz",
+    "+15%"
+   ],
+   "estilo": "excited, speaking rapidly, telling a friend a wild story",
+   "lineas": [
+    [
+     "o00",
+     "Si parpadeo, esta ola nos cae encima."
+    ],
+    [
+     "o01",
+     "Soy Mateo, y esto es Mundo Raro."
+    ],
+    [
+     "o02",
+     "Aquí alguien siempre la está viendo. Hoy me toca a mí."
+    ],
+    [
+     "o03",
+     "Mi relevo no llega. Y viene un mosquito."
+    ],
+    [
+     "o04",
+     "No. No… ¡no!"
+    ],
+    [
+     "o05",
+     "¡PUM! Diez metros más cerca."
+    ],
+    [
+     "o06",
+     "Me cae sal en los ojos."
+    ],
+    [
+     "o07",
+     "Tengo que avisarles. Pero si me volteo… se cae."
+    ],
+    [
+     "o08",
+     "¡El espejo de la moto! Lo arranco. ¡Corro!"
+    ],
+    [
+     "o09",
+     "La veo para atrás. ¡Funciona!"
+    ],
+    [
+     "o10",
+     "Hasta que se empaña."
+    ],
+    [
+     "o11",
+     "¡PUM! Ya la tengo encima."
+    ],
+    [
+     "o12",
+     "No aguanto más. Le pongo el espejo de frente. Y cierro los ojos."
+    ],
+    [
+     "o13",
+     "Uno… dos… tres."
+    ],
+    [
+     "o14",
+     "No se movió. Se está viendo ella."
+    ],
+    [
+     "o15",
+     "Cuarenta años de turnos… y era vanidosa."
+    ],
+    [
+     "o16",
+     "Y llega mi relevo: «¿Me perdí de algo?»"
+    ]
+   ],
+   "junta": "\n"
+  },
+  "lia_a": {
+   "voz": "Leda",
+   "edge": [
+    "es-HN-KarlaNeural",
+    "+12Hz",
+    "+6%"
+   ],
+   "estilo": "voz de una niña centroamericana de doce años, curiosa, lista y dulce, español latinoamericano neutro; le cuenta un secreto a un amigo, cercana al micrófono, dicción muy clara, ritmo ágil; nada de tono de locutora; humor seco e intriga; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "E01.0",
+     "El año pasado grité «¡hola!»."
+    ],
+    [
+     "E01.1",
+     "Y me acaba de contestar."
+    ],
+    [
+     "E02.0",
+     "Soy Lía, y esto es Mundo Raro."
+    ],
+    [
+     "E03.0",
+     "En mi calle, el eco tarda un año en volver."
+    ],
+    [
+     "E04.0",
+     "Hoy todos celebramos un gol."
+    ],
+    [
+     "E04.1",
+     "Del año pasado."
+    ],
+    [
+     "E05.0",
+     "Y don Chente se enteró de quién se comió su queque."
+    ],
+    [
+     "E06.0",
+     "Por eso aquí nadie hace bulla."
+    ],
+    [
+     "E07.0",
+     "Menos doña Berta."
+    ],
+    [
+     "E08.0",
+     "Cada veintinueve de diciembre, a las cinco, hace un escándalo con su olla."
+    ],
+    [
+     "E09.0",
+     "Raro."
+    ],
+    [
+     "E09.1",
+     "Porque nunca le vi la cuchara."
+    ],
+    [
+     "E10.0",
+     "Este año, el panadero le escondió las ollas."
+    ],
+    [
+     "E10.1",
+     "Todas."
+    ],
+    [
+     "E11.0",
+     "Ella no se enojó."
+    ],
+    [
+     "E11.1",
+     "Se sentó a ver el reloj."
+    ],
+    [
+     "E12.0",
+     "Le dije: «¿Quiere que se las busque?»"
+    ],
+    [
+     "E14.0",
+     "En la cocina solo quedaba una tapita."
+    ],
+    [
+     "E14.1",
+     "Con treinta golpes, todos en el mismo lado."
+    ],
+    [
+     "E15.0",
+     "Y dieron las cinco."
+    ]
+   ]
+  },
+  "lia_b": {
+   "voz": "Leda",
+   "edge": [
+    "es-HN-KarlaNeural",
+    "+12Hz",
+    "+6%"
+   ],
+   "estilo": "voz de una niña centroamericana de doce años, curiosa, lista y dulce, español latinoamericano neutro; le cuenta un secreto a un amigo, cercana al micrófono, dicción muy clara, ritmo ágil; nada de tono de locutora; primero con ternura, bajito; luego con prisa; «¡Las ollas!» es un grito fuerte y largo; al final contenta; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "E17.0",
+     "Doña Berta cerró los ojos."
+    ],
+    [
+     "E18.0",
+     "Era don Julián."
+    ],
+    [
+     "E18.1",
+     "Hace treinta años que no vuelve."
+    ],
+    [
+     "E19.0",
+     "Entonces entendí."
+    ],
+    [
+     "E19.1",
+     "Ella nunca le pegó a la olla."
+    ],
+    [
+     "E20.0",
+     "Le pegaba la voz."
+    ],
+    [
+     "E20.1",
+     "Y rebotaba."
+    ],
+    [
+     "E20.2",
+     "Un año más."
+    ],
+    [
+     "E21.0",
+     "Si nadie la para, se pierde."
+    ],
+    [
+     "E22.0",
+     "Corrí con la tapita."
+    ],
+    [
+     "E22.1",
+     "Pero era muy chiquita."
+    ],
+    [
+     "E23.0",
+     "Así que hice lo que nadie hace."
+    ],
+    [
+     "E23.1",
+     "Grité."
+    ],
+    [
+     "E24.0",
+     "¡Las ollas!"
+    ],
+    [
+     "E25.0",
+     "Y salieron todos."
+    ],
+    [
+     "E25.1",
+     "Con sartenes."
+    ],
+    [
+     "E25.2",
+     "Con baldes."
+    ],
+    [
+     "E25.3",
+     "Don Chente, con la bañera."
+    ],
+    [
+     "E27.2",
+     "se fue diciendo."
+    ],
+    [
+     "E29.0",
+     "Ahora lo esperamos entre todos."
+    ],
+    [
+     "E30.0",
+     "Eso sí: justo en el rebote…"
+    ],
+    [
+     "E30.1",
+     "cantó mi gallo."
+    ],
+    [
+     "E31.0",
+     "Así que el otro año, don Julián va a decir:"
+    ],
+    [
+     "E31.1",
+     "«¡Berta! ¡Ya viquiriquí!»"
+    ]
+   ]
+  },
+  "berta": {
+   "voz": "Gacrux",
+   "edge": [
+    "es-MX-DaliaNeural",
+    "-10Hz",
+    "-8%"
+   ],
+   "estilo": "abuela centroamericana de setenta años, voz cálida y cansada, tierna, muy de cerca, despacio; «Ya te oí, viejo» casi se le quiebra la voz, con una sonrisa; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "E13.0",
+     "Déjelo, mi niña."
+    ],
+    [
+     "E13.1",
+     "Ya me cansan los brazos."
+    ],
+    [
+     "E28.0",
+     "Ya te oí, viejo."
+    ],
+    [
+     "E28.1",
+     "Ya te oí."
+    ]
+   ]
+  },
+  "julian": {
+   "voz": "Algenib",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "-12Hz",
+    "-5%"
+   ],
+   "estilo": "hombre mayor centroamericano, cálido y alegre, que llega a su casa y llama a su esposa desde la calle, en voz alta; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "E16.0",
+     "¡Berta!"
+    ],
+    [
+     "E16.1",
+     "¡Ya vine!"
+    ]
+   ]
+  },
+  "abril_a": {
+   "voz": "Aoede",
+   "edge": [
+    "es-HN-KarlaNeural",
+    "+0Hz",
+    "+6%"
+   ],
+   "estilo": "voz de una muchacha centroamericana de veinte años, cálida, sencilla y con chispa, español latinoamericano neutro; le cuenta a una amiga algo increíble que le pasó, cercana al micrófono, dicción muy clara, ritmo ágil; nada de tono de locutora; intriga y humor seco; desde «El viernes me cortaron la luz» más bajito y con nostalgia; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "Z01.0",
+     "Ayer se bajó de un bote un muchacho que solo camina en círculos."
+    ],
+    [
+     "Z02.0",
+     "Soy Abril, y esto es Mundo Raro."
+    ],
+    [
+     "Z03.0",
+     "Yo arreglo zapatos."
+    ],
+    [
+     "Z03.1",
+     "Y el mar me trae uno todos los lunes."
+    ],
+    [
+     "Z04.0",
+     "Siempre el izquierdo."
+    ],
+    [
+     "Z05.0",
+     "Una bota."
+    ],
+    [
+     "Z05.1",
+     "Una chancleta."
+    ],
+    [
+     "Z05.2",
+     "Uno de payaso."
+    ],
+    [
+     "Z06.0",
+     "Todos de distinta talla."
+    ],
+    [
+     "Z06.1",
+     "Y todos con el lazo bien hecho."
+    ],
+    [
+     "Z07.0",
+     "Ya tengo trescientos doce."
+    ],
+    [
+     "Z07.1",
+     "Ni un par."
+    ],
+    [
+     "Z08.0",
+     "Nadie compra uno solo."
+    ],
+    [
+     "Z08.1",
+     "Bueno, don Tino, el pirata."
+    ],
+    [
+     "Z08.2",
+     "Paga la mitad."
+    ],
+    [
+     "Z09.0",
+     "El viernes me cortaron la luz."
+    ],
+    [
+     "Z09.1",
+     "Y me pidieron las llaves."
+    ],
+    [
+     "Z10.0",
+     "Me quedaba un par completo."
+    ],
+    [
+     "Z10.1",
+     "Los rojos."
+    ],
+    [
+     "Z10.2",
+     "Los últimos que hizo mi mamá."
+    ],
+    [
+     "Z11.0",
+     "Me quedé viendo los lazos."
+    ],
+    [
+     "Z11.1",
+     "El mar no sabe hacer lazos."
+    ],
+    [
+     "Z12.0",
+     "Alguien me los mandaba."
+    ],
+    [
+     "Z13.0",
+     "Metí una nota en cada rojo: «¿Quién es usted?»"
+    ],
+    [
+     "Z13.1",
+     "Y los tiré al agua."
+    ],
+    [
+     "Z14.0",
+     "El lunes volvió el izquierdo."
+    ],
+    [
+     "Z14.1",
+     "El derecho… no."
+    ]
+   ]
+  },
+  "abril_b": {
+   "voz": "Aoede",
+   "edge": [
+    "es-HN-KarlaNeural",
+    "+0Hz",
+    "+6%"
+   ],
+   "estilo": "voz de una muchacha centroamericana de veinte años, cálida, sencilla y con chispa, español latinoamericano neutro; le cuenta a una amiga algo increíble que le pasó, cercana al micrófono, dicción muy clara, ritmo ágil; nada de tono de locutora; sorprendida al principio; «¿En cuál?» con el corazón en la mano; luego divertida, y las dos últimas frases con mucha ternura; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "Z15.0",
+     "Y ayer llegó él."
+    ],
+    [
+     "Z15.1",
+     "Con el bote lleno."
+    ],
+    [
+     "Z16.0",
+     "Trescientos doce zapatos."
+    ],
+    [
+     "Z16.1",
+     "Todos derechos."
+    ],
+    [
+     "Z18.0",
+     "¿En cuál?"
+    ],
+    [
+     "Z20.0",
+     "El mar separa los pares: izquierdos para acá, derechos para allá."
+    ],
+    [
+     "Z20.1",
+     "A veces pasa de verdad."
+    ],
+    [
+     "Z21.0",
+     "Él pensó que no me quedaban."
+    ],
+    [
+     "Z21.1",
+     "Por eso mandaba otra talla."
+    ],
+    [
+     "Z22.0",
+     "Abrí la primera carta."
+    ],
+    [
+     "Z22.1",
+     "Decía: «Desde mi isla se ve su luz. ¿Qué talla es?»"
+    ],
+    [
+     "Z23.0",
+     "Esa tarde armamos trescientos doce pares."
+    ],
+    [
+     "Z23.1",
+     "Don Tino está furioso."
+    ],
+    [
+     "Z24.0",
+     "¿Y lo de los círculos?"
+    ],
+    [
+     "Z24.1",
+     "Es que, de los nervios, se puso dos derechos."
+    ],
+    [
+     "Z25.0",
+     "Y yo salí corriendo…"
+    ],
+    [
+     "Z25.1",
+     "con dos izquierdos."
+    ],
+    [
+     "Z26.0",
+     "Así que nos agarramos del brazo."
+    ],
+    [
+     "Z26.1",
+     "Y por fin, caminamos recto."
+    ]
+   ]
+  },
+  "el": {
+   "voz": "Achird",
+   "edge": [
+    "es-MX-JorgeNeural",
+    "+0Hz",
+    "+0%"
+   ],
+   "estilo": "muchacho centroamericano de veintidós años, tímido, dulce y nervioso, habla con la muchacha que le gusta; «En el derecho» muy despacio, dándose cuenta de su error; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "Z17.0",
+     "Yo siempre le mandé el par."
+    ],
+    [
+     "Z17.1",
+     "Con una carta adentro."
+    ],
+    [
+     "Z19.0",
+     "En el derecho."
+    ]
+   ]
+  }
+ }
+}
