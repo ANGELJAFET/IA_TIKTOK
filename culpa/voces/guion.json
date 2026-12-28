@@ -1,15 +1,25 @@
 {
  "modelos": [
-  "gemini-3.8-flash-tts",
-  "gemini-3.1-flash-tts-preview",
-  "gemini-2.5-flash-preview-tts"
+  "gemini-3.8-flash-tts"
  ],
  "personajes": {
-  "mateo_h": {
+  "mateo_i": {
    "voz": "es-419-commercial-12",
    "estilo": "excited, speaking rapidly, telling a friend a wild story",
    "junta": "\n",
    "lineas": [
+    [
+     "o00",
+     "Si parpadeo, esta ola nos cae encima."
+    ],
+    [
+     "o05",
+     "¡PUM! Diez metros más cerca."
+    ],
+    [
+     "o08",
+     "¡El espejo de la moto! Lo arranco. ¡Corro!"
+    ],
     [
      "m00",
      "Llevo dos cuadras hablándole a mi novia. Y mi novia… ya no viene."
@@ -49,6 +59,112 @@
     [
      "n05",
      "Arrancamos otra vez. El vestido, arriba. Todo bien."
+    ]
+   ]
+  },
+  "mateo_j": {
+   "voz": "es-419-commercial-12",
+   "estilo": "excited, speaking rapidly, telling a friend a wild story",
+   "junta": "\n",
+   "lineas": [
+    [
+     "o00",
+     "Si parpadeo, esta ola nos cae encima."
+    ],
+    [
+     "o05",
+     "¡PUM! Diez metros más cerca."
+    ],
+    [
+     "o08",
+     "¡El espejo de la moto! Lo arranco. ¡Corro!"
+    ],
+    [
+     "m00",
+     "¡Llevo dos cuadras hablándole a mi novia! Y mi novia… ¡ya no viene!"
+    ],
+    [
+     "m01",
+     "Soy Mateo, y esto es Mundo Raro."
+    ],
+    [
+     "m03",
+     "Íbamos a cenar. ¡Y se le trabó el vestido en la moto!"
+    ],
+    [
+     "m04",
+     "¡Ras! ¡Nati cayó en un puesto de sandías!"
+    ],
+    [
+     "m05",
+     "Se levantó con un chichón. ¡Y con una cara…!"
+    ],
+    [
+     "n01",
+     "¿Estás bien, mi amor?"
+    ],
+    [
+     "n02",
+     "Le doy la mano para salir, y… ¡ras! ¡Otra vez!"
+    ],
+    [
+     "n03",
+     "¡Le pongo sandía fría en el chichón!"
+    ],
+    [
+     "n04",
+     "Pero… ¡yo te pregunté si ya habías subido el vestido!"
+    ],
+    [
+     "n05",
+     "¡Arrancamos otra vez! El vestido, arriba. ¡Todo bien!"
+    ]
+   ]
+  },
+  "mateo_k": {
+   "voz": "es-419-commercial-12",
+   "estilo": "excited, speaking rapidly, telling a friend a wild story",
+   "junta": "\n",
+   "lineas": [
+    [
+     "m00",
+     "¡Llevo dos cuadras hablándole a mi novia! Y mi novia… ¡ya no viene!"
+    ],
+    [
+     "m01",
+     "Soy Mateo, y esto es Mundo Raro."
+    ],
+    [
+     "m03",
+     "Íbamos a cenar. ¡Y se le trabó el vestido en la moto!"
+    ],
+    [
+     "m04",
+     "¡Ras! ¡Nati cayó en un puesto de sandías!"
+    ],
+    [
+     "m05",
+     "Se levantó con un chichón. ¡Y con una cara…!"
+    ],
+    [
+     "n01",
+     "¿Estás bien, mi amor?"
+    ],
+    [
+     "n02",
+     "Le doy la mano para salir, y… ¡ras! ¡Otra vez!"
+    ],
+    [
+     "n03",
+     "¡Le pongo sandía fría en el chichón!"
+    ],
+    [
+     "n04",
+     "Pero… ¡yo te pregunté si ya habías subido el vestido!"
+    ],
+    [
+     "n05",
+     "¡Arrancamos otra vez! El vestido, arriba. ¡Todo bien!"
     ]
    ]
   }
