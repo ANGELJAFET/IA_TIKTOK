@@ -1,0 +1,557 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "solo": [
+  "mateo_l",
+  "tencha_l",
+  "rolo_l",
+  "chepito_l"
+ ],
+ "personajes": {
+  "mateo_l": {
+   "voz": "es-419-commercial-12",
+   "estilo": "excited, speaking rapidly, telling a friend a wild story",
+   "junta": "\n",
+   "lineas": [
+    [
+     "o00",
+     "Si parpadeo, esta ola nos cae encima."
+    ],
+    [
+     "o05",
+     "¡PUM! Diez metros más cerca."
+    ],
+    [
+     "o08",
+     "¡El espejo de la moto! Lo arranco. ¡Corro!"
+    ],
+    [
+     "A01_0",
+     "Llevo cuatro juegos perdiendo. Y nadie me ha sacado."
+    ],
+    [
+     "A02_0",
+     "Porque en la lista… no existo."
+    ],
+    [
+     "A03_0",
+     "Soy Mateo, y esto es Mundo Raro."
+    ],
+    [
+     "B01_0",
+     "Todo empezó con una pizza."
+    ],
+    [
+     "B02_0",
+     "Una grande, de jamón. Doscientos cincuenta lempiras. Pagan al entregar."
+    ],
+    [
+     "B03_0",
+     "¿Buenas? ¡Pizza!"
+    ],
+    [
+     "B05b_0",
+     "Yo esto ya lo vi en una serie. La del calamar. Y no me gustó cómo terminó."
+    ],
+    [
+     "B06_0",
+     "Disculpe, yo solo vengo a dejar esto. ¿Quién pidió la pizza?"
+    ],
+    [
+     "B08_0",
+     "Bueno. Me espero a que terminen. Pero de aquí no me voy sin mi plata."
+    ],
+    [
+     "B09_0",
+     "Tampoco es que hubiera por dónde."
+    ],
+    [
+     "B10_0",
+     "Y dejen de verme así la pizza."
+    ],
+    [
+     "C01_0",
+     "Primer juego: carrera de encostalados."
+    ],
+    [
+     "C03_0",
+     "¿Número? Yo soy el de la pizza."
+    ],
+    [
+     "C05_0",
+     "Yo no podía correr. Se me iba el queso para un lado."
+    ],
+    [
+     "C05b_0",
+     "Me ganó uno que venía dormido."
+    ],
+    [
+     "C07_0",
+     "Llegué de último. Pero de último, último."
+    ],
+    [
+     "C09_0",
+     "¡La trampa! Se los tragó el piso."
+    ],
+    [
+     "C13_0",
+     "¿Cómo que no existo?"
+    ],
+    [
+     "D01_0",
+     "Segundo juego: la cuchara y el huevo. Al que se le cae, se va."
+    ],
+    [
+     "D02_0",
+     "Y los huevos… venían enojados."
+    ],
+    [
+     "D04_0",
+     "Doña Tencha llevaba dos. Por si acaso."
+    ],
+    [
+     "D05_0",
+     "Yo iba perfecto. Primera vez en mi vida que iba perfecto."
+    ],
+    [
+     "D07_0",
+     "¡Nooo!"
+    ],
+    [
+     "D08_0",
+     "Y ahora la pizza… llevaba pollo."
+    ],
+    [
+     "D10_0",
+     "Se fueron treinta. Me quedé en un cuadrito así."
+    ],
+    [
+     "D11_0",
+     "Y los de las máscaras me trataban… demasiado bien."
+    ],
+    [
+     "D12_0",
+     "Eso me dio más miedo que las trampas."
+    ],
+    [
+     "E04_0",
+     "Yo cobro doscientos cincuenta y me voy."
+    ],
+    [
+     "E06_0",
+     "Señora, llevo dos juegos mortales."
+    ],
+    [
+     "E07_0",
+     "Le puso Gotera. Al pollo."
+    ],
+    [
+     "E08_0",
+     "¿Y ese palo?"
+    ],
+    [
+     "E09_0",
+     "¿Nunca? ¿Y entonces quién se ha ganado el millón?"
+    ],
+    [
+     "T01_0",
+     "Tercer juego: el teléfono descompuesto."
+    ],
+    [
+     "T06_0",
+     "El perro… ladra… con ajo."
+    ],
+    [
+     "T08_0",
+     "Se fue la fila completa. Casi."
+    ],
+    [
+     "T09_1",
+     "No existo."
+    ],
+    [
+     "T10_0",
+     "Ese burro me caía bien. Pero hablaba rarísimo."
+    ],
+    [
+     "F01_0",
+     "Cuarto juego: la piñata. Solo que aquí…"
+    ],
+    [
+     "F02_0",
+     "…la que pega es ella."
+    ],
+    [
+     "F03_0",
+     "Y nosotros, con los ojos vendados."
+    ],
+    [
+     "F04_0",
+     "¡Pum! El doce. ¡Pum! El treinta. ¡Pum! Todos los de atrás."
+    ],
+    [
+     "F07_0",
+     "A mí me dio en medio de la cara. Perdí clarísimo."
+    ],
+    [
+     "F09_1",
+     "No existe. Ya sé."
+    ],
+    [
+     "F10_0",
+     "De cien… quedaban dos. Y yo."
+    ],
+    [
+     "G01_0",
+     "Y ahí se me subió."
+    ],
+    [
+     "G02_0",
+     "¡A mí no me sacan! ¡Yo soy invisible!"
+    ],
+    [
+     "G04_0",
+     "¡Mamá, estoy en la tele!"
+    ],
+    [
+     "G07_0",
+     "Soy yo. ¡Soy yo el que sobra!"
+    ],
+    [
+     "G11_0",
+     "¡Doña Tencha!"
+    ],
+    [
+     "G12_0",
+     "La sacaron por mi culpa."
+    ],
+    [
+     "G13_0",
+     "¡Ya tengo número! ¡El siete! ¡Sáqueme a mí!"
+    ],
+    [
+     "H04_0",
+     "Ahí caí en la cuenta. Siempre deja uno solo."
+    ],
+    [
+     "H05_0",
+     "Y uno solo… no llega."
+    ],
+    [
+     "H08_0",
+     "Diez minutos. Y doña Tencha allá abajo."
+    ],
+    [
+     "H09_0",
+     "El perro ladra con ajo. El perro… ladra… ¡El repartidor, por abajo!"
+    ],
+    [
+     "I01_0",
+     "Yo esperaba esqueletos."
+    ],
+    [
+     "I02_0",
+     "Eran… platos sucios."
+    ],
+    [
+     "I03_0",
+     "Los de las máscaras… son los que perdieron."
+    ],
+    [
+     "I04b_0",
+     "¡Usted! ¡El del perro con ajo!"
+    ],
+    [
+     "I05_0",
+     "¿Y cuánto llevan aquí?"
+    ],
+    [
+     "I07_0",
+     "Un momento. ¿Quién pidió la pizza?"
+    ],
+    [
+     "I10_0",
+     "¿Y los otros repartidores?"
+    ],
+    [
+     "I12_0",
+     "O sea que sí sirve no ser nadie. ¿Y quién paga?"
+    ],
+    [
+     "I15_0",
+     "¡Doña Tencha!"
+    ],
+    [
+     "J01_0",
+     "Y ahí estaba la salida. Abierta. Solo para mí."
+    ],
+    [
+     "J02_0",
+     "Me podía ir."
+    ],
+    [
+     "J03_0",
+     "Pero de aquí no me iba… sin mis doscientos cincuenta."
+    ],
+    [
+     "J04_0",
+     "A ver. ¿Qué pasa si nadie tiene número?"
+    ],
+    [
+     "N01_0",
+     "El plan era pasar como meseros."
+    ],
+    [
+     "N05_0",
+     "Pío."
+    ],
+    [
+     "N06_1",
+     "Pío."
+    ],
+    [
+     "N07_0",
+     "Bueno. Era un plan de meseros."
+    ],
+    [
+     "K01_0",
+     "¡Falta un juego!"
+    ],
+    [
+     "K01c_0",
+     "¿Un millón?"
+    ],
+    [
+     "K01d_0",
+     "¿Y los doscientos cincuenta de la pizza?"
+    ],
+    [
+     "K01e_0",
+     "Entonces no hay trato."
+    ],
+    [
+     "K02_1",
+     "No tengo."
+    ],
+    [
+     "K02b_0",
+     "¡No agarren boleto! ¡Ni gratis!"
+    ],
+    [
+     "K05_0",
+     "Primer intento: horrible."
+    ],
+    [
+     "K07_0",
+     "No llegábamos ni a la mitad."
+    ],
+    [
+     "K07b_0",
+     "Con harina: peor."
+    ],
+    [
+     "K07c_0",
+     "Con chicle: subieron solo los zapatos."
+    ],
+    [
+     "K09_0",
+     "Abajo, Rolo. Por fin sirvió de algo."
+    ],
+    [
+     "K12_0",
+     "¡No, no, no, no!"
+    ],
+    [
+     "K13_0",
+     "¡Súbase a la pizza!"
+    ],
+    [
+     "L03_0",
+     "Presente."
+    ],
+    [
+     "L06_0",
+     "Vale por… un peluche."
+    ],
+    [
+     "L08_0",
+     "Doña Tencha se llevó la carpa. Completa."
+    ],
+    [
+     "L09_0",
+     "Yo me gané un oso. Y nadie me pagó la pizza."
+    ],
+    [
+     "L10_0",
+     "Cien pizzas. A nombre de…"
+    ],
+    [
+     "L11_0",
+     "Esa sí me la paga por adelantado."
+    ]
+   ]
+  },
+  "tencha_l": {
+   "voz": "Gacrux",
+   "estilo": "abuela centroamericana de setenta años, dulce y muy pícara, español latinoamericano neutro, cómica, dicción clara, ritmo natural; «¡Ay, no!» y «¡Mi techo!» gritados; deja un silencio de un segundo entre párrafos",
+   "junta": "\n\n",
+   "lineas": [
+    [
+     "C02_0",
+     "¿Usted qué número es, mijo?"
+    ],
+    [
+     "C14_0",
+     "¡Cállese! No existir le está saliendo buenísimo."
+    ],
+    [
+     "E01_0",
+     "Yo vengo por el techo de mi casa. Me llueve en la cama."
+    ],
+    [
+     "E02_0",
+     "Ya hasta le puse nombre a la gotera."
+    ],
+    [
+     "E03_0",
+     "¿Y usted, si gana?"
+    ],
+    [
+     "E05_0",
+     "Está fría."
+    ],
+    [
+     "E08_1",
+     "Ese es el último juego. Dicen que nadie lo ha subido nunca."
+    ],
+    [
+     "T05_0",
+     "Yo solo le digo lo que me dijeron."
+    ],
+    [
+     "F05_0",
+     "Algo bueno tenía que tener."
+    ],
+    [
+     "G03_0",
+     "Mijo. Mijo, bájese de ahí."
+    ],
+    [
+     "G10_0",
+     "Cuídeme a Gotera."
+    ],
+    [
+     "I14_0",
+     "¿Dónde está mi pollo?"
+    ],
+    [
+     "I15_1",
+     "No llore, que me moja."
+    ],
+    [
+     "J07_1",
+     "Usted está lavando platos."
+    ],
+    [
+     "K03_1",
+     "Me lo quitó usted, corazón."
+    ],
+    [
+     "K06_0",
+     "Quieto, que usted tiembla como gelatina."
+    ],
+    [
+     "K11_0",
+     "¡No alcanzo! ¡Me falta esto!"
+    ],
+    [
+     "K14_0",
+     "¡Ay, no!"
+    ],
+    [
+     "L05_0",
+     "¡Mi techo!"
+    ],
+    [
+     "L07_0",
+     "Pues esa lona no se moja."
+    ]
+   ]
+  },
+  "rolo_l": {
+   "voz": "Algenib",
+   "estilo": "hombre musculoso y presumido, voz gruesa, gritón y cómico, español latinoamericano neutro; «Yo ni la probé» bajito y con vergüenza; deja un silencio de un segundo entre párrafos",
+   "junta": "\n\n",
+   "lineas": [
+    [
+     "C06_0",
+     "¡Quítense, que estorban!"
+    ],
+    [
+     "D06_0",
+     "Bu."
+    ],
+    [
+     "F06_0",
+     "¡Pégale a él! ¡A él!"
+    ],
+    [
+     "H01_0",
+     "¡Gané! ¡Soy el único que queda!"
+    ],
+    [
+     "H06_0",
+     "¡Es trampa!"
+    ],
+    [
+     "I13b_0",
+     "Yo ni la probé."
+    ],
+    [
+     "J07_0",
+     "Yo soy el uno."
+    ],
+    [
+     "K13b_0",
+     "¡Apúrense, que yo era el uno!"
+    ]
+   ]
+  },
+  "chepito_l": {
+   "voz": "Achird",
+   "estilo": "viejito centroamericano que lleva años encerrado, voz ronca, amable y despistada, misterioso y cómico, español latinoamericano neutro; deja un silencio de un segundo entre párrafos",
+   "junta": "\n\n",
+   "lineas": [
+    [
+     "I04_0",
+     "No nos vamos hasta que alguien gane."
+    ],
+    [
+     "I04b_1",
+     "Yo dije: el repartidor, por abajo."
+    ],
+    [
+     "I06_0",
+     "¿Qué año es?"
+    ],
+    [
+     "I09_0",
+     "Ocupábamos a alguien de afuera. Alguien sin número. Llevamos años pidiendo."
+    ],
+    [
+     "I11_0",
+     "Sí jugaron. Pero ellos… aceptaron el número."
+    ],
+    [
+     "J05_0",
+     "Que no existimos."
+    ],
+    [
+     "N03_0",
+     "Hay mucha hambre."
+    ]
+   ]
+  }
+ }
+}

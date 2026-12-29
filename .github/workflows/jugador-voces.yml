@@ -1,0 +1,26 @@
+name: Jugador - voces
+# Solo en la rama jugador-3d. Graba con la clave GRATUITA; la de pago no se pasa.
+on:
+  push:
+    branches: [jugador-3d]
+    paths: ["jugador/voces/**"]
+permissions: {contents: write}
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q faster-whisper edge-tts
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - env: {GEMINI_API_KEY_FREE: "${{ secrets.GEMINI_API_KEY_FREE }}"}
+        run: python jugador/voces/grabar.py out 1; python jugador/voces/edge.py out
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cat > subir.sh <<'S'
+          cd out && rm -rf .git && git init -q && git checkout -q -b jugador-3d-voz && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Voces" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" jugador-3d-voz
+          S
+          bash subir.sh && python jugador/voces/oir.py out && bash subir.sh

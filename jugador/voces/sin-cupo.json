@@ -1,0 +1,166 @@
+{
+ "Máquina": [
+  [
+   "A04_0",
+   "Atención. Aquí sobra uno."
+  ],
+  [
+   "B04_0",
+   "¡Bienvenidos! Cien jugadores. Un millón. Un solo ganador."
+  ],
+  [
+   "B05_0",
+   "El que pierde… se va."
+  ],
+  [
+   "C04_0",
+   "¡Fuera!"
+  ],
+  [
+   "C08_0",
+   "Eliminado el veintidós. Eliminado el cuarenta."
+  ],
+  [
+   "C10_0",
+   "Eliminado el jugador…"
+  ],
+  [
+   "C11_0",
+   "El jugador… Eliminado el jugador…"
+  ],
+  [
+   "C12_0",
+   "No existe. Siguiente."
+  ],
+  [
+   "D09_0",
+   "Eliminado el jugador… No existe. ¡Otra vez usted!"
+  ],
+  [
+   "E10_0",
+   "¡Se acabó el recreo!"
+  ],
+  [
+   "T02_0",
+   "Pasen el mensaje. Si llega mal, se va toda la fila."
+  ],
+  [
+   "T07_0",
+   "Incorrecto."
+  ],
+  [
+   "T09_0",
+   "Eliminado el jugador…"
+  ],
+  [
+   "T09_2",
+   "¡No me ayude!"
+  ],
+  [
+   "F08_0",
+   "Eliminado el jugador…"
+  ],
+  [
+   "F09_0",
+   "No existe."
+  ],
+  [
+   "G05_0",
+   "Uno. Dos."
+  ],
+  [
+   "G06_0",
+   "Tres. En la lista hay dos. Aquí sobra uno."
+  ],
+  [
+   "G08_0",
+   "Usted no existe. No lo puedo sacar."
+  ],
+  [
+   "G09_0",
+   "Eliminada… la siete."
+  ],
+  [
+   "G14_0",
+   "El siete ya se fue."
+  ],
+  [
+   "H02_0",
+   "Casi. Toque la campana."
+  ],
+  [
+   "H06_1",
+   "Eliminado el uno."
+  ],
+  [
+   "H07_0",
+   "Otra vez, no ganó nadie. A medianoche, cien nuevos."
+  ],
+  [
+   "N02_0",
+   "¿Por qué hay trescientos meseros?"
+  ],
+  [
+   "N06_0",
+   "Otra vez."
+  ],
+  [
+   "K01b_0",
+   "Espere. Le doy un número. Y el millón es suyo. Solito."
+  ],
+  [
+   "K01d_1",
+   "Eso no."
+  ],
+  [
+   "K02_0",
+   "¡Usted! ¿Número?"
+  ],
+  [
+   "K03_0",
+   "¿Y usted?"
+  ],
+  [
+   "K04_0",
+   "¡Eliminados! ¡Eliminado el… eliminada la…!"
+  ],
+  [
+   "K07d_0",
+   "Y nadie gana… y nadie gana…"
+  ],
+  [
+   "K10_0",
+   "No existe. No existe. ¡No existe!"
+  ],
+  [
+   "L01_0",
+   "Tenemos ganador. El ganador es…"
+  ],
+  [
+   "L02_0",
+   "Nadie. ¡Ganó Nadie!"
+  ]
+ ],
+ "Señora": [
+  [
+   "T04_0",
+   "¿El qué por dónde?"
+  ]
+ ],
+ "Señor": [
+  [
+   "T04_1",
+   "Eso no tiene sentido."
+  ]
+ ],
+ "Todos": [
+  [
+   "I08_0",
+   "¡Nosotros!"
+  ],
+  [
+   "K08_0",
+   "¡Permiso!"
+  ]
+ ]
+}
