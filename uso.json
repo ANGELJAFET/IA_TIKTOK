@@ -1,0 +1,1 @@
+[{"total_tokens": 895, "total_input_tokens": 176, "input_tokens_by_modality": [{"modality": "text", "tokens": 176}], "total_cached_tokens": 0, "total_output_tokens": 719, "output_tokens_by_modality": [{"modality": "audio", "tokens": 719}], "total_tool_use_tokens": 0, "total_thought_tokens": 0, "initial_input_tokens": 176}]
