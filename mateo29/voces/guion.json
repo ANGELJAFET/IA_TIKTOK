@@ -1,0 +1,144 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "personajes": {
+  "mateo_29": {
+   "voz": "es-419-commercial-12",
+   "estilo": "excited, speaking rapidly, telling a friend a wild story",
+   "junta": "\n",
+   "lineas": [
+    [
+     "o00",
+     "Si parpadeo, esta ola nos cae encima."
+    ],
+    [
+     "o05",
+     "¡PUM! Diez metros más cerca."
+    ],
+    [
+     "o08",
+     "¡El espejo de la moto! Lo arranco. ¡Corro!"
+    ],
+    [
+     "s_m00",
+     "Mi moto no tiene frenos. Y mi suegra viene dormida atrás."
+    ],
+    [
+     "s_m01",
+     "Soy Mateo, y esto es Mundo Raro."
+    ],
+    [
+     "s_m02",
+     "Si grito, la despierto. Y despierta… es peor."
+    ],
+    [
+     "s_m03",
+     "¡El mercado! ¡Permiso! ¡Permiso!"
+    ],
+    [
+     "s_m04",
+     "Se le sentó una gallina. Sigue dormida."
+    ],
+    [
+     "s_m05",
+     "¡Gradas! Ta, ta, ta, ta, ta."
+    ],
+    [
+     "s_m06",
+     "¡Una rampa!"
+    ],
+    [
+     "s_m07",
+     "Volamos. Y ella… se arropa."
+    ],
+    [
+     "s_m08",
+     "Caemos. Y la moto se para sola. Justo en su puerta."
+    ],
+    [
+     "l_m00",
+     "Mi novia me pidió la luna. Y no cabe por la puerta."
+    ],
+    [
+     "l_m01",
+     "Soy Mateo, y esto es Mundo Raro."
+    ],
+    [
+     "l_m02",
+     "¡Ya! Ahí la tiene, mi amor."
+    ],
+    [
+     "l_m03",
+     "Alumbra tanto, que el gallo ya cantó seis veces."
+    ],
+    [
+     "l_m04",
+     "Llegaron los perros. Todos los del barrio."
+    ],
+    [
+     "l_m05",
+     "Y tocan la puerta."
+    ],
+    [
+     "l_m06",
+     "Era el mar. Venía a buscarla."
+    ],
+    [
+     "l_m07",
+     "Subo. La cuelgo. Todo vuelve a la normalidad."
+    ],
+    [
+     "l_m08",
+     "¿Así?"
+    ]
+   ]
+  },
+  "nati_29": {
+   "voz": "Kore",
+   "modelos": [
+    "gemini-2.5-flash-preview-tts"
+   ],
+   "estilo": "mujer joven latinoamericana, indignada y cómica, regañando a su novio, fuerte y clara; las dos últimas frases van tranquilas, secas y exigentes, sin gritar; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "a01",
+     "¡Mateo! ¡Era un decir!"
+    ],
+    [
+     "a02",
+     "¡Vaya a dejarla, Mateo!"
+    ],
+    [
+     "a03",
+     "Quedó torcida."
+    ],
+    [
+     "a04",
+     "Más a la izquierda."
+    ]
+   ]
+  },
+  "suegra_29": {
+   "voz": "Gacrux",
+   "modelos": [
+    "gemini-2.5-flash-preview-tts"
+   ],
+   "estilo": "señora centroamericana de setenta años, suegra seria y mandona, español latinoamericano; la primera frase recién despierta, bostezando un poco; las otras dos secas y criticonas, muy tranquila; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "a01",
+     "¿Ya llegamos?"
+    ],
+    [
+     "a02",
+     "Qué lento maneja usted."
+    ],
+    [
+     "a03",
+     "Hasta me dormí."
+    ]
+   ]
+  }
+ }
+}
