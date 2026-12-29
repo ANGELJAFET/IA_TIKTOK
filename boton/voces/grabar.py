@@ -1,4 +1,4 @@
-"""Voces de la aventura 3D. Clave de PAGO autorizada por el dueño el 28 dic 9:24 PM solo para esta voz, y de respaldo edge-tts (gratis). Uso: grabar.py salida/ tomas"""
+"""Voces de la aventura 3D. SOLO clave gratuita de Gemini, y de respaldo edge-tts (gratis). Uso: grabar.py salida/ tomas"""
 import time, base64, json, os, subprocess, sys, urllib.error, urllib.request, wave
 from pathlib import Path
 G=json.load(open(Path(__file__).parent/"guion.json")); sal=Path(sys.argv[1]); sal.mkdir(parents=True,exist_ok=True); N=int(sys.argv[2])
