@@ -2,8 +2,79 @@
  "modelos": [
   "gemini-3.8-flash-tts"
  ],
+ "solo": [
+  "mateo_b",
+  "mateo_c"
+ ],
  "personajes": {
-  "mateo_a": {
+  "mateo_b": {
+   "voz": "es-419-commercial-12",
+   "estilo": "excited, speaking rapidly, telling a friend a wild story",
+   "junta": "\n",
+   "lineas": [
+    [
+     "o00",
+     "Si parpadeo, esta ola nos cae encima."
+    ],
+    [
+     "o05",
+     "¡PUM! Diez metros más cerca."
+    ],
+    [
+     "o08",
+     "¡El espejo de la moto! Lo arranco. ¡Corro!"
+    ],
+    [
+     "m00",
+     "¡Si suelto este botón, explota el volcán!"
+    ],
+    [
+     "m01",
+     "Soy Mateo, y esto es Mundo Raro."
+    ],
+    [
+     "m02",
+     "Llevo seis horas así, por curioso."
+    ],
+    [
+     "m03",
+     "Me suda el dedo, se me resbala un segundo… ¡bum!"
+    ],
+    [
+     "m04",
+     "¡Mejor con las dos manos!"
+    ],
+    [
+     "m05",
+     "Se me resbala otra vez… ¡bum! ¡Más grande!"
+    ],
+    [
+     "m06",
+     "Y me suena el teléfono. Es mi novia. ¡No puedo contestar!"
+    ],
+    [
+     "m07",
+     "¡No puedo, amor, si lo suelto, explota!"
+    ],
+    [
+     "m08",
+     "¡Nooo!"
+    ],
+    [
+     "m09",
+     "No explotó nada."
+    ],
+    [
+     "m10",
+     "Era un timbre."
+    ],
+    [
+     "m11",
+     "Y el volcán… ya estaba harto del ruido."
+    ]
+   ]
+  },
+  "mateo_c": {
    "voz": "es-419-commercial-12",
    "estilo": "excited, speaking rapidly, telling a friend a wild story",
    "junta": "\n",
@@ -34,7 +105,7 @@
     ],
     [
      "m03",
-     "¡Me suda el dedo! Se me resbala un segundo… ¡BUM!"
+     "Me suda el dedo. ¡Se me resbala un segundo… bum!"
     ],
     [
      "m04",
@@ -42,11 +113,11 @@
     ],
     [
      "m05",
-     "¡Se me resbala otra vez! ¡BUM! ¡Más grande!"
+     "Se me resbala otra vez. ¡Bum! Más grande."
     ],
     [
      "m06",
-     "¡Y me suena el teléfono! Es mi novia. ¡No puedo contestar!"
+     "Y me suena el teléfono. Es mi novia. ¡No puedo contestar!"
     ],
     [
      "m07",
@@ -66,45 +137,7 @@
     ],
     [
      "m11",
-     "Y el volcán… ¡ya estaba harto del ruido!"
-    ]
-   ]
-  },
-  "nati_a": {
-   "voz": "Kore",
-   "modelos": [
-    "gemini-3.8-flash-tts",
-    "gemini-2.5-flash-preview-tts"
-   ],
-   "estilo": "young Latin American woman, indignant, scolding her boyfriend, funny, loud and clear",
-   "junta": "\n\n",
-   "lineas": [
-    [
-     "a01",
-     "¡Cuarenta y siete llamadas, Mateo!"
-    ],
-    [
-     "a02",
-     "¡A ver!"
-    ],
-    [
-     "a03",
-     "¿Y por eso no me contestaste?"
-    ]
-   ]
-  },
-  "senor_a": {
-   "voz": "Algenib",
-   "modelos": [
-    "gemini-3.8-flash-tts",
-    "gemini-2.5-flash-preview-tts"
-   ],
-   "estilo": "grumpy old Latin American man, just woken up, annoyed, funny, loud and clear",
-   "junta": "\n\n",
-   "lineas": [
-    [
-     "s01",
-     "¿Quién lleva seis horas tocando mi timbre?"
+     "Y el volcán… ya estaba harto del ruido."
     ]
    ]
   }
