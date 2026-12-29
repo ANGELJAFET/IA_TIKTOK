@@ -1,0 +1,733 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Capítulo 2: Mi prometida no sabe quién soy",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 70
+ },
+ "borrar": {
+  "repa-p7/03.jpg": [
+   [
+    0.35,
+    0.66,
+    0.63,
+    0.71
+   ]
+  ],
+  "repa-p5/00.jpg": [
+   [
+    0.36,
+    0.663,
+    0.6,
+    0.688
+   ]
+  ],
+  "repa-p4/00.jpg": [
+   [
+    0.38,
+    0.66,
+    0.63,
+    0.69
+   ]
+  ],
+  "repa-p4/01.jpg": [
+   [
+    0.43,
+    0.655,
+    0.66,
+    0.695
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "Mi prometida no sabe quién soy",
+ "titulo": "Mi prometida no sabe quién soy, capítulo 2",
+ "texto_final": "¿YA o en la BODA?",
+ "voces": {
+  "Do-jin": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Se-ri": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Amiga": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Guardia": [
+   "es-GT-AndresNeural",
+   "-4Hz"
+  ]
+ },
+ "figuras": {
+  "repa-p1/01.jpg": [
+   [
+    0,
+    0.23,
+    0.52,
+    1
+   ],
+   [
+    0.55,
+    0.32,
+    1,
+    1
+   ]
+  ],
+  "repa-p3/01.jpg": [
+   [
+    0.05,
+    0.3,
+    0.55,
+    0.95
+   ],
+   [
+    0.65,
+    0.25,
+    0.95,
+    0.95
+   ]
+  ],
+  "repa-p7/03.jpg": [
+   [
+    0.08,
+    0.25,
+    0.52,
+    1
+   ],
+   [
+    0.48,
+    0.17,
+    1,
+    1
+   ]
+  ],
+  "repa-p4/02.jpg": [
+   [
+    0.08,
+    0.35,
+    0.6,
+    1
+   ],
+   [
+    0.5,
+    0.15,
+    0.97,
+    0.9
+   ]
+  ],
+  "repa-p5/00.jpg": [
+   [
+    0,
+    0.04,
+    0.45,
+    0.5
+   ],
+   [
+    0.55,
+    0.1,
+    1,
+    0.5
+   ]
+  ],
+  "repa-p4/00.jpg": [
+   [
+    0.1,
+    0.27,
+    0.52,
+    1
+   ],
+   [
+    0.5,
+    0.28,
+    1,
+    1
+   ]
+  ],
+  "repa-p4/01.jpg": [
+   [
+    0.05,
+    0.24,
+    0.45,
+    1
+   ],
+   [
+    0.6,
+    0.32,
+    0.95,
+    1
+   ]
+  ],
+  "repa-p4/05.jpg": [
+   [
+    0.05,
+    0.4,
+    0.5,
+    0.75
+   ],
+   [
+    0.58,
+    0.16,
+    1,
+    0.9
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "repa-p4/00.jpg",
+   "lineas": [
+    [
+     "Do-jin",
+     "Llegué a mi propia fiesta de compromiso… vestido de repartidor. Y mi prometida me mandó a sacar."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.403,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "fiesta"
+    },
+    {
+     "foco": [
+      0.43,
+      0.45,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "vestido"
+    },
+    {
+     "foco": [
+      0.73,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "prometida"
+    },
+    {
+     "foco": [
+      0.3,
+      0.392,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "sacar"
+    }
+   ]
+  },
+  {
+   "usar": "repa-p5/00.jpg",
+   "lineas": [
+    [
+     "Do-jin",
+     "Me había visto dos veces. Y las dos veces… miró el uniforme, y no la cara."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.25,
+      2.1
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.72,
+      0.25,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "dos#2"
+    },
+    {
+     "foco": [
+      0.3,
+      0.75,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "uniforme"
+    }
+   ]
+  },
+  {
+   "usar": "repa-p4/00.jpg",
+   "lineas": [
+    [
+     "Se-ri",
+     "¿Otra vez tú? Deja la caja, y sal por la cocina."
+    ],
+    [
+     "Do-jin",
+     "En esa caja… iba su anillo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.73,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.41,
+      1.5
+     ],
+     "camara": "izquierda",
+     "en": "deja"
+    },
+    {
+     "foco": [
+      0.4,
+      0.5,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "esa"
+    },
+    {
+     "foco": [
+      0.3,
+      0.392,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "anillo"
+    }
+   ]
+  },
+  {
+   "usar": "repa-p4/02.jpg",
+   "lineas": [
+    [
+     "Amiga",
+     "¿Y el novio? ¿Ya lo conoces?"
+    ],
+    [
+     "Se-ri",
+     "No. Dicen que es raro. Pero mientras firme… me da igual."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.68,
+      0.36,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.34,
+      0.487,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "no"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "pero"
+    },
+    {
+     "foco": [
+      0.34,
+      0.482,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "igual"
+    }
+   ]
+  },
+  {
+   "usar": "repa-p3/01.jpg",
+   "lineas": [
+    [
+     "Guardia",
+     "Señor. ¿La sacamos a ella?"
+    ],
+    [
+     "Do-jin",
+     "No. Que disfrute su fiesta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.45,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "sacamos"
+    },
+    {
+     "foco": [
+      0.76,
+      0.375,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "no"
+    },
+    {
+     "foco": [
+      0.76,
+      0.37,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "fiesta"
+    }
+   ]
+  },
+  {
+   "usar": "repa-p4/01.jpg",
+   "lineas": [
+    [
+     "Do-jin",
+     "Al otro día nos presentaron, por fin. Yo llegué de traje."
+    ],
+    [
+     "Se-ri",
+     "¿Nosotros… no nos hemos visto antes?"
+    ],
+    [
+     "Do-jin",
+     "No creo. Tengo una cara muy común."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.27,
+      0.407,
+      2.1
+     ],
+     "camara": "derecha",
+     "en": "llegué"
+    },
+    {
+     "foco": [
+      0.76,
+      0.465,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "nosotros"
+    },
+    {
+     "foco": [
+      0.27,
+      0.402,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "creo"
+    }
+   ]
+  },
+  {
+   "usar": "repa-p1/01.jpg",
+   "lineas": [
+    [
+     "Do-jin",
+     "En la cena no me preguntó mi edad, ni qué me gusta. Me preguntó… cuántas acciones tengo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.34,
+      0.424,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.78,
+      0.51,
+      2
+     ],
+     "camara": "golpe",
+     "en": "edad"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.25
+     ],
+     "camara": "alejar",
+     "en": "gusta"
+    },
+    {
+     "foco": [
+      0.34,
+      0.435,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "cuántas"
+    }
+   ]
+  },
+  {
+   "usar": "repa-p7/03.jpg",
+   "lineas": [
+    [
+     "Se-ri",
+     "Firme mañana, Do-jin. Y lo hago el hombre más feliz del mundo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "izquierda"
+    },
+    {
+     "foco": [
+      0.28,
+      0.425,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "hago"
+    },
+    {
+     "foco": [
+      0.65,
+      0.335,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "mundo"
+    }
+   ]
+  },
+  {
+   "usar": "repa-p4/05.jpg",
+   "lineas": [
+    [
+     "Do-jin",
+     "Y entonces, en la mesa, se le encendió el celular. Decía: ¿ya firmó el tonto?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.27,
+      0.56,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "encendió"
+    },
+    {
+     "foco": [
+      0.71,
+      0.337,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "decía"
+    },
+    {
+     "foco": [
+      0.27,
+      0.509,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "tonto"
+    }
+   ]
+  },
+  {
+   "usar": "repa-p4/05.jpg",
+   "lineas": [
+    [
+     "Do-jin",
+     "El mensaje… era de mi hermano."
+    ],
+    [
+     "Se-ri",
+     "No es lo que usted cree."
+    ],
+    [
+     "Do-jin",
+     "Yo todavía no he dicho qué creo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.71,
+      0.332,
+      2.3
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.27,
+      0.509,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "usted"
+    },
+    {
+     "foco": [
+      0.71,
+      0.343,
+      1.9
+     ],
+     "camara": "empuje",
+     "en": "todavía"
+    }
+   ]
+  },
+  {
+   "usar": "repa-p5/00.jpg",
+   "lineas": [
+    [
+     "Do-jin",
+     "Mañana le llevo un último paquete a su oficina. Con el uniforme… y con los papeles de la boda."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.71,
+      0.355,
+      1.6
+     ],
+     "camara": "alejar",
+     "usar": "repa-p4/05.jpg"
+    },
+    {
+     "foco": [
+      0.3,
+      0.75,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "uniforme"
+    },
+    {
+     "foco": [
+      0.3,
+      0.25,
+      2.15
+     ],
+     "camara": "empuje",
+     "en": "boda"
+    }
+   ]
+  },
+  {
+   "usar": "repa-p4/01.jpg",
+   "lineas": [
+    [
+     "Do-jin",
+     "¿Tú la enfrentabas YA, o esperabas la BODA? Comenta, y sigue la página para el capítulo tres."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.27,
+      0.37,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.38,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "boda"
+    },
+    {
+     "foco": [
+      0.34,
+      0.36,
+      1.5
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "repa-p1/01.jpg"
+    }
+   ]
+  }
+ ]
+}

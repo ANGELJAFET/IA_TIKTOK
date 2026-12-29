@@ -1,0 +1,698 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "El guardia era su esposo",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "limpiadora-p3/12.jpg": [
+   [
+    0.23,
+    0.225,
+    0.79,
+    0.245
+   ],
+   [
+    0.28,
+    0.268,
+    0.71,
+    0.308
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "La cámara cuatro",
+ "titulo": "Anoche entré a robar en mi propia oficina. El guardia de turno era mi esposo.",
+ "texto_final": "¿ENTREGAS o APAGAS?",
+ "voces": {
+  "Mi-rae": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Joon": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Jefa": [
+   "es-AR-ElenaNeural",
+   "-2Hz"
+  ]
+ },
+ "figuras": {
+  "limpiadora-p1/09.jpg": [
+   [
+    0,
+    0.05,
+    0.35,
+    0.6
+   ],
+   [
+    0,
+    0.58,
+    0.95,
+    0.78
+   ]
+  ],
+  "chofer-p3/11.jpg": [
+   [
+    0.05,
+    0.42,
+    0.95,
+    0.95
+   ]
+  ],
+  "limpiadora-p2/09.jpg": [
+   [
+    0.2,
+    0.35,
+    0.65,
+    1
+   ],
+   [
+    0.48,
+    0.3,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p1/02.jpg": [
+   [
+    0.05,
+    0.24,
+    0.47,
+    1
+   ],
+   [
+    0.5,
+    0.28,
+    1,
+    1
+   ]
+  ],
+  "mesera-p1/03.jpg": [
+   [
+    0,
+    0.1,
+    1,
+    0.85
+   ]
+  ],
+  "limpiadora-p3/07.jpg": [
+   [
+    0.38,
+    0.42,
+    0.85,
+    0.85
+   ],
+   [
+    0.62,
+    0.27,
+    1,
+    0.75
+   ]
+  ],
+  "limpiadora-p3/12.jpg": [
+   [
+    0,
+    0.47,
+    0.52,
+    1
+   ],
+   [
+    0.3,
+    0.31,
+    0.52,
+    0.65
+   ],
+   [
+    0.55,
+    0.27,
+    0.9,
+    0.95
+   ]
+  ],
+  "limpiadora-p7/09.jpg": [
+   [
+    0,
+    0.22,
+    0.5,
+    1
+   ],
+   [
+    0.52,
+    0.44,
+    1,
+    0.95
+   ]
+  ],
+  "limpiadora-p4/11.jpg": [
+   [
+    0.1,
+    0.24,
+    0.47,
+    1
+   ],
+   [
+    0.55,
+    0.29,
+    0.95,
+    0.95
+   ]
+  ],
+  "limpiadora-p4/04.jpg": [
+   [
+    0.15,
+    0.42,
+    0.5,
+    0.85
+   ],
+   [
+    0.5,
+    0.17,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p1/03.jpg": [
+   [
+    0.02,
+    0.26,
+    0.52,
+    1
+   ],
+   [
+    0.55,
+    0.38,
+    0.98,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "mesera-p1/03.jpg",
+   "lineas": [
+    [
+     "Mi-rae",
+     "Anoche entré a robar en mi propia oficina. Y el guardia de turno… era mi esposo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.59,
+      0.397,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.55,
+      0.49,
+      1.45
+     ],
+     "camara": "golpe",
+     "en": "robar"
+    },
+    {
+     "foco": [
+      0.59,
+      0.385,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "oficina"
+    },
+    {
+     "foco": [
+      0.55,
+      0.605,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "guardia",
+     "usar": "limpiadora-p3/07.jpg"
+    },
+    {
+     "foco": [
+      0.59,
+      0.38,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "esposo"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/02.jpg",
+   "lineas": [
+    [
+     "Mi-rae",
+     "Mi jefa nos quitaba el seguro del sueldo, todos los meses. Pero nunca lo pagó."
+    ],
+    [
+     "Jefa",
+     "Si no le gusta, ahí está la puerta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.25,
+      0.387,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "sueldo"
+    },
+    {
+     "foco": [
+      0.72,
+      0.427,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "nunca"
+    },
+    {
+     "foco": [
+      0.72,
+      0.422,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "ahí"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/09.jpg",
+   "lineas": [
+    [
+     "Mi-rae",
+     "A una compañera no le atendieron al niño en el hospital. Pagaba su seguro hacía seis años."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.77,
+      0.554,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "niño"
+    },
+    {
+     "foco": [
+      0.77,
+      0.552,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "seis"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/09.jpg",
+   "lineas": [
+    [
+     "Mi-rae",
+     "La jefa guardaba las cuentas de verdad en un maletín. Y yo sabía dónde."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.35,
+      1.6
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.62,
+      0.7,
+      2
+     ],
+     "camara": "golpe",
+     "en": "maletín"
+    },
+    {
+     "foco": [
+      0.25,
+      0.283,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "yo"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/11.jpg",
+   "lineas": [
+    [
+     "Mi-rae",
+     "Esperé a que se fueran todos. Lo saqué, y lo metí en mi bolsa."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.55,
+      0.68,
+      1.55
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.65,
+      0.56,
+      2
+     ],
+     "camara": "golpe",
+     "en": "saqué"
+    },
+    {
+     "foco": [
+      0.5,
+      0.76,
+      2
+     ],
+     "camara": "empuje",
+     "en": "bolsa"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/07.jpg",
+   "lineas": [
+    [
+     "Mi-rae",
+     "Lo que no sabía… es que en la cámara cuatro, alguien me estaba viendo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.36,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.27,
+      0.36,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "cámara"
+    },
+    {
+     "foco": [
+      0.52,
+      0.56,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "alguien"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/11.jpg",
+   "lineas": [
+    [
+     "Mi-rae",
+     "Se abrió la puerta. Y era él."
+    ],
+    [
+     "Joon",
+     "¿Mi-rae? ¿Qué haces aquí?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.45,
+      0.4,
+      1.3
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.77,
+      0.425,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "él"
+    },
+    {
+     "foco": [
+      0.28,
+      0.385,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "mi-rae"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/09.jpg",
+   "lineas": [
+    [
+     "Mi-rae",
+     "Si me vas a entregar… hazlo ya."
+    ],
+    [
+     "Joon",
+     "Hace un mes que dejo esa puerta sin llave. Estaba esperando… que alguien se atreviera."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.4,
+      0.497,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.64,
+      0.44,
+      2
+     ],
+     "camara": "golpe",
+     "en": "hace"
+    },
+    {
+     "foco": [
+      0.5,
+      0.45,
+      1.4
+     ],
+     "camara": "alejar",
+     "en": "llave"
+    },
+    {
+     "foco": [
+      0.64,
+      0.432,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "alguien"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/12.jpg",
+   "lineas": [
+    [
+     "Jefa",
+     "¡Falta mi maletín! ¡Revisen las cámaras!"
+    ],
+    [
+     "Joon",
+     "Ya las revisé, señora. La cuatro… no grabó nada."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.45,
+      0.44,
+      2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.78,
+      0.417,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "revisen"
+    },
+    {
+     "foco": [
+      0.25,
+      0.624,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "revisé"
+    },
+    {
+     "foco": [
+      0.25,
+      0.622,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "grabó"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/04.jpg",
+   "lineas": [
+    [
+     "Mi-rae",
+     "Las cuentas amanecieron en la oficina del fiscal. Con todos los nombres."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.4,
+      0.5,
+      1.4
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.32,
+      0.538,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "fiscal"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/03.jpg",
+   "lineas": [
+    [
+     "Mi-rae",
+     "Le devolvieron el seguro a los ochenta empleados. Y el niño de mi compañera… ya corre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.75,
+      0.517,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "niño"
+    },
+    {
+     "foco": [
+      0.36,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "corre"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/09.jpg",
+   "lineas": [
+    [
+     "Mi-rae",
+     "¿Y tú? ¿Me ENTREGAS… o APAGAS la cámara? Comenta, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.4,
+      0.454,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.64,
+      0.395,
+      2
+     ],
+     "camara": "golpe",
+     "en": "apagas"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.4
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    }
+   ]
+  }
+ ]
+}
