@@ -1,0 +1,965 @@
+{
+ "mateo": {
+  "voz": "Fenrir",
+  "turnos": [
+   {
+    "partes": [
+     [
+      "0_0_m",
+      "This elevator just dropped two feet."
+     ],
+     [
+      "0_1_m",
+      "And the only other person in here... is my ex."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "2_0_m",
+      "Two feet!"
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "4_0_m",
+      "I'm Mateo."
+     ],
+     [
+      "4_1_m",
+      "Poor Mateo."
+     ],
+     [
+      "4_2_m",
+      "And ten minutes ago, I had a perfect plan."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "5_0_m",
+      "Nati and I broke up three months ago, and I still had a box of her stuff."
+     ],
+     [
+      "5_1_m",
+      "The plan: ride up to twenty, leave the box at her door, disappear."
+     ],
+     [
+      "5_2_m",
+      "Thirty seconds."
+     ],
+     [
+      "5_3_m",
+      "Zero Nati."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "7_0_m",
+      "Here's something I wish I'd known."
+     ],
+     [
+      "7_1_m",
+      "In the U.S., that button almost never does anything."
+     ],
+     [
+      "7_2_m",
+      "Since 1990, the law makes the doors wait, so people on crutches or in wheelchairs have time to get in."
+     ],
+     [
+      "7_3_m",
+      "They just left the button there so you'd feel in charge."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "9_0_m",
+      "I was... waving."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "11_0_m",
+      "Was I invited?"
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "14_0_m",
+      "No."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "15_0_m",
+      "No one has ever suffered this much in fourteen floors."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "16_0_m",
+      "The cable snapped!"
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "18_0_m",
+      "Turns out there isn't just one. There are six to eight."
+     ],
+     [
+      "18_1_m",
+      "And any one of them, all by itself, can hold the whole elevator, fully loaded, plus twenty-five percent."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "19_0_m",
+      "Our relationship had one."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "20_0_m",
+      "Okay, but what if they all snap?"
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "21_0_m",
+      "There's a wheel whose only job is to watch your speed."
+     ],
+     [
+      "21_1_m",
+      "Go twenty-five percent too fast, and it slams steel jaws onto the rails."
+     ],
+     [
+      "21_2_m",
+      "In 1854, a guy named Otis stood on a platform in front of a crowd and had the rope cut."
+     ],
+     [
+      "21_3_m",
+      "He dropped a few inches. And stopped."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "23_0_m",
+      "TWO!"
+     ],
+     [
+      "23_1_m",
+      "FEET!"
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "24_0_m",
+      "I wasn't taking any chances."
+     ],
+     [
+      "24_1_m",
+      "Plan B: if we fall, I jump at the last second."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "25_0_m",
+      "I did the math. If you're falling at fifty miles an hour, a perfect jump takes off two or three."
+     ],
+     [
+      "25_1_m",
+      "So now I'm hitting the floor at forty-seven. And the ceiling."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "26_0_m",
+      "Your least terrible option is to lie flat on your back and spread out the hit."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "28_0_m",
+      "I'm surviving."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "30_0_m",
+      "We're going to run out of air."
+     ],
+     [
+      "30_1_m",
+      "We should talk as little as possible."
+     ],
+     [
+      "30_2_m",
+      "Especially you."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "31_0_m",
+      "Turns out an elevator isn't a jar."
+     ],
+     [
+      "31_1_m",
+      "It has vents."
+     ],
+     [
+      "31_2_m",
+      "You're not going to run out of air."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "33_0_m",
+      "I liked it better when we were suffocating."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "35_0_m",
+      "Because of YOU!"
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "36_0_m",
+      "In the movies, they always get out through the ceiling."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "38_0_m",
+      "I know what I'm doing!"
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "39_0_m",
+      "It's locked from the outside. Always. By law."
+     ],
+     [
+      "39_1_m",
+      "That hatch isn't there so you can get out. It's there so they can come in and get you."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "41_0_m",
+      "It still has one."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "43_0_m",
+      "I'm seeing it right now for the first time."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "46_0_m",
+      "You said it wouldn't."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "48_0_m",
+      "That one really hurt."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "49_0_m",
+      "And it could be worse."
+     ],
+     [
+      "49_1_m",
+      "In 1999, in New York, a guy went down for a smoke on a Friday night. On the way back up, the elevator stopped."
+     ],
+     [
+      "49_2_m",
+      "He rang the alarm. Nobody came."
+     ],
+     [
+      "49_3_m",
+      "He tried the ceiling, just like me. He got the doors open: solid wall."
+     ],
+     [
+      "49_4_m",
+      "They got him out on Sunday, at four in the afternoon. Forty-one hours."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "52_0_m",
+      "When I hit the alarm?"
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "53_0_m",
+      "I thought you did."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "56_0_m",
+      "Two."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "59_0_m",
+      "See?"
+     ],
+     [
+      "59_1_m",
+      "Easy."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "61_0_m",
+      "They said no."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "63_0_m",
+      "I'd spent the whole afternoon scared of the wrong things. Not the cable. Not the air."
+     ],
+     [
+      "63_1_m",
+      "This. Under that floor, there's a fourteen-story hole."
+     ],
+     [
+      "63_2_m",
+      "And a stuck elevator can start moving whenever it feels like it."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "65_0_m",
+      "No!"
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "66_0_m",
+      "One... two... three..."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "69_0_m",
+      "We did."
+     ],
+     [
+      "69_1_m",
+      "Two feet."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "73_0_m",
+      "Great."
+     ],
+     [
+      "73_1_m",
+      "A brand-new fear."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "76_0_m",
+      "Ask HER!"
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "78_0_m",
+      "My whole life I've been pushing that button."
+     ],
+     [
+      "78_1_m",
+      "And the one time it works... I'm leaning on it."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story"
+   },
+   {
+    "partes": [
+     [
+      "80_0_m",
+      "Everything."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   },
+   {
+    "partes": [
+     [
+      "81_0_m",
+      "We went up two feet."
+     ]
+    ],
+    "estilo": "young man in his twenties, natural American accent, panicked and defensive, quick"
+   }
+  ]
+ },
+ "nati": {
+  "voz": "Leda",
+  "turnos": [
+   {
+    "partes": [
+     [
+      "1_0_n",
+      "It was one inch."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "3_0_n",
+      "You always do this."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "6_0_n",
+      "Hold the elevator!"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, furious, shouting at her ex"
+   },
+   {
+    "partes": [
+     [
+      "8_0_n",
+      "Were you closing the door on me?"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "10_0_n",
+      "My sister's getting married."
+     ],
+     [
+      "10_1_n",
+      "On the roof."
+     ],
+     [
+      "10_2_n",
+      "At five."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "12_0_n",
+      "You were."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "13_0_n",
+      "Is that my box?"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "17_0_n",
+      "Which one?"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "22_0_n",
+      "A few inches."
+     ],
+     [
+      "22_1_n",
+      "Like us."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "27_0_n",
+      "Get up."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "29_0_n",
+      "You're surviving on my dress."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "32_0_n",
+      "Great."
+     ],
+     [
+      "32_1_n",
+      "So let's talk."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "34_0_n",
+      "Why did we break up?"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "35_0_n",
+      "Because of YOU!"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, furious, shouting at her ex"
+   },
+   {
+    "partes": [
+     [
+      "37_0_n",
+      "Not on my box."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "40_0_n",
+      "That was three tiers, Mateo."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "42_0_n",
+      "My charger."
+     ],
+     [
+      "42_1_n",
+      "You swore you'd never seen it."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "44_0_n",
+      "Volume two?"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "45_0_n",
+      "\"Number twelve: It rained.\""
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "47_0_n",
+      "\"Number thirty-one: She dumped me in a dream, then got mad when I brought it up.\""
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "50_0_n",
+      "Forty-one hours?"
+     ],
+     [
+      "50_1_n",
+      "With you?"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "51_0_n",
+      "So what did they say when you hit the alarm?"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "54_0_n",
+      "Twenty-five minutes, Mateo."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "57_0_n",
+      "One and a half."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "60_0_n",
+      "I can fit."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "62_0_n",
+      "My sister walks down the aisle in five minutes."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "64_0_n",
+      "Let go of me!"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, furious, shouting at her ex"
+   },
+   {
+    "partes": [
+     [
+      "67_0_n",
+      "That was my favorite shoe."
+     ],
+     [
+      "67_1_n",
+      "This is YOUR fault!"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "70_0_n",
+      "One inch."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "74_0_n",
+      "Zero inches."
+     ],
+     [
+      "74_1_n",
+      "I was closer."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "76_0_n",
+      "Ask HIM!"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, furious, shouting at her ex"
+   },
+   {
+    "partes": [
+     [
+      "77_0_n",
+      "My charger."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "79_0_n",
+      "What did you press?"
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   },
+   {
+    "partes": [
+     [
+      "82_0_n",
+      "One inch."
+     ]
+    ],
+    "estilo": "young woman in her twenties, natural American accent, dry, deadpan, annoyed with her ex"
+   }
+  ]
+ },
+ "otras": {
+  "voces": {
+   "Technician": "Gacrux",
+   "Bride": "Autonoe"
+  },
+  "turnos": [
+   {
+    "partes": [
+     [
+      "68_0_t",
+      "All right, who fell?"
+     ]
+    ],
+    "estilo": "woman in her fifties, natural American accent, calm and cheerful repair technician, amused, relaxed",
+    "quien": "Technician"
+   },
+   {
+    "partes": [
+     [
+      "71_0_t",
+      "Nope. You didn't fall."
+     ],
+     [
+      "71_1_t",
+      "You were going up, and it stopped hard."
+     ],
+     [
+      "71_2_t",
+      "When you're going up and it stops like that, your body wants to keep going. Feels exactly like a drop."
+     ]
+    ],
+    "estilo": "woman in her fifties, natural American accent, calm and cheerful repair technician, amused, relaxed",
+    "quien": "Technician"
+   },
+   {
+    "partes": [
+     [
+      "72_0_t",
+      "Plus, there's a counterweight back there. It weighs the same as this car half full."
+     ],
+     [
+      "72_1_t",
+      "With just you two in here, it weighs more than you do."
+     ],
+     [
+      "72_2_t",
+      "So if the brakes ever let go... you don't go down."
+     ]
+    ],
+    "estilo": "woman in her fifties, natural American accent, calm and cheerful repair technician, amused, relaxed",
+    "quien": "Technician"
+   },
+   {
+    "partes": [
+     [
+      "75_0_h",
+      "Why is my cake shaped like a..."
+     ]
+    ],
+    "estilo": "young bride, natural American accent, shocked and confused, voice trailing off",
+    "quien": "Bride"
+   }
+  ]
+ },
+ "edge": [
+  [
+   "55_0_v",
+   "Hi there!"
+  ],
+  [
+   "55_1_v",
+   "How many people are in the elevator?"
+  ],
+  [
+   "58_0_v",
+   "A technician will be there in ten minutes."
+  ],
+  [
+   "58_1_v",
+   "You've got plenty of air."
+  ],
+  [
+   "58_2_v",
+   "Don't touch the doors, and don't climb out."
+  ]
+ ]
+}
