@@ -1,0 +1,45 @@
+{
+ "mateo": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   "If I blink, this wave comes crashing down on us!",
+   "I'm Mateo. Poor Mateo.",
+   "Somebody always has to be watching it. Today, it's my turn.",
+   "My relief is late. And here comes a mosquito!",
+   "No. No... no!",
+   "BOOM! Thirty feet closer!",
+   "Salt water, right in my eyes!",
+   "I have to warn them! But if I turn around... it falls.",
+   "The motorcycle mirror! I rip it off. I run!",
+   "I can see it behind me. It works!",
+   "Until it fogs up.",
+   "BOOM! Now it's right on top of me!",
+   "I can't hold out any longer! I point the mirror at the wave. And I close my eyes.",
+   "One... two... three.",
+   "It didn't move. She's looking at herself.",
+   "Forty years of taking turns... and she was just vain.",
+   "And then my relief shows up."
+  ]
+ },
+ "relevo": {
+  "voz": "Leda",
+  "estilo": "young woman in her twenties, natural American accent, bright higher-pitched voice, cheerful, clueless, casual",
+  "lineas": [
+   "Did I miss anything?"
+  ]
+ },
+ "frase": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   "If I blink, this wave comes crashing down on us!",
+   "BOOM! Now it's right on top of me!",
+   "I can't hold out any longer!",
+   "BOOM! Now it's right on top of me!",
+   "I can't HOLD out any longer!",
+   "BOOM! Now it's right on top of me!",
+   "I cannot hold out any longer!"
+  ]
+ }
+}

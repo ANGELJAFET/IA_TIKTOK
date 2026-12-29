@@ -1,0 +1,22 @@
+name: Poor Mateo - La ola voces
+# Solo en su rama. Clave GRATUITA; la de pago no se pasa.
+on:
+  push:
+    branches: [poor-mateo-ola-oir]
+permissions: {contents: write}
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          mkdir -p out; cp ola-voz/in/*.wav out/
+          pip install -q faster-whisper numpy; which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          python ola-voz/voz_ola.py oir out 2>&1 | tee -a out/registro.txt
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd out && git init -q && git checkout -q -b poor-mateo-ola-oido && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Voces de La ola en ingles" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" poor-mateo-ola-oido
