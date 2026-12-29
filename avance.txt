@@ -68,3 +68,34 @@
 19:59:57 T03: van 30 de 48, 2.1 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
 20:00:02 T03: 32 cuadros, 2.1 s cada uno, memoria 1109 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
 20:00:02 TANDA 1 LISTA: 1407 cuadros en 55 minutos, quedan 319. Descanso de 30 minutos
+20:30:02 Empieza la tanda 2
+20:30:13 T03: van 3 de 16, 2.4 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:30:39 T03: 16 cuadros, 2.1 s cada uno, memoria 1109 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:30:43 T03 lista: quedan 303 cuadros
+20:30:54 D04: van 3 de 91, 2.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:31:48 D04: van 30 de 91, 2.1 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:33:50 D04: 91 cuadros, 2.0 s cada uno, memoria 1125 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:33:56 D04 lista: quedan 212 cuadros
+20:34:08 D03: van 3 de 60, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:35:01 D03: van 30 de 60, 2.0 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:36:01 D03: 60 cuadros, 2.0 s cada uno, memoria 1117 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:36:05 D03 lista: quedan 152 cuadros
+20:36:15 D02: van 3 de 79, 2.0 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:37:00 D02: van 30 de 79, 1.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:38:23 D02: 79 cuadros, 1.7 s cada uno, memoria 1107 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:38:27 D02 lista: quedan 73 cuadros
+20:38:40 C10: van 3 de 73, 2.6 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:39:40 C10: van 30 de 73, 2.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:41:16 C10: 73 cuadros, 2.2 s cada uno, memoria 1109 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+20:41:20 C10 lista: quedan 0 cuadros
+20:41:21 B07: ya está hecha en otro lado
+20:41:21 J08: ya está hecha en otro lado
+20:41:21 J06: ya está hecha en otro lado
+20:41:22 J02b: ya está hecha en otro lado
+20:41:22 I14: ya está hecha en otro lado
+20:41:22 I13: ya está hecha en otro lado
+20:41:23 I08: ya está hecha en otro lado
+20:41:23 I03: ya está hecha en otro lado
+20:41:23 L12: ya está hecha en otro lado
+20:41:24 L08: ya está hecha en otro lado
+20:41:24 ESPERANDO LAS VOCES: reviso cada 5 minutos, la tarjeta queda libre
