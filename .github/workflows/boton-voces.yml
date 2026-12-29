@@ -1,5 +1,5 @@
 name: Mateo boton - voces
-# Solo en la rama mateo-boton. Clave de PAGO, autorizada por el dueño solo para esta voz (28 dic, 9:24 PM); 4 pedidos.
+# Solo en la rama mateo-boton. Clave de PAGO, autorizada por el dueño solo para esta voz (28 dic, 9:24 PM); un pedido, y otro solo si el primero no da el tono.
 on:
   push:
     branches: [mateo-boton]
@@ -14,9 +14,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q faster-whisper
-      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
       - env: {CLAVE_VOZ: "${{ secrets.GEMINI_API_KEY }}"}
-        run: python boton/voces/grabar.py out 2
+        run: python boton/voces/grabar.py out 1
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           cat > subir.sh <<'S'

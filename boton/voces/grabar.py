@@ -21,17 +21,27 @@ def pedir(modelo,texto,p):
     j=json.load(urllib.request.urlopen(r,timeout=170)); b=audio(j); USO.append(j.get('usage') or j.get('usageMetadata')); print('USO',USO[-1],flush=True)
     if not b: raise RuntimeError("sin audio "+json.dumps(j)[:500])
     return b
+def tono(f):
+    import numpy as np
+    w=wave.open(str(f)); r=w.getframerate(); x=np.frombuffer(w.readframes(w.getnframes()),np.int16).astype(float); n=int(r*.05); R=[]; m=np.sqrt((x**2).mean())
+    for i in range(0,len(x)-n,n//2):
+        v=x[i:i+n]
+        if np.sqrt((v**2).mean())<m*.5: continue
+        v=(v-v.mean())*np.hanning(n); c=np.correlate(v,v,"full")[n-1:]; lo,hi=int(r/400),int(r/80); k=lo+c[lo:hi].argmax()
+        if c[k]>.45*c[0]: R.append(r/k)
+    return float(np.median(R))
+OK_=False
 modelos=list(G["modelos"]); log={}; GASTADO=set(); USO=[]
 for k in range(N):
     for n,p in G["personajes"].items():
-        if G.get("solo") and n not in G["solo"]: continue
+        if OK_ or (G.get("solo") and n not in G["solo"]): continue
         for modelo in [m for m in (p.get("modelos") or modelos) if m not in GASTADO]:
             try:
                 b=pedir(modelo,p.get("junta","\n\n").join(t for _,t in p["lineas"]),p); f=sal/f"{n}_g{k}.wav"
                 if b[:4]==b"RIFF": f.write_bytes(b)
                 else:
                     with wave.open(str(f),"wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(b)
-                log[f.stem]=modelo; print(f.stem,"OK",modelo,flush=True); break
+                log[f.stem]=modelo; h=tono(f); OK_=138<=h<=162; print(f.stem,"OK",modelo,"tono",round(h),flush=True); break
             except urllib.error.HTTPError as e:
                 time.sleep(21)
                 m=e.read().decode(errors="replace"); print(n,modelo,e.code,m[:300],flush=True)
