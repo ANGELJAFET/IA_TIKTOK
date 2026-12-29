@@ -1,0 +1,6 @@
+19:04:56 PRUEBA BIEN: Blender 5.3.1, Python 3.13.13, numpy 2.3.4, shapely 2.2.0, 165 tomas
+19:05:03 Empieza la parte 1: El jugador que nadie contó, 31 tomas, quedan 1870 cuadros, 1920x1080, 8 muestras, tandas de 55 min con 30 de descanso. Tarjeta (MB usados, total): [0, 4096]
+19:05:15 L04: van 3 de 60, 3.0 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:06:18 L04: van 30 de 60, 2.4 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:07:24 L04: 60 cuadros, 2.3 s cada uno, memoria 1135 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+19:07:29 L04 lista: quedan 1810 cuadros
