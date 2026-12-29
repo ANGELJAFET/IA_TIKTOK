@@ -1,0 +1,770 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "La escondió en el cuarto 12",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "La huésped del cuarto doce",
+ "titulo": "Escondí a una mujer en el hotel donde trabajo. Y el que la buscaba era el dueño.",
+ "texto_final": "¿HABLABAS o CALLABAS?",
+ "voces": {
+  "Botones": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Dueño": [
+   "es-AR-TomasNeural",
+   "-6Hz"
+  ],
+  "Gerente": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Señora Park": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Hombre": [
+   "es-GT-AndresNeural",
+   "+0Hz"
+  ],
+  "Huésped": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "limpiadora-p3/00.jpg": [
+   [
+    0.12,
+    0.32,
+    0.45,
+    1
+   ],
+   [
+    0.45,
+    0.28,
+    0.92,
+    1
+   ]
+  ],
+  "chofer-p4/10.jpg": [
+   [
+    0.22,
+    0.31,
+    0.62,
+    1
+   ],
+   [
+    0.7,
+    0.42,
+    0.88,
+    0.72
+   ]
+  ],
+  "limpiadora-p6/06.jpg": [
+   [
+    0.2,
+    0.22,
+    0.72,
+    1
+   ],
+   [
+    0.62,
+    0.32,
+    0.93,
+    0.95
+   ]
+  ],
+  "papa-p3/09.jpg": [
+   [
+    0.1,
+    0.21,
+    0.68,
+    0.89
+   ],
+   [
+    0.6,
+    0.27,
+    0.88,
+    0.8
+   ]
+  ],
+  "heredera-p8/02.jpg": [
+   [
+    0,
+    0.19,
+    0.4,
+    1
+   ],
+   [
+    0.5,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p6/07.jpg": [
+   [
+    0,
+    0.3,
+    0.5,
+    0.9
+   ],
+   [
+    0.55,
+    0.18,
+    1,
+    0.95
+   ]
+  ],
+  "chofer-p1/06.jpg": [
+   [
+    0,
+    0,
+    0.75,
+    1
+   ]
+  ],
+  "limpiadora-p7/04.jpg": [
+   [
+    0.1,
+    0.22,
+    0.5,
+    0.98
+   ],
+   [
+    0.68,
+    0.27,
+    1,
+    0.85
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p6/06.jpg",
+   "lineas": [
+    [
+     "Botones",
+     "Escondí a una mujer en el hotel donde trabajo. Y el que la buscaba… era el dueño."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.363,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.76,
+      0.435,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "mujer"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "trabajo"
+    },
+    {
+     "foco": [
+      0.5,
+      0.355,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "buscaba"
+    },
+    {
+     "foco": [
+      0.74,
+      0.355,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "dueño",
+     "usar": "heredera-p8/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/06.jpg",
+   "lineas": [
+    [
+     "Botones",
+     "Llegó una noche, sin maleta."
+    ],
+    [
+     "Huésped",
+     "Un cuarto, por favor. Y no escriba mi nombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.38,
+      1.5
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.76,
+      0.435,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "cuarto"
+    },
+    {
+     "foco": [
+      0.76,
+      0.43,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "nombre"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/00.jpg",
+   "lineas": [
+    [
+     "Gerente",
+     "¿Quién está en el doce? Ese cuarto no aparece vendido."
+    ],
+    [
+     "Señora Park",
+     "Nadie, señora. Se le sale el agua."
+    ],
+    [
+     "Botones",
+     "La señora Park limpiaba ese cuarto. Ella también mintió."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.42,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "aparece"
+    },
+    {
+     "foco": [
+      0.27,
+      0.455,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "nadie"
+    },
+    {
+     "foco": [
+      0.45,
+      0.46,
+      2
+     ],
+     "camara": "derecha",
+     "en": "limpiaba"
+    },
+    {
+     "foco": [
+      0.27,
+      0.45,
+      2.4
+     ],
+     "camara": "empuje",
+     "en": "mintió"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p1/06.jpg",
+   "lineas": [
+    [
+     "Botones",
+     "A los dos días llegaron hombres de traje. Uno traía una cámara escondida en el saco."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.68,
+      0.397,
+      2.1
+     ],
+     "camara": "derecha",
+     "en": "hombres"
+    },
+    {
+     "foco": [
+      0.25,
+      0.6,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "cámara"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p3/09.jpg",
+   "lineas": [
+    [
+     "Botones",
+     "Abajo, el dueño daba una fiesta. Les decía a todos que su hermana se había ido del país."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.3
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.37,
+      0.375,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "decía"
+    },
+    {
+     "foco": [
+      0.7,
+      0.42,
+      2
+     ],
+     "camara": "empuje",
+     "en": "hermana"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p3/09.jpg",
+   "lineas": [
+    [
+     "Botones",
+     "Su hermana estaba arriba. En el cuarto doce. Y la mitad del hotel… era de ella."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.37,
+      0.377,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.76,
+      0.432,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "doce",
+     "usar": "limpiadora-p6/06.jpg"
+    },
+    {
+     "foco": [
+      0.37,
+      0.37,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "ella"
+    }
+   ]
+  },
+  {
+   "usar": "heredera-p8/02.jpg",
+   "lineas": [
+    [
+     "Dueño",
+     "¡Dime en qué cuarto está, o no vuelves a trabajar en esta ciudad!"
+    ],
+    [
+     "Botones",
+     "No sé de quién me habla, señor."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.74,
+      0.36,
+      2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "trabajar"
+    },
+    {
+     "foco": [
+      0.25,
+      0.317,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "no#2"
+    },
+    {
+     "foco": [
+      0.25,
+      0.31,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "señor"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/07.jpg",
+   "lineas": [
+    [
+     "Botones",
+     "Esa noche, en un bar, me ofrecieron un año de sueldo."
+    ],
+    [
+     "Hombre",
+     "Solo dime el número. Nadie va a saber que fuiste tú."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.24,
+      0.47,
+      2
+     ],
+     "camara": "empuje",
+     "en": "año"
+    },
+    {
+     "foco": [
+      0.76,
+      0.327,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "solo"
+    },
+    {
+     "foco": [
+      0.76,
+      0.322,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "nadie"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p4/10.jpg",
+   "lineas": [
+    [
+     "Botones",
+     "No dije nada. Pero cuando volví al hotel… ya había alguien en el pasillo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.36,
+      0.443,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha",
+     "en": "volví"
+    },
+    {
+     "foco": [
+      0.76,
+      0.5,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "alguien"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/06.jpg",
+   "lineas": [
+    [
+     "Botones",
+     "La saqué por la cocina. Corrimos seis cuadras."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.357,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "corrimos"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/04.jpg",
+   "lineas": [
+    [
+     "Botones",
+     "El viernes entré a la junta, con mi uniforme."
+    ],
+    [
+     "Dueño",
+     "¿Qué hace aquí un botones?"
+    ],
+    [
+     "Botones",
+     "Vengo a abrirle la puerta… a la dueña."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.34,
+      0.347,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "uniforme"
+    },
+    {
+     "foco": [
+      0.78,
+      0.395,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "qué"
+    },
+    {
+     "foco": [
+      0.34,
+      0.342,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "vengo"
+    },
+    {
+     "foco": [
+      0.78,
+      0.39,
+      2.4
+     ],
+     "camara": "empuje",
+     "en": "dueña"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/00.jpg",
+   "lineas": [
+    [
+     "Botones",
+     "Ahora el hotel lo maneja ella. La gerente se fue. Y la señora Park… tiene su oficina."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.76,
+      0.437,
+      2.1
+     ],
+     "camara": "empuje",
+     "usar": "limpiadora-p6/06.jpg"
+    },
+    {
+     "foco": [
+      0.7,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "gerente"
+    },
+    {
+     "foco": [
+      0.27,
+      0.455,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "park"
+    }
+   ]
+  },
+  {
+   "usar": "heredera-p8/02.jpg",
+   "lineas": [
+    [
+     "Botones",
+     "Yo sigo en la puerta. Pero el que me pide permiso para entrar… es él."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.25,
+      0.32,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.34,
+      0.345,
+      2.2
+     ],
+     "camara": "derecha",
+     "en": "pero",
+     "usar": "limpiadora-p7/04.jpg"
+    },
+    {
+     "foco": [
+      0.74,
+      0.355,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "él"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/04.jpg",
+   "lineas": [
+    [
+     "Botones",
+     "¿Tú HABLABAS, o CALLABAS? Comenta, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.34,
+      0.32,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.4,
+      0.36,
+      1.4
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.5,
+      0.34,
+      1.7
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "limpiadora-p6/06.jpg"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,801 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Perdió la carrera a propósito",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "papa-p2/03.jpg": [
+   [
+    0.42,
+    0.66,
+    0.63,
+    0.7
+   ]
+  ],
+  "papa-p2/04.jpg": [
+   [
+    0.27,
+    0.655,
+    0.46,
+    0.692
+   ]
+  ],
+  "chofer-p2/12.jpg": [
+   [
+    0.2,
+    0.23,
+    0.83,
+    0.255
+   ],
+   [
+    0.27,
+    0.268,
+    0.73,
+    0.308
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "La carrera que perdí",
+ "titulo": "Perdí la carrera más importante de mi vida. A propósito.",
+ "texto_final": "¿Te dejabas ganar? SÍ o NO",
+ "voces": {
+  "Su-bin": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Tae-yang": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Representante": [
+   "es-GT-AndresNeural",
+   "-3Hz"
+  ]
+ },
+ "figuras": {
+  "oficina-p1/08.jpg": [
+   [
+    0,
+    0.29,
+    0.35,
+    0.8
+   ],
+   [
+    0.3,
+    0.33,
+    0.8,
+    0.85
+   ],
+   [
+    0.7,
+    0.29,
+    1,
+    0.9
+   ]
+  ],
+  "oficina-p7/07.jpg": [
+   [
+    0.05,
+    0.35,
+    0.45,
+    1
+   ],
+   [
+    0.48,
+    0.3,
+    1,
+    1
+   ]
+  ],
+  "chofer-p3/04.jpg": [
+   [
+    0.02,
+    0.27,
+    0.32,
+    0.85
+   ],
+   [
+    0.38,
+    0.26,
+    0.72,
+    0.6
+   ],
+   [
+    0.15,
+    0.36,
+    0.92,
+    0.97
+   ]
+  ],
+  "oficina-p7/03.jpg": [
+   [
+    0,
+    0.24,
+    0.55,
+    1
+   ],
+   [
+    0.52,
+    0.18,
+    1,
+    1
+   ]
+  ],
+  "papa-p2/03.jpg": [
+   [
+    0,
+    0.36,
+    0.5,
+    0.77
+   ],
+   [
+    0.48,
+    0.29,
+    1,
+    0.76
+   ]
+  ],
+  "papa-p2/04.jpg": [
+   [
+    0.02,
+    0.33,
+    0.55,
+    1
+   ],
+   [
+    0.52,
+    0.25,
+    1,
+    1
+   ]
+  ],
+  "chofer-p3/05.jpg": [
+   [
+    0.13,
+    0.32,
+    0.45,
+    0.77
+   ],
+   [
+    0.1,
+    0.4,
+    1,
+    0.72
+   ]
+  ],
+  "chofer-p2/12.jpg": [
+   [
+    0.02,
+    0.33,
+    0.36,
+    0.9
+   ],
+   [
+    0.33,
+    0.33,
+    0.55,
+    0.86
+   ],
+   [
+    0.66,
+    0.35,
+    0.97,
+    0.88
+   ]
+  ],
+  "chofer-p3/03.jpg": [
+   [
+    0,
+    0.26,
+    0.6,
+    1
+   ],
+   [
+    0.5,
+    0.37,
+    1,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "papa-p2/03.jpg",
+   "lineas": [
+    [
+     "Su-bin",
+     "Perdí la carrera más importante de mi vida. A propósito. Y el que ganó… nunca lo supo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.23,
+      0.493,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "importante"
+    },
+    {
+     "foco": [
+      0.23,
+      0.482,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "propósito"
+    },
+    {
+     "foco": [
+      0.7,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "ganó"
+    },
+    {
+     "foco": [
+      0.36,
+      0.505,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "supo",
+     "usar": "papa-p2/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p2/04.jpg",
+   "lineas": [
+    [
+     "Su-bin",
+     "Tae-yang y yo entrenábamos juntos. La beca era para uno solo. Y yo… era más rápida."
+    ],
+    [
+     "Tae-yang",
+     "Mañana no me tengas lástima, Su-bin."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.36,
+      0.51,
+      2
+     ],
+     "camara": "empuje",
+     "en": "beca"
+    },
+    {
+     "foco": [
+      0.73,
+      0.453,
+      1.9
+     ],
+     "camara": "derecha",
+     "en": "solo"
+    },
+    {
+     "foco": [
+      0.36,
+      0.502,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "rápida"
+    },
+    {
+     "foco": [
+      0.73,
+      0.447,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "mañana"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p2/04.jpg",
+   "lineas": [
+    [
+     "Su-bin",
+     "Esa noche supe que su mamá estaba enferma. Sin la beca, él dejaba la escuela."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.73,
+      0.45,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.36,
+      0.505,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "sin"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p2/03.jpg",
+   "lineas": [
+    [
+     "Su-bin",
+     "En la última vuelta paré, y me amarré el zapato. Él pasó… y no miró atrás."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.25,
+      0.66,
+      2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.23,
+      0.485,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "zapato"
+    },
+    {
+     "foco": [
+      0.7,
+      0.435,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "pasó"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p2/12.jpg",
+   "lineas": [
+    [
+     "Su-bin",
+     "Se fue a la capital. Salió en la tele. Tenía fama, y un representante que le contestaba todo."
+    ],
+    [
+     "Representante",
+     "Aquí no llega ninguna carta de ella, muchacho."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.34,
+      0.45,
+      2
+     ],
+     "camara": "empuje",
+     "en": "tele"
+    },
+    {
+     "foco": [
+      0.83,
+      0.467,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "representante"
+    },
+    {
+     "foco": [
+      0.26,
+      0.445,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "todo"
+    },
+    {
+     "foco": [
+      0.83,
+      0.462,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "ninguna"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/05.jpg",
+   "lineas": [
+    [
+     "Su-bin",
+     "Yo me quedé, trabajando en un club de golf. Diez años después… un carro negro se paró en el césped."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.65,
+      0.36,
+      2.2
+     ],
+     "camara": "derecha",
+     "en": "golf"
+    },
+    {
+     "foco": [
+      0.68,
+      0.52,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "carro"
+    },
+    {
+     "foco": [
+      0.3,
+      0.437,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "paró"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/04.jpg",
+   "lineas": [
+    [
+     "Su-bin",
+     "Venían a grabar un comercial. El director gritaba. Y yo, en una esquina, no podía ni respirar."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.58,
+      0.387,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "director"
+    },
+    {
+     "foco": [
+      0.17,
+      0.385,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "esquina"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/03.jpg",
+   "lineas": [
+    [
+     "Tae-yang",
+     "Tu entrenador me contó lo del zapato."
+    ],
+    [
+     "Su-bin",
+     "Fue hace mucho."
+    ],
+    [
+     "Tae-yang",
+     "Te escribí cien cartas. ¿Por qué nunca contestaste?"
+    ],
+    [
+     "Su-bin",
+     "A mí… nunca me llegó ninguna."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.45,
+      0.483,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.72,
+      0.58,
+      2
+     ],
+     "camara": "golpe",
+     "en": "hace"
+    },
+    {
+     "foco": [
+      0.45,
+      0.477,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "cien"
+    },
+    {
+     "foco": [
+      0.6,
+      0.46,
+      1.4
+     ],
+     "camara": "alejar",
+     "en": "contestaste"
+    },
+    {
+     "foco": [
+      0.72,
+      0.575,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "mí"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p1/08.jpg",
+   "lineas": [
+    [
+     "Su-bin",
+     "Las tenía el representante, en una caja. Todas. Tuve que meterme en medio."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.23,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "caja"
+    },
+    {
+     "foco": [
+      0.53,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "tuve"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p7/07.jpg",
+   "lineas": [
+    [
+     "Representante",
+     "¡Sin mí no eres nadie! ¡Yo te hice famoso!"
+    ],
+    [
+     "Tae-yang",
+     "No. Me hizo ella, cuando se amarró el zapato."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.23,
+      0.477,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "famoso"
+    },
+    {
+     "foco": [
+      0.82,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "no#2"
+    },
+    {
+     "foco": [
+      0.82,
+      0.412,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "ella"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p7/03.jpg",
+   "lineas": [
+    [
+     "Tae-yang",
+     "Diez años me escondiste esas cartas. Te doy diez segundos… para salir."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.33,
+      0.4,
+      2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.77,
+      0.357,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "cartas"
+    },
+    {
+     "foco": [
+      0.66,
+      0.47,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "segundos"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p2/03.jpg",
+   "lineas": [
+    [
+     "Su-bin",
+     "El domingo volvimos a la pista. Él se agachó… a amarrarse el zapato. Y esta vez, gané yo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.72,
+      0.66,
+      2
+     ],
+     "camara": "golpe",
+     "en": "agachó"
+    },
+    {
+     "foco": [
+      0.23,
+      0.485,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "gané"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/03.jpg",
+   "lineas": [
+    [
+     "Su-bin",
+     "¿Tú te dejabas ganar por amor? Comenta SÍ o NO, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.72,
+      0.545,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.58,
+      0.45,
+      1.4
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.36,
+      0.45,
+      1.8
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "papa-p2/04.jpg"
+    }
+   ]
+  }
+ ]
+}
