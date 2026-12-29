@@ -16,7 +16,7 @@ jobs:
       - run: pip install -q faster-whisper
       - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
       - env: {GEMINI_API_KEY_FREE: "${{ secrets.GEMINI_API_KEY_FREE }}"}
-        run: python mateo29/voces/grabar.py out 1
+        run: mkdir -p out; cp mateo29/voces/*.wav out/; python mateo29/voces/grabar.py out 1
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           cat > subir.sh <<'S'

@@ -22,7 +22,7 @@
     ],
     [
      "s_m00",
-     "Mi moto no tiene frenos. Y mi suegra viene dormida atrás."
+     "¡Mi moto no tiene frenos! ¡Y mi suegra viene dormida atrás!"
     ],
     [
      "s_m01",
@@ -30,7 +30,7 @@
     ],
     [
      "s_m02",
-     "Si grito, la despierto. Y despierta… es peor."
+     "¡Si grito, la despierto! Y despierta… ¡es peor!"
     ],
     [
      "s_m03",
@@ -38,11 +38,11 @@
     ],
     [
      "s_m04",
-     "Se le sentó una gallina. Sigue dormida."
+     "¡Se le sentó una gallina! ¡Sigue dormida!"
     ],
     [
      "s_m05",
-     "¡Gradas! Ta, ta, ta, ta, ta."
+     "¡Gradas! ¡Ta, ta, ta, ta, ta!"
     ],
     [
      "s_m06",
@@ -50,15 +50,15 @@
     ],
     [
      "s_m07",
-     "Volamos. Y ella… se arropa."
+     "¡Volamos! Y ella… ¡se arropa!"
     ],
     [
      "s_m08",
-     "Caemos. Y la moto se para sola. Justo en su puerta."
+     "¡Caemos! ¡Y la moto se para sola! ¡Justo en su puerta!"
     ],
     [
      "l_m00",
-     "Mi novia me pidió la luna. Y no cabe por la puerta."
+     "¡Mi novia me pidió la luna! ¡Y no cabe por la puerta!"
     ],
     [
      "l_m01",
@@ -66,27 +66,27 @@
     ],
     [
      "l_m02",
-     "¡Ya! Ahí la tiene, mi amor."
+     "¡Ya! ¡Ahí la tiene, mi amor!"
     ],
     [
      "l_m03",
-     "Alumbra tanto, que el gallo ya cantó seis veces."
+     "¡Alumbra tanto, que el gallo ya cantó seis veces!"
     ],
     [
      "l_m04",
-     "Llegaron los perros. Todos los del barrio."
+     "¡Llegaron los perros! ¡Todos los del barrio!"
     ],
     [
      "l_m05",
-     "Y tocan la puerta."
+     "¡Y tocan la puerta!"
     ],
     [
      "l_m06",
-     "Era el mar. Venía a buscarla."
+     "¡Era el mar! ¡Venía a buscarla!"
     ],
     [
      "l_m07",
-     "Subo. La cuelgo. Todo vuelve a la normalidad."
+     "¡Subo! ¡La cuelgo! ¡Todo vuelve a la normalidad!"
     ],
     [
      "l_m08",
@@ -94,12 +94,12 @@
     ]
    ]
   },
-  "nati_29": {
+  "nati_29a": {
    "voz": "Kore",
    "modelos": [
     "gemini-2.5-flash-preview-tts"
    ],
-   "estilo": "mujer joven latinoamericana, indignada y cómica, regañando a su novio, fuerte y clara; las dos últimas frases van tranquilas, secas y exigentes, sin gritar; deja un silencio de un segundo entre párrafos",
+   "estilo": "young Latin American woman, indignant, scolding her boyfriend, funny, loud and clear",
    "lineas": [
     [
      "a01",
@@ -108,7 +108,16 @@
     [
      "a02",
      "¡Vaya a dejarla, Mateo!"
-    ],
+    ]
+   ]
+  },
+  "nati_29b": {
+   "voz": "Kore",
+   "modelos": [
+    "gemini-2.5-flash-preview-tts"
+   ],
+   "estilo": "young Latin American woman, perfectly calm, dry, deadpan, demanding, to her boyfriend",
+   "lineas": [
     [
      "a03",
      "Quedó torcida."
@@ -116,27 +125,6 @@
     [
      "a04",
      "Más a la izquierda."
-    ]
-   ]
-  },
-  "suegra_29": {
-   "voz": "Gacrux",
-   "modelos": [
-    "gemini-2.5-flash-preview-tts"
-   ],
-   "estilo": "señora centroamericana de setenta años, suegra seria y mandona, español latinoamericano; la primera frase recién despierta, bostezando un poco; las otras dos secas y criticonas, muy tranquila; deja un silencio de un segundo entre párrafos",
-   "lineas": [
-    [
-     "a01",
-     "¿Ya llegamos?"
-    ],
-    [
-     "a02",
-     "Qué lento maneja usted."
-    ],
-    [
-     "a03",
-     "Hasta me dormí."
     ]
    ]
   }
