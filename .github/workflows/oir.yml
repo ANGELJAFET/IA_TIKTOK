@@ -1,0 +1,21 @@
+name: Poor Mateo - oir pruebas
+# Solo escribe lo que se oye en las tomas ya grabadas. No graba nada ni usa claves.
+on:
+  push:
+    branches: [poor-mateo-oir]
+permissions: {contents: write}
+jobs:
+  oir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q faster-whisper numpy
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - run: python poor-mateo/voces/prueba.py oir out | tee out/oido.txt
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd out && git init -q && git checkout -q -b poor-mateo-oido && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add oido.json oido.txt && git commit -qm "Lo que se oye" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" poor-mateo-oido
