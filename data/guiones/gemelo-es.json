@@ -1,0 +1,764 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "No es mi esposo. Es su gemelo",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "El gemelo",
+ "titulo": "Vivo con el hermano gemelo de mi esposo. Él cree que yo no lo sé.",
+ "texto_final": "¿Te casabas con él? SÍ o NO",
+ "voces": {
+  "Soo-ah": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Min-ho": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Amigo": [
+   "es-AR-TomasNeural",
+   "-2Hz"
+  ]
+ },
+ "figuras": {
+  "ecos-p4/04.jpg": [
+   [
+    0.3,
+    0.33,
+    1,
+    0.67
+   ]
+  ],
+  "ecos-p8/03.jpg": [
+   [
+    0,
+    0.15,
+    0.56,
+    0.92
+   ],
+   [
+    0.6,
+    0.24,
+    1,
+    1
+   ]
+  ],
+  "ecos-p7/00.jpg": [
+   [
+    0.03,
+    0.27,
+    0.6,
+    1
+   ],
+   [
+    0.6,
+    0.37,
+    0.98,
+    1
+   ]
+  ],
+  "ecos-p7/03.jpg": [
+   [
+    0.03,
+    0.21,
+    0.72,
+    1
+   ],
+   [
+    0.5,
+    0.3,
+    1,
+    1
+   ]
+  ],
+  "ecos-p6/01.jpg": [
+   [
+    0.05,
+    0.15,
+    0.76,
+    1
+   ]
+  ],
+  "ecos-p6/04.jpg": [
+   [
+    0.4,
+    0.38,
+    0.75,
+    0.72
+   ]
+  ],
+  "ecos-p7/02.jpg": [
+   [
+    0.27,
+    0.24,
+    0.65,
+    1
+   ],
+   [
+    0.42,
+    0.31,
+    0.78,
+    0.98
+   ]
+  ],
+  "ecos-p2/02.jpg": [
+   [
+    0,
+    0.34,
+    0.58,
+    1
+   ],
+   [
+    0.55,
+    0.17,
+    1,
+    1
+   ]
+  ],
+  "ecos-p8/01.jpg": [
+   [
+    0.08,
+    0.25,
+    0.78,
+    1
+   ]
+  ],
+  "ecos-p5/01.jpg": [
+   [
+    0.2,
+    0.26,
+    0.62,
+    1
+   ],
+   [
+    0.45,
+    0.35,
+    0.85,
+    1
+   ]
+  ],
+  "ecos-p3/02.jpg": [
+   [
+    0.12,
+    0.11,
+    0.78,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "ecos-p2/02.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "Vivo con el hermano gemelo de mi esposo. Y él cree… que yo no lo sé."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.495,
+      1.7
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.76,
+      0.42,
+      2
+     ],
+     "camara": "golpe",
+     "en": "gemelo"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "esposo"
+    },
+    {
+     "foco": [
+      0.28,
+      0.495,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "yo"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/02.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "Min-jae y yo nos casamos frente al mar. Él tenía un hermano idéntico, que vivía lejos."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.1
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      2
+     ],
+     "camara": "empuje",
+     "en": "casamos"
+    },
+    {
+     "foco": [
+      0.52,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "él",
+     "usar": "ecos-p5/01.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "idéntico",
+     "usar": "ecos-p5/01.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p6/01.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "Una mañana salió al mar, y lo agarró la tormenta. A los tres días… volvió a la casa."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.351,
+      1.7
+     ],
+     "camara": "derecha",
+     "en": "agarró"
+    },
+    {
+     "foco": [
+      0.5,
+      0.317,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "volvió",
+     "usar": "ecos-p3/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p3/02.jpg",
+   "lineas": [
+    [
+     "Min-ho",
+     "Me golpeé la cabeza. Hay cosas que no recuerdo."
+    ],
+    [
+     "Soo-ah",
+     "Lo abracé. Y ahí supe… que no era él."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.336,
+      1.4
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.315,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "cosas"
+    },
+    {
+     "foco": [
+      0.28,
+      0.498,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "abracé",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.31,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "no#2"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p3/02.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "Mi esposo le ponía tres de azúcar al café. Este hombre… se lo tomó amargo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "izquierda"
+    },
+    {
+     "foco": [
+      0.8,
+      0.77,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "azúcar"
+    },
+    {
+     "foco": [
+      0.5,
+      0.32,
+      2
+     ],
+     "camara": "empuje",
+     "en": "hombre"
+    },
+    {
+     "foco": [
+      0.8,
+      0.77,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "amargo"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p4/04.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "Abrí la medalla que me dio mi suegra. Dos niños. La misma cara."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.55,
+      0.5,
+      3.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.42,
+      0.505,
+      3.4
+     ],
+     "camara": "golpe",
+     "en": "dos"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/00.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "No le dije nada. Él arregló el techo, pagó las deudas, y nunca me dio ni un beso."
+    ],
+    [
+     "Min-ho",
+     "Dame tiempo, Soo-ah. No soy el mismo."
+    ],
+    [
+     "Soo-ah",
+     "Eso… ya lo sabía."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.36,
+      1.5
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.33,
+      0.389,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "arregló"
+    },
+    {
+     "foco": [
+      0.72,
+      0.444,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "nunca"
+    },
+    {
+     "foco": [
+      0.33,
+      0.388,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "dame"
+    },
+    {
+     "foco": [
+      0.72,
+      0.444,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "eso"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/03.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "Hasta que una noche vino su mejor amigo."
+    ],
+    [
+     "Amigo",
+     "¡Dile la verdad! ¡Min-jae murió, y tú no eres él!"
+    ],
+    [
+     "Min-ho",
+     "Me lo pidió antes de irse. Que no la dejara sola."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.4,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "dile"
+    },
+    {
+     "foco": [
+      0.7,
+      0.485,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "tú"
+    },
+    {
+     "foco": [
+      0.7,
+      0.459,
+      1.7
+     ],
+     "camara": "empuje",
+     "en": "pidió"
+    },
+    {
+     "foco": [
+      0.5,
+      0.36,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "dejara"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p6/04.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "Yo ya lo sabía. Pero oírlo… fue enterrarlo otra vez."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.6,
+      0.489,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "oírlo"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/01.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "Lo encontré en la playa, con la concha que mi esposo guardaba."
+    ],
+    [
+     "Min-ho",
+     "Perdóname. Yo solo quería que no lloraras."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.1
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.6,
+      0.53,
+      1.75
+     ],
+     "camara": "golpe",
+     "en": "concha"
+    },
+    {
+     "foco": [
+      0.48,
+      0.48,
+      2
+     ],
+     "camara": "empuje",
+     "en": "perdóname"
+    },
+    {
+     "foco": [
+      0.48,
+      0.472,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "solo"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/01.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "¿Y tú… cómo te llamas?"
+    ],
+    [
+     "Min-ho",
+     "Min-ho."
+    ],
+    [
+     "Soo-ah",
+     "Mucho gusto, Min-ho. Ya puedes tomarte el café amargo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.498,
+      2.1
+     ],
+     "camara": "empuje",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.48,
+      0.475,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "min-ho"
+    },
+    {
+     "foco": [
+      0.72,
+      0.444,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "mucho",
+     "usar": "ecos-p7/00.jpg"
+    },
+    {
+     "foco": [
+      0.8,
+      0.77,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "tomarte",
+     "usar": "ecos-p3/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/03.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "Dos años después, me esperó en el altar. Esta vez… con su propio nombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.45,
+      0.35,
+      1.4
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.32,
+      0.355,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "esperó"
+    },
+    {
+     "foco": [
+      0.76,
+      0.394,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "vez"
+    },
+    {
+     "foco": [
+      0.32,
+      0.35,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "propio"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/03.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "¿Tú te casabas con él? Comenta SÍ o NO, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.32,
+      0.315,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.45,
+      0.33,
+      1.45
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.5,
+      0.348,
+      1.7
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "ecos-p7/02.jpg"
+    }
+   ]
+  }
+ ]
+}
