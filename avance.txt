@@ -1,0 +1,6 @@
+07:33:54 PRUEBA BIEN: Blender 5.3.1, Python 3.13.13, numpy 2.3.4, shapely 2.2.0, 56 tomas
+07:34:13 F4: van 3 de 29, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:35:07 F4: 29 cuadros, 2.1 s cada uno, memoria 991 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:35:08 MEDIDA LISTA: 29 de 29 cuadros de F4; faltan 2341 en total. Cálculo para todo: 92 minutos de dibujo, sin contar descansos
+07:35:22 Empieza la parte 2: La taza del tornado, 56 tomas, quedan 2076 cuadros, 1080x1920, 6 muestras, tandas de 55 min con 30 de descanso. Tarjeta (MB usados, total): [0, 4096]
+07:35:37 A1: van 3 de 56, 2.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
