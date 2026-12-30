@@ -1,0 +1,707 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Su jefa la llama llorando",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "La voz de las once",
+ "titulo": "De día, mi jefa me grita. De noche, me llama llorando. Y no sabe que soy yo.",
+ "texto_final": "¿CUELGAS o ESCUCHAS?",
+ "voces": {
+  "Ji-soo": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Señora Kang": [
+   "es-AR-ElenaNeural",
+   "-3Hz"
+  ]
+ },
+ "figuras": {
+  "limpiadora-p4/10.jpg": [
+   [
+    0.36,
+    0,
+    1,
+    0.75
+   ]
+  ],
+  "limpiadora-p5/08.jpg": [
+   [
+    0.13,
+    0.17,
+    0.72,
+    0.8
+   ]
+  ],
+  "limpiadora-p4/05.jpg": [
+   [
+    0.08,
+    0.24,
+    0.35,
+    0.88
+   ],
+   [
+    0.4,
+    0.22,
+    1,
+    0.7
+   ]
+  ],
+  "limpiadora-p6/02.jpg": [
+   [
+    0,
+    0.27,
+    0.48,
+    0.96
+   ],
+   [
+    0.62,
+    0.2,
+    0.98,
+    0.95
+   ]
+  ],
+  "limpiadora-p5/12.jpg": [
+   [
+    0,
+    0.39,
+    0.65,
+    1
+   ],
+   [
+    0.7,
+    0.33,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p1/05.jpg": [
+   [
+    0.13,
+    0.22,
+    0.4,
+    0.8
+   ],
+   [
+    0.45,
+    0.22,
+    0.95,
+    0.8
+   ]
+  ],
+  "limpiadora-p4/06.jpg": [
+   [
+    0,
+    0.27,
+    0.4,
+    1
+   ],
+   [
+    0.55,
+    0.26,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p6/05.jpg": [
+   [
+    0.02,
+    0.27,
+    0.5,
+    1
+   ],
+   [
+    0.6,
+    0.27,
+    1,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p4/05.jpg",
+   "lineas": [
+    [
+     "Ji-soo",
+     "De día, mi jefa me grita. De noche, me llama llorando. Y no sabe… que soy yo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.73,
+      0.34,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.2,
+      0.365,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "grita"
+    },
+    {
+     "foco": [
+      0.45,
+      0.527,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "noche",
+     "usar": "limpiadora-p5/12.jpg"
+    },
+    {
+     "foco": [
+      0.45,
+      0.518,
+      2.5
+     ],
+     "camara": "empuje",
+     "en": "llorando",
+     "usar": "limpiadora-p5/12.jpg"
+    },
+    {
+     "foco": [
+      0.2,
+      0.358,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "soy"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/05.jpg",
+   "lineas": [
+    [
+     "Señora Kang",
+     "¡Esto está mal! ¡Todo lo que haces está mal!"
+    ],
+    [
+     "Ji-soo",
+     "En dos años, la señora Kang nunca me dijo por mi nombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.25,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "todo"
+    },
+    {
+     "foco": [
+      0.76,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "dos"
+    },
+    {
+     "foco": [
+      0.76,
+      0.398,
+      2.5
+     ],
+     "camara": "empuje",
+     "en": "nombre"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/10.jpg",
+   "lineas": [
+    [
+     "Ji-soo",
+     "En la noche contesto una línea para gente que se siente sola. Ahí nadie ve caras."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.78,
+      0.295,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.45,
+      0.7,
+      1.7
+     ],
+     "camara": "derecha",
+     "en": "gente"
+    },
+    {
+     "foco": [
+      0.8,
+      0.268,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "caras"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/08.jpg",
+   "lineas": [
+    [
+     "Señora Kang",
+     "Hola. No sé por qué llamé. Es que hoy… es mi cumpleaños."
+    ],
+    [
+     "Ji-soo",
+     "La conocí en la primera palabra."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.377,
+      1.8
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.367,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "llamé"
+    },
+    {
+     "foco": [
+      0.5,
+      0.358,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "cumpleaños"
+    },
+    {
+     "foco": [
+      0.8,
+      0.27,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "conocí",
+     "usar": "limpiadora-p4/10.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/05.jpg",
+   "lineas": [
+    [
+     "Ji-soo",
+     "Podía colgar. Esa misma mañana me había tirado el café a los pies."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.2,
+      0.367,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.42,
+      0.84,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "café"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/08.jpg",
+   "lineas": [
+    [
+     "Ji-soo",
+     "Le pregunté si tenía con quién partir el pastel."
+    ],
+    [
+     "Señora Kang",
+     "Tengo una oficina con cuarenta personas. Y ninguna me habla."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.8,
+      0.28,
+      2
+     ],
+     "camara": "empuje",
+     "usar": "limpiadora-p4/10.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha",
+     "en": "pastel"
+    },
+    {
+     "foco": [
+      0.5,
+      0.37,
+      2
+     ],
+     "camara": "golpe",
+     "en": "cuarenta"
+    },
+    {
+     "foco": [
+      0.5,
+      0.36,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "ninguna"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/05.jpg",
+   "lineas": [
+    [
+     "Señora Kang",
+     "¿Y esa cara? ¿Te dormiste tarde?"
+    ],
+    [
+     "Ji-soo",
+     "Sí, señora. Trabajo de noche."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.69,
+      0.355,
+      2.2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "dormiste"
+    },
+    {
+     "foco": [
+      0.24,
+      0.322,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "sí"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/06.jpg",
+   "lineas": [
+    [
+     "Ji-soo",
+     "Le dejé un pastel pequeño en el escritorio. Sin nombre. Esa noche volvió a llamar."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.78,
+      0.43,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.28,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "nombre"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "volvió"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/06.jpg",
+   "lineas": [
+    [
+     "Señora Kang",
+     "Alguien me dejó un pastel. ¿Usted cree que fue por lástima?"
+    ],
+    [
+     "Ji-soo",
+     "Creo que fue por su cumpleaños."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.28,
+      0.443,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.28,
+      0.432,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "lástima"
+    },
+    {
+     "foco": [
+      0.78,
+      0.425,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "creo"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/12.jpg",
+   "lineas": [
+    [
+     "Ji-soo",
+     "Se quedó callada mucho rato."
+    ],
+    [
+     "Señora Kang",
+     "¿Ji-soo? ¿Eres tú?"
+    ],
+    [
+     "Ji-soo",
+     "Era la primera vez que decía mi nombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.45,
+      0.533,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.45,
+      0.52,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "eres"
+    },
+    {
+     "foco": [
+      0.79,
+      0.475,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "primera"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/12.jpg",
+   "lineas": [
+    [
+     "Señora Kang",
+     "Perdóname. No sabía que eras tú."
+    ],
+    [
+     "Ji-soo",
+     "Eso es lo triste, señora. Yo sí sabía que era usted."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.55,
+      0.65,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.45,
+      0.525,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "sabía"
+    },
+    {
+     "foco": [
+      0.79,
+      0.472,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "triste"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "usted"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/02.jpg",
+   "lineas": [
+    [
+     "Ji-soo",
+     "Ahora saluda a todos en la entrada. Y los viernes… comemos pastel."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.37,
+      0.387,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "todos"
+    },
+    {
+     "foco": [
+      0.8,
+      0.325,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "viernes"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/05.jpg",
+   "lineas": [
+    [
+     "Ji-soo",
+     "¿Tú le colgabas, o la escuchabas? Comenta CUELGO o ESCUCHO, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.76,
+      0.378,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.45,
+      0.498,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "escuchabas",
+     "usar": "limpiadora-p5/12.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.8,
+      0.27,
+      1.6
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "limpiadora-p6/02.jpg"
+    }
+   ]
+  }
+ ]
+}

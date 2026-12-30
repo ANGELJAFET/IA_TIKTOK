@@ -1,0 +1,695 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Se casó para robarle",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "Me casé para robarle",
+ "titulo": "Me casé con él para abrir su caja fuerte. Y adentro estaba mi nombre.",
+ "texto_final": "¿TE VAS o TE QUEDAS?",
+ "voces": {
+  "Hye-jin": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Seung-ho": [
+   "es-GT-AndresNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "limpiadora-p1/11.jpg": [
+   [
+    0.33,
+    0.27,
+    0.8,
+    1
+   ]
+  ],
+  "limpiadora-p4/09.jpg": [
+   [
+    0,
+    0.32,
+    0.45,
+    1
+   ],
+   [
+    0.3,
+    0.18,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p2/02.jpg": [
+   [
+    0.4,
+    0.22,
+    0.95,
+    1
+   ]
+  ],
+  "limpiadora-p2/05.jpg": [
+   [
+    0.2,
+    0.26,
+    0.55,
+    0.93
+   ],
+   [
+    0.54,
+    0.32,
+    0.87,
+    0.96
+   ]
+  ],
+  "limpiadora-p4/07.jpg": [
+   [
+    0.03,
+    0.25,
+    0.43,
+    0.9
+   ],
+   [
+    0.7,
+    0.28,
+    0.95,
+    0.95
+   ]
+  ],
+  "limpiadora-p4/08.jpg": [
+   [
+    0.04,
+    0.15,
+    0.9,
+    1
+   ]
+  ],
+  "limpiadora-p1/12.jpg": [
+   [
+    0,
+    0.37,
+    0.6,
+    1
+   ],
+   [
+    0.62,
+    0.12,
+    0.9,
+    0.78
+   ]
+  ],
+  "limpiadora-p3/08.jpg": [
+   [
+    0.02,
+    0.29,
+    0.52,
+    1
+   ],
+   [
+    0.62,
+    0.35,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p5/07.jpg": [
+   [
+    0.15,
+    0.28,
+    0.7,
+    1
+   ],
+   [
+    0.73,
+    0.22,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p5/01.jpg": [
+   [
+    0,
+    0.4,
+    0.75,
+    0.75
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p5/01.jpg",
+   "lineas": [
+    [
+     "Hye-jin",
+     "Me casé con él para abrir su caja fuerte. Y adentro… estaba mi nombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.65,
+      0.42,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.34,
+      2
+     ],
+     "camara": "golpe",
+     "en": "él",
+     "usar": "limpiadora-p4/08.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "caja",
+     "usar": "limpiadora-p5/07.jpg"
+    },
+    {
+     "foco": [
+      0.38,
+      0.525,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "adentro",
+     "usar": "limpiadora-p1/12.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/02.jpg",
+   "lineas": [
+    [
+     "Hye-jin",
+     "Su familia le quitó la fábrica a mi papá. Yo solo quería los papeles."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.68,
+      0.373,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.68,
+      0.362,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "papá"
+    },
+    {
+     "foco": [
+      0.45,
+      0.65,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "papeles"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/05.jpg",
+   "lineas": [
+    [
+     "Hye-jin",
+     "Lo conocí a propósito. Y a los seis meses… me casé."
+    ],
+    [
+     "Seung-ho",
+     "Contigo no tengo secretos."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.4,
+      0.36,
+      2
+     ],
+     "camara": "golpe",
+     "en": "seis"
+    },
+    {
+     "foco": [
+      0.7,
+      0.412,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "casé"
+    },
+    {
+     "foco": [
+      0.4,
+      0.352,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "secretos"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/11.jpg",
+   "lineas": [
+    [
+     "Hye-jin",
+     "Tenía uno. La caja. Cada noche me levantaba a probar números. Nada."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.55,
+      0.427,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.55,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "noche"
+    },
+    {
+     "foco": [
+      0.65,
+      0.42,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "números",
+     "usar": "limpiadora-p5/01.jpg"
+    },
+    {
+     "foco": [
+      0.55,
+      0.412,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "nada"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/09.jpg",
+   "lineas": [
+    [
+     "Seung-ho",
+     "¿No puedes dormir?"
+    ],
+    [
+     "Hye-jin",
+     "Tenía sed."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.68,
+      0.32,
+      2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.26,
+      0.505,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "sed"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/08.jpg",
+   "lineas": [
+    [
+     "Seung-ho",
+     "Cuando quieras saber algo… pregúntame."
+    ],
+    [
+     "Hye-jin",
+     "Lo dijo sonriendo. Y no pude dormir."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.351,
+      1.7
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.335,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "pregúntame"
+    },
+    {
+     "foco": [
+      0.26,
+      0.505,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "dormir",
+     "usar": "limpiadora-p4/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/07.jpg",
+   "lineas": [
+    [
+     "Hye-jin",
+     "Esa noche probé otra fecha. La de nuestra boda. Y se abrió."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.65,
+      0.42,
+      1.8
+     ],
+     "camara": "empuje",
+     "usar": "limpiadora-p5/01.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.44,
+      2
+     ],
+     "camara": "golpe",
+     "en": "boda"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "abrió"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/12.jpg",
+   "lineas": [
+    [
+     "Hye-jin",
+     "Era la fábrica de mi papá. A mi nombre. Firmada… el día que nos conocimos."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.78,
+      1.9
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.38,
+      0.525,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "nombre"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "día"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/12.jpg",
+   "lineas": [
+    [
+     "Seung-ho",
+     "Te tardaste dos años."
+    ],
+    [
+     "Hye-jin",
+     "¿Tú sabías quién era yo?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.73,
+      0.262,
+      2.3
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.38,
+      0.52,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "sabías"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/08.jpg",
+   "lineas": [
+    [
+     "Seung-ho",
+     "Desde el primer café. Tienes la cara de tu papá."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.77,
+      0.475,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "cara"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/07.jpg",
+   "lineas": [
+    [
+     "Seung-ho",
+     "Ya es tuya. Puedes irte cuando quieras."
+    ],
+    [
+     "Hye-jin",
+     "Era todo lo que yo había venido a buscar."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.27,
+      0.365,
+      2.2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "irte"
+    },
+    {
+     "foco": [
+      0.77,
+      0.382,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "todo"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/11.jpg",
+   "lineas": [
+    [
+     "Hye-jin",
+     "Agarré la maleta. Llegué a la puerta. Y no pude."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.55,
+      0.415,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "pude"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/05.jpg",
+   "lineas": [
+    [
+     "Hye-jin",
+     "La fábrica abrió en marzo. Y la caja fuerte… ya no tiene clave."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.55,
+      0.455,
+      1.6
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.4,
+      0.357,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "caja"
+    },
+    {
+     "foco": [
+      0.7,
+      0.412,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "clave"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/09.jpg",
+   "lineas": [
+    [
+     "Hye-jin",
+     "¿Tú te ibas con la fábrica, o te quedabas con él? Comenta ME VOY o ME QUEDO, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.26,
+      0.476,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.68,
+      0.286,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "quedabas"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.55,
+      0.36,
+      1.5
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "limpiadora-p1/11.jpg"
+    }
+   ]
+  }
+ ]
+}

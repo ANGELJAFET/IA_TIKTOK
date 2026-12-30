@@ -1,0 +1,622 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Le dio trabajo a su enemigo",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "El hombre que echó a mi papá",
+ "titulo": "El hombre que dejó a mi papá en la calle vino a pedirme trabajo. Y se lo di.",
+ "texto_final": "¿TRABAJO o PUERTA?",
+ "voces": {
+  "Do-hyun": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ],
+  "Señor Oh": [
+   "es-AR-TomasNeural",
+   "-6Hz"
+  ]
+ },
+ "figuras": {
+  "oficina-p6/08.jpg": [
+   [
+    0.05,
+    0.42,
+    0.62,
+    0.95
+   ],
+   [
+    0.5,
+    0.1,
+    0.97,
+    0.95
+   ]
+  ],
+  "oficina-p6/10.jpg": [
+   [
+    0,
+    0.26,
+    0.45,
+    1
+   ],
+   [
+    0.45,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "oficina-p7/11.jpg": [
+   [
+    0,
+    0.25,
+    0.37,
+    1
+   ],
+   [
+    0.73,
+    0.19,
+    1,
+    0.95
+   ]
+  ],
+  "oficina-p1/03.jpg": [
+   [
+    0.1,
+    0.08,
+    0.95,
+    0.85
+   ]
+  ],
+  "oficina-p2/09.jpg": [
+   [
+    0.1,
+    0.2,
+    0.42,
+    0.95
+   ],
+   [
+    0.6,
+    0.3,
+    1,
+    0.72
+   ]
+  ],
+  "oficina-p1/10.jpg": [
+   [
+    0.1,
+    0.16,
+    0.95,
+    1
+   ]
+  ],
+  "oficina-p2/00.jpg": [
+   [
+    0.05,
+    0.26,
+    0.62,
+    1
+   ],
+   [
+    0.67,
+    0.24,
+    0.97,
+    0.98
+   ]
+  ],
+  "oficina-p7/06.jpg": [
+   [
+    0.27,
+    0.32,
+    0.87,
+    0.85
+   ],
+   [
+    0.5,
+    0.02,
+    0.97,
+    0.6
+   ]
+  ],
+  "oficina-p6/09.jpg": [
+   [
+    0,
+    0.24,
+    0.35,
+    1
+   ],
+   [
+    0.32,
+    0.29,
+    0.75,
+    1
+   ],
+   [
+    0.72,
+    0.28,
+    1,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "oficina-p2/00.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "El hombre que dejó a mi papá en la calle… vino a pedirme trabajo. Y se lo di."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.32,
+      0.39,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.35,
+      0.577,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "papá",
+     "usar": "oficina-p6/08.jpg"
+    },
+    {
+     "foco": [
+      0.32,
+      0.382,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "vino"
+    },
+    {
+     "foco": [
+      0.76,
+      0.325,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "di"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p1/03.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Hace veinte años era el dueño de todo."
+    ],
+    [
+     "Señor Oh",
+     "Aquí no hay lugar para débiles. Fuera."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.52,
+      0.365,
+      1.6
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.52,
+      0.35,
+      2
+     ],
+     "camara": "golpe",
+     "en": "aquí"
+    },
+    {
+     "foco": [
+      0.52,
+      0.345,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "débiles"
+    },
+    {
+     "foco": [
+      0.52,
+      0.34,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "fuera"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p6/08.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Mi papá se lo pidió de rodillas. Yo tenía nueve años. Y lo vi."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.35,
+      0.575,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "rodillas"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/09.jpg",
+   "lineas": [
+    [
+     "Señor Oh",
+     "Perdí todo, señor. Limpio, cargo… lo que sea."
+    ],
+    [
+     "Do-hyun",
+     "No me reconoció."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.74,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "cargo"
+    },
+    {
+     "foco": [
+      0.28,
+      0.295,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "reconoció"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p7/11.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Le di el mismo puesto que tenía mi papá. Guardia de noche. Con el mismo sueldo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.77,
+      0.31,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.24,
+      0.365,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "guardia"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "sueldo"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p7/06.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Una noche bajé a verlo sufrir. Pero estaba en la bodega, solo… escribiendo cartas."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.53,
+      0.497,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "bodega"
+    },
+    {
+     "foco": [
+      0.53,
+      0.482,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "solo"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p1/10.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Leí una. Decía: para la escuela del niño de Park. Como cada mes."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.303,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.74,
+      0.56,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "escuela"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p1/10.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Park… era mi papá. Y el niño… era yo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.297,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.286,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "niño"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p6/10.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "¿Usted pagó mi escuela?"
+    ],
+    [
+     "Señor Oh",
+     "Tu papá nunca quiso que lo supieras."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.367,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.28,
+      0.385,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "papá"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p7/06.jpg",
+   "lineas": [
+    [
+     "Señor Oh",
+     "Echarlo fue lo peor que hice. Él me perdonó. Yo… no pude."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.53,
+      0.497,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.53,
+      0.482,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "perdonó"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p6/09.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Al otro día lo presenté delante de todos. Como lo que es."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.445,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "todos"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/09.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Ya no cuida la puerta. Toma café conmigo, todas las mañanas. En la silla de mi papá."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.28,
+      0.303,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.74,
+      0.415,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "café"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "silla"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/00.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "¿Tú le dabas trabajo, o le cerrabas la puerta? Comenta TRABAJO o PUERTA, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.32,
+      0.358,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.76,
+      0.296,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "cerrabas"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.5,
+      0.24,
+      1.5
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "oficina-p1/10.jpg"
+    }
+   ]
+  }
+ ]
+}

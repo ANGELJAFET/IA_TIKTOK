@@ -1,0 +1,698 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "El desconocido era su jefe",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "Número equivocado",
+ "titulo": "Llevo tres meses escribiéndome con un desconocido. Hoy supe quién es. Es mi jefe.",
+ "texto_final": "¿VERDAD o SIGUES ESCRIBIENDO?",
+ "voces": {
+  "Na-yeon": [
+   "es-PE-CamilaNeural",
+   "+0Hz"
+  ],
+  "Jefe": [
+   "es-CL-LorenzoNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "oficina-p5/08.jpg": [
+   [
+    0.05,
+    0.29,
+    0.5,
+    1
+   ],
+   [
+    0.64,
+    0.37,
+    0.98,
+    1
+   ]
+  ],
+  "oficina-p2/10.jpg": [
+   [
+    0.05,
+    0.3,
+    0.62,
+    0.76
+   ],
+   [
+    0.58,
+    0.24,
+    1,
+    0.95
+   ]
+  ],
+  "oficina-p5/10.jpg": [
+   [
+    0.03,
+    0.3,
+    0.52,
+    1
+   ],
+   [
+    0.5,
+    0.3,
+    1,
+    1
+   ]
+  ],
+  "oficina-p5/01.jpg": [
+   [
+    0.14,
+    0.3,
+    0.58,
+    1
+   ],
+   [
+    0.5,
+    0.4,
+    0.83,
+    1
+   ]
+  ],
+  "oficina-p8/06.jpg": [
+   [
+    0.4,
+    0.22,
+    1,
+    1
+   ]
+  ],
+  "oficina-p5/11.jpg": [
+   [
+    0.15,
+    0.13,
+    0.92,
+    0.7
+   ]
+  ],
+  "oficina-p7/05.jpg": [
+   [
+    0.38,
+    0.37,
+    0.75,
+    0.95
+   ],
+   [
+    0.6,
+    0.14,
+    1,
+    0.85
+   ]
+  ],
+  "oficina-p2/04.jpg": [
+   [
+    0,
+    0.2,
+    0.45,
+    0.8
+   ],
+   [
+    0.48,
+    0.33,
+    1,
+    0.77
+   ]
+  ],
+  "oficina-p4/07.jpg": [
+   [
+    0.12,
+    0.25,
+    0.5,
+    0.9
+   ],
+   [
+    0.55,
+    0.33,
+    0.9,
+    0.95
+   ]
+  ],
+  "oficina-p8/09.jpg": [
+   [
+    0.08,
+    0.25,
+    0.6,
+    1
+   ],
+   [
+    0.55,
+    0.35,
+    1,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "oficina-p8/06.jpg",
+   "lineas": [
+    [
+     "Na-yeon",
+     "Llevo tres meses escribiéndome con un desconocido. Hoy supe quién es. Es… mi jefe."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.65,
+      0.427,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.38,
+      2
+     ],
+     "camara": "golpe",
+     "en": "desconocido",
+     "usar": "oficina-p5/11.jpg"
+    },
+    {
+     "foco": [
+      0.65,
+      0.415,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "supe"
+    },
+    {
+     "foco": [
+      0.68,
+      0.285,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "jefe",
+     "usar": "oficina-p7/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p5/11.jpg",
+   "lineas": [
+    [
+     "Na-yeon",
+     "Todo empezó con un mensaje equivocado."
+    ],
+    [
+     "Jefe",
+     "Mamá, ya comí. No te preocupes."
+    ],
+    [
+     "Na-yeon",
+     "Le contesté: no soy su mamá, pero qué bueno que comió."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.377,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "mamá"
+    },
+    {
+     "foco": [
+      0.4,
+      0.48,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "preocupes"
+    },
+    {
+     "foco": [
+      0.65,
+      0.42,
+      2
+     ],
+     "camara": "golpe",
+     "en": "contesté",
+     "usar": "oficina-p8/06.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p5/10.jpg",
+   "lineas": [
+    [
+     "Na-yeon",
+     "Nos escribíamos en el metro, en el almuerzo, en la cama. Nunca nos dijimos el nombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.76,
+      0.467,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "almuerzo"
+    },
+    {
+     "foco": [
+      0.76,
+      0.46,
+      2.4
+     ],
+     "camara": "empuje",
+     "en": "nombre"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p7/05.jpg",
+   "lineas": [
+    [
+     "Jefe",
+     "Este reporte está mal. Otra vez."
+    ],
+    [
+     "Na-yeon",
+     "Mi jefe, en cambio… era un hielo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.68,
+      0.285,
+      2.2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.53,
+      0.485,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "vez"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "cambio"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p5/08.jpg",
+   "lineas": [
+    [
+     "Na-yeon",
+     "Esa noche le escribí: hoy mi jefe me hizo llorar."
+    ],
+    [
+     "Jefe",
+     "Hoy hice llorar a alguien. No sé cómo pedir perdón."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.77,
+      0.507,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "jefe"
+    },
+    {
+     "foco": [
+      0.32,
+      0.427,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "alguien"
+    },
+    {
+     "foco": [
+      0.32,
+      0.418,
+      2.5
+     ],
+     "camara": "empuje",
+     "en": "perdón"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p8/06.jpg",
+   "lineas": [
+    [
+     "Na-yeon",
+     "Leí eso tres veces. Y se me cayó el teléfono."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.65,
+      0.435,
+      1.6
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.65,
+      0.412,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "cayó"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p4/07.jpg",
+   "lineas": [
+    [
+     "Jefe",
+     "Buenos días. El reporte… estaba bien. Perdón."
+    ],
+    [
+     "Na-yeon",
+     "No le dije nada."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.42,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "perdón"
+    },
+    {
+     "foco": [
+      0.72,
+      0.472,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "dije"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/10.jpg",
+   "lineas": [
+    [
+     "Na-yeon",
+     "Solo le pregunté: ¿ya comió? No se preocupe."
+    ],
+    [
+     "Jefe",
+     "¿Qué dijo?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.38,
+      0.467,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.38,
+      0.46,
+      2.4
+     ],
+     "camara": "empuje",
+     "en": "preocupe"
+    },
+    {
+     "foco": [
+      0.77,
+      0.385,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "dijo"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/04.jpg",
+   "lineas": [
+    [
+     "Na-yeon",
+     "Me miró. Escribió algo en su teléfono. Y el mío… sonó en la mesa."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.76,
+      0.467,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "algo"
+    },
+    {
+     "foco": [
+      0.28,
+      0.365,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "sonó"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p8/09.jpg",
+   "lineas": [
+    [
+     "Jefe",
+     "¿Desde cuándo sabe?"
+    ],
+    [
+     "Na-yeon",
+     "Desde que me hizo llorar."
+    ],
+    [
+     "Jefe",
+     "Y aun así… me contestó."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.42,
+      0.427,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.76,
+      0.475,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "hizo"
+    },
+    {
+     "foco": [
+      0.42,
+      0.42,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "contestó"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p5/01.jpg",
+   "lineas": [
+    [
+     "Na-yeon",
+     "Su mamá había muerto hacía un año. Él le seguía escribiendo a su número de siempre. Que ahora… era el mío."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.42,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "seguía"
+    },
+    {
+     "foco": [
+      0.67,
+      0.522,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "ahora"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p5/10.jpg",
+   "lineas": [
+    [
+     "Na-yeon",
+     "Todavía le escribe a su mamá. Y yo… todavía contesto."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.76,
+      0.473,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.65,
+      0.423,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "contesto",
+     "usar": "oficina-p8/06.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/10.jpg",
+   "lineas": [
+    [
+     "Na-yeon",
+     "¿Tú le decías la verdad, o seguías escribiendo? Comenta VERDAD o ESCRIBO, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.38,
+      0.438,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.77,
+      0.358,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "seguías"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.4
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "oficina-p5/01.jpg"
+    }
+   ]
+  }
+ ]
+}

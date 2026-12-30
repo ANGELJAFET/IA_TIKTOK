@@ -1,0 +1,646 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Ábralo solo si no vuelvo",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "chofer-p1/00.jpg": [
+   [
+    0.72,
+    0.265,
+    1,
+    0.32
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "El sobre de mi patrón",
+ "titulo": "Mi patrón me dio un sobre y me dijo: ábralo solo si no vuelvo. Anoche no volvió.",
+ "texto_final": "¿ABRÍAS EL SOBRE? SÍ o NO",
+ "voces": {
+  "Chofer": [
+   "es-MX-JorgeNeural",
+   "+0Hz"
+  ],
+  "Patrón": [
+   "es-AR-TomasNeural",
+   "-6Hz"
+  ],
+  "Hijo": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "chofer-p2/01.jpg": [
+   [
+    0.08,
+    0.3,
+    0.38,
+    0.95
+   ],
+   [
+    0.4,
+    0.27,
+    1,
+    1
+   ]
+  ],
+  "chofer-p1/11.jpg": [
+   [
+    0.08,
+    0,
+    1,
+    1
+   ]
+  ],
+  "chofer-p1/08.jpg": [
+   [
+    0.08,
+    0.24,
+    0.68,
+    1
+   ]
+  ],
+  "chofer-p3/12.jpg": [
+   [
+    0.13,
+    0.42,
+    0.5,
+    0.75
+   ],
+   [
+    0.5,
+    0.18,
+    1,
+    1
+   ]
+  ],
+  "chofer-p4/06.jpg": [
+   [
+    0.08,
+    0.1,
+    0.55,
+    1
+   ],
+   [
+    0.6,
+    0.37,
+    0.98,
+    0.65
+   ]
+  ],
+  "chofer-p4/11.jpg": [
+   [
+    0,
+    0.05,
+    0.85,
+    0.65
+   ]
+  ],
+  "chofer-p1/04.jpg": [
+   [
+    0,
+    0.33,
+    0.48,
+    1
+   ],
+   [
+    0.5,
+    0.37,
+    0.78,
+    0.78
+   ]
+  ],
+  "chofer-p2/11.jpg": [
+   [
+    0,
+    0.1,
+    1,
+    1
+   ]
+  ],
+  "chofer-p1/00.jpg": [
+   [
+    0.2,
+    0.3,
+    0.45,
+    0.8
+   ],
+   [
+    0.53,
+    0.34,
+    0.78,
+    0.8
+   ]
+  ],
+  "chofer-p4/05.jpg": [
+   [
+    0.3,
+    0.29,
+    0.68,
+    0.68
+   ],
+   [
+    0.62,
+    0.31,
+    0.95,
+    0.68
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "chofer-p1/11.jpg",
+   "lineas": [
+    [
+     "Chofer",
+     "Mi patrón me dio un sobre. Me dijo: ábralo solo si no vuelvo. Y anoche… no volvió."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.53,
+      0.53,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.32,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "dijo",
+     "usar": "chofer-p1/00.jpg"
+    },
+    {
+     "foco": [
+      0.53,
+      0.53,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "solo"
+    },
+    {
+     "foco": [
+      0.45,
+      0.493,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "anoche",
+     "usar": "chofer-p2/11.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p1/00.jpg",
+   "lineas": [
+    [
+     "Chofer",
+     "Llevo nueve años manejándole. Sé cómo camina cuando está preocupado."
+    ],
+    [
+     "Patrón",
+     "Usted es el único que me pregunta cómo estoy."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.32,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "camina"
+    },
+    {
+     "foco": [
+      0.6,
+      0.432,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "único"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p2/11.jpg",
+   "lineas": [
+    [
+     "Chofer",
+     "Lo esperé toda la noche en el carro. A las seis de la mañana… lo abrí."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.45,
+      0.505,
+      1.6
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.53,
+      0.53,
+      2
+     ],
+     "camara": "golpe",
+     "en": "seis",
+     "usar": "chofer-p1/11.jpg"
+    },
+    {
+     "foco": [
+      0.45,
+      0.485,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "abrí"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p4/11.jpg",
+   "lineas": [
+    [
+     "Chofer",
+     "Decía: no llame a la policía. Vaya a mi casa. Y fíjese quién pregunta por mí."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.75,
+      1.7
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.4,
+      0.343,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "casa"
+    },
+    {
+     "foco": [
+      0.4,
+      0.332,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "pregunta"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p2/01.jpg",
+   "lineas": [
+    [
+     "Hijo",
+     "¿Y mi papá? ¡El banco necesita su firma!"
+    ],
+    [
+     "Chofer",
+     "El hijo… preguntó por la firma."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.68,
+      0.347,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "banco"
+    },
+    {
+     "foco": [
+      0.27,
+      0.435,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "hijo"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p4/05.jpg",
+   "lineas": [
+    [
+     "Chofer",
+     "Los sobrinos lloraban bonito. Y entre lágrima y lágrima… preguntaron por el testamento."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.72,
+      0.442,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "lágrima"
+    },
+    {
+     "foco": [
+      0.5,
+      0.432,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "testamento"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p1/08.jpg",
+   "lineas": [
+    [
+     "Chofer",
+     "Yo salí a buscarlo, con ese aguacero. El carro se me apagó… y seguí a pie."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.4,
+      0.357,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "carro"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p1/04.jpg",
+   "lineas": [
+    [
+     "Chofer",
+     "Lo encontré a medianoche, bajo un paraguas, en la esquina donde conoció a su esposa."
+    ],
+    [
+     "Patrón",
+     "Se tardó menos que todos."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.24,
+      0.473,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.62,
+      0.505,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "paraguas"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "conoció"
+    },
+    {
+     "foco": [
+      0.24,
+      0.465,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "tardó"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/12.jpg",
+   "lineas": [
+    [
+     "Chofer",
+     "El lunes entró a la junta, caminando. Y al hijo se le fue el color."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.74,
+      0.333,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.28,
+      0.555,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "hijo"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p4/06.jpg",
+   "lineas": [
+    [
+     "Hijo",
+     "Papá… yo solo quería ayudar."
+    ],
+    [
+     "Patrón",
+     "Preguntaste cuatro veces por la firma. Por mí, ninguna."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.78,
+      0.475,
+      2.2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.43,
+      0.247,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "cuatro"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "ninguna"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p2/11.jpg",
+   "lineas": [
+    [
+     "Chofer",
+     "Me ofreció dinero. Mucho. Y yo le pedí otra cosa."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.45,
+      0.497,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.45,
+      0.485,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "otra"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p1/00.jpg",
+   "lineas": [
+    [
+     "Chofer",
+     "Ahora, los domingos… maneja él. Y yo voy atrás."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.32,
+      0.402,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "atrás"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p4/11.jpg",
+   "lineas": [
+    [
+     "Chofer",
+     "¿Tú abrías el sobre? Comenta SÍ o NO, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.75,
+      1.6
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.4,
+      0.28,
+      1.6
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.53,
+      0.53,
+      1.4
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "chofer-p1/11.jpg"
+    }
+   ]
+  }
+ ]
+}

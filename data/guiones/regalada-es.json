@@ -1,0 +1,676 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Le regaló su vida entera",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "Le regalé mi vida",
+ "titulo": "Mi mejor amiga quería mi vida. Así que se la regalé.",
+ "texto_final": "¿SE LO DICES o SE LO REGALAS?",
+ "voces": {
+  "So-ra": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Yu-ri": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Esposo": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Contador": [
+   "es-MX-JorgeNeural",
+   "+0Hz"
+  ],
+  "Cobrador": [
+   "es-AR-TomasNeural",
+   "-4Hz"
+  ]
+ },
+ "figuras": {
+  "mesera-p1/01.jpg": [
+   [
+    0.1,
+    0.19,
+    0.56,
+    0.75
+   ],
+   [
+    0.55,
+    0.39,
+    1,
+    0.75
+   ]
+  ],
+  "mesera-p2/02.jpg": [
+   [
+    0.05,
+    0.27,
+    0.5,
+    0.78
+   ],
+   [
+    0.54,
+    0.29,
+    1,
+    0.78
+   ]
+  ],
+  "chofer-p2/10.jpg": [
+   [
+    0,
+    0.27,
+    0.5,
+    1
+   ],
+   [
+    0.55,
+    0.3,
+    1,
+    0.72
+   ]
+  ],
+  "chofer-p1/10.jpg": [
+   [
+    0,
+    0.13,
+    0.55,
+    1
+   ],
+   [
+    0.52,
+    0.28,
+    1,
+    1
+   ]
+  ],
+  "papa-p1/07.jpg": [
+   [
+    0.03,
+    0.33,
+    0.55,
+    1
+   ],
+   [
+    0.5,
+    0.28,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p2/12.jpg": [
+   [
+    0.04,
+    0.27,
+    0.3,
+    0.96
+   ],
+   [
+    0.32,
+    0.21,
+    0.72,
+    0.96
+   ],
+   [
+    0.62,
+    0.25,
+    0.97,
+    1
+   ]
+  ],
+  "papa-p2/01.jpg": [
+   [
+    0,
+    0.27,
+    0.55,
+    0.85
+   ],
+   [
+    0.55,
+    0.28,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p5/05.jpg": [
+   [
+    0.38,
+    0.19,
+    0.95,
+    1
+   ]
+  ],
+  "mesera-p1/05.jpg": [
+   [
+    0,
+    0.15,
+    0.55,
+    1
+   ],
+   [
+    0.6,
+    0.24,
+    1,
+    0.75
+   ]
+  ],
+  "mesera-p2/04.jpg": [
+   [
+    0,
+    0.2,
+    0.42,
+    1
+   ],
+   [
+    0.55,
+    0.2,
+    1,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "mesera-p2/02.jpg",
+   "lineas": [
+    [
+     "So-ra",
+     "Mi mejor amiga quería mi vida. Así que… se la regalé. Con mi esposo adentro."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.43,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.77,
+      0.435,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "amiga"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "vida"
+    },
+    {
+     "foco": [
+      0.3,
+      0.42,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "regalé"
+    },
+    {
+     "foco": [
+      0.72,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "esposo",
+     "usar": "papa-p1/07.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/05.jpg",
+   "lineas": [
+    [
+     "Yu-ri",
+     "¡Qué suerte tienes! La casa, el carro… ese marido."
+    ],
+    [
+     "So-ra",
+     "Me lo decía en cada cena."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.77,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "casa"
+    },
+    {
+     "foco": [
+      0.22,
+      0.345,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "decía"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p1/07.jpg",
+   "lineas": [
+    [
+     "So-ra",
+     "Un martes llegué temprano. Y los vi. A ella… y a él."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.34,
+      0.487,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "ella"
+    },
+    {
+     "foco": [
+      0.72,
+      0.435,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "él"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/04.jpg",
+   "lineas": [
+    [
+     "So-ra",
+     "No grité. Esa semana revisé las cuentas."
+    ],
+    [
+     "Contador",
+     "Señora… su esposo debe hasta la cama."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.77,
+      0.417,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.64,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "cuentas"
+    },
+    {
+     "foco": [
+      0.26,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "señora"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/04.jpg",
+   "lineas": [
+    [
+     "So-ra",
+     "La casa, hipotecada. El carro, prestado. Las tarjetas, llenas."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.77,
+      0.412,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "tarjetas"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/05.jpg",
+   "lineas": [
+    [
+     "So-ra",
+     "Y entonces… sonreí."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.421,
+      1.7
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.6,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "sonreí"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/01.jpg",
+   "lineas": [
+    [
+     "So-ra",
+     "Quédatelo. La casa también. Solo firma aquí."
+    ],
+    [
+     "Yu-ri",
+     "¿No vas a pelear?"
+    ],
+    [
+     "So-ra",
+     "No. Te lo mereces."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.33,
+      0.347,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "firma"
+    },
+    {
+     "foco": [
+      0.76,
+      0.535,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "pelear"
+    },
+    {
+     "foco": [
+      0.33,
+      0.34,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "mereces"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p2/01.jpg",
+   "lineas": [
+    [
+     "So-ra",
+     "A los dos meses vi una foto de ellos. Ella… ya no sonreía."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.73,
+      0.487,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "ella"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p2/10.jpg",
+   "lineas": [
+    [
+     "Cobrador",
+     "Buenas noches. ¿Ustedes son los dueños de la casa?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.75,
+      0.42,
+      2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.27,
+      0.415,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "dueños"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/12.jpg",
+   "lineas": [
+    [
+     "Yu-ri",
+     "¡Tú sabías!"
+    ],
+    [
+     "So-ra",
+     "Dijiste que querías mi vida. Esa… era mi vida."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.78,
+      0.365,
+      2.2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "dijiste"
+    },
+    {
+     "foco": [
+      0.24,
+      0.39,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "esa"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p1/10.jpg",
+   "lineas": [
+    [
+     "Esposo",
+     "So-ra, vuelve. Fue un error."
+    ],
+    [
+     "So-ra",
+     "Ese error me costó diez años. Y ya lo pagué."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.28,
+      0.367,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.6,
+      0.41,
+      2
+     ],
+     "camara": "golpe",
+     "en": "costó",
+     "usar": "limpiadora-p5/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/05.jpg",
+   "lineas": [
+    [
+     "So-ra",
+     "Ahora vivo en un cuarto pequeño. Y duermo toda la noche."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.6,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "duermo"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/02.jpg",
+   "lineas": [
+    [
+     "So-ra",
+     "¿Tú se lo decías, o se lo regalabas? Comenta LO DIGO o LO REGALO, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.398,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.77,
+      0.406,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "regalabas"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.6,
+      0.35,
+      1.5
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "limpiadora-p5/05.jpg"
+    }
+   ]
+  }
+ ]
+}

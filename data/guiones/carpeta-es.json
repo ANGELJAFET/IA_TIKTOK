@@ -1,0 +1,747 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Una carpeta con su nombre",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "oficina-p7/10.jpg": [
+   [
+    0.05,
+    0.2,
+    0.34,
+    0.29
+   ],
+   [
+    0.79,
+    0.2,
+    1,
+    0.3
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "La carpeta con mi nombre",
+ "titulo": "Arreglo las computadoras de una empresa. Y en la del jefe encontré una carpeta con mi nombre.",
+ "texto_final": "¿DENUNCIAS o TE VAS?",
+ "voces": {
+  "Jun": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ],
+  "Kai": [
+   "es-CL-LorenzoNeural",
+   "+0Hz"
+  ],
+  "Mi-ran": [
+   "es-PE-CamilaNeural",
+   "+0Hz"
+  ],
+  "Supervisor": [
+   "es-AR-TomasNeural",
+   "-3Hz"
+  ]
+ },
+ "figuras": {
+  "oficina-p2/01.jpg": [
+   [
+    0.1,
+    0.34,
+    0.5,
+    1
+   ],
+   [
+    0.55,
+    0.3,
+    0.98,
+    1
+   ]
+  ],
+  "oficina-p1/02.jpg": [
+   [
+    0,
+    0.2,
+    0.66,
+    1
+   ],
+   [
+    0.45,
+    0.27,
+    1,
+    0.85
+   ]
+  ],
+  "oficina-p2/03.jpg": [
+   [
+    0.1,
+    0.23,
+    0.98,
+    0.9
+   ]
+  ],
+  "oficina-p5/00.jpg": [
+   [
+    0.3,
+    0.27,
+    0.88,
+    1
+   ]
+  ],
+  "limpiadora-p1/10.jpg": [
+   [
+    0.2,
+    0.28,
+    0.78,
+    0.68
+   ],
+   [
+    0.6,
+    0.33,
+    1,
+    0.75
+   ]
+  ],
+  "oficina-p6/01.jpg": [
+   [
+    0.12,
+    0.28,
+    0.55,
+    1
+   ],
+   [
+    0.68,
+    0.38,
+    0.93,
+    0.65
+   ]
+  ],
+  "oficina-p8/11.jpg": [
+   [
+    0.3,
+    0.18,
+    1,
+    0.85
+   ]
+  ],
+  "oficina-p8/05.jpg": [
+   [
+    0,
+    0.4,
+    0.55,
+    0.85
+   ],
+   [
+    0.7,
+    0.4,
+    1,
+    1
+   ]
+  ],
+  "oficina-p7/10.jpg": [
+   [
+    0,
+    0.36,
+    0.6,
+    0.95
+   ],
+   [
+    0.77,
+    0.31,
+    1,
+    1
+   ]
+  ],
+  "oficina-p4/08.jpg": [
+   [
+    0.38,
+    0.3,
+    0.65,
+    0.85
+   ],
+   [
+    0.1,
+    0.4,
+    0.4,
+    0.75
+   ],
+   [
+    0.68,
+    0.35,
+    1,
+    0.8
+   ]
+  ],
+  "oficina-p6/03.jpg": [
+   [
+    0,
+    0.18,
+    0.38,
+    0.7
+   ],
+   [
+    0.38,
+    0.26,
+    0.95,
+    0.8
+   ]
+  ],
+  "oficina-p6/02.jpg": [
+   [
+    0,
+    0.25,
+    0.47,
+    1
+   ],
+   [
+    0.42,
+    0.27,
+    1,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "oficina-p8/11.jpg",
+   "lineas": [
+    [
+     "Jun",
+     "Arreglo las computadoras de una empresa. Y en la del jefe… encontré una carpeta con mi nombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.72,
+      0.373,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.2,
+      0.4,
+      2
+     ],
+     "camara": "golpe",
+     "en": "computadoras"
+    },
+    {
+     "foco": [
+      0.27,
+      0.377,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "jefe",
+     "usar": "oficina-p1/02.jpg"
+    },
+    {
+     "foco": [
+      0.72,
+      0.365,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "encontré"
+    },
+    {
+     "foco": [
+      0.72,
+      0.356,
+      2.6
+     ],
+     "camara": "empuje",
+     "en": "nombre"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p1/02.jpg",
+   "lineas": [
+    [
+     "Jun",
+     "El jefe se llama Kai. Siempre fue amable conmigo."
+    ],
+    [
+     "Kai",
+     "Tú eres como de la familia, Jun."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.83,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "amable"
+    },
+    {
+     "foco": [
+      0.27,
+      0.375,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "familia"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p6/03.jpg",
+   "lineas": [
+    [
+     "Mi-ran",
+     "¿Qué pasó? Te pusiste blanco."
+    ],
+    [
+     "Jun",
+     "Nada. Un virus."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.23,
+      0.367,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.73,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "nada"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p8/11.jpg",
+   "lineas": [
+    [
+     "Jun",
+     "Adentro había transferencias. Millones. Todas firmadas por mí. Y yo nunca firmé nada."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.45,
+      0.65,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "millones"
+    },
+    {
+     "foco": [
+      0.72,
+      0.362,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "nunca"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p6/01.jpg",
+   "lineas": [
+    [
+     "Jun",
+     "Kai le estaba robando a la empresa. Y cuando lo descubrieran… el ladrón iba a ser yo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.35,
+      0.42,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "descubrieran"
+    },
+    {
+     "foco": [
+      0.78,
+      0.48,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "ladrón"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p6/02.jpg",
+   "lineas": [
+    [
+     "Supervisor",
+     "¡El lunes vienen a revisar todo! ¡Que nada falle!"
+    ],
+    [
+     "Jun",
+     "Me quedaban tres días."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.75,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "nada"
+    },
+    {
+     "foco": [
+      0.24,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "tres"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/10.jpg",
+   "lineas": [
+    [
+     "Jun",
+     "Mi-ran y yo no dormimos. No borré la carpeta. Solo le cambié una cosa."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.56,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "borré"
+    },
+    {
+     "foco": [
+      0.72,
+      0.475,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "cambié"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p5/00.jpg",
+   "lineas": [
+    [
+     "Kai",
+     "Con mucho dolor… hoy les presento al ladrón."
+    ],
+    [
+     "Jun",
+     "Y abrió la carpeta, delante de todos."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.52,
+      0.431,
+      1.7
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.52,
+      0.415,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "ladrón"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p8/05.jpg",
+   "lineas": [
+    [
+     "Jun",
+     "Se vio en todas las pantallas. Pero ya no decía mi nombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.45,
+      0.5,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "nombre"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p4/08.jpg",
+   "lineas": [
+    [
+     "Jun",
+     "Decía el suyo. Con la fecha, la hora… y su propia cara, grabada por su computadora."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "fecha"
+    },
+    {
+     "foco": [
+      0.35,
+      0.415,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "cara",
+     "usar": "oficina-p6/01.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p7/10.jpg",
+   "lineas": [
+    [
+     "Jun",
+     "Al contador que lo ayudaba también lo sacaron por la puerta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.4,
+      0.533,
+      1.9
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "puerta"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/01.jpg",
+   "lineas": [
+    [
+     "Kai",
+     "¿Desde cuándo lo sabías?"
+    ],
+    [
+     "Jun",
+     "Desde que me dijo que era de la familia. Usted ni sabe mi apellido."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.28,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.74,
+      0.427,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "desde#2"
+    },
+    {
+     "foco": [
+      0.28,
+      0.435,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "familia"
+    },
+    {
+     "foco": [
+      0.74,
+      0.42,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "apellido"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/03.jpg",
+   "lineas": [
+    [
+     "Jun",
+     "Hoy ese escritorio es mío. Y la carpeta… todavía la tengo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.52,
+      0.435,
+      1.6
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.52,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "carpeta"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p8/11.jpg",
+   "lineas": [
+    [
+     "Jun",
+     "¿Tú lo denunciabas, o te ibas callado? Comenta DENUNCIO o ME VOY, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.72,
+      0.338,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.35,
+      0.388,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "ibas",
+     "usar": "oficina-p6/01.jpg"
+    },
+    {
+     "foco": [
+      0.52,
+      0.36,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "comenta",
+     "usar": "oficina-p2/03.jpg"
+    },
+    {
+     "foco": [
+      0.52,
+      0.36,
+      1.6
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "oficina-p2/03.jpg"
+    }
+   ]
+  }
+ ]
+}
