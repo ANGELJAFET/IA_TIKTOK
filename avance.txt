@@ -4,3 +4,44 @@
 07:35:08 MEDIDA LISTA: 29 de 29 cuadros de F4; faltan 2341 en total. Cálculo para todo: 92 minutos de dibujo, sin contar descansos
 07:35:22 Empieza la parte 2: La taza del tornado, 56 tomas, quedan 2076 cuadros, 1080x1920, 6 muestras, tandas de 55 min con 30 de descanso. Tarjeta (MB usados, total): [0, 4096]
 07:35:37 A1: van 3 de 56, 2.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:36:44 A1: van 30 de 56, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:37:48 A1: 56 cuadros, 2.5 s cada uno, memoria 995 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:37:56 A1 lista: quedan 2020 cuadros
+07:38:12 A2: van 3 de 40, 2.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:39:14 A2: van 30 de 40, 2.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:39:37 A2: 40 cuadros, 2.3 s cada uno, memoria 993 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:39:43 A2 lista: quedan 1980 cuadros
+07:39:58 A3: van 3 de 44, 2.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:41:00 A3: van 30 de 44, 2.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:41:33 A3: 44 cuadros, 2.3 s cada uno, memoria 993 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:41:39 A3 lista: quedan 1936 cuadros
+07:41:53 B1: van 3 de 32, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:42:49 B1: van 30 de 32, 2.1 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:42:53 B1: 32 cuadros, 2.1 s cada uno, memoria 985 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:42:58 B1 lista: quedan 1904 cuadros
+07:43:12 B2: van 3 de 47, 2.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:44:03 B2: van 30 de 47, 1.9 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:44:36 B2: 47 cuadros, 2.0 s cada uno, memoria 995 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:44:43 B2 lista: quedan 1857 cuadros
+07:44:57 B3: van 3 de 29, 2.4 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:45:48 B3: 29 cuadros, 2.0 s cada uno, memoria 995 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:45:53 B3 lista: quedan 1828 cuadros
+07:46:08 C1: van 3 de 53, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:47:04 C1: van 30 de 53, 2.1 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:47:51 C1: 53 cuadros, 2.1 s cada uno, memoria 991 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:47:59 C1 lista: quedan 1775 cuadros
+07:48:13 C2: van 3 de 19, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:48:46 C2: 19 cuadros, 2.1 s cada uno, memoria 991 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:48:50 C2 lista: quedan 1756 cuadros
+07:49:03 C3: van 3 de 18, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:49:34 C3: 18 cuadros, 2.1 s cada uno, memoria 991 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:49:38 C3 lista: quedan 1738 cuadros
+07:49:52 C4: van 3 de 38, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:50:40 C4: van 30 de 38, 1.9 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:50:54 C4: 38 cuadros, 1.8 s cada uno, memoria 991 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:51:00 C4 lista: quedan 1700 cuadros
+07:51:15 D1: van 3 de 66, 2.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:52:17 D1: van 30 de 66, 2.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:53:42 D1: 66 cuadros, 2.4 s cada uno, memoria 993 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+07:53:51 D1 lista: quedan 1634 cuadros
+07:54:06 D2: van 3 de 32, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
