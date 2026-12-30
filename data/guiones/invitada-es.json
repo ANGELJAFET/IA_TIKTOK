@@ -1,0 +1,745 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Ella misma la invitó",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "La invitada de mi boda",
+ "titulo": "En mi boda, una mujer gritó que el novio ya estaba casado. Y yo fui la que la invitó.",
+ "texto_final": "¿CANCELAS o la INVITAS?",
+ "voces": {
+  "Novia": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "La otra esposa": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Novio": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Abogado": [
+   "es-MX-JorgeNeural",
+   "-4Hz"
+  ]
+ },
+ "figuras": {
+  "mesera-p1/12.jpg": [
+   [
+    0,
+    0.26,
+    0.45,
+    1
+   ],
+   [
+    0.67,
+    0.25,
+    1,
+    1
+   ]
+  ],
+  "mesera-p2/05.jpg": [
+   [
+    0.03,
+    0.32,
+    0.56,
+    1
+   ],
+   [
+    0.44,
+    0.31,
+    0.97,
+    1
+   ]
+  ],
+  "mesera-p1/11.jpg": [
+   [
+    0.2,
+    0.07,
+    1,
+    1
+   ]
+  ],
+  "mesera-p2/01.jpg": [
+   [
+    0.08,
+    0.26,
+    0.5,
+    1
+   ],
+   [
+    0.6,
+    0.27,
+    0.98,
+    1
+   ]
+  ],
+  "mesera-p2/10.jpg": [
+   [
+    0,
+    0.25,
+    0.42,
+    0.97
+   ],
+   [
+    0.53,
+    0.31,
+    0.76,
+    0.8
+   ],
+   [
+    0.7,
+    0.25,
+    1,
+    0.97
+   ]
+  ],
+  "mesera-p2/06.jpg": [
+   [
+    0.02,
+    0.19,
+    0.45,
+    0.85
+   ],
+   [
+    0.66,
+    0.25,
+    1,
+    0.95
+   ]
+  ],
+  "mesera-p2/07.jpg": [
+   [
+    0,
+    0.3,
+    0.6,
+    1
+   ],
+   [
+    0.48,
+    0.17,
+    1,
+    1
+   ]
+  ],
+  "mesera-p2/08.jpg": [
+   [
+    0.15,
+    0.34,
+    0.55,
+    0.9
+   ],
+   [
+    0.6,
+    0.28,
+    0.92,
+    0.95
+   ]
+  ],
+  "mesera-p2/11.jpg": [
+   [
+    0.1,
+    0.2,
+    0.95,
+    1
+   ]
+  ],
+  "mesera-p1/04.jpg": [
+   [
+    0,
+    0.3,
+    0.5,
+    0.98
+   ],
+   [
+    0.58,
+    0.34,
+    1,
+    0.66
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "mesera-p2/05.jpg",
+   "lineas": [
+    [
+     "Novia",
+     "En mi boda, una mujer gritó que el novio ya estaba casado. Y yo… fui la que la invitó."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.76,
+      0.473,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.33,
+      0.477,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "mujer"
+    },
+    {
+     "foco": [
+      0.27,
+      0.387,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "novio",
+     "usar": "mesera-p2/01.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "casado"
+    },
+    {
+     "foco": [
+      0.76,
+      0.462,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "fui"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/11.jpg",
+   "lineas": [
+    [
+     "Novia",
+     "Un mes antes lo oí hablar por teléfono, con la puerta abierta."
+    ],
+    [
+     "Novio",
+     "Sí, amor. Dale un beso al niño."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.66,
+      0.393,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "teléfono"
+    },
+    {
+     "foco": [
+      0.33,
+      0.52,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "amor"
+    },
+    {
+     "foco": [
+      0.66,
+      0.382,
+      2.3
+     ],
+     "camara": "empuje",
+     "en": "niño"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/04.jpg",
+   "lineas": [
+    [
+     "Novia",
+     "Pagué para que lo investigaran. Tenía esposa desde hacía seis años."
+    ],
+    [
+     "Abogado",
+     "Ella cree que él trabaja en un barco."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.47,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.58,
+      0.72,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "esposa"
+    },
+    {
+     "foco": [
+      0.81,
+      0.467,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "cree"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/06.jpg",
+   "lineas": [
+    [
+     "Abogado",
+     "Si cancela, él se va… y busca a otra."
+    ],
+    [
+     "Novia",
+     "Entonces no voy a cancelar."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.27,
+      0.367,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "busca"
+    },
+    {
+     "foco": [
+      0.83,
+      0.392,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "entonces"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/12.jpg",
+   "lineas": [
+    [
+     "Novia",
+     "Fui a buscarla. Pensé que me iba a pegar."
+    ],
+    [
+     "La otra esposa",
+     "¿Cuánto te quitó?"
+    ],
+    [
+     "Novia",
+     "Todos mis ahorros. ¿Y a usted?"
+    ],
+    [
+     "La otra esposa",
+     "La casa de mi mamá."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.78,
+      0.42,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha",
+     "en": "pensé"
+    },
+    {
+     "foco": [
+      0.34,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "cuánto"
+    },
+    {
+     "foco": [
+      0.78,
+      0.415,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "ahorros"
+    },
+    {
+     "foco": [
+      0.34,
+      0.43,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "casa"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/01.jpg",
+   "lineas": [
+    [
+     "Novia",
+     "El día de la boda él sonreía. Decía que era el mejor negocio de su vida."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.27,
+      0.387,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "sonreía"
+    },
+    {
+     "foco": [
+      0.77,
+      0.397,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "negocio"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/05.jpg",
+   "lineas": [
+    [
+     "La otra esposa",
+     "¡Ese hombre es mi esposo!"
+    ],
+    [
+     "Novio",
+     "¡No la conozco!"
+    ],
+    [
+     "Novia",
+     "Qué raro. Yo sí."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.33,
+      0.475,
+      2.2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.27,
+      0.382,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "conozco",
+     "usar": "mesera-p2/01.jpg"
+    },
+    {
+     "foco": [
+      0.76,
+      0.46,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "raro"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/10.jpg",
+   "lineas": [
+    [
+     "Novia",
+     "En el juzgado apareció otra. Y después, otra más. Al final… éramos cuatro."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.64,
+      0.425,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "después"
+    },
+    {
+     "foco": [
+      0.8,
+      0.375,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "éramos"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/08.jpg",
+   "lineas": [
+    [
+     "Abogado",
+     "Va a devolver hasta el último centavo. A las cuatro."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.28,
+      0.447,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.77,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "cuatro"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/07.jpg",
+   "lineas": [
+    [
+     "Novia",
+     "Su esposa lo agarró del abrigo, y le hizo una sola pregunta."
+    ],
+    [
+     "La otra esposa",
+     "¿Algo fue cierto?"
+    ],
+    [
+     "Novia",
+     "Él no contestó."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.7,
+      0.35,
+      2
+     ],
+     "camara": "derecha",
+     "en": "abrigo"
+    },
+    {
+     "foco": [
+      0.33,
+      0.465,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "cierto"
+    },
+    {
+     "foco": [
+      0.7,
+      0.345,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "contestó"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/11.jpg",
+   "lineas": [
+    [
+     "Novia",
+     "Yo salí caminando. Con mi dinero… y con tres amigas nuevas."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.49,
+      0.315,
+      1.6
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.49,
+      0.297,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "dinero"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/12.jpg",
+   "lineas": [
+    [
+     "Novia",
+     "Ah, y el banquete ya estaba pagado. Así que nos lo comimos nosotras."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.34,
+      0.44,
+      2
+     ],
+     "camara": "empuje",
+     "en": "pagado"
+    },
+    {
+     "foco": [
+      0.78,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "comimos"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/05.jpg",
+   "lineas": [
+    [
+     "Novia",
+     "¿Tú cancelabas la boda, o también la invitabas? Comenta CANCELO o INVITO, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.76,
+      0.438,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.33,
+      0.448,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "también"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.49,
+      0.24,
+      1.5
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "mesera-p1/11.jpg"
+    }
+   ]
+  }
+ ]
+}

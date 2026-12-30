@@ -1,0 +1,794 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Nadie notó el cambio",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "papa-p3/10.jpg": [
+   [
+    0.86,
+    0,
+    1,
+    0.16
+   ]
+  ],
+  "papa-p3/12.jpg": [
+   [
+    0.51,
+    0.37,
+    0.67,
+    0.425
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "El doble",
+ "titulo": "Soy el doble de un actor famoso. Una noche él no volvió, y me pidieron que fuera él.",
+ "texto_final": "¿DEVOLVER o QUEDÁRTELA?",
+ "voces": {
+  "Doble": [
+   "es-GT-AndresNeural",
+   "+0Hz"
+  ],
+  "Representante": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Director": [
+   "es-AR-TomasNeural",
+   "-6Hz"
+  ],
+  "Su esposa": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Actor": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "papa-p3/11.jpg": [
+   [
+    0,
+    0.02,
+    1,
+    1
+   ]
+  ],
+  "papa-p2/07.jpg": [
+   [
+    0,
+    0.05,
+    0.73,
+    1
+   ],
+   [
+    0.48,
+    0.3,
+    1,
+    1
+   ]
+  ],
+  "papa-p3/08.jpg": [
+   [
+    0.1,
+    0.3,
+    0.42,
+    1
+   ],
+   [
+    0.44,
+    0.2,
+    0.95,
+    1
+   ]
+  ],
+  "papa-p4/10.jpg": [
+   [
+    0.07,
+    0.13,
+    0.7,
+    0.92
+   ],
+   [
+    0.62,
+    0.38,
+    0.92,
+    0.72
+   ]
+  ],
+  "papa-p3/10.jpg": [
+   [
+    0.02,
+    0.3,
+    0.54,
+    0.95
+   ],
+   [
+    0.57,
+    0.15,
+    0.95,
+    0.95
+   ]
+  ],
+  "papa-p3/03.jpg": [
+   [
+    0,
+    0.27,
+    0.6,
+    1
+   ],
+   [
+    0.5,
+    0.3,
+    0.95,
+    1
+   ]
+  ],
+  "papa-p4/00.jpg": [
+   [
+    0.07,
+    0.27,
+    0.36,
+    0.88
+   ],
+   [
+    0.33,
+    0.28,
+    0.56,
+    0.88
+   ],
+   [
+    0.52,
+    0.26,
+    0.86,
+    0.9
+   ]
+  ],
+  "papa-p3/12.jpg": [
+   [
+    0.75,
+    0.2,
+    1,
+    0.65
+   ],
+   [
+    0.18,
+    0.56,
+    0.62,
+    0.94
+   ]
+  ],
+  "papa-p3/07.jpg": [
+   [
+    0,
+    0.15,
+    0.5,
+    1
+   ],
+   [
+    0.42,
+    0.25,
+    1,
+    1
+   ]
+  ],
+  "papa-p4/07.jpg": [
+   [
+    0.15,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "papa-p3/05.jpg": [
+   [
+    0.36,
+    0.2,
+    0.68,
+    0.87
+   ]
+  ],
+  "papa-p3/02.jpg": [
+   [
+    0.02,
+    0.35,
+    0.42,
+    0.85
+   ],
+   [
+    0.58,
+    0.33,
+    0.85,
+    0.85
+   ],
+   [
+    0.8,
+    0.38,
+    1,
+    0.75
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "papa-p3/11.jpg",
+   "lineas": [
+    [
+     "Doble",
+     "Soy el doble de un actor famoso. Una noche él no volvió… y me pidieron que fuera él."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.462,
+      1.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.421,
+      1.7
+     ],
+     "camara": "golpe",
+     "en": "actor",
+     "usar": "papa-p4/07.jpg"
+    },
+    {
+     "foco": [
+      0.28,
+      0.255,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "noche",
+     "usar": "papa-p4/10.jpg"
+    },
+    {
+     "foco": [
+      0.77,
+      0.506,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "pidieron",
+     "usar": "papa-p2/07.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.441,
+      1.7
+     ],
+     "camara": "golpe",
+     "en": "fuera"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p3/07.jpg",
+   "lineas": [
+    [
+     "Doble",
+     "Yo me caía de los techos. Él ponía la cara."
+    ],
+    [
+     "Director",
+     "¡Otra vez! ¡Y que no se te vea la cara!"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.24,
+      0.473,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha",
+     "en": "ponía"
+    },
+    {
+     "foco": [
+      0.83,
+      0.447,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "otra"
+    },
+    {
+     "foco": [
+      0.24,
+      0.465,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "vea"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p2/07.jpg",
+   "lineas": [
+    [
+     "Doble",
+     "Un día él gritó que estaba harto, y se fue. Su representante me miró a mí."
+    ],
+    [
+     "Representante",
+     "Tienen la misma cara. Nadie se va a dar cuenta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.54,
+      0.343,
+      1.9
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha",
+     "en": "harto"
+    },
+    {
+     "foco": [
+      0.77,
+      0.508,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "representante"
+    },
+    {
+     "foco": [
+      0.77,
+      0.503,
+      2.8
+     ],
+     "camara": "empuje",
+     "en": "nadie"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p4/07.jpg",
+   "lineas": [
+    [
+     "Doble",
+     "A la mañana siguiente, la gente gritaba su nombre. Y yo… saludé."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.417,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "nombre"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p3/10.jpg",
+   "lineas": [
+    [
+     "Director",
+     "Señor, empezamos cuando usted quiera."
+    ],
+    [
+     "Doble",
+     "Era el mismo director que me gritaba."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.43,
+      0.397,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "usted"
+    },
+    {
+     "foco": [
+      0.73,
+      0.285,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "mismo"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p3/05.jpg",
+   "lineas": [
+    [
+     "Director",
+     "¡El mejor actor del año!"
+    ],
+    [
+     "Doble",
+     "Me dieron un premio con el nombre de otro."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.48,
+      0.337,
+      2.1
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.8,
+      0.302,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "dieron",
+     "usar": "papa-p3/12.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p3/03.jpg",
+   "lineas": [
+    [
+     "Su esposa",
+     "Tú no eres mi esposo."
+    ],
+    [
+     "Doble",
+     "Se me heló la sangre."
+    ],
+    [
+     "Su esposa",
+     "Y no quiero que él vuelva."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.68,
+      0.45,
+      2
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.44,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "heló"
+    },
+    {
+     "foco": [
+      0.68,
+      0.442,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "quiero"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "vuelva"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p3/08.jpg",
+   "lineas": [
+    [
+     "Doble",
+     "A los tres meses, él volvió."
+    ],
+    [
+     "Actor",
+     "Ya descansé. Devuélveme mi vida."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.27,
+      0.477,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.68,
+      0.367,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "volvió"
+    },
+    {
+     "foco": [
+      0.68,
+      0.36,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "devuélveme"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p3/02.jpg",
+   "lineas": [
+    [
+     "Doble",
+     "Quiso entrar al estudio, y ni el director lo reconoció."
+    ],
+    [
+     "Director",
+     "Saquen a este señor. El actor ya está adentro."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.66,
+      0.435,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "reconoció"
+    },
+    {
+     "foco": [
+      0.34,
+      0.465,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "saquen"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p4/00.jpg",
+   "lineas": [
+    [
+     "Doble",
+     "Yo podía quedarme callado. Nadie le creía. Pero dije: suéltenlo. El actor es él."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.44,
+      0.417,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.68,
+      0.435,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "creía"
+    },
+    {
+     "foco": [
+      0.44,
+      0.41,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "suéltenlo"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "actor"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p4/10.jpg",
+   "lineas": [
+    [
+     "Doble",
+     "Salí a la calle sin nada. Y el director corrió detrás de mí."
+    ],
+    [
+     "Director",
+     "Espere. ¿Usted cómo se llama?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.28,
+      0.255,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "nada"
+    },
+    {
+     "foco": [
+      0.76,
+      0.517,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "espere"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p3/12.jpg",
+   "lineas": [
+    [
+     "Doble",
+     "Hoy en el cartel sale mi nombre. Y ahora sí… con mi cara."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.8,
+      0.302,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "nombre"
+    },
+    {
+     "foco": [
+      0.5,
+      0.45,
+      1.5
+     ],
+     "camara": "golpe",
+     "en": "cara",
+     "usar": "papa-p3/11.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p4/07.jpg",
+   "lineas": [
+    [
+     "Doble",
+     "¿Tú devolvías esa vida, o te la quedabas? Comenta DEVOLVER o QUEDÁRTELA, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.379,
+      1.7
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.68,
+      0.336,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "quedabas",
+     "usar": "papa-p3/08.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.35,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.5,
+      0.37,
+      1.4
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "papa-p3/11.jpg"
+    }
+   ]
+  }
+ ]
+}

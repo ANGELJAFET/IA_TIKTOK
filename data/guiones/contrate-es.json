@@ -1,0 +1,715 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Contrató a la amante",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "limpiadora-p7/06.jpg": [
+   [
+    0.57,
+    0.195,
+    0.98,
+    0.25
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "La contraté a ella",
+ "titulo": "Contraté a la amante de mi esposo. Ella todavía no sabe quién soy yo.",
+ "texto_final": "¿Lo PERDONABAS? SÍ o NO",
+ "voces": {
+  "Esposa": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Joven": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Esposo": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Socio": [
+   "es-AR-TomasNeural",
+   "-4Hz"
+  ]
+ },
+ "figuras": {
+  "chofer-p2/07.jpg": [
+   [
+    0,
+    0.33,
+    0.45,
+    1
+   ],
+   [
+    0.45,
+    0.3,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p7/03.jpg": [
+   [
+    0,
+    0.31,
+    0.42,
+    1
+   ],
+   [
+    0.58,
+    0.23,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p6/08.jpg": [
+   [
+    0.2,
+    0.26,
+    0.78,
+    0.8
+   ]
+  ],
+  "chofer-p1/12.jpg": [
+   [
+    0,
+    0.25,
+    0.52,
+    0.76
+   ],
+   [
+    0.55,
+    0.28,
+    1,
+    0.78
+   ]
+  ],
+  "limpiadora-p7/05.jpg": [
+   [
+    0.18,
+    0.28,
+    0.9,
+    0.76
+   ],
+   [
+    0,
+    0.34,
+    0.35,
+    0.6
+   ],
+   [
+    0.8,
+    0.36,
+    1,
+    0.62
+   ]
+  ],
+  "limpiadora-p7/10.jpg": [
+   [
+    0,
+    0.25,
+    0.6,
+    0.72
+   ],
+   [
+    0.68,
+    0.37,
+    1,
+    0.75
+   ]
+  ],
+  "limpiadora-p3/06.jpg": [
+   [
+    0,
+    0.41,
+    0.5,
+    0.95
+   ],
+   [
+    0.53,
+    0.37,
+    1,
+    0.82
+   ]
+  ],
+  "limpiadora-p7/06.jpg": [
+   [
+    0,
+    0.23,
+    0.5,
+    1
+   ],
+   [
+    0.68,
+    0.27,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p7/07.jpg": [
+   [
+    0.15,
+    0.23,
+    0.92,
+    1
+   ]
+  ],
+  "limpiadora-p7/11.jpg": [
+   [
+    0,
+    0.26,
+    0.5,
+    1
+   ],
+   [
+    0.78,
+    0.31,
+    0.97,
+    0.83
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p3/06.jpg",
+   "lineas": [
+    [
+     "Esposa",
+     "Contraté a la amante de mi esposo. Ella todavía no sabe… quién soy yo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.8,
+      0.523,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.22,
+      0.557,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "amante"
+    },
+    {
+     "foco": [
+      0.82,
+      0.487,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "esposo",
+     "usar": "chofer-p2/07.jpg"
+    },
+    {
+     "foco": [
+      0.22,
+      0.55,
+      2.4
+     ],
+     "camara": "empuje",
+     "en": "todavía"
+    },
+    {
+     "foco": [
+      0.8,
+      0.512,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "quién"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p2/07.jpg",
+   "lineas": [
+    [
+     "Esposa",
+     "Los vi cenando un martes. Él me había dicho que tenía una junta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.27,
+      0.517,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "martes"
+    },
+    {
+     "foco": [
+      0.82,
+      0.485,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "dicho"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p1/12.jpg",
+   "lineas": [
+    [
+     "Esposa",
+     "Le sonreía… como ya no me sonríe a mí."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.27,
+      0.41,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.76,
+      0.427,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "sonríe"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/06.jpg",
+   "lineas": [
+    [
+     "Esposa",
+     "Averigüé que buscaba trabajo. Así que le mandé una oferta."
+    ],
+    [
+     "Joven",
+     "¿De verdad me va a contratar?"
+    ],
+    [
+     "Esposa",
+     "Empiezas mañana."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.8,
+      0.517,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "mandé"
+    },
+    {
+     "foco": [
+      0.22,
+      0.555,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "verdad"
+    },
+    {
+     "foco": [
+      0.8,
+      0.51,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "empiezas"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/05.jpg",
+   "lineas": [
+    [
+     "Esposa",
+     "La tuve a mi lado dos semanas. Le revisé las llamadas, las cuentas, los horarios. Quería encontrar una sola cosa."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.52,
+      0.463,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.84,
+      0.64,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "llamadas"
+    },
+    {
+     "foco": [
+      0.52,
+      0.452,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "quería"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/03.jpg",
+   "lineas": [
+    [
+     "Joven",
+     "Señora, ¿hice algo malo?"
+    ],
+    [
+     "Esposa",
+     "¿Qué eres tú… de mi esposo?"
+    ],
+    [
+     "Joven",
+     "Soy su hija. Me encontró hace un mes."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.26,
+      0.457,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.78,
+      0.387,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "eres"
+    },
+    {
+     "foco": [
+      0.26,
+      0.45,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "hija"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "encontró"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/07.jpg",
+   "lineas": [
+    [
+     "Esposa",
+     "Se me fue el aire. Llevaba dos semanas odiando a una niña que buscaba a su papá."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.58,
+      0.491,
+      1.7
+     ],
+     "camara": "golpe"
+    },
+    {
+     "foco": [
+      0.58,
+      0.477,
+      2.1
+     ],
+     "camara": "empuje",
+     "en": "odiando"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/11.jpg",
+   "lineas": [
+    [
+     "Esposa",
+     "Esa noche lo esperé con la luz apagada."
+    ],
+    [
+     "Esposa",
+     "¿Cuándo me ibas a decir que tienes una hija?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.27,
+      0.443,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.8,
+      0.42,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "luz"
+    },
+    {
+     "foco": [
+      0.27,
+      0.435,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "cuándo"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/08.jpg",
+   "lineas": [
+    [
+     "Esposo",
+     "Yo tampoco sabía. Y tuve miedo… de que te fueras."
+    ],
+    [
+     "Esposa",
+     "El miedo no es excusa. Tráela a cenar."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.41,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "miedo"
+    },
+    {
+     "foco": [
+      0.52,
+      0.46,
+      2
+     ],
+     "camara": "golpe",
+     "en": "excusa",
+     "usar": "limpiadora-p7/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/10.jpg",
+   "lineas": [
+    [
+     "Esposa",
+     "Pero en la oficina ya hablaban."
+    ],
+    [
+     "Socio",
+     "¡Esa muchacha entró por lástima!"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.33,
+      0.377,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "esa"
+    },
+    {
+     "foco": [
+      0.86,
+      0.515,
+      2.2
+     ],
+     "camara": "empuje",
+     "en": "lástima"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/06.jpg",
+   "lineas": [
+    [
+     "Esposa",
+     "Entró porque la contraté yo. Y a mi hija… nadie le habla así."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.87,
+      0.42,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.22,
+      0.387,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "hija"
+    },
+    {
+     "foco": [
+      0.87,
+      0.412,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "nadie"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/06.jpg",
+   "lineas": [
+    [
+     "Esposa",
+     "Un día se le salió decirme mamá. Se puso roja. Y ninguna de las dos lo corrigió."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.22,
+      0.56,
+      2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.8,
+      0.517,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "roja"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.12
+     ],
+     "camara": "alejar",
+     "en": "ninguna"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/03.jpg",
+   "lineas": [
+    [
+     "Esposa",
+     "¿Tú perdonabas a tu esposo por callarse? Comenta SÍ o NO, y sigue la página para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.78,
+      0.356,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.36,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.8,
+      0.46,
+      1.7
+     ],
+     "camara": "empuje",
+     "en": "sigue",
+     "usar": "limpiadora-p3/06.jpg"
+    }
+   ]
+  }
+ ]
+}
