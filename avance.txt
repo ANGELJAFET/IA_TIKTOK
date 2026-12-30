@@ -94,3 +94,27 @@
 08:13:06 G2: 44 cuadros, 0.8 s cada uno, memoria 985 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
 08:13:11 G2 lista: quedan 1095 cuadros
 08:13:27 G3: van 3 de 100, 2.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:14:25 G3: van 30 de 100, 2.2 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:16:57 G3: 100 cuadros, 2.2 s cada uno, memoria 995 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:17:08 G3 lista: quedan 995 cuadros
+08:17:25 H1: van 3 de 30, 3.0 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:18:35 H1: van 30 de 30, 2.6 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:18:35 H1: 30 cuadros, 2.6 s cada uno, memoria 995 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:18:40 H1 lista: quedan 965 cuadros
+08:18:56 H2: van 3 de 56, 2.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:19:53 H2: van 30 de 56, 2.2 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:20:51 H2: 56 cuadros, 2.2 s cada uno, memoria 993 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:20:57 H2 lista: quedan 798 cuadros
+08:21:12 H3: van 3 de 49, 2.6 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:22:09 H3: van 30 de 49, 2.2 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:22:50 H3: 49 cuadros, 2.2 s cada uno, memoria 993 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:22:56 H3 lista: quedan 749 cuadros
+08:23:12 H4: van 3 de 32, 3.2 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:24:21 H4: van 30 de 32, 2.6 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:24:26 H4: 32 cuadros, 2.6 s cada uno, memoria 995 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:24:31 H4 lista: quedan 717 cuadros
+08:24:50 H5: van 3 de 93, 3.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:26:25 H5: van 30 de 93, 3.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:30:15 H5: 93 cuadros, 3.6 s cada uno, memoria 1003 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+08:30:27 H5 lista: quedan 580 cuadros
+08:30:29 TANDA 1 LISTA: 1299 cuadros en 55 minutos, quedan 554. Descanso de 30 minutos
