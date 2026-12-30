@@ -1,0 +1,280 @@
+{
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ],
+ "personajes": {
+  "mateo_t": {
+   "voz": "es-419-commercial-12",
+   "estilo": "excited, speaking rapidly, telling a friend a wild story",
+   "junta": "\n",
+   "lineas": [
+    [
+     "o00",
+     "Si parpadeo, esta ola nos cae encima."
+    ],
+    [
+     "o05",
+     "¡PUM! Diez metros más cerca."
+    ],
+    [
+     "o08",
+     "¡El espejo de la moto! Lo arranco. ¡Corro!"
+    ],
+    [
+     "A1",
+     "¡El tornado me tiró una taza de café!"
+    ],
+    [
+     "A2",
+     "¡Y todavía está caliente!"
+    ],
+    [
+     "A3",
+     "Soy Mateo, y esto es Mundo Raro."
+    ],
+    [
+     "B1",
+     "¡Esta taza es de mi papá!"
+    ],
+    [
+     "B2",
+     "¡El tornado se lo llevó hace tres años!"
+    ],
+    [
+     "B3",
+     "¡Con casa y todo!"
+    ],
+    [
+     "C1",
+     "¡Cada año pasa, y cada año me tira algo!"
+    ],
+    [
+     "C2",
+     "¡Una bota!"
+    ],
+    [
+     "C3",
+     "¡Un radio!"
+    ],
+    [
+     "C4",
+     "¡La olla me cayó en la cabeza!"
+    ],
+    [
+     "D1",
+     "Pero nadie calienta café… ¡dentro de un tornado!"
+    ],
+    [
+     "D2",
+     "¡Todos aceleran para allá!"
+    ],
+    [
+     "D3",
+     "Yo… ¡para adentro!"
+    ],
+    [
+     "E1",
+     "¡Vuela de todo!"
+    ],
+    [
+     "E2",
+     "¡Una vaca!"
+    ],
+    [
+     "E3",
+     "¡Un bus!"
+    ],
+    [
+     "E4",
+     "¡Una carpa de circo!"
+    ],
+    [
+     "E5",
+     "¡Con el payaso adentro!"
+    ],
+    [
+     "F1",
+     "¡La moto se levanta!"
+    ],
+    [
+     "F2",
+     "¡Ya no voy por la calle! ¡Voy por la pared del viento!"
+    ],
+    [
+     "F3",
+     "¡Viene el bus!"
+    ],
+    [
+     "F4",
+     "¡Me le subo al techo!"
+    ],
+    [
+     "F5",
+     "¡Un rayo lo parte en dos!"
+    ],
+    [
+     "F6",
+     "¡Brinco!"
+    ],
+    [
+     "G1",
+     "Y de pronto… nada. Ni viento. Ni ruido."
+    ],
+    [
+     "G2",
+     "Arriba, estrellas."
+    ],
+    [
+     "G3",
+     "Y en el centro, flotando… ¡mi casa! ¡Con la luz prendida!"
+    ],
+    [
+     "H1",
+     "Toco la puerta."
+    ],
+    [
+     "H2",
+     "¡Abre mi papá! En pantuflas."
+    ],
+    [
+     "H4",
+     "¡Tres años, papá!"
+    ],
+    [
+     "I1",
+     "¿Y por qué hoy café?"
+    ],
+    [
+     "I3",
+     "¿Y eso no es bueno?"
+    ],
+    [
+     "I6",
+     "¡Nos caemos!"
+    ],
+    [
+     "J1",
+     "¡Cae la vaca!"
+    ],
+    [
+     "J2",
+     "¡Cae el bus!"
+    ],
+    [
+     "J3",
+     "¡Cae la casa, conmigo adentro!"
+    ],
+    [
+     "J4",
+     "¡La carpa! ¡La carpa del circo!"
+    ],
+    [
+     "J5",
+     "¡Agarro el tendedero de mi papá!"
+    ],
+    [
+     "J6",
+     "¡Arranco la moto en la sala!"
+    ],
+    [
+     "J7",
+     "¡Y salto!"
+    ],
+    [
+     "K1",
+     "¡La engancho!"
+    ],
+    [
+     "K2",
+     "¡Ábrase! ¡Ábrase!"
+    ],
+    [
+     "K3",
+     "¡No se abre!"
+    ],
+    [
+     "K4",
+     "El payaso jala un cordón…"
+    ],
+    [
+     "K5",
+     "¡PUM!"
+    ],
+    [
+     "M1",
+     "Bajamos despacito. Mi papá, yo, el payaso."
+    ],
+    [
+     "M2",
+     "¡Y la vaca, que venía en el techo!"
+    ],
+    [
+     "M3",
+     "¡La casa cae en su mismo lote! Como si nada."
+    ],
+    [
+     "N1",
+     "Mi papá agarra su taza. La prueba…"
+    ]
+   ]
+  },
+  "papa_a": {
+   "voz": "Algenib",
+   "modelos": [
+    "gemini-2.5-flash-preview-tts"
+   ],
+   "estilo": "hombre latinoamericano de sesenta años, papá de familia, voz grave y ronca, completamente tranquilo, seco, serio sin darse cuenta de que es chistoso, como si nada pasara; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "H3",
+     "Límpiese los pies."
+    ],
+    [
+     "H5",
+     "Tres años tirándole cosas, mijo. ¿No le llegó la olla?"
+    ],
+    [
+     "I2",
+     "Para que viniera rápido. El tornado se está acabando."
+    ],
+    [
+     "I4",
+     "¿Y quién cree que nos tiene aquí arriba?"
+    ],
+    [
+     "N2",
+     "Ya se enfrió."
+    ]
+   ]
+  },
+  "papa_b": {
+   "voz": "Charon",
+   "modelos": [
+    "gemini-2.5-flash-preview-tts"
+   ],
+   "estilo": "hombre latinoamericano de sesenta años, papá de familia, voz grave y ronca, completamente tranquilo, seco, serio sin darse cuenta de que es chistoso, como si nada pasara; deja un silencio de un segundo entre párrafos",
+   "lineas": [
+    [
+     "H3",
+     "Límpiese los pies."
+    ],
+    [
+     "H5",
+     "Tres años tirándole cosas, mijo. ¿No le llegó la olla?"
+    ],
+    [
+     "I2",
+     "Para que viniera rápido. El tornado se está acabando."
+    ],
+    [
+     "I4",
+     "¿Y quién cree que nos tiene aquí arriba?"
+    ],
+    [
+     "N2",
+     "Ya se enfrió."
+    ]
+   ]
+  }
+ }
+}
