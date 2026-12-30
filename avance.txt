@@ -340,3 +340,33 @@
 11:27:11 F05: 66 cuadros, 4.3 s cada uno, memoria 1113 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
 11:27:20 F05 lista: quedan 2335 cuadros
 11:27:23 TANDA 8 LISTA: 699 cuadros en 55 minutos, quedan 2335. Descanso de 30 minutos
+11:57:23 Empieza la tanda 9
+11:57:57 F06: van 3 de 75, 5.0 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:00:14 F06: van 30 de 75, 5.1 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:03:58 F06: 75 cuadros, 5.0 s cada uno, memoria 1111 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:04:07 F06 lista: quedan 2260 cuadros
+12:04:27 F07: van 3 de 109, 4.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:06:14 F07: van 30 de 109, 4.0 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:11:37 F07: 109 cuadros, 4.1 s cada uno, memoria 1109 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:11:49 F07 lista: quedan 2151 cuadros
+12:12:10 F08: van 3 de 54, 4.6 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:14:11 F08: van 30 de 54, 4.5 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:15:58 F08: 54 cuadros, 4.5 s cada uno, memoria 1109 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:16:06 F08 lista: quedan 2097 cuadros
+12:16:26 F09: van 3 de 78, 4.3 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:18:14 F09: van 30 de 78, 4.0 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:21:25 F09: 78 cuadros, 4.0 s cada uno, memoria 1109 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:21:34 F09 lista: quedan 2019 cuadros
+12:22:02 F10: van 3 de 83, 6.6 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:25:00 F10: van 30 de 83, 6.6 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:30:45 F10: 83 cuadros, 6.5 s cada uno, memoria 1119 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:30:56 F10 lista: quedan 1936 cuadros
+12:31:18 G01: van 3 de 41, 5.0 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:32:23 G01: 15 cuadros, 5.3 s cada uno, memoria 1111 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+12:32:28 PARADO por PARAR.txt: al volver a correr sigue aquí
+18:33:30 Empieza la parte 2: El jugador que nadie contó, 134 tomas, quedan 1921 cuadros, 1920x1080, 8 muestras, tandas de 55 min con 30 de descanso. Tarjeta (MB usados, total): [0, 4096]
+18:33:52 G01: van 3 de 26, 4.9 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+18:35:57 G01: 26 cuadros, 5.4 s cada uno, memoria 1109 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+18:36:05 G01 lista: quedan 1895 cuadros
+18:36:29 G02: van 3 de 90, 5.7 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+18:39:16 G02: van 30 de 90, 6.1 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
