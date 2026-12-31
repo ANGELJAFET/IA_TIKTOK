@@ -1,18 +1,22 @@
 {
  "voz": "Sulafat",
- "estilo": "voz de un personaje animado cálido, travieso y simpático que presenta algo útil a un amigo, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, con energía, ritmo ágil y sin pausas largas, nada de tono de locutora",
+ "estilo": "voz de un personaje animado cálido, travieso y simpático que celebra el Año Nuevo con un amigo, español latinoamericano de Honduras, natural, como actriz de película animada en una escena de comedia, con energía, ritmo ágil y sin pausas largas, nada de tono de locutora",
  "modelos": [
   "gemini-3.8-flash-tts",
   "gemini-3.1-flash-tts-preview"
  ],
  "tomas": [
   {
-   "id": "k1",
-   "texto": "Soy Cici, el chatbot de C y C Software. ¿Quieres ver cómo estoy hecha?\n\nEh... eso no. Ese es mi almuerzo.\n\nEste es mi cerebro: inteligencia artificial. Entiendo hasta cuando escriben así.\n\nTengo tres oídos: WhatsApp, Instagram y Messenger.\n\nAquí guardo tus productos, tus precios y tu horario.\n\nCon estas manos armo pedidos y anoto citas.\n\n¿Mi botón de dormir? No me lo pusieron. Contesto a cualquier hora.\n\nY si no sé algo, te aviso a ti.\n\n¡Listo, ya me armé! ¿Y este tornillo?\n\nBueno... ¿Me quieres en tu negocio? ¡Síguenos y escríbenos para probarme!"
+   "id": "n1",
+   "texto": "Este seis ya no sirve.\n\n¡Ahora sí! ¡Feliz Año Nuevo!\n\nSoy Cici, el chatbot de C y C Software.\n\nTú celebra con tu familia. Yo contesto a tus clientes en WhatsApp, Instagram y Messenger.\n\n¡Síguenos y escríbenos para probarme!"
   },
   {
-   "id": "k2",
-   "texto": "Soy Cici, el chatbot de C y C Software. ¿Quieres ver cómo estoy hecha?\n\nEh... eso no. Ese es mi almuerzo.\n\nEste es mi cerebro: inteligencia artificial. Entiendo hasta cuando escriben así.\n\nTengo tres oídos: WhatsApp, Instagram y Messenger.\n\nAquí guardo tus productos, tus precios y tu horario.\n\nCon estas manos armo pedidos y anoto citas.\n\n¿Mi botón de dormir? No me lo pusieron. Contesto a cualquier hora.\n\nY si no sé algo, te aviso a ti.\n\n¡Listo, ya me armé! ¿Y este tornillo?\n\nBueno... ¿Me quieres en tu negocio? ¡Síguenos y escríbenos para probarme!"
+   "id": "n2",
+   "texto": "Este seis ya no sirve.\n\n¡Ahora sí! ¡Feliz Año Nuevo!\n\nSoy Cici, el chatbot de C y C Software.\n\nTú celebra con tu familia. Yo contesto a tus clientes en WhatsApp, Instagram y Messenger.\n\n¡Síguenos y escríbenos para probarme!"
+  },
+  {
+   "id": "n3",
+   "texto": "Este seis ya no sirve.\n\n¡Ahora sí! ¡Feliz Año Nuevo!\n\nSoy Cici, el chatbot de C y C Software.\n\nTú celebra con tu familia. Yo contesto a tus clientes en WhatsApp, Instagram y Messenger.\n\n¡Síguenos y escríbenos para probarme!"
   }
  ]
 }
