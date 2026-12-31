@@ -1,0 +1,166 @@
+{
+ "Máquina": [
+  [
+   "A04_0",
+   "Attention. There is one too many."
+  ],
+  [
+   "B04_0",
+   "Welcome! One hundred players. One million dollars. Only one winner."
+  ],
+  [
+   "B05_0",
+   "If you lose… you're gone."
+  ],
+  [
+   "C04_0",
+   "Go!"
+  ],
+  [
+   "C08_0",
+   "Eliminating twenty-two. Eliminating forty."
+  ],
+  [
+   "C10_0",
+   "Eliminating player…"
+  ],
+  [
+   "C11_0",
+   "Player… Eliminating player…"
+  ],
+  [
+   "C12_0",
+   "Does not exist. Next."
+  ],
+  [
+   "D09_0",
+   "Eliminating player… Does not exist. You again!"
+  ],
+  [
+   "E10_0",
+   "Recess is over!"
+  ],
+  [
+   "T02_0",
+   "Pass the message. One mistake, and the whole line goes."
+  ],
+  [
+   "T07_0",
+   "Incorrect."
+  ],
+  [
+   "T09_0",
+   "Eliminating player…"
+  ],
+  [
+   "T09_2",
+   "Don't help me!"
+  ],
+  [
+   "F08_0",
+   "Eliminating player…"
+  ],
+  [
+   "F09_0",
+   "Does not exist."
+  ],
+  [
+   "G05_0",
+   "One. Two."
+  ],
+  [
+   "G06_0",
+   "Three. The list says two. One too many."
+  ],
+  [
+   "G08_0",
+   "You do not exist. I cannot eliminate you."
+  ],
+  [
+   "G09_0",
+   "Eliminating… number seven."
+  ],
+  [
+   "G14_0",
+   "Seven is already gone."
+  ],
+  [
+   "H02_0",
+   "Almost. Ring the bell."
+  ],
+  [
+   "H06_1",
+   "Eliminating number one."
+  ],
+  [
+   "H07_0",
+   "Once again, nobody wins. At midnight, one hundred more."
+  ],
+  [
+   "N02_0",
+   "Three hundred waiters? Why?"
+  ],
+  [
+   "N06_0",
+   "Again."
+  ],
+  [
+   "K01b_0",
+   "Wait. Take a number, and the million is yours. All yours."
+  ],
+  [
+   "K01d_1",
+   "No."
+  ],
+  [
+   "K02_0",
+   "You! Number?"
+  ],
+  [
+   "K03_0",
+   "And you?"
+  ],
+  [
+   "K04_0",
+   "Eliminating! Eliminating the… the…!"
+  ],
+  [
+   "K07d_0",
+   "And nobody wins… and nobody wins…"
+  ],
+  [
+   "K10_0",
+   "Does not exist. Does not exist. Does not exist!"
+  ],
+  [
+   "L01_0",
+   "We have a winner. The winner is…"
+  ],
+  [
+   "L02_0",
+   "Nobody. Nobody wins!"
+  ]
+ ],
+ "Señora": [
+  [
+   "T04_0",
+   "The what goes where?"
+  ]
+ ],
+ "Señor": [
+  [
+   "T04_1",
+   "That makes no sense."
+  ]
+ ],
+ "Todos": [
+  [
+   "I08_0",
+   "We did!"
+  ],
+  [
+   "K08_0",
+   "Coming through!"
+  ]
+ ]
+}

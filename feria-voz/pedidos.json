@@ -1,0 +1,546 @@
+{
+ "mateo": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story",
+  "junta": "\n",
+  "lineas": [
+   [
+    "A01_0",
+    "I've lost four games in a row. And nobody's kicked me out."
+   ],
+   [
+    "A02_0",
+    "Because on the list… I don't exist."
+   ],
+   [
+    "A03_0",
+    "I'm Mateo. Poor Mateo."
+   ],
+   [
+    "B01_0",
+    "It all started with a pizza."
+   ],
+   [
+    "B02_0",
+    "One large, with ham. Twenty bucks. Cash on delivery."
+   ],
+   [
+    "B03_0",
+    "Hello? Pizza!"
+   ],
+   [
+    "B05b_0",
+    "I've seen this show. The one with the squid. Did not love the ending."
+   ],
+   [
+    "B06_0",
+    "Excuse me, just dropping this off. Who ordered the pizza?"
+   ],
+   [
+    "B08_0",
+    "Fine, I'll wait. But I'm not leaving without my money."
+   ],
+   [
+    "B09_0",
+    "Not that I could leave."
+   ],
+   [
+    "B10_0",
+    "And stop staring at my pizza."
+   ],
+   [
+    "C01_0",
+    "First game: the sack race."
+   ],
+   [
+    "C03_0",
+    "Number? I'm the pizza guy."
+   ],
+   [
+    "C05_0",
+    "I couldn't run. The cheese kept sliding to one side."
+   ],
+   [
+    "C05b_0",
+    "I lost to a guy who was asleep."
+   ],
+   [
+    "C07_0",
+    "I came in last. Like, last last."
+   ],
+   [
+    "C09_0",
+    "The trapdoor! The floor just ate them."
+   ],
+   [
+    "C13_0",
+    "How do I not exist?"
+   ],
+   [
+    "D01_0",
+    "Second game: the egg and spoon race. Drop your egg, and you're gone."
+   ],
+   [
+    "D02_0",
+    "And the eggs… were angry."
+   ],
+   [
+    "D04_0",
+    "Doña Tencha carried two. Just in case."
+   ],
+   [
+    "D05_0",
+    "I was doing great. First time in my life I was doing great."
+   ],
+   [
+    "D07_0",
+    "Nooo!"
+   ],
+   [
+    "D08_0",
+    "And now the pizza… had chicken on it."
+   ],
+   [
+    "D10_0",
+    "Thirty people, gone. And me, on one tiny square."
+   ],
+   [
+    "D11_0",
+    "And the masked guys were being… way too nice to me."
+   ],
+   [
+    "D12_0",
+    "That scared me more than the trapdoors."
+   ],
+   [
+    "E04_0",
+    "I get my twenty bucks and I go."
+   ],
+   [
+    "E06_0",
+    "Ma'am, I've been through two deadly games."
+   ],
+   [
+    "E07_0",
+    "She named him Leaky. The chicken."
+   ],
+   [
+    "E08_0",
+    "And that pole?"
+   ],
+   [
+    "E09_0",
+    "Never? Then who's been winning the million?"
+   ],
+   [
+    "T01_0",
+    "Third game: telephone."
+   ],
+   [
+    "T06_0",
+    "The liver guy… drowns… bears."
+   ],
+   [
+    "T08_0",
+    "There goes the whole line. Almost."
+   ],
+   [
+    "T09_1",
+    "I don't exist."
+   ],
+   [
+    "T10_0",
+    "I liked that donkey. But he talked really weird."
+   ],
+   [
+    "F01_0",
+    "Fourth game: the piñata. Except here…"
+   ],
+   [
+    "F02_0",
+    "…the piñata hits you."
+   ],
+   [
+    "F03_0",
+    "And we're the ones in blindfolds."
+   ],
+   [
+    "F04_0a",
+    "Bam! Number twelve."
+   ],
+   [
+    "F04_0b",
+    "Bam! Number thirty."
+   ],
+   [
+    "F04_0c",
+    "Bam! The whole back row."
+   ],
+   [
+    "F07_0",
+    "It got me right in the face. I lost. No question."
+   ],
+   [
+    "F09_1",
+    "Does not exist. I know."
+   ],
+   [
+    "F10_0",
+    "Out of a hundred… two left. And me."
+   ],
+   [
+    "G01_0",
+    "And I got cocky."
+   ],
+   [
+    "G02_0",
+    "You can't touch me! I'm invisible!"
+   ],
+   [
+    "G04_0",
+    "Mom, I'm on TV!"
+   ],
+   [
+    "G07_0",
+    "It's me. I'm one too many!"
+   ],
+   [
+    "G11_0",
+    "Doña Tencha!"
+   ],
+   [
+    "G12_0",
+    "She got kicked out because of me."
+   ],
+   [
+    "G13_0",
+    "I have a number now! Seven! Take me!"
+   ],
+   [
+    "H04_0",
+    "That's when it hit me. It always leaves just one."
+   ],
+   [
+    "H05_0",
+    "And just one… can't reach."
+   ],
+   [
+    "H08_0",
+    "Ten minutes. And Doña Tencha's still down there."
+   ],
+   [
+    "H09_0a",
+    "The liver guy drowns bears. The liver guy… drowns…"
+   ],
+   [
+    "H09_0b",
+    "Delivery guy, downstairs!"
+   ],
+   [
+    "I01_0",
+    "I was expecting skeletons."
+   ],
+   [
+    "I02_0",
+    "It was… dirty dishes."
+   ],
+   [
+    "I03_0",
+    "The guys in the masks… are the ones who lost."
+   ],
+   [
+    "I04b_0",
+    "You! The guy who drowns bears!"
+   ],
+   [
+    "I05_0",
+    "How long's it been?"
+   ],
+   [
+    "I07_0",
+    "Hold on. Who ordered the pizza?"
+   ],
+   [
+    "I10_0",
+    "And the other delivery guys?"
+   ],
+   [
+    "I12_0",
+    "So being nobody pays off. Okay… so who's paying?"
+   ],
+   [
+    "I15_0",
+    "Doña Tencha!"
+   ],
+   [
+    "J01_0",
+    "And there it was. The way out. Wide open. Just for me."
+   ],
+   [
+    "J02_0",
+    "I could leave."
+   ],
+   [
+    "J03_0",
+    "But I was not leaving… without my twenty bucks."
+   ],
+   [
+    "J04_0",
+    "Okay. What if nobody has a number?"
+   ],
+   [
+    "N01_0",
+    "The plan was to pass as waiters."
+   ],
+   [
+    "N05_0",
+    "Cheep."
+   ],
+   [
+    "N06_1",
+    "Cheep."
+   ],
+   [
+    "N07_0",
+    "Well. It was a plan."
+   ],
+   [
+    "K01_0",
+    "There's one game left!"
+   ],
+   [
+    "K01c_0",
+    "A million?"
+   ],
+   [
+    "K01d_0",
+    "Plus twenty for the pizza?"
+   ],
+   [
+    "K01e_0",
+    "Then no deal."
+   ],
+   [
+    "K02_1",
+    "Don't have one."
+   ],
+   [
+    "K02b_0",
+    "No tickets! Not even free ones!"
+   ],
+   [
+    "K05_0",
+    "First try: terrible."
+   ],
+   [
+    "K07_0",
+    "We weren't even halfway up."
+   ],
+   [
+    "K07b_0",
+    "With flour: worse."
+   ],
+   [
+    "K07c_0",
+    "With gum: only my shoes made it."
+   ],
+   [
+    "K09_0",
+    "Rolo's on the bottom. Finally good for something."
+   ],
+   [
+    "K12_0",
+    "No, no, no, no!"
+   ],
+   [
+    "K13_0",
+    "Stand on the pizza!"
+   ],
+   [
+    "L03_0",
+    "That's me."
+   ],
+   [
+    "L06_0",
+    "Good for… one teddy bear."
+   ],
+   [
+    "L08_0",
+    "Doña Tencha took the tent. The whole thing."
+   ],
+   [
+    "L09_0",
+    "I won a bear. And nobody paid me for the pizza."
+   ],
+   [
+    "L10_0",
+    "A hundred pizzas. Under the name…"
+   ],
+   [
+    "L11_0",
+    "This one's paying up front."
+   ]
+  ]
+ },
+ "tencha": {
+  "voz": "Gacrux",
+  "estilo": "seventy-year-old grandmother with a light Latin American accent in English, sweet and very mischievous, funny, clear diction, natural pace; \"Oh, no!\" and \"My roof!\" are shouted; leave one second of silence between paragraphs",
+  "junta": "\n\n",
+  "lineas": [
+   [
+    "C02_0",
+    "What's your number, mijo?"
+   ],
+   [
+    "C14_0",
+    "Hush! Not existing is working out great for you."
+   ],
+   [
+    "E01_0",
+    "I'm here for my roof. It rains on my bed."
+   ],
+   [
+    "E02_0",
+    "I even named the leak."
+   ],
+   [
+    "E03_0",
+    "And if you win?"
+   ],
+   [
+    "E05_0",
+    "It's cold."
+   ],
+   [
+    "E08_1",
+    "That's the last game. They say nobody's ever reached the top."
+   ],
+   [
+    "T05_0",
+    "That's what they told me."
+   ],
+   [
+    "F05_0",
+    "Being short finally paid off."
+   ],
+   [
+    "G03_0",
+    "Mijo. Mijo, get down from there."
+   ],
+   [
+    "G10_0",
+    "Take care of Leaky."
+   ],
+   [
+    "I14_0",
+    "Where's my chicken?"
+   ],
+   [
+    "I15_1",
+    "Don't cry, you're getting me wet."
+   ],
+   [
+    "J07_1",
+    "Honey, you're washing dishes."
+   ],
+   [
+    "K03_1",
+    "You took mine, sweetheart."
+   ],
+   [
+    "K06_0",
+    "Hold still, you're shaking like Jell-O."
+   ],
+   [
+    "K11_0",
+    "I can't reach it! I'm this close!"
+   ],
+   [
+    "K14_0",
+    "Oh, no!"
+   ],
+   [
+    "L05_0",
+    "My roof!"
+   ],
+   [
+    "L07_0",
+    "Well, that tent looks waterproof."
+   ]
+  ]
+ },
+ "rolo": {
+  "voz": "Algenib",
+  "estilo": "big muscular show-off, deep loud voice, natural American accent, shouting and funny; \"I didn't even get a slice\" is quiet and embarrassed; leave one second of silence between paragraphs",
+  "junta": "\n\n",
+  "lineas": [
+   [
+    "C06_0",
+    "Move it! You're in my way!"
+   ],
+   [
+    "D06_0",
+    "Boo."
+   ],
+   [
+    "F06_0",
+    "Hit him! No, him!"
+   ],
+   [
+    "H01_0",
+    "I won! I'm the only one left!"
+   ],
+   [
+    "H06_0",
+    "It's rigged!"
+   ],
+   [
+    "I13b_0",
+    "I didn't even get a slice."
+   ],
+   [
+    "J07_0",
+    "I'm number one."
+   ],
+   [
+    "K13b_0",
+    "Hurry up! I used to be number one!"
+   ]
+  ]
+ },
+ "chepito": {
+  "voz": "Achird",
+  "estilo": "little old man with a light Latin American accent in English who has been locked up for years, raspy, kind and absent-minded, mysterious and funny; leave one second of silence between paragraphs",
+  "junta": "\n\n",
+  "lineas": [
+   [
+    "I04_0",
+    "Nobody goes home until somebody wins."
+   ],
+   [
+    "I04b_1",
+    "I said: delivery guy, downstairs."
+   ],
+   [
+    "I06_0",
+    "What year is it?"
+   ],
+   [
+    "I09_0",
+    "We needed somebody from outside. Somebody without a number. We've been ordering for years."
+   ],
+   [
+    "I11_0",
+    "Oh, they played. But they… took the number."
+   ],
+   [
+    "J05_0",
+    "Then we don't exist."
+   ],
+   [
+    "N03_0",
+    "People are hungry."
+   ]
+  ]
+ }
+}
