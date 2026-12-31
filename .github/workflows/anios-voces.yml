@@ -1,0 +1,24 @@
+name: Poor Mateo - voces segun tu ano
+# Solo en su rama. Clave GRATUITA; la de pago no se pasa.
+on:
+  push:
+    branches: [poor-mateo-anios]
+permissions: {contents: write}
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - env: {GEMINI_API_KEY_FREE: "${{ secrets.GEMINI_API_KEY_FREE }}"}
+        run: mkdir -p out; python anios-voz/voz_ola.py grabar out $(cat anios-voz/ORDEN) 2>&1 | tee out/registro.txt
+      - run: |
+          ls out/*.wav || exit 0
+          pip install -q faster-whisper numpy; which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          python anios-voz/voz_ola.py oir out 2>&1 | tee -a out/registro.txt
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd out && git init -q && git checkout -q -b poor-mateo-anios-listo && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Voces segun tu ano" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" poor-mateo-anios-listo
