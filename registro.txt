@@ -1,0 +1,99 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+S01_en The last guy who clapped here got taken.
+S01_es el último que aplaudió aquí se lo llevaron.
+S03_en so nobody uses their hands, ever.
+S03_es Por eso nadie usa las manos. Nunca.
+S04_en We carry groceries in our teeth.
+S04_es cargamos las compras con los dientes.
+S05_en The cop directs traffic with his eyebrows.
+S05_es El policía dirige en tráfico con las cejas.
+S06_en At weddings, the ring goes on your toe.
+S06_es En las bodas el anillo va en el dedo del pie.
+S07_en Dinner! Don't wash your hands.
+S07_es A comer. Se laven las manos.
+S08_en We have big statues, none of them have arms.
+S08_es hay estatuas enormes, ninguna tiene brazos.
+S09_en Sometimes they spin.
+S09_es a veces giran.
+S10_en We don't ask.
+S10_es Nadie pregunta.
+S11_en Then came my cousin's wedding.
+S11_es entonces llegó la boda de mi prima
+S12_en The cake slipped!
+S12_es se resbaló el pastel.
+S13_en Five floors, straight to grandma.
+S13_es 5 pisos directo a la abuela.
+S14_en I caught it!
+S14_es Lo atrapé.
+S15_en with my hands.
+S15_es con las manos.
+S16_en You couldn't use your face?
+S16_es ¿No podía usar la cara?
+S17_en Nothing happened.
+S17_es No pasó nada.
+S18_en So the groom high -fived me.
+S18_es y el novio me choco lo 5.
+S20_en No more groom.
+S20_es llanobos.
+S21_en Get him!
+S21_es Agárrenlo.
+S22_en They chased me, without hands.
+S22_es Me persiguieron, sin manos.
+S23_en It was mostly headbutts.
+S23_es fueron puros cabezazos.
+S24_en Then something else chased me.
+S24_es Después me persiguió otra cosa.
+S25_en A hand!
+S25_es Una mano.
+S26_en running on its fingers.
+S26_es Corriendo con los dedos.
+S27_en It jumped the church.
+S27_es ¡Saltó la iglesia!
+S28_en It flicked a bus!
+S28_es mandó a volar un bus.
+S29_en So I climbed, hands -free.
+S29_es así que trepé sin manos
+S30_en with my teeth.
+S30_es con los dientes.
+S31_en From the top, I saw everything.
+S31_es desde arriba lo vi todo.
+S32_en Green floor, white lines, two goals?
+S32_es Piso verde, rayas blancas, dos porterías.
+S33_en We live in a foosball table?
+S33_es ¿Vivimos en un futbolito?
+S34_en Hey, this one has hands!
+S34_es ¡Ey! Este tiene manos.
+S35_en That's cheating!
+S35_es Eso es trampa.
+S36_en He dropped me in a shoebox.
+S36_es Me tiro en una caja de zapatos.
+S37_en Everyone they took was in there.
+S37_es Ahí estaban todos los que se llevaron.
+S38_en Clopping. Eating nachos.
+S38_es aplaudiendo, comiendo nachos.
+S39_en Dude, hands are amazing.
+S39_es Primo. Las manos son lo máximo.
+S40_en Wait, they all have hands?
+S40_es Un momento. Todos tienen manos.
+S41_en My whole town was next.
+S41_es Seguía todo mi pueblo.
+S42_en I still had mom's cone.
+S42_es Yo todavía tenía el cono de mi mamá.
+S43_en Dinner! Wash your hands.
+S43_es ¡A comer! ¡Lávese las manos!
+S44_en They froze. Then they ran.
+S44_es Se congelaron y salieron corriendo.
+S45_en that works on any size.
+S45_es Esto funciona en cualquier tamaño.
+S46_en our first high five in 100 years.
+S46_es los primeros 5 en 100 años.
+S47_en Everybody missed.
+S47_es nadie latino.
+S48_en Now use your face!
+S48_es ¿Ahora sí usé la cara?
+S49_en We're back! New game!
+S49_es ¡Ya volvimos! ¡Juego nuevo!
+S50_en The floor is lava!
+S50_es ¡El piso es lava!
+S51_en Nobody touch the floor.
+S51_es Nadie toca el piso.
