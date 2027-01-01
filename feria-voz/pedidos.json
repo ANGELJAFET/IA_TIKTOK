@@ -1,0 +1,239 @@
+{
+ "mateo": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story",
+  "junta": "\n",
+  "lineas": [
+   [
+    "S01",
+    "Nobody here has touched the ground in eighty years!"
+   ],
+   [
+    "S03",
+    "Everyone lives on furniture."
+   ],
+   [
+    "S04",
+    "Crossing the street takes nine chairs."
+   ],
+   [
+    "S05",
+    "Grandpa hopped out for milk on Tuesday."
+   ],
+   [
+    "S06",
+    "He's still bouncing."
+   ],
+   [
+    "S07",
+    "The dog commutes by vacuum."
+   ],
+   [
+    "S08",
+    "And when a sandwich falls… we hold a funeral."
+   ],
+   [
+    "S10",
+    "Because whatever touches the ground gets TAKEN!"
+   ],
+   [
+    "S11",
+    "At night, you can hear it."
+   ],
+   [
+    "S12",
+    "Scrape. Scrape."
+   ],
+   [
+    "S13",
+    "There's even a sign: DO NOT STEP."
+   ],
+   [
+    "S14",
+    "Mrs. Pickett rents the chairs."
+   ],
+   [
+    "S15",
+    "Ten bucks a step!"
+   ],
+   [
+    "S16",
+    "I had four dollars."
+   ],
+   [
+    "S17",
+    "And a burrito."
+   ],
+   [
+    "S18",
+    "Then… I had four dollars."
+   ],
+   [
+    "S19",
+    "Five-second rule!"
+   ],
+   [
+    "S20",
+    "I touched the ground."
+   ],
+   [
+    "S21",
+    "Nothing happened."
+   ],
+   [
+    "S22",
+    "I even took a bite."
+   ],
+   [
+    "S24",
+    "Something huge came out of the fog!"
+   ],
+   [
+    "S25",
+    "It missed me by a shoe!"
+   ],
+   [
+    "S26",
+    "It got Gary."
+   ],
+   [
+    "S27",
+    "Mid-haircut."
+   ],
+   [
+    "S30",
+    "I still had four dollars."
+   ],
+   [
+    "S31",
+    "So they pulled my chairs away."
+   ],
+   [
+    "S32",
+    "One. By. One."
+   ],
+   [
+    "S33",
+    "By sunset, I had one stool."
+   ],
+   [
+    "S34",
+    "It had three legs."
+   ],
+   [
+    "S35",
+    "Two."
+   ],
+   [
+    "S36",
+    "I ran!"
+   ],
+   [
+    "S37",
+    "Nobody had run in eighty years!"
+   ],
+   [
+    "S38",
+    "I was terrible at it."
+   ],
+   [
+    "S39",
+    "It sliced a mailbox!"
+   ],
+   [
+    "S40",
+    "A lamppost!"
+   ],
+   [
+    "S41",
+    "My hair!"
+   ],
+   [
+    "S42",
+    "Dead end."
+   ],
+   [
+    "S43",
+    "I grabbed the ivy. It came off."
+   ],
+   [
+    "S44",
+    "DO NOT STEP… wet cement."
+   ],
+   [
+    "S45",
+    "Wet… CEMENT?!"
+   ],
+   [
+    "S46",
+    "The thing stopped."
+   ],
+   [
+    "S48",
+    "Earl poured it in nineteen forty-six."
+   ],
+   [
+    "S49",
+    "He guarded it ever since."
+   ],
+   [
+    "S50",
+    "Nobody leaves until it dries."
+   ],
+   [
+    "S51",
+    "Earl… it's dry."
+   ],
+   [
+    "S53",
+    "Now everybody walks."
+   ],
+   [
+    "S54",
+    "Grandpa's still bouncing."
+   ],
+   [
+    "S55",
+    "Mrs. Pickett owes eighty years of refunds."
+   ],
+   [
+    "S56",
+    "And Earl gave us a brand-new sidewalk!"
+   ],
+   [
+    "S58",
+    "…Nobody move."
+   ]
+  ]
+ },
+ "pickett": {
+  "voz": "Gacrux",
+  "estilo": "bossy old American landlady, furious and greedy, shouting at a young man from a balcony, comedic cartoon, fast",
+  "junta": "\n",
+  "lineas": [
+   [
+    "S28",
+    "You woke it up! New price:"
+   ],
+   [
+    "S29",
+    "fifty bucks a step!"
+   ]
+  ]
+ },
+ "earl": {
+  "voz": "Enceladus",
+  "estilo": "very old tiny American construction worker, frail, sweet, a little sleepy, comedic cartoon",
+  "junta": "\n",
+  "lineas": [
+   [
+    "S47",
+    "Is it dry yet?"
+   ],
+   [
+    "S52",
+    "Oh. Then I'm going home."
+   ]
+  ]
+ }
+}
