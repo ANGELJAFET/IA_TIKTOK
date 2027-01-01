@@ -1,0 +1,496 @@
+{
+ "mateo_en": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   [
+    "S01",
+    "The last guy who clapped here… got TAKEN!"
+   ],
+   [
+    "S03",
+    "So nobody uses their hands. Ever!"
+   ],
+   [
+    "S04",
+    "We carry groceries in our teeth."
+   ],
+   [
+    "S05",
+    "The cop directs traffic with his eyebrows."
+   ],
+   [
+    "S06",
+    "At weddings, the ring goes on your toe."
+   ],
+   [
+    "S08",
+    "We have big statues. None of them have arms."
+   ],
+   [
+    "S09",
+    "Sometimes, they spin."
+   ],
+   [
+    "S10",
+    "We don't ask."
+   ],
+   [
+    "S11",
+    "Then came my cousin's wedding."
+   ],
+   [
+    "S12",
+    "The cake slipped!"
+   ],
+   [
+    "S13",
+    "Five floors! Straight at Grandma!"
+   ],
+   [
+    "S14",
+    "I caught it!"
+   ],
+   [
+    "S15",
+    "With my HANDS."
+   ],
+   [
+    "S17",
+    "Nothing happened."
+   ],
+   [
+    "S18",
+    "So the groom high-fived me."
+   ],
+   [
+    "S20",
+    "No more groom."
+   ],
+   [
+    "S22",
+    "They chased me! Without hands!"
+   ],
+   [
+    "S23",
+    "It was mostly headbutts."
+   ],
+   [
+    "S24",
+    "Then something ELSE chased me!"
+   ],
+   [
+    "S25",
+    "A hand."
+   ],
+   [
+    "S26",
+    "Running on its fingers!"
+   ],
+   [
+    "S27",
+    "It jumped the church!"
+   ],
+   [
+    "S28",
+    "It flicked a bus!"
+   ],
+   [
+    "S29",
+    "So I climbed! Hands-free!"
+   ],
+   [
+    "S30",
+    "With my TEETH!"
+   ],
+   [
+    "S31",
+    "From the top, I saw everything."
+   ],
+   [
+    "S32",
+    "Green floor. White lines. Two goals."
+   ],
+   [
+    "S33",
+    "We live in a FOOSBALL TABLE?!"
+   ],
+   [
+    "S36",
+    "He dropped me in a shoebox."
+   ],
+   [
+    "S37",
+    "Everyone they took was in there."
+   ],
+   [
+    "S38",
+    "Clapping. Eating nachos."
+   ],
+   [
+    "S41",
+    "My whole town was next."
+   ],
+   [
+    "S42",
+    "I still had Mom's cone."
+   ],
+   [
+    "S44",
+    "They froze. Then they ran!"
+   ],
+   [
+    "S45",
+    "That works on ANY size!"
+   ],
+   [
+    "S46",
+    "Our first high five in a hundred years!"
+   ],
+   [
+    "S47",
+    "Everybody missed."
+   ],
+   [
+    "S51",
+    "…Nobody touch the floor."
+   ]
+  ],
+  "junta": "\n"
+ },
+ "mateo_es": {
+  "voz": "es-419-commercial-12",
+  "estilo": "excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   [
+    "o00",
+    "Si parpadeo, esta ola nos cae encima."
+   ],
+   [
+    "o05",
+    "¡PUM! Diez metros más cerca."
+   ],
+   [
+    "o08",
+    "¡El espejo de la moto! Lo arranco. ¡Corro!"
+   ],
+   [
+    "S01",
+    "¡El último que aplaudió aquí… SE LO LLEVARON!"
+   ],
+   [
+    "S03",
+    "¡Por eso nadie usa las manos! ¡Nunca!"
+   ],
+   [
+    "S04",
+    "¡Cargamos las compras con los dientes!"
+   ],
+   [
+    "S05",
+    "¡El policía dirige el tráfico con las cejas!"
+   ],
+   [
+    "S06",
+    "En las bodas, el anillo va en el dedo del pie."
+   ],
+   [
+    "S08",
+    "Hay estatuas enormes. Ninguna tiene brazos."
+   ],
+   [
+    "S09",
+    "A veces, giran."
+   ],
+   [
+    "S10",
+    "Nadie pregunta."
+   ],
+   [
+    "S11",
+    "¡Entonces llegó la boda de mi prima!"
+   ],
+   [
+    "S12",
+    "¡Se resbaló el pastel!"
+   ],
+   [
+    "S13",
+    "¡Cinco pisos! ¡Directo a la abuela!"
+   ],
+   [
+    "S14",
+    "¡Lo atrapé!"
+   ],
+   [
+    "S15",
+    "Con las MANOS."
+   ],
+   [
+    "S17",
+    "No pasó nada."
+   ],
+   [
+    "S18",
+    "¡Y el novio me chocó los cinco!"
+   ],
+   [
+    "S20",
+    "Ya no hubo novio."
+   ],
+   [
+    "S22",
+    "¡Me persiguieron! ¡Sin manos!"
+   ],
+   [
+    "S23",
+    "¡Fueron puros cabezazos!"
+   ],
+   [
+    "S24",
+    "¡Después me persiguió OTRA cosa!"
+   ],
+   [
+    "S25",
+    "Una mano."
+   ],
+   [
+    "S26",
+    "¡Corriendo con los dedos!"
+   ],
+   [
+    "S27",
+    "¡Saltó la iglesia!"
+   ],
+   [
+    "S28",
+    "¡Mandó a volar un bus!"
+   ],
+   [
+    "S29",
+    "¡Así que trepé! ¡Sin manos!"
+   ],
+   [
+    "S30",
+    "¡Con los DIENTES!"
+   ],
+   [
+    "S31",
+    "¡Desde arriba lo vi todo!"
+   ],
+   [
+    "S32",
+    "Piso verde. Rayas blancas. Dos porterías."
+   ],
+   [
+    "S33",
+    "¿¡Vivimos en un FUTBOLITO!?"
+   ],
+   [
+    "S36",
+    "¡Me tiró en una caja de zapatos!"
+   ],
+   [
+    "S37",
+    "Ahí estaban todos los que se llevaron."
+   ],
+   [
+    "S38",
+    "¡Aplaudiendo! ¡Comiendo nachos!"
+   ],
+   [
+    "S41",
+    "¡Seguía todo mi pueblo!"
+   ],
+   [
+    "S42",
+    "Yo todavía tenía el cono de mi mamá."
+   ],
+   [
+    "S44",
+    "Se congelaron. ¡Y salieron corriendo!"
+   ],
+   [
+    "S45",
+    "¡Eso funciona en CUALQUIER tamaño!"
+   ],
+   [
+    "S46",
+    "¡Los primeros cinco en cien años!"
+   ],
+   [
+    "S47",
+    "Nadie le atinó."
+   ],
+   [
+    "S51",
+    "…Nadie toque el piso."
+   ]
+  ],
+  "junta": "\n"
+ },
+ "mama_en": {
+  "voz": "Kore",
+  "estilo": "American mom yelling for her kids to come to dinner from the front door, loud, warm but not negotiable, comedic cartoon",
+  "lineas": [
+   [
+    "S07",
+    "Dinner! DON'T wash your hands!"
+   ],
+   [
+    "S43",
+    "DINNER! WASH YOUR HANDS!"
+   ]
+  ],
+  "junta": "\n"
+ },
+ "mama_es": {
+  "voz": "Kore",
+  "estilo": "mamá centroamericana que grita desde la puerta para que todos vengan a comer, fuerte, cariñosa pero sin permiso de discutir, caricatura cómica",
+  "lineas": [
+   [
+    "S07",
+    "¡A comer! ¡NO se laven las manos!"
+   ],
+   [
+    "S43",
+    "¡A COMER! ¡LÁVENSE LAS MANOS!"
+   ]
+  ],
+  "junta": "\n"
+ },
+ "ninos_en": {
+  "voz": "Leda",
+  "estilo": "eight year old American boy playing a game with his brother, excited, mischievous, cartoon",
+  "lineas": [
+   [
+    "S34",
+    "Hey! This one has HANDS!"
+   ],
+   [
+    "S35",
+    "That's cheating."
+   ],
+   [
+    "S40",
+    "Wait… they ALL have hands?!"
+   ],
+   [
+    "S49",
+    "We're back! New game!"
+   ],
+   [
+    "S50",
+    "The floor is LAVA!"
+   ]
+  ],
+  "junta": "\n"
+ },
+ "ninos_es": {
+  "voz": "Leda",
+  "estilo": "niño latinoamericano de ocho años que juega con su hermano, emocionado, travieso, caricatura",
+  "lineas": [
+   [
+    "S34",
+    "¡Ey! ¡Este tiene MANOS!"
+   ],
+   [
+    "S35",
+    "Eso es trampa."
+   ],
+   [
+    "S40",
+    "Un momento… ¿¡TODOS tienen manos!?"
+   ],
+   [
+    "S49",
+    "¡Ya volvimos! ¡Juego nuevo!"
+   ],
+   [
+    "S50",
+    "¡El piso es LAVA!"
+   ]
+  ],
+  "junta": "\n"
+ },
+ "abuela_en": {
+  "voz": "Gacrux",
+  "estilo": "tiny furious old American grandma scolding her grandson at a wedding, comedic cartoon, fast",
+  "lineas": [
+   [
+    "S16",
+    "You couldn't use your FACE?!"
+   ],
+   [
+    "S48",
+    "NOW use your face."
+   ]
+  ],
+  "junta": "\n"
+ },
+ "abuela_es": {
+  "voz": "Gacrux",
+  "estilo": "abuelita centroamericana chiquita y furiosa que regaña a su nieto en una boda, caricatura cómica, rápido",
+  "lineas": [
+   [
+    "S16",
+    "¿¡No podía usar la CARA!?"
+   ],
+   [
+    "S48",
+    "AHORA sí use la cara."
+   ]
+  ],
+  "junta": "\n"
+ },
+ "mateo2_es": {
+  "voz": "es-419-commercial-12",
+  "estilo": "excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   [
+    "o00",
+    "Si parpadeo, esta ola nos cae encima."
+   ],
+   [
+    "S17",
+    "No pasó nada."
+   ],
+   [
+    "S18",
+    "¡Y el novio me chocó los cinco!"
+   ],
+   [
+    "S20",
+    "Ya no hubo novio."
+   ],
+   [
+    "S22",
+    "¡Me persiguieron! ¡Sin manos!"
+   ],
+   [
+    "S47",
+    "Nadie le atinó."
+   ],
+   [
+    "S51",
+    "Nadie toque el piso."
+   ]
+  ],
+  "junta": "\n"
+ },
+ "mama2_es": {
+  "voz": "Kore",
+  "estilo": "mamá centroamericana que grita desde la puerta para que todos vengan a comer, fuerte, cariñosa pero sin permiso de discutir, caricatura cómica",
+  "lineas": [
+   [
+    "S07",
+    "¡A comer! ¡Y NO se laven las manos!"
+   ],
+   [
+    "S43",
+    "¡A COMER! ¡LÁVENSE LAS MANOS!"
+   ]
+  ],
+  "junta": "\n"
+ }
+}
