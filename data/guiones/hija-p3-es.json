@@ -1,0 +1,1235 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Capítulo 3: Él conoció mi voz",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "limpiadora-p3/00.jpg": [
+   [
+    0.79,
+    0.2,
+    1,
+    0.24
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "Mi hija cree que estoy muerta",
+ "titulo": "Mi hija cree que estoy muerta, capítulo 3",
+ "texto_final": "¿HABLA o CALLA?",
+ "voces": {
+  "Ji-an": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Do-yun": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Se-ra": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Min-ho": [
+   "es-GT-AndresNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "chofer-p1/10.jpg": [
+   [
+    0,
+    0.13,
+    0.55,
+    1
+   ],
+   [
+    0.52,
+    0.28,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p5/00.jpg": [
+   [
+    0.3,
+    0.28,
+    0.75,
+    0.92
+   ]
+  ],
+  "chofer-p3/11.jpg": [
+   [
+    0.05,
+    0.42,
+    0.95,
+    0.95
+   ]
+  ],
+  "limpiadora-p1/08.jpg": [
+   [
+    0.03,
+    0.27,
+    0.48,
+    1
+   ],
+   [
+    0.45,
+    0.37,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p4/03.jpg": [
+   [
+    0.02,
+    0.21,
+    0.52,
+    0.98
+   ],
+   [
+    0.58,
+    0.25,
+    0.95,
+    1
+   ]
+  ],
+  "limpiadora-p1/01.jpg": [
+   [
+    0.28,
+    0.15,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p5/02.jpg": [
+   [
+    0.03,
+    0.23,
+    0.55,
+    1
+   ],
+   [
+    0.55,
+    0.29,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p4/09.jpg": [
+   [
+    0,
+    0.32,
+    0.45,
+    1
+   ],
+   [
+    0.3,
+    0.18,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p2/11.jpg": [
+   [
+    0.15,
+    0.17,
+    0.92,
+    1
+   ]
+  ],
+  "limpiadora-p7/00.jpg": [
+   [
+    0.26,
+    0.41,
+    0.46,
+    0.84
+   ]
+  ],
+  "limpiadora-p4/07.jpg": [
+   [
+    0.03,
+    0.25,
+    0.43,
+    0.9
+   ],
+   [
+    0.7,
+    0.28,
+    0.95,
+    0.95
+   ]
+  ],
+  "limpiadora-p3/03.jpg": [
+   [
+    0.36,
+    0.3,
+    0.8,
+    0.96
+   ]
+  ],
+  "limpiadora-p4/02.jpg": [
+   [
+    0.3,
+    0.16,
+    0.85,
+    1
+   ]
+  ],
+  "limpiadora-p2/00.jpg": [
+   [
+    0.5,
+    0.2,
+    0.9,
+    0.97
+   ]
+  ],
+  "limpiadora-p3/00.jpg": [
+   [
+    0.12,
+    0.32,
+    0.45,
+    1
+   ],
+   [
+    0.45,
+    0.28,
+    0.92,
+    1
+   ]
+  ],
+  "chofer-p4/09.jpg": [
+   [
+    0,
+    0.28,
+    0.5,
+    1
+   ],
+   [
+    0.4,
+    0.25,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p6/05.jpg": [
+   [
+    0.02,
+    0.27,
+    0.5,
+    1
+   ],
+   [
+    0.6,
+    0.27,
+    1,
+    1
+   ]
+  ],
+  "mesera-p2/08.jpg": [
+   [
+    0.15,
+    0.34,
+    0.55,
+    0.9
+   ],
+   [
+    0.6,
+    0.28,
+    0.92,
+    0.95
+   ]
+  ],
+  "limpiadora-p2/08.jpg": [
+   [
+    0.07,
+    0.28,
+    0.55,
+    1
+   ],
+   [
+    0.5,
+    0.28,
+    0.95,
+    1
+   ]
+  ],
+  "heredera-p8/11.jpg": [
+   [
+    0.15,
+    0.18,
+    0.85,
+    0.8
+   ]
+  ],
+  "limpiadora-p4/00.jpg": [
+   [
+    0.34,
+    0.27,
+    0.8,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p1/08.jpg",
+   "lineas": [
+    [
+     "Do-yun",
+     "Con la gente de limpieza no comparto ascensor. Baje por las escaleras."
+    ],
+    [
+     "Ji-an",
+     "Ese hombre durmió a mi lado nueve años. Y no me conoció… hasta que hablé."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.36,
+      0.417,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.94,
+      0.6,
+      3.2
+     ],
+     "camara": "golpe",
+     "en": "baje"
+    },
+    {
+     "foco": [
+      0.52,
+      0.427,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "hombre",
+     "usar": "limpiadora-p4/00.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "conoció",
+     "usar": "limpiadora-p4/09.jpg"
+    },
+    {
+     "foco": [
+      0.25,
+      0.482,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "hablé",
+     "usar": "limpiadora-p4/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/00.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Me llamo Ji-an. Pagué cinco años de cárcel por él. Me dieron por muerta. Y ahora limpio su empresa con otro nombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.63,
+      0.297,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "cárcel",
+     "usar": "mesera-p2/08.jpg"
+    },
+    {
+     "foco": [
+      0.53,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "muerta",
+     "usar": "heredera-p8/11.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "limpio",
+     "usar": "limpiadora-p5/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/00.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Esa tarde, su nueva esposa me abrió el bolso delante de todos. Buscaba una foto mía."
+    ],
+    [
+     "Se-ra",
+     "¿Qué es esto? ¿Un… sándwich?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.72,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "bolso",
+     "usar": "chofer-p3/11.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "todos"
+    },
+    {
+     "foco": [
+      0.4,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "esto",
+     "usar": "limpiadora-p6/05.jpg"
+    },
+    {
+     "foco": [
+      0.4,
+      0.408,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "sándwich",
+     "usar": "limpiadora-p6/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/00.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "La foto no estaba."
+    ],
+    [
+     "Se-ra",
+     "Lárguese. Y lávese las manos."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.52,
+      0.42,
+      2.4
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.57,
+      0.355,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "lárguese",
+     "usar": "limpiadora-p1/01.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/00.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Yo misma la había guardado ahí. ¿Quién la sacó?"
+    ],
+    [
+     "Min-ho",
+     "Señora Lee. Se le cayó esto."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.37,
+      0.537,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "quién",
+     "usar": "limpiadora-p4/02.jpg"
+    },
+    {
+     "foco": [
+      0.3,
+      0.337,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "señora",
+     "usar": "limpiadora-p4/03.jpg"
+    },
+    {
+     "foco": [
+      0.48,
+      0.5,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "esto",
+     "usar": "limpiadora-p2/11.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/03.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Era Min-ho, el botones del hotel de abajo. Traía mi foto en la mano."
+    ],
+    [
+     "Min-ho",
+     "Vi cuando las formaban. Soy rápido."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.397,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "hotel"
+    },
+    {
+     "foco": [
+      0.48,
+      0.5,
+      1.9
+     ],
+     "camara": "derecha",
+     "en": "foto",
+     "usar": "limpiadora-p2/11.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.39,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "rápido"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/02.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "¿Por qué me ayudó?"
+    ],
+    [
+     "Min-ho",
+     "Porque usted es la única que me dice buenas noches. Y porque… la de la foto es usted."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.427,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.34,
+      0.397,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "única"
+    },
+    {
+     "foco": [
+      0.34,
+      0.388,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "foto"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/02.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "¿Se lo va a decir a alguien?"
+    ],
+    [
+     "Min-ho",
+     "¿Decir qué? Yo solo cargo maletas."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.418,
+      2.5
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.34,
+      0.427,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "qué",
+     "usar": "limpiadora-p2/08.jpg"
+    },
+    {
+     "foco": [
+      0.7,
+      0.62,
+      1.9
+     ],
+     "camara": "derecha",
+     "en": "maletas",
+     "usar": "limpiadora-p3/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/02.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "¿Y no quiere saber qué hago aquí?"
+    ],
+    [
+     "Min-ho",
+     "Mi mamá también limpiaba. Ella me enseñó a no preguntar de noche."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.425,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.3,
+      0.34,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "mamá",
+     "usar": "limpiadora-p4/03.jpg"
+    },
+    {
+     "foco": [
+      0.34,
+      0.392,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "preguntar"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p7/00.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Esa noche me tocó el último piso. Subí al ascensor. Y antes de que se cerrara… entró él."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.47,
+      0.397,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "subí",
+     "usar": "limpiadora-p5/00.jpg"
+    },
+    {
+     "foco": [
+      0.94,
+      0.6,
+      3.2
+     ],
+     "camara": "derecha",
+     "en": "cerrara",
+     "usar": "limpiadora-p1/08.jpg"
+    },
+    {
+     "foco": [
+      0.36,
+      0.41,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "él",
+     "usar": "limpiadora-p1/08.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/09.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Do-yun. El mismo perfume. El mismo reloj que le regalé yo."
+    ],
+    [
+     "Do-yun",
+     "Con la gente de limpieza no comparto ascensor. Baje por las escaleras."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.68,
+      0.393,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.6,
+      0.467,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "perfume",
+     "usar": "chofer-p4/09.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "regalé",
+     "usar": "chofer-p4/09.jpg"
+    },
+    {
+     "foco": [
+      0.36,
+      0.415,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "gente",
+     "usar": "limpiadora-p1/08.jpg"
+    },
+    {
+     "foco": [
+      0.94,
+      0.6,
+      3.2
+     ],
+     "camara": "derecha",
+     "en": "baje",
+     "usar": "limpiadora-p1/08.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/08.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Pero la puerta ya se había cerrado. Treinta pisos. Él miraba el teléfono. Yo miraba el trapeador."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.94,
+      0.6,
+      3.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.52,
+      0.427,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "treinta",
+     "usar": "limpiadora-p4/00.jpg"
+    },
+    {
+     "foco": [
+      0.68,
+      0.387,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "teléfono",
+     "usar": "limpiadora-p4/09.jpg"
+    },
+    {
+     "foco": [
+      0.52,
+      0.42,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "trapeador",
+     "usar": "limpiadora-p4/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/09.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Tenía una cana nueva. Y todavía se mordía el labio cuando estaba cansado. Yo sabía todo de ese hombre. Y él solo sabía que yo olía a cloro."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.68,
+      0.385,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.32,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "mordía",
+     "usar": "chofer-p1/10.jpg"
+    },
+    {
+     "foco": [
+      0.32,
+      0.547,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "todo",
+     "usar": "chofer-p4/09.jpg"
+    },
+    {
+     "foco": [
+      0.68,
+      0.378,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "solo"
+    },
+    {
+     "foco": [
+      0.6,
+      0.53,
+      1.9
+     ],
+     "camara": "derecha",
+     "en": "cloro",
+     "usar": "limpiadora-p2/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/08.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Piso veinte. Piso quince. Y de pronto… se fue la luz."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.94,
+      0.6,
+      3.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.36,
+      0.415,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "quince"
+    },
+    {
+     "foco": [
+      0.5,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "luz",
+     "usar": "limpiadora-p4/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/09.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Lo oí respirar rápido. Do-yun siempre le tuvo miedo a la oscuridad. Y en la casa, yo siempre le decía lo mismo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.68,
+      0.382,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "siempre",
+     "usar": "chofer-p1/10.jpg"
+    },
+    {
+     "foco": [
+      0.32,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "oscuridad",
+     "usar": "chofer-p1/10.jpg"
+    },
+    {
+     "foco": [
+      0.72,
+      0.497,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "casa",
+     "usar": "chofer-p1/10.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/02.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Y se me salió."
+    ],
+    [
+     "Ji-an",
+     "Cuenta hasta diez. Ya vuelve."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.457,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.446,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "cuenta"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/09.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Silencio. Él dejó de respirar."
+    ],
+    [
+     "Do-yun",
+     "Eso… me lo decía mi esposa."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.68,
+      0.376,
+      2.6
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.25,
+      0.387,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "eso",
+     "usar": "limpiadora-p4/07.jpg"
+    },
+    {
+     "foco": [
+      0.72,
+      0.49,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "esposa",
+     "usar": "chofer-p1/10.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/09.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Volvió la luz. Y me tenía agarrada del brazo."
+    ],
+    [
+     "Do-yun",
+     "Míreme."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.3,
+      0.72,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "brazo"
+    },
+    {
+     "foco": [
+      0.68,
+      0.38,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "míreme"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/09.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "No lo miré."
+    ],
+    [
+     "Do-yun",
+     "Esa voz. Dígalo otra vez."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.25,
+      0.482,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.68,
+      0.385,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "voz"
+    },
+    {
+     "foco": [
+      0.68,
+      0.374,
+      2.7
+     ],
+     "camara": "golpe",
+     "en": "otra"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/09.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "¿Tú hablabas, o te quedabas callada? Escribe HABLO o CALLO, y sigue la página para el capítulo cuatro."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.25,
+      0.497,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "escribe"
+    },
+    {
+     "foco": [
+      0.52,
+      0.45,
+      1.5
+     ],
+     "camara": "golpe",
+     "en": "sigue",
+     "usar": "limpiadora-p4/00.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "limpiadora-p4/09.jpg",
+  "foco": [
+   0.48,
+   0.54,
+   1.3
+  ],
+  "texto": [
+   "ÉL CONOCIÓ",
+   "MI VOZ"
+  ],
+  "amarillo": 1
+ }
+}

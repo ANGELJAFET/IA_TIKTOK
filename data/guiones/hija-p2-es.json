@@ -1,0 +1,1286 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Capítulo 2: La foto escondida",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sigue la página"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "limpiadora-p1/00.jpg": [
+   [
+    0.565,
+    0.625,
+    0.8,
+    0.72
+   ]
+  ],
+  "limpiadora-p3/00.jpg": [
+   [
+    0.79,
+    0.2,
+    1,
+    0.24
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "Mi hija cree que estoy muerta",
+ "titulo": "Mi hija cree que estoy muerta, capítulo 2",
+ "texto_final": "¿La descubre? SÍ o NO",
+ "voces": {
+  "Ji-an": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Se-ra": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Ha-na": [
+   "es-CO-SalomeNeural",
+   "+28Hz"
+  ]
+ },
+ "figuras": {
+  "limpiadora-p5/00.jpg": [
+   [
+    0.3,
+    0.28,
+    0.75,
+    0.92
+   ]
+  ],
+  "chofer-p3/11.jpg": [
+   [
+    0.05,
+    0.42,
+    0.95,
+    0.95
+   ]
+  ],
+  "papa-p1/11.jpg": [
+   [
+    0.15,
+    0.2,
+    0.95,
+    1
+   ]
+  ],
+  "limpiadora-p2/01.jpg": [
+   [
+    0.02,
+    0.2,
+    0.6,
+    1
+   ],
+   [
+    0.58,
+    0.28,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p1/01.jpg": [
+   [
+    0.28,
+    0.15,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p1/00.jpg": [
+   [
+    0.25,
+    0.38,
+    0.58,
+    1
+   ]
+  ],
+  "limpiadora-p2/11.jpg": [
+   [
+    0.15,
+    0.17,
+    0.92,
+    1
+   ]
+  ],
+  "limpiadora-p4/01.jpg": [
+   [
+    0.1,
+    0.23,
+    0.47,
+    1
+   ],
+   [
+    0.55,
+    0.29,
+    0.95,
+    1
+   ]
+  ],
+  "limpiadora-p4/02.jpg": [
+   [
+    0.3,
+    0.16,
+    0.85,
+    1
+   ]
+  ],
+  "limpiadora-p2/00.jpg": [
+   [
+    0.5,
+    0.2,
+    0.9,
+    0.97
+   ]
+  ],
+  "limpiadora-p3/00.jpg": [
+   [
+    0.12,
+    0.32,
+    0.45,
+    1
+   ],
+   [
+    0.45,
+    0.28,
+    0.92,
+    1
+   ]
+  ],
+  "papa-p1/04.jpg": [
+   [
+    0.06,
+    0.35,
+    0.46,
+    1
+   ],
+   [
+    0.56,
+    0.18,
+    0.92,
+    1
+   ]
+  ],
+  "limpiadora-p6/05.jpg": [
+   [
+    0.02,
+    0.27,
+    0.5,
+    1
+   ],
+   [
+    0.6,
+    0.27,
+    1,
+    1
+   ]
+  ],
+  "mesera-p2/08.jpg": [
+   [
+    0.15,
+    0.34,
+    0.55,
+    0.9
+   ],
+   [
+    0.6,
+    0.28,
+    0.92,
+    0.95
+   ]
+  ],
+  "limpiadora-p5/04.jpg": [
+   [
+    0,
+    0.48,
+    0.38,
+    1
+   ],
+   [
+    0.52,
+    0.12,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p7/11.jpg": [
+   [
+    0,
+    0.26,
+    0.5,
+    1
+   ],
+   [
+    0.78,
+    0.31,
+    0.97,
+    0.83
+   ]
+  ],
+  "limpiadora-p4/00.jpg": [
+   [
+    0.34,
+    0.27,
+    0.8,
+    1
+   ]
+  ],
+  "limpiadora-p5/03.jpg": [
+   [
+    0.32,
+    0.27,
+    0.47,
+    0.78
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p1/01.jpg",
+   "lineas": [
+    [
+     "Se-ra",
+     "Abran todas sus bolsas. Las de la limpieza primero."
+    ],
+    [
+     "Ji-an",
+     "En mi bolso hay una foto robada. Y en esa foto… estoy yo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.57,
+      0.357,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "limpieza",
+     "usar": "limpiadora-p3/00.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.72,
+      1.9
+     ],
+     "camara": "derecha",
+     "en": "bolso",
+     "usar": "chofer-p3/11.jpg"
+    },
+    {
+     "foco": [
+      0.48,
+      0.5,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "foto",
+     "usar": "limpiadora-p2/11.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.347,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "estoy",
+     "usar": "limpiadora-p2/11.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/00.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Me llamo Ji-an. Para mi esposo estoy muerta. Pagué cinco años de cárcel por él, y hoy limpio su oficina con otro nombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.52,
+      0.427,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.31,
+      0.387,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "esposo",
+     "usar": "limpiadora-p4/01.jpg"
+    },
+    {
+     "foco": [
+      0.76,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "cárcel",
+     "usar": "mesera-p2/08.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "hoy",
+     "usar": "limpiadora-p5/00.jpg"
+    },
+    {
+     "foco": [
+      0.47,
+      0.397,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "otro",
+     "usar": "limpiadora-p5/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p1/04.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Esa mañana, mi hija me reconoció por una foto que su papá esconde."
+    ],
+    [
+     "Ji-an",
+     "¿Y qué dice atrás, mi amor?"
+    ],
+    [
+     "Ha-na",
+     "Perdóname, Ji-an. Es la letra de mi papá."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.487,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.38,
+      0.487,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "papá",
+     "usar": "limpiadora-p5/03.jpg"
+    },
+    {
+     "foco": [
+      0.63,
+      0.297,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "dice",
+     "usar": "limpiadora-p2/00.jpg"
+    },
+    {
+     "foco": [
+      0.3,
+      0.478,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "perdóname"
+    },
+    {
+     "foco": [
+      0.35,
+      0.58,
+      1.9
+     ],
+     "camara": "derecha",
+     "en": "letra",
+     "usar": "papa-p1/11.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p1/04.jpg",
+   "lineas": [
+    [
+     "Ha-na",
+     "¿Quién es Ji-an?"
+    ],
+    [
+     "Ji-an",
+     "Alguien que te quiso mucho."
+    ],
+    [
+     "Ha-na",
+     "¿Y por qué se murió?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.482,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.63,
+      0.29,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "alguien",
+     "usar": "limpiadora-p2/00.jpg"
+    },
+    {
+     "foco": [
+      0.3,
+      0.474,
+      2.7
+     ],
+     "camara": "golpe",
+     "en": "murió"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/00.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "No supe qué contestarle. Le abroché un botón del uniforme. Se lo había puesto mal."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.63,
+      0.311,
+      1.7
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.28,
+      0.58,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "botón",
+     "usar": "papa-p1/04.jpg"
+    },
+    {
+     "foco": [
+      0.63,
+      0.288,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "mal"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p1/04.jpg",
+   "lineas": [
+    [
+     "Ha-na",
+     "La guarda en un libro. Y cuando cree que estoy dormida… la saca."
+    ],
+    [
+     "Ji-an",
+     "Cinco años me dejó encerrada. Y de noche me pedía perdón."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.487,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "dormida",
+     "usar": "limpiadora-p5/03.jpg"
+    },
+    {
+     "foco": [
+      0.52,
+      0.377,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "saca",
+     "usar": "papa-p1/11.jpg"
+    },
+    {
+     "foco": [
+      0.25,
+      0.477,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "encerrada",
+     "usar": "limpiadora-p7/11.jpg"
+    },
+    {
+     "foco": [
+      0.25,
+      0.468,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "perdón",
+     "usar": "limpiadora-p7/11.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p1/04.jpg",
+   "lineas": [
+    [
+     "Ha-na",
+     "Mi mamá Se-ra dice que era una mala mujer. ¿Era mala?"
+    ],
+    [
+     "Ji-an",
+     "No sé. ¿Tú qué crees?"
+    ],
+    [
+     "Ha-na",
+     "En la foto se ríe bonito."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.493,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.66,
+      0.307,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "mala",
+     "usar": "limpiadora-p5/04.jpg"
+    },
+    {
+     "foco": [
+      0.3,
+      0.48,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "era#2"
+    },
+    {
+     "foco": [
+      0.63,
+      0.292,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "crees",
+     "usar": "limpiadora-p2/00.jpg"
+    },
+    {
+     "foco": [
+      0.3,
+      0.476,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "ríe"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p1/04.jpg",
+   "lineas": [
+    [
+     "Ha-na",
+     "Tenga. Usted se ve más triste que él."
+    ],
+    [
+     "Ji-an",
+     "En la foto estamos él y yo, el día que supimos que ella venía. La guardé en mi bolso. Y ese fue mi error."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.478,
+      2.5
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.48,
+      0.5,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "foto",
+     "usar": "limpiadora-p2/11.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.347,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "supimos",
+     "usar": "limpiadora-p2/11.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.72,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "bolso",
+     "usar": "chofer-p3/11.jpg"
+    },
+    {
+     "foco": [
+      0.52,
+      0.42,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "error",
+     "usar": "limpiadora-p4/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/04.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "A mediodía, Se-ra abrió ese libro."
+    ],
+    [
+     "Se-ra",
+     "Falta algo en la oficina de mi esposo. Y ahí solo entra la limpieza."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.66,
+      0.307,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "libro",
+     "usar": "limpiadora-p4/01.jpg"
+    },
+    {
+     "foco": [
+      0.77,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "falta",
+     "usar": "limpiadora-p4/01.jpg"
+    },
+    {
+     "foco": [
+      0.66,
+      0.302,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "ahí"
+    },
+    {
+     "foco": [
+      0.66,
+      0.296,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "limpieza"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/05.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Nos pusieron en fila. Doce mujeres, frente a toda la oficina. La gente dejó de trabajar… para mirar."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.4,
+      0.517,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "doce",
+     "usar": "limpiadora-p1/00.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.35
+     ],
+     "camara": "alejar",
+     "en": "gente"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "mirar",
+     "usar": "limpiadora-p1/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/05.jpg",
+   "lineas": [
+    [
+     "Se-ra",
+     "Ustedes no ganan en un año lo que vale esa alfombra. Así que ahorren tiempo. ¿Quién fue?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.4,
+      0.417,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.4,
+      0.75,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "alfombra",
+     "usar": "limpiadora-p1/01.jpg"
+    },
+    {
+     "foco": [
+      0.4,
+      0.408,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "quién"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/00.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "A la señora Park le tiraron las cosas al piso. Sus pastillas. Su almuerzo."
+    ],
+    [
+     "Se-ra",
+     "Levántelo. Para eso le pagan."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.42,
+      0.88,
+      1.7
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.6,
+      0.53,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "pastillas",
+     "usar": "limpiadora-p2/00.jpg"
+    },
+    {
+     "foco": [
+      0.52,
+      0.427,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "almuerzo",
+     "usar": "limpiadora-p4/00.jpg"
+    },
+    {
+     "foco": [
+      0.57,
+      0.35,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "levántelo",
+     "usar": "limpiadora-p1/01.jpg"
+    },
+    {
+     "foco": [
+      0.4,
+      0.75,
+      1.9
+     ],
+     "camara": "derecha",
+     "en": "pagan",
+     "usar": "limpiadora-p1/01.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p5/04.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Se-ra caminaba despacio, de una en una. Como quien escoge fruta."
+    ],
+    [
+     "Se-ra",
+     "Esta no. Esta tampoco."
+    ],
+    [
+     "Ji-an",
+     "Doce mujeres. Y yo era la número nueve."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.66,
+      0.317,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "una",
+     "usar": "limpiadora-p6/05.jpg"
+    },
+    {
+     "foco": [
+      0.57,
+      0.352,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "esta",
+     "usar": "limpiadora-p1/01.jpg"
+    },
+    {
+     "foco": [
+      0.4,
+      0.517,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "doce",
+     "usar": "limpiadora-p1/00.jpg"
+    },
+    {
+     "foco": [
+      0.52,
+      0.42,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "nueve",
+     "usar": "limpiadora-p4/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/00.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Me agaché a ayudarla. Y Se-ra se paró frente a mí."
+    ],
+    [
+     "Se-ra",
+     "Usted. ¿Por qué tiembla?"
+    ],
+    [
+     "Ji-an",
+     "Tengo frío, señora."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.52,
+      0.437,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "paró",
+     "usar": "limpiadora-p3/00.jpg"
+    },
+    {
+     "foco": [
+      0.7,
+      0.402,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "usted",
+     "usar": "limpiadora-p3/00.jpg"
+    },
+    {
+     "foco": [
+      0.24,
+      0.45,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "tengo",
+     "usar": "limpiadora-p3/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/00.jpg",
+   "lineas": [
+    [
+     "Se-ra",
+     "¿Nos conocemos?"
+    ],
+    [
+     "Ji-an",
+     "Yo la peiné el día de su boda con otro. Le presté mis aretes para su primer trabajo."
+    ],
+    [
+     "Ji-an",
+     "No, señora."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.396,
+      2.6
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.76,
+      0.487,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "peiné",
+     "usar": "limpiadora-p2/01.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "boda",
+     "usar": "limpiadora-p2/01.jpg"
+    },
+    {
+     "foco": [
+      0.77,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "aretes",
+     "usar": "limpiadora-p4/01.jpg"
+    },
+    {
+     "foco": [
+      0.24,
+      0.446,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "no"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/00.jpg",
+   "lineas": [
+    [
+     "Se-ra",
+     "Su bolso."
+    ],
+    [
+     "Ji-an",
+     "Solo traigo mi almuerzo."
+    ],
+    [
+     "Se-ra",
+     "Entonces no le va a doler."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.45,
+      0.47,
+      2.1
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.52,
+      0.42,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "almuerzo",
+     "usar": "limpiadora-p4/00.jpg"
+    },
+    {
+     "foco": [
+      0.7,
+      0.398,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "doler"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/00.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Me lo quitó de las manos. Adentro estaba mi cara. Con mi nombre… y con la letra de mi esposo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.53,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.48,
+      0.5,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "cara",
+     "usar": "limpiadora-p2/11.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "nombre",
+     "usar": "limpiadora-p4/02.jpg"
+    },
+    {
+     "foco": [
+      0.52,
+      0.372,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "letra",
+     "usar": "papa-p1/11.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/11.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "Y abrió el cierre. Despacio."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.72,
+      1.6
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.52,
+      0.416,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "despacio",
+     "usar": "limpiadora-p4/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/00.jpg",
+   "lineas": [
+    [
+     "Ji-an",
+     "¿Crees que la descubre? Escribe SÍ o NO, y sigue la página para el capítulo tres."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.57,
+      0.367,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "escribe",
+     "usar": "limpiadora-p1/01.jpg"
+    },
+    {
+     "foco": [
+      0.52,
+      0.45,
+      1.5
+     ],
+     "camara": "golpe",
+     "en": "sigue",
+     "usar": "limpiadora-p4/00.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "limpiadora-p2/11.jpg",
+  "foco": [
+   0.5,
+   0.6,
+   1.35
+  ],
+  "texto": [
+   "LA FOTO",
+   "ESCONDIDA"
+  ],
+  "amarillo": 1
+ }
+}
