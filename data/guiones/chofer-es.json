@@ -1,0 +1,742 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Es chofer de la mujer que lo dejó",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para más historias"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "chofer-p2/12.jpg": [
+   [
+    0.2,
+    0.23,
+    0.83,
+    0.255
+   ],
+   [
+    0.27,
+    0.268,
+    0.73,
+    0.308
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "Soy chofer de la mujer que me dejó",
+ "titulo": "Soy chofer. Y la mujer que llevo atrás es la que me dejó.",
+ "texto_final": "¿ABRES la puerta o SIGUES?",
+ "voces": {
+  "Do-hyun": [
+   "es-MX-JorgeNeural",
+   "+0Hz"
+  ],
+  "Yu-ri": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Compañero": [
+   "es-GT-AndresNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "chofer-p3/10.jpg": [
+   [
+    0,
+    0.25,
+    0.3,
+    1
+   ],
+   [
+    0.27,
+    0.31,
+    0.7,
+    1
+   ],
+   [
+    0.7,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "chofer-p3/09.jpg": [
+   [
+    0,
+    0.32,
+    0.5,
+    1
+   ],
+   [
+    0.45,
+    0.29,
+    1,
+    1
+   ]
+  ],
+  "chofer-p3/02.jpg": [
+   [
+    0,
+    0.34,
+    0.5,
+    1
+   ],
+   [
+    0.55,
+    0.26,
+    1,
+    1
+   ]
+  ],
+  "chofer-p3/03.jpg": [
+   [
+    0,
+    0.26,
+    0.6,
+    1
+   ],
+   [
+    0.5,
+    0.37,
+    1,
+    1
+   ]
+  ],
+  "chofer-p3/06.jpg": [
+   [
+    0.12,
+    0.28,
+    0.4,
+    0.92
+   ],
+   [
+    0.32,
+    0.25,
+    0.72,
+    0.98
+   ]
+  ],
+  "chofer-p2/12.jpg": [
+   [
+    0.02,
+    0.33,
+    0.36,
+    0.9
+   ],
+   [
+    0.33,
+    0.33,
+    0.55,
+    0.86
+   ],
+   [
+    0.66,
+    0.35,
+    0.97,
+    0.88
+   ]
+  ],
+  "chofer-p3/05.jpg": [
+   [
+    0.13,
+    0.32,
+    0.45,
+    0.77
+   ],
+   [
+    0.1,
+    0.4,
+    1,
+    0.72
+   ]
+  ],
+  "chofer-p3/08.jpg": [
+   [
+    0.06,
+    0.27,
+    0.28,
+    0.74
+   ],
+   [
+    0.26,
+    0.27,
+    0.62,
+    0.88
+   ],
+   [
+    0.68,
+    0.24,
+    0.93,
+    0.87
+   ]
+  ],
+  "papa-p2/08.jpg": [
+   [
+    0.24,
+    0.28,
+    0.52,
+    0.9
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "chofer-p3/06.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Soy chofer. Y la mujer que llevo atrás… es la que me dejó."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.62,
+      0.357,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.72,
+      0.55,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "mujer"
+    },
+    {
+     "foco": [
+      0.3,
+      0.392,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "atrás"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/06.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Se subió sin saludarme."
+    ],
+    [
+     "Yu-ri",
+     "Al club, por favor."
+    ],
+    [
+     "Do-hyun",
+     "Sí, señorita."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.33,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "club",
+     "usar": "papa-p2/08.jpg"
+    },
+    {
+     "foco": [
+      0.26,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "sí",
+     "usar": "chofer-p3/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/03.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Hace seis años nos íbamos a casar. Un día me dejó una nota. No me busques."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.67,
+      0.583,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "casar"
+    },
+    {
+     "foco": [
+      0.24,
+      0.487,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "nota",
+     "usar": "chofer-p3/02.jpg"
+    },
+    {
+     "foco": [
+      0.38,
+      0.46,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "busques"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/05.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Y no la busqué. Vendí el anillo… y aprendí a manejar."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.26,
+      0.435,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.65,
+      0.55,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "anillo"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p2/12.jpg",
+   "lineas": [
+    [
+     "Compañero",
+     "¿Otra vez la señorita? Siempre pide el mismo carro."
+    ],
+    [
+     "Do-hyun",
+     "Somos cuarenta choferes."
+    ],
+    [
+     "Compañero",
+     "Y ella siempre dice tu nombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.25,
+      0.457,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "siempre"
+    },
+    {
+     "foco": [
+      0.83,
+      0.477,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "cuarenta"
+    },
+    {
+     "foco": [
+      0.25,
+      0.448,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "nombre"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/10.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Todos los días. Desde hace un año. Y ni una palabra."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.48,
+      0.457,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "desde"
+    },
+    {
+     "foco": [
+      0.93,
+      0.355,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "palabra"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/05.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Ese día paré el carro. ¿Por qué me pide a mí?"
+    ],
+    [
+     "Yu-ri",
+     "Porque usted maneja despacio."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.26,
+      0.43,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "pide"
+    },
+    {
+     "foco": [
+      0.33,
+      0.402,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "maneja",
+     "usar": "papa-p2/08.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/02.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Con todo respeto, la que se fue… fue usted."
+    ],
+    [
+     "Yu-ri",
+     "Me fui por tu papá."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.77,
+      0.427,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "usted"
+    },
+    {
+     "foco": [
+      0.24,
+      0.485,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "papá"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/08.jpg",
+   "lineas": [
+    [
+     "Yu-ri",
+     "Trabajaba con el mío. Me dijeron que si seguía contigo, lo despedían. A cinco años de jubilarse."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.53,
+      0.387,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "contigo"
+    },
+    {
+     "foco": [
+      0.42,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "cinco",
+     "usar": "chofer-p3/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/02.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "¿Y por qué no me lo dijiste?"
+    ],
+    [
+     "Yu-ri",
+     "Porque ibas a dejarlo todo. Te conozco."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.77,
+      0.422,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.67,
+      0.58,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "ibas",
+     "usar": "chofer-p3/03.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "conozco",
+     "usar": "chofer-p3/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/09.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "Mi papá se jubiló hace un año. El mismo día… que ella pidió mi carro."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.72,
+      0.435,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "mismo"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "ella",
+     "usar": "papa-p2/08.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p2/08.jpg",
+   "lineas": [
+    [
+     "Yu-ri",
+     "¿Me lleva a casa?"
+    ],
+    [
+     "Do-hyun",
+     "¿A cuál?"
+    ],
+    [
+     "Yu-ri",
+     "A la que íbamos a tener."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.33,
+      0.402,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.62,
+      0.352,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "cuál",
+     "usar": "chofer-p3/06.jpg"
+    },
+    {
+     "foco": [
+      0.3,
+      0.39,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "íbamos",
+     "usar": "chofer-p3/06.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p3/06.jpg",
+   "lineas": [
+    [
+     "Do-hyun",
+     "¿Tú le abrías la puerta, o seguías manejando? Comenta ABRO o SIGO, y sígueme para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "comenta",
+     "usar": "chofer-p3/05.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.1
+     ],
+     "camara": "alejar",
+     "en": "sígueme",
+     "usar": "chofer-p3/03.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "chofer-p3/06.jpg",
+  "foco": [
+   0.48,
+   0.4,
+   1.5
+  ],
+  "texto": [
+   "SU CHOFER",
+   "ES SU EX"
+  ],
+  "amarillo": 1
+ }
+}

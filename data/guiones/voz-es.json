@@ -1,0 +1,713 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Su amigo es famoso con su voz",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para más historias"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "Esa voz es mía",
+ "titulo": "Todo el país llora con la voz de mi mejor amigo. Pero esa voz es mía.",
+ "texto_final": "¿SALES a cantar o TE VAS?",
+ "voces": {
+  "Ha-joon": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Rian": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ],
+  "Su-bin": [
+   "es-CL-CatalinaNeural",
+   "+0Hz"
+  ],
+  "Representante": [
+   "es-CL-LorenzoNeural",
+   "-4Hz"
+  ]
+ },
+ "figuras": {
+  "oficina-p4/03.jpg": [
+   [
+    0,
+    0.27,
+    0.48,
+    1
+   ],
+   [
+    0.48,
+    0.24,
+    1,
+    0.9
+   ]
+  ],
+  "oficina-p5/03.jpg": [
+   [
+    0.08,
+    0.23,
+    0.6,
+    0.78
+   ],
+   [
+    0.55,
+    0.2,
+    1,
+    0.8
+   ]
+  ],
+  "oficina-p5/04.jpg": [
+   [
+    0.02,
+    0.28,
+    0.5,
+    1
+   ],
+   [
+    0.42,
+    0.27,
+    1,
+    1
+   ]
+  ],
+  "oficina-p1/04.jpg": [
+   [
+    0.02,
+    0.38,
+    0.52,
+    1
+   ],
+   [
+    0.58,
+    0.27,
+    1,
+    0.95
+   ]
+  ],
+  "oficina-p5/05.jpg": [
+   [
+    0.12,
+    0.29,
+    0.48,
+    1
+   ],
+   [
+    0.52,
+    0.3,
+    0.88,
+    1
+   ]
+  ],
+  "oficina-p5/09.jpg": [
+   [
+    0.03,
+    0.06,
+    0.9,
+    1
+   ]
+  ],
+  "oficina-p5/06.jpg": [
+   [
+    0,
+    0.27,
+    0.32,
+    1
+   ],
+   [
+    0.3,
+    0.23,
+    0.75,
+    1
+   ],
+   [
+    0.65,
+    0.27,
+    1,
+    1
+   ]
+  ],
+  "oficina-p8/04.jpg": [
+   [
+    0.28,
+    0.4,
+    0.82,
+    1
+   ],
+   [
+    0.3,
+    0.1,
+    0.8,
+    0.33
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "oficina-p8/04.jpg",
+   "lineas": [
+    [
+     "Ha-joon",
+     "Todo el país llora con la voz de mi mejor amigo. Pero esa voz… es mía."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.53,
+      0.51,
+      2.0
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.57,
+      0.22,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "voz"
+    },
+    {
+     "foco": [
+      0.82,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "pero",
+     "usar": "oficina-p4/03.jpg"
+    },
+    {
+     "foco": [
+      0.52,
+      0.475,
+      1.6
+     ],
+     "camara": "golpe",
+     "en": "mía",
+     "usar": "oficina-p5/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p8/04.jpg",
+   "lineas": [
+    [
+     "Ha-joon",
+     "Él sale en la tele. Yo canto detrás de una cortina."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.52,
+      0.492,
+      1.3
+     ],
+     "camara": "golpe",
+     "en": "canto",
+     "usar": "oficina-p5/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p4/03.jpg",
+   "lineas": [
+    [
+     "Rian",
+     "Tú cantas, yo doy la cara. Mitad y mitad."
+    ],
+    [
+     "Ha-joon",
+     "A mí me daba miedo la gente. Le dije que sí."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.28,
+      0.437,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.28,
+      0.43,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "mitad"
+    },
+    {
+     "foco": [
+      0.82,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "miedo"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "dije"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p5/05.jpg",
+   "lineas": [
+    [
+     "Ha-joon",
+     "Tres años. Dos discos. Y ni una sola vez… dijo mi nombre."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.72,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "sola"
+    },
+    {
+     "foco": [
+      0.35,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "nombre"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p5/03.jpg",
+   "lineas": [
+    [
+     "Su-bin",
+     "¿Esta canción la escribiste tú?"
+    ],
+    [
+     "Ha-joon",
+     "No. Es de Rian."
+    ],
+    [
+     "Su-bin",
+     "Dice cosas que solo sabes tú."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.25,
+      0.477,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.45,
+      0.68,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "escribiste"
+    },
+    {
+     "foco": [
+      0.82,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "rian"
+    },
+    {
+     "foco": [
+      0.25,
+      0.47,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "solo"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p1/04.jpg",
+   "lineas": [
+    [
+     "Su-bin",
+     "Cántame algo."
+    ],
+    [
+     "Ha-joon",
+     "Yo no canto."
+    ],
+    [
+     "Su-bin",
+     "Cuando lavas los platos, sí."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.557,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.77,
+      0.487,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "canto"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "platos"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p5/05.jpg",
+   "lineas": [
+    [
+     "Ha-joon",
+     "Esa noche era su fiesta. Yo entré por la puerta de atrás."
+    ],
+    [
+     "Representante",
+     "Tú no te acerques a las cámaras."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.32,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "puerta",
+     "usar": "oficina-p5/04.jpg"
+    },
+    {
+     "foco": [
+      0.67,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "acerques",
+     "usar": "oficina-p5/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p5/06.jpg",
+   "lineas": [
+    [
+     "Ha-joon",
+     "Di la verdad, Rian. Una sola vez."
+    ],
+    [
+     "Rian",
+     "¿Y quién te va a creer a ti?"
+    ],
+    [
+     "Representante",
+     "¡Suéltalo!"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.53,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.83,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "quién"
+    },
+    {
+     "foco": [
+      0.22,
+      0.402,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "suéltalo"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p8/04.jpg",
+   "lineas": [
+    [
+     "Ha-joon",
+     "Salió a cantar en vivo. Millones de personas viendo. Y yo, detrás… cerré la boca."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.53,
+      0.507,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.57,
+      0.22,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "millones"
+    },
+    {
+     "foco": [
+      0.52,
+      0.48,
+      1.5
+     ],
+     "camara": "golpe",
+     "en": "detrás",
+     "usar": "oficina-p5/09.jpg"
+    },
+    {
+     "foco": [
+      0.52,
+      0.46,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "cerré",
+     "usar": "oficina-p5/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p8/04.jpg",
+   "lineas": [
+    [
+     "Ha-joon",
+     "La música siguió. Él movía los labios. Y no salía nada."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.53,
+      0.5,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "labios"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p4/03.jpg",
+   "lineas": [
+    [
+     "Ha-joon",
+     "Me miró. Y entonces hizo algo que yo no esperaba."
+    ],
+    [
+     "Rian",
+     "El que canta está ahí atrás. Se llama Ha-joon."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.28,
+      0.435,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.82,
+      0.412,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "algo"
+    },
+    {
+     "foco": [
+      0.53,
+      0.505,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "canta",
+     "usar": "oficina-p8/04.jpg"
+    },
+    {
+     "foco": [
+      0.53,
+      0.494,
+      2.7
+     ],
+     "camara": "golpe",
+     "en": "llama",
+     "usar": "oficina-p8/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p5/09.jpg",
+   "lineas": [
+    [
+     "Ha-joon",
+     "Y la cortina se abrió."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.52,
+      0.486,
+      1.4
+     ],
+     "camara": "empuje"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p5/04.jpg",
+   "lineas": [
+    [
+     "Ha-joon",
+     "¿Tú salías a cantar, o te ibas? Comenta SALGO o ME VOY, y sígueme para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "comenta",
+     "usar": "oficina-p5/05.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "sígueme",
+     "usar": "oficina-p4/03.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "oficina-p8/04.jpg",
+  "foco": [
+   0.68,
+   0.55,
+   2
+  ],
+  "texto": [
+   "EL FAMOSO ES ÉL",
+   "LA VOZ ES MÍA"
+  ],
+  "amarillo": 1,
+  "junto": {
+   "usar": "oficina-p4/03.jpg",
+   "foco": [
+    0.72,
+    0.46,
+    2
+   ],
+   "espejo": false
+  }
+ }
+}

@@ -1,0 +1,697 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Su amiga está casada con su novio",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para más historias"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "La esposa de mi novio",
+ "titulo": "Mi nueva amiga me enseñó la foto de su esposo. Era mi novio.",
+ "texto_final": "¿Lo ECHAS o LO ESCUCHAS?",
+ "voces": {
+  "So-min": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Ji-won": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Tae-ho": [
+   "es-MX-JorgeNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "chofer-p2/02.jpg": [
+   [
+    0.02,
+    0.22,
+    0.5,
+    1
+   ],
+   [
+    0.52,
+    0.17,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p6/07.jpg": [
+   [
+    0,
+    0.3,
+    0.5,
+    0.9
+   ],
+   [
+    0.55,
+    0.18,
+    1,
+    0.95
+   ]
+  ],
+  "mesera-p1/09.jpg": [
+   [
+    0.1,
+    0.3,
+    0.48,
+    0.8
+   ],
+   [
+    0.56,
+    0.24,
+    0.92,
+    1
+   ]
+  ],
+  "oficina-p6/07.jpg": [
+   [
+    0,
+    0.24,
+    0.5,
+    0.95
+   ],
+   [
+    0.47,
+    0.17,
+    1,
+    0.95
+   ]
+  ],
+  "limpiadora-p4/12.jpg": [
+   [
+    0.15,
+    0.31,
+    0.42,
+    1
+   ],
+   [
+    0.6,
+    0.28,
+    0.92,
+    1
+   ]
+  ],
+  "oficina-p8/02.jpg": [
+   [
+    0.05,
+    0.31,
+    0.5,
+    0.8
+   ],
+   [
+    0.35,
+    0.27,
+    1,
+    0.85
+   ]
+  ],
+  "limpiadora-p3/02.jpg": [
+   [
+    0.02,
+    0.3,
+    0.46,
+    0.73
+   ],
+   [
+    0.5,
+    0.26,
+    0.98,
+    0.73
+   ]
+  ],
+  "chofer-p2/06.jpg": [
+   [
+    0.2,
+    0.27,
+    0.6,
+    1
+   ],
+   [
+    0.5,
+    0.22,
+    1,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "chofer-p2/06.jpg",
+   "lineas": [
+    [
+     "So-min",
+     "Mi nueva amiga me enseñó la foto de su esposo. Era… mi novio."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.67,
+      0.457,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.4,
+      0.62,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "foto"
+    },
+    {
+     "foco": [
+      0.48,
+      0.472,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "era"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p2/06.jpg",
+   "lineas": [
+    [
+     "Ji-won",
+     "Siete años de casados. ¿Verdad que es guapo?"
+    ],
+    [
+     "So-min",
+     "Yo llevaba once meses con él."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.67,
+      0.452,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "guapo"
+    },
+    {
+     "foco": [
+      0.48,
+      0.468,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "once"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p2/02.jpg",
+   "lineas": [
+    [
+     "Ji-won",
+     "Ven a cenar el sábado. Así lo conoces."
+    ],
+    [
+     "So-min",
+     "Ese sábado, según él, estaba de viaje."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.8,
+      0.377,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.8,
+      0.37,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "conoces"
+    },
+    {
+     "foco": [
+      0.3,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "según"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p6/07.jpg",
+   "lineas": [
+    [
+     "Tae-ho",
+     "Amor, el sábado no puedo. Viaje de trabajo."
+    ],
+    [
+     "So-min",
+     "Que te vaya bien. Abrígate."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.73,
+      0.387,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.7,
+      0.84,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "viaje"
+    },
+    {
+     "foco": [
+      0.28,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "vaya"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/12.jpg",
+   "lineas": [
+    [
+     "So-min",
+     "Llegué con una botella de vino, y las manos heladas. Y la puerta… la abrió él."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.27,
+      0.427,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.22,
+      0.62,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "manos"
+    },
+    {
+     "foco": [
+      0.75,
+      0.335,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "abrió",
+     "usar": "limpiadora-p6/07.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/12.jpg",
+   "lineas": [
+    [
+     "Ji-won",
+     "Amor, ella es mi amiga So-min."
+    ],
+    [
+     "Tae-ho",
+     "Mucho gusto… So-min."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.78,
+      0.397,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.32,
+      0.475,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "amiga",
+     "usar": "limpiadora-p6/07.jpg"
+    },
+    {
+     "foco": [
+      0.75,
+      0.328,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "mucho",
+     "usar": "limpiadora-p6/07.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/09.jpg",
+   "lineas": [
+    [
+     "So-min",
+     "¿Usted no estaba de viaje?"
+    ],
+    [
+     "Tae-ho",
+     "Se canceló."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.36,
+      0.457,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.75,
+      0.335,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "canceló",
+     "usar": "limpiadora-p6/07.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p8/02.jpg",
+   "lineas": [
+    [
+     "So-min",
+     "Cuando ella fue a la cocina, él me agarró la mano."
+    ],
+    [
+     "Tae-ho",
+     "No digas nada. Mañana te lo explico."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.3,
+      0.477,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "agarró"
+    },
+    {
+     "foco": [
+      0.76,
+      0.447,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "digas"
+    },
+    {
+     "foco": [
+      0.76,
+      0.438,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "mañana"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/02.jpg",
+   "lineas": [
+    [
+     "Ji-won",
+     "Mira lo que me regaló en el aniversario."
+    ],
+    [
+     "So-min",
+     "Era un collar de perlas. Yo tenía el mismo. Lo llevaba puesto."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.77,
+      0.46,
+      2.0
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.46,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "regaló"
+    },
+    {
+     "foco": [
+      0.25,
+      0.485,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "perlas"
+    },
+    {
+     "foco": [
+      0.25,
+      0.476,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "puesto"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/02.jpg",
+   "lineas": [
+    [
+     "Ji-won",
+     "Qué raro. El recibo decía dos."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.77,
+      0.452,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.77,
+      0.402,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "recibo",
+     "usar": "mesera-p1/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p2/02.jpg",
+   "lineas": [
+    [
+     "So-min",
+     "Ahí entendí. Ella no era mi amiga por casualidad."
+    ],
+    [
+     "Ji-won",
+     "Te busqué tres meses, So-min. Quería saber si tú sabías."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "casualidad",
+     "usar": "mesera-p1/09.jpg"
+    },
+    {
+     "foco": [
+      0.8,
+      0.375,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "busqué"
+    },
+    {
+     "foco": [
+      0.8,
+      0.368,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "saber"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/09.jpg",
+   "lineas": [
+    [
+     "So-min",
+     "No sabía."
+    ],
+    [
+     "Ji-won",
+     "Ya lo vi en tu cara. Siéntate. Lo esperamos las dos."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.36,
+      0.452,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.77,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "cara"
+    },
+    {
+     "foco": [
+      0.3,
+      0.78,
+      1.8
+     ],
+     "camara": "derecha",
+     "en": "esperamos"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/09.jpg",
+   "lineas": [
+    [
+     "So-min",
+     "¿Ustedes lo echan, o lo escuchan? Comenta ECHO o ESCUCHO, y sígueme para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "comenta",
+     "usar": "chofer-p2/06.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "sígueme",
+     "usar": "chofer-p2/02.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "chofer-p2/06.jpg",
+  "foco": [
+   0.5,
+   0.5,
+   1.5
+  ],
+  "texto": [
+   "SU ESPOSO",
+   "ES MI NOVIO"
+  ],
+  "amarillo": 1
+ }
+}

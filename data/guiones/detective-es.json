@@ -1,0 +1,713 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Lo contratan para hallar a su esposa",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para más historias"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "Me contrataron para encontrar a mi esposa",
+ "titulo": "Soy detective. Y me contrataron para encontrar a mi propia esposa.",
+ "texto_final": "¿Le PERDONAS el secreto?",
+ "voces": {
+  "Detective": [
+   "es-CO-GonzaloNeural",
+   "-2Hz"
+  ],
+  "Min-ah": [
+   "es-PE-CamilaNeural",
+   "+0Hz"
+  ],
+  "Cliente": [
+   "es-CL-LorenzoNeural",
+   "-3Hz"
+  ]
+ },
+ "figuras": {
+  "limpiadora-p3/09.jpg": [
+   [
+    0.07,
+    0.34,
+    0.52,
+    1
+   ],
+   [
+    0.6,
+    0.6,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p2/09.jpg": [
+   [
+    0.2,
+    0.35,
+    0.65,
+    1
+   ],
+   [
+    0.48,
+    0.3,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p3/11.jpg": [
+   [
+    0,
+    0.22,
+    0.6,
+    1
+   ],
+   [
+    0.5,
+    0.34,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p4/11.jpg": [
+   [
+    0.1,
+    0.24,
+    0.47,
+    1
+   ],
+   [
+    0.55,
+    0.29,
+    0.95,
+    0.95
+   ]
+  ],
+  "limpiadora-p6/04.jpg": [
+   [
+    0.03,
+    0.2,
+    0.62,
+    1
+   ],
+   [
+    0.65,
+    0.28,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p3/05.jpg": [
+   [
+    0,
+    0.22,
+    0.48,
+    1
+   ],
+   [
+    0.45,
+    0.25,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p6/10.jpg": [
+   [
+    0,
+    0.3,
+    0.55,
+    1
+   ],
+   [
+    0.4,
+    0.27,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p3/07.jpg": [
+   [
+    0.38,
+    0.42,
+    0.85,
+    0.85
+   ],
+   [
+    0.62,
+    0.27,
+    1,
+    0.75
+   ]
+  ],
+  "limpiadora-p2/07.jpg": [
+   [
+    0.02,
+    0.3,
+    0.52,
+    1
+   ],
+   [
+    0.55,
+    0.36,
+    1,
+    0.78
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p3/07.jpg",
+   "lineas": [
+    [
+     "Detective",
+     "Soy detective. Y me contrataron para encontrar… a mi propia esposa."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.557,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.28,
+      0.35,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "contrataron"
+    },
+    {
+     "foco": [
+      0.75,
+      0.412,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "propia"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/05.jpg",
+   "lineas": [
+    [
+     "Cliente",
+     "Se llama Min-ah. Es mi hermana. Desapareció hace tres años."
+    ],
+    [
+     "Detective",
+     "Me enseñó la foto. Esa mañana… ella me había hecho el café."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.3,
+      0.398,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "desapareció"
+    },
+    {
+     "foco": [
+      0.74,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "enseñó"
+    },
+    {
+     "foco": [
+      0.8,
+      0.502,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "ella",
+     "usar": "limpiadora-p6/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/05.jpg",
+   "lineas": [
+    [
+     "Detective",
+     "No dije nada. Solo pregunté cuánto pagaba."
+    ],
+    [
+     "Cliente",
+     "Lo que pida. Pero la quiero para el viernes."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.74,
+      0.412,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.3,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "pida"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "viernes"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/04.jpg",
+   "lineas": [
+    [
+     "Detective",
+     "¿Tú tienes un hermano?"
+    ],
+    [
+     "Min-ah",
+     "No. ¿Por qué?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.38,
+      0.477,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.8,
+      0.505,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "por"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/04.jpg",
+   "lineas": [
+    [
+     "Detective",
+     "Le conté todo. Y se puso pálida."
+    ],
+    [
+     "Min-ah",
+     "Ese hombre no es mi hermano. Era mi jefe."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.45,
+      0.487,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "pálida",
+     "usar": "limpiadora-p2/09.jpg"
+    },
+    {
+     "foco": [
+      0.45,
+      0.478,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "jefe",
+     "usar": "limpiadora-p2/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/10.jpg",
+   "lineas": [
+    [
+     "Min-ah",
+     "Yo le llevaba las cuentas. Y vi de dónde salía el dinero. Me cambié de ciudad, de nombre… y me casé contigo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.4,
+      0.503,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.45,
+      0.485,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "vi",
+     "usar": "limpiadora-p2/09.jpg"
+    },
+    {
+     "foco": [
+      0.4,
+      0.492,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "dinero"
+    },
+    {
+     "foco": [
+      0.25,
+      0.485,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "ciudad",
+     "usar": "limpiadora-p3/09.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "casé",
+     "usar": "limpiadora-p2/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/10.jpg",
+   "lineas": [
+    [
+     "Detective",
+     "¿Entonces yo qué era? ¿Un escondite?"
+    ],
+    [
+     "Min-ah",
+     "La primera semana, sí. Después, no."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.68,
+      0.563,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.68,
+      0.552,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "escondite"
+    },
+    {
+     "foco": [
+      0.4,
+      0.497,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "semana"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "después"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/07.jpg",
+   "lineas": [
+    [
+     "Detective",
+     "Un detective sabe cuando lo siguen. Esa noche… nos seguían a los dos."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.24,
+      0.437,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.42,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "siguen",
+     "usar": "limpiadora-p3/09.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "dos",
+     "usar": "limpiadora-p3/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p4/11.jpg",
+   "lineas": [
+    [
+     "Detective",
+     "A las dos de la mañana tocaron la puerta."
+    ],
+    [
+     "Min-ah",
+     "No abras."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.27,
+      0.367,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.5,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "tocaron"
+    },
+    {
+     "foco": [
+      0.78,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "abras"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/05.jpg",
+   "lineas": [
+    [
+     "Detective",
+     "El viernes le entregué una dirección."
+    ],
+    [
+     "Cliente",
+     "¿Ella está ahí?"
+    ],
+    [
+     "Detective",
+     "Ahí lo están esperando."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.74,
+      0.417,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.3,
+      0.402,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "ella"
+    },
+    {
+     "foco": [
+      0.74,
+      0.408,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "esperando"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/07.jpg",
+   "lineas": [
+    [
+     "Detective",
+     "Era la dirección de la policía. Y las cuentas… ya estaban en el escritorio."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.28,
+      0.35,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.552,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "cuentas"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/11.jpg",
+   "lineas": [
+    [
+     "Min-ah",
+     "¿Y cuánto te pagó?"
+    ],
+    [
+     "Detective",
+     "La mitad, por adelantado."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.76,
+      0.507,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.42,
+      0.415,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "mitad"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/09.jpg",
+   "lineas": [
+    [
+     "Detective",
+     "¿Tú le perdonabas el secreto? Comenta SÍ o NO, y sígueme para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.1
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "comenta",
+     "usar": "limpiadora-p3/11.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "sígueme",
+     "usar": "limpiadora-p6/10.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "limpiadora-p6/10.jpg",
+  "foco": [
+   0.55,
+   0.57,
+   1.35
+  ],
+  "texto": [
+   "LA BUSCAN",
+   "Y ES MI ESPOSA"
+  ],
+  "amarillo": 1
+ }
+}

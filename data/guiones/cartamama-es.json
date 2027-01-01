@@ -1,0 +1,688 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Le llegó una carta de su mamá muerta",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para más historias"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "ecos-p2/04.jpg": [
+   [
+    0.3,
+    0.66,
+    0.7,
+    0.685
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "La carta de mi mamá",
+ "titulo": "El día de mi boda llegó una carta de mi mamá. Mi mamá murió hace diez años.",
+ "texto_final": "¿Te CASABAS? SÍ o NO",
+ "voces": {
+  "Ha-eun": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Min-jae": [
+   "es-CO-GonzaloNeural",
+   "+0Hz"
+  ],
+  "Mamá": [
+   "es-CL-CatalinaNeural",
+   "-3Hz"
+  ]
+ },
+ "figuras": {
+  "ecos-p5/02.jpg": [
+   [
+    0.2,
+    0.52,
+    0.95,
+    1
+   ]
+  ],
+  "ecos-p6/00.jpg": [
+   [
+    0.03,
+    0.26,
+    0.55,
+    1
+   ],
+   [
+    0.6,
+    0.15,
+    1,
+    1
+   ]
+  ],
+  "ecos-p5/00.jpg": [
+   [
+    0.12,
+    0.17,
+    0.98,
+    1
+   ]
+  ],
+  "ecos-p1/03.jpg": [
+   [
+    0.13,
+    0.26,
+    0.62,
+    1
+   ],
+   [
+    0.52,
+    0.18,
+    0.92,
+    1
+   ]
+  ],
+  "ecos-p4/00.jpg": [
+   [
+    0.08,
+    0.25,
+    0.48,
+    1
+   ],
+   [
+    0.67,
+    0.21,
+    1,
+    1
+   ]
+  ],
+  "ecos-p7/04.jpg": [
+   [
+    0.12,
+    0.3,
+    0.6,
+    1
+   ],
+   [
+    0.45,
+    0.2,
+    0.95,
+    1
+   ]
+  ],
+  "ecos-p8/00.jpg": [
+   [
+    0.28,
+    0.3,
+    0.75,
+    1
+   ]
+  ],
+  "ecos-p8/05.jpg": [
+   [
+    0.08,
+    0.26,
+    0.5,
+    1
+   ],
+   [
+    0.58,
+    0.19,
+    1,
+    1
+   ]
+  ],
+  "ecos-p3/03.jpg": [
+   [
+    0,
+    0,
+    0.85,
+    1
+   ]
+  ],
+  "ecos-p6/03.jpg": [
+   [
+    0.28,
+    0.27,
+    0.82,
+    1
+   ]
+  ],
+  "ecos-p2/04.jpg": [
+   [
+    0.08,
+    0.16,
+    0.32,
+    0.6
+   ],
+   [
+    0.5,
+    0.32,
+    0.88,
+    0.7
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "ecos-p2/04.jpg",
+   "lineas": [
+    [
+     "Ha-eun",
+     "El día de mi boda llegó una carta de mi mamá. Mi mamá… murió hace diez años."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.73,
+      0.455,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.43,
+      0.28,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "carta",
+     "usar": "ecos-p5/02.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.427,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "murió",
+     "usar": "ecos-p6/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/02.jpg",
+   "lineas": [
+    [
+     "Mamá",
+     "Hija, si estás leyendo esto, es que hoy te casas."
+    ],
+    [
+     "Ha-eun",
+     "Era su letra. La conozco hasta en las listas del mercado."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.158,
+      2.5
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "casas",
+     "usar": "ecos-p8/00.jpg"
+    },
+    {
+     "foco": [
+      0.42,
+      0.86,
+      2.2
+     ],
+     "camara": "derecha",
+     "en": "letra"
+    },
+    {
+     "foco": [
+      0.57,
+      0.707,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "mercado"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p1/03.jpg",
+   "lineas": [
+    [
+     "Mamá",
+     "Tengo que decirte una cosa de ese muchacho. De Min-jae."
+    ],
+    [
+     "Ha-eun",
+     "¿Cómo sabía su nombre? Yo lo conocí hace dos años."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.2,
+      0.29,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "muchacho",
+     "usar": "ecos-p2/04.jpg"
+    },
+    {
+     "foco": [
+      0.57,
+      0.702,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "cómo",
+     "usar": "ecos-p5/02.jpg"
+    },
+    {
+     "foco": [
+      0.42,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "conocí"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p4/00.jpg",
+   "lineas": [
+    [
+     "Ha-eun",
+     "Salí a buscarlo. ¿Tú conociste a mi mamá?"
+    ],
+    [
+     "Min-jae",
+     "¿Quién… quién te dio esa carta?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.33,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "conociste"
+    },
+    {
+     "foco": [
+      0.7,
+      0.327,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "quién",
+     "usar": "ecos-p8/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/05.jpg",
+   "lineas": [
+    [
+     "Ha-eun",
+     "No me contestes con otra pregunta."
+    ],
+    [
+     "Min-jae",
+     "Léela toda. Y después decides si te casas."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.397,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.84,
+      0.332,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "léela",
+     "usar": "ecos-p4/00.jpg"
+    },
+    {
+     "foco": [
+      0.7,
+      0.318,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "decides"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/00.jpg",
+   "lineas": [
+    [
+     "Mamá",
+     "En el hospital, un muchacho me traía agua todas las tardes. Su papá estaba en la cama de al lado."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.427,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.22,
+      0.397,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "agua",
+     "usar": "ecos-p3/03.jpg"
+    },
+    {
+     "foco": [
+      0.33,
+      0.68,
+      2.0
+     ],
+     "camara": "derecha",
+     "en": "papá"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/00.jpg",
+   "lineas": [
+    [
+     "Mamá",
+     "Yo le enseñaba tu foto. Y le pedí un favor. Si un día la ves sola… no la dejes sola."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.415,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.22,
+      0.39,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "favor",
+     "usar": "ecos-p3/03.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "sola",
+     "usar": "ecos-p6/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p1/03.jpg",
+   "lineas": [
+    [
+     "Ha-eun",
+     "Yo creía que nos conocimos por casualidad. ¿Me buscaste porque ella te lo pidió?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.42,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.35,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "casualidad",
+     "usar": "ecos-p6/00.jpg"
+    },
+    {
+     "foco": [
+      0.35,
+      0.448,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "ella",
+     "usar": "ecos-p6/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p6/00.jpg",
+   "lineas": [
+    [
+     "Min-jae",
+     "Te busqué por ella. Pero me quedé por ti."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.78,
+      0.363,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.67,
+      0.387,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "quedé",
+     "usar": "ecos-p7/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/04.jpg",
+   "lineas": [
+    [
+     "Ha-eun",
+     "¿Y por qué nunca me lo dijiste?"
+    ],
+    [
+     "Min-jae",
+     "Porque se lo prometí. Hasta hoy."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.38,
+      0.477,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.78,
+      0.355,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "porque",
+     "usar": "ecos-p6/00.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "hoy"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/02.jpg",
+   "lineas": [
+    [
+     "Ha-eun",
+     "Le di vuelta a la hoja. Había una línea más."
+    ],
+    [
+     "Mamá",
+     "Si te hace llorar de pena, déjalo. Si hoy lloras de alegría… cásate."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.42,
+      0.86,
+      2.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.57,
+      0.705,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "línea"
+    },
+    {
+     "foco": [
+      0.38,
+      0.472,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "pena",
+     "usar": "ecos-p7/04.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.415,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "alegría",
+     "usar": "ecos-p8/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/00.jpg",
+   "lineas": [
+    [
+     "Ha-eun",
+     "La música ya empezó. ¿Tú te casabas? Comenta SÍ o NO, y sígueme para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "casabas",
+     "usar": "ecos-p8/05.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "sígueme",
+     "usar": "ecos-p1/03.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "ecos-p5/02.jpg",
+  "foco": [
+   0.53,
+   0.77,
+   1.75
+  ],
+  "texto": [
+   "CARTA DE",
+   "MI MAMÁ MUERTA"
+  ],
+  "amarillo": 1
+ }
+}

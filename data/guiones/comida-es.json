@@ -1,0 +1,752 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Entran a su casa y le dejan la cena",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para más historias"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "Alguien entra a mi casa de noche",
+ "titulo": "Alguien entra a mi casa de noche. No roba nada. Me deja la cena hecha.",
+ "texto_final": "¿ABRES o CAMBIAS la llave?",
+ "voces": {
+  "Na-ri": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Jun": [
+   "es-MX-JorgeNeural",
+   "+0Hz"
+  ],
+  "Vecino": [
+   "es-VE-SebastianNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "ecos-p2/02.jpg": [
+   [
+    0,
+    0.34,
+    0.58,
+    1
+   ],
+   [
+    0.55,
+    0.17,
+    1,
+    1
+   ]
+  ],
+  "ecos-p5/04.jpg": [
+   [
+    0.26,
+    0.24,
+    0.78,
+    1
+   ]
+  ],
+  "ecos-p6/05.jpg": [
+   [
+    0.05,
+    0.26,
+    0.52,
+    1
+   ],
+   [
+    0.6,
+    0.25,
+    0.9,
+    0.78
+   ]
+  ],
+  "ecos-p4/03.jpg": [
+   [
+    0,
+    0.14,
+    0.6,
+    1
+   ],
+   [
+    0.55,
+    0.31,
+    1,
+    1
+   ]
+  ],
+  "ecos-p7/05.jpg": [
+   [
+    0.05,
+    0.27,
+    0.5,
+    1
+   ],
+   [
+    0.66,
+    0.29,
+    0.95,
+    0.95
+   ]
+  ],
+  "ecos-p5/03.jpg": [
+   [
+    0,
+    0.35,
+    0.75,
+    0.95
+   ],
+   [
+    0.55,
+    0.38,
+    1,
+    0.75
+   ]
+  ],
+  "ecos-p6/04.jpg": [
+   [
+    0.4,
+    0.38,
+    0.75,
+    0.72
+   ]
+  ],
+  "ecos-p1/02.jpg": [
+   [
+    0.05,
+    0.19,
+    1,
+    0.85
+   ]
+  ],
+  "ecos-p3/04.jpg": [
+   [
+    0.1,
+    0.14,
+    0.42,
+    1
+   ],
+   [
+    0.5,
+    0.44,
+    1,
+    0.82
+   ]
+  ],
+  "ecos-p3/05.jpg": [
+   [
+    0,
+    0.24,
+    0.6,
+    1
+   ],
+   [
+    0.38,
+    0.32,
+    1,
+    1
+   ]
+  ],
+  "ecos-p5/05.jpg": [
+   [
+    0.0,
+    0.31,
+    0.72,
+    1
+   ],
+   [
+    0.68,
+    0.32,
+    1,
+    1
+   ]
+  ],
+  "ecos-p2/05.jpg": [
+   [
+    0.1,
+    0.25,
+    0.62,
+    1
+   ],
+   [
+    0.52,
+    0.36,
+    0.9,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "ecos-p6/05.jpg",
+   "lineas": [
+    [
+     "Na-ri",
+     "Alguien entra a mi casa de noche. No roba nada. Me deja… la cena hecha."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.73,
+      0.4,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "noche"
+    },
+    {
+     "foco": [
+      0.35,
+      0.452,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "deja"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p6/04.jpg",
+   "lineas": [
+    [
+     "Na-ri",
+     "Vivo sola. Primero fue un arroz. Después, una sopa. Todavía caliente."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.522,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.52,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "arroz",
+     "usar": "ecos-p1/02.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.513,
+      2.8
+     ],
+     "camara": "golpe",
+     "en": "caliente"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/05.jpg",
+   "lineas": [
+    [
+     "Vecino",
+     "Yo lo vi salir. Alto. Mojado. Sin paraguas."
+    ],
+    [
+     "Na-ri",
+     "¿Y por qué no me avisó?"
+    ],
+    [
+     "Vecino",
+     "Porque cerró con llave, señorita."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.457,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "mojado"
+    },
+    {
+     "foco": [
+      0.8,
+      0.472,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "avisó"
+    },
+    {
+     "foco": [
+      0.6,
+      0.448,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "cerró"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p1/02.jpg",
+   "lineas": [
+    [
+     "Na-ri",
+     "Con llave. Solo hay dos llaves. La mía… y la que nunca me devolvió mi hermano."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.52,
+      0.463,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.8,
+      0.472,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "dos",
+     "usar": "ecos-p5/05.jpg"
+    },
+    {
+     "foco": [
+      0.72,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "nunca",
+     "usar": "ecos-p2/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/02.jpg",
+   "lineas": [
+    [
+     "Na-ri",
+     "Hace tres años lo eché. ¡Ese dinero era para mamá!"
+    ],
+    [
+     "Jun",
+     "Yo no lo agarré, Na-ri."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.33,
+      0.547,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.68,
+      0.477,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "dinero",
+     "usar": "ecos-p4/03.jpg"
+    },
+    {
+     "foco": [
+      0.38,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "agarré",
+     "usar": "ecos-p4/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/02.jpg",
+   "lineas": [
+    [
+     "Na-ri",
+     "No le creí. Se fue así. Bajo la lluvia. Sin maleta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.72,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "así",
+     "usar": "ecos-p5/04.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.367,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "maleta",
+     "usar": "ecos-p5/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p6/04.jpg",
+   "lineas": [
+    [
+     "Na-ri",
+     "Esa noche apagué la luz y me escondí. A las once… la llave dio vuelta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.4
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.35,
+      0.457,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "escondí",
+     "usar": "ecos-p6/05.jpg"
+    },
+    {
+     "foco": [
+      0.22,
+      0.307,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "once",
+     "usar": "ecos-p3/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p3/04.jpg",
+   "lineas": [
+    [
+     "Na-ri",
+     "Fue directo a la cocina. Y lo escuché hablar solo."
+    ],
+    [
+     "Jun",
+     "Sin picante. Que a ella le cae mal."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.22,
+      0.298,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "escuché"
+    },
+    {
+     "foco": [
+      0.5,
+      0.362,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "picante",
+     "usar": "ecos-p5/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/05.jpg",
+   "lineas": [
+    [
+     "Na-ri",
+     "Encendí la luz. ¿Por qué haces esto?"
+    ],
+    [
+     "Jun",
+     "Porque una noche pasé… y estabas cenando galletas."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.34,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.34,
+      0.4,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "haces"
+    },
+    {
+     "foco": [
+      0.78,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "pasé"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "galletas"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/02.jpg",
+   "lineas": [
+    [
+     "Jun",
+     "Ya me voy. No quería asustarte."
+    ],
+    [
+     "Na-ri",
+     "Jun. El dinero apareció. Estaba cosido en el abrigo de mamá."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.72,
+      0.402,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.65,
+      0.557,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "dinero",
+     "usar": "ecos-p3/05.jpg"
+    },
+    {
+     "foco": [
+      0.65,
+      0.548,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "abrigo",
+     "usar": "ecos-p3/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p3/05.jpg",
+   "lineas": [
+    [
+     "Jun",
+     "¿Desde cuándo lo sabes?"
+    ],
+    [
+     "Na-ri",
+     "Desde hace un año. Y no supe cómo pedirte perdón."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.4,
+      0.477,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.68,
+      0.472,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "año",
+     "usar": "ecos-p4/03.jpg"
+    },
+    {
+     "foco": [
+      0.63,
+      0.507,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "perdón",
+     "usar": "ecos-p2/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/03.jpg",
+   "lineas": [
+    [
+     "Na-ri",
+     "Esa noche cenamos los dos."
+    ],
+    [
+     "Jun",
+     "¿Y la llave?"
+    ],
+    [
+     "Na-ri",
+     "Quédatela."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.35,
+      0.517,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "llave"
+    },
+    {
+     "foco": [
+      0.82,
+      0.557,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "quédatela"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/05.jpg",
+   "lineas": [
+    [
+     "Na-ri",
+     "¿Tú le abrías, o cambiabas la llave? Comenta ABRO o CAMBIO, y sígueme para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "comenta",
+     "usar": "ecos-p7/05.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "sígueme",
+     "usar": "ecos-p5/03.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "ecos-p6/05.jpg",
+  "foco": [
+   0.5,
+   0.42,
+   1.35
+  ],
+  "texto": [
+   "ENTRA A MI CASA",
+   "Y ME HACE LA CENA"
+  ],
+  "amarillo": 1
+ }
+}

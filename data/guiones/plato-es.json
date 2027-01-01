@@ -1,0 +1,737 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Pide dos platos y uno no lo toca",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para más historias"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "mesera-p2/12.jpg": [
+   [
+    0.85,
+    0.48,
+    1,
+    0.59
+   ]
+  ],
+  "mesera-p2/03.jpg": [
+   [
+    0.36,
+    0.38,
+    0.57,
+    0.46
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "El plato que nadie come",
+ "titulo": "Cada noche, este hombre pide dos platos. Y uno no lo toca nunca.",
+ "texto_final": "¿Te SENTABAS? SÍ o NO",
+ "voces": {
+  "Yuna": [
+   "es-MX-DaliaNeural",
+   "+0Hz"
+  ],
+  "Papá": [
+   "es-AR-TomasNeural",
+   "-3Hz"
+  ],
+  "Jefe": [
+   "es-MX-JorgeNeural",
+   "+0Hz"
+  ],
+  "Cocinero": [
+   "es-GT-AndresNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "mesera-p2/12.jpg": [
+   [
+    0,
+    0.1,
+    0.16,
+    0.75
+   ],
+   [
+    0.18,
+    0.33,
+    0.52,
+    0.7
+   ],
+   [
+    0.5,
+    0.12,
+    1,
+    0.9
+   ]
+  ],
+  "mesera-p1/07.jpg": [
+   [
+    0.42,
+    0.13,
+    0.85,
+    0.97
+   ],
+   [
+    0,
+    0.2,
+    0.3,
+    0.7
+   ]
+  ],
+  "chofer-p2/08.jpg": [
+   [
+    0.1,
+    0.12,
+    0.48,
+    0.5
+   ],
+   [
+    0.62,
+    0.03,
+    0.92,
+    0.5
+   ],
+   [
+    0.13,
+    0.62,
+    0.47,
+    0.95
+   ],
+   [
+    0.6,
+    0.55,
+    0.85,
+    1
+   ]
+  ],
+  "mesera-p1/02.jpg": [
+   [
+    0,
+    0.24,
+    0.65,
+    1
+   ],
+   [
+    0.65,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "mesera-p2/09.jpg": [
+   [
+    0,
+    0.02,
+    0.6,
+    1
+   ],
+   [
+    0.55,
+    0.02,
+    1,
+    0.7
+   ]
+  ],
+  "mesera-p1/06.jpg": [
+   [
+    0.05,
+    0.4,
+    0.45,
+    0.8
+   ],
+   [
+    0.3,
+    0.36,
+    0.72,
+    0.85
+   ]
+  ],
+  "mesera-p2/03.jpg": [
+   [
+    0.15,
+    0.17,
+    0.62,
+    1
+   ],
+   [
+    0.6,
+    0.22,
+    0.93,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "chofer-p2/08.jpg",
+   "lineas": [
+    [
+     "Yuna",
+     "Cada noche, este hombre pide dos platos. Y uno… no lo toca nunca."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.222,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.47,
+      0.77,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "platos",
+     "usar": "mesera-p2/12.jpg"
+    },
+    {
+     "foco": [
+      0.32,
+      0.722,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "toca"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/07.jpg",
+   "lineas": [
+    [
+     "Yuna",
+     "Soy mesera. A las ocho en punto, la misma mesa. Sopa para él. Y sopa… para nadie."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.37,
+      0.382,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.3,
+      0.86,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "misma",
+     "usar": "chofer-p2/08.jpg"
+    },
+    {
+     "foco": [
+      0.47,
+      0.77,
+      2.2
+     ],
+     "camara": "derecha",
+     "en": "sopa",
+     "usar": "mesera-p2/12.jpg"
+    },
+    {
+     "foco": [
+      0.7,
+      0.337,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "nadie",
+     "usar": "mesera-p2/12.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/07.jpg",
+   "lineas": [
+    [
+     "Jefe",
+     "¡Que pague y se vaya! ¡Esa silla la necesito!"
+    ],
+    [
+     "Yuna",
+     "Pero él siempre pagaba los dos."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.62,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.62,
+      0.398,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "silla"
+    },
+    {
+     "foco": [
+      0.12,
+      0.432,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "siempre"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/02.jpg",
+   "lineas": [
+    [
+     "Yuna",
+     "Una noche le pregunté. ¿Espera a alguien, señor?"
+    ],
+    [
+     "Papá",
+     "A mi hija. Hace quince años que le guardo el lugar."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.392,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.37,
+      0.38,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "espera",
+     "usar": "mesera-p1/07.jpg"
+    },
+    {
+     "foco": [
+      0.3,
+      0.222,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "hija",
+     "usar": "chofer-p2/08.jpg"
+    },
+    {
+     "foco": [
+      0.18,
+      0.3,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "guardo",
+     "usar": "mesera-p2/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/02.jpg",
+   "lineas": [
+    [
+     "Yuna",
+     "Se me fue el aire. En la cocina se lo dije al cocinero, bajito. Ese señor… es mi papá."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.4,
+      0.49,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "cocina",
+     "usar": "mesera-p1/06.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.497,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "bajito",
+     "usar": "mesera-p1/06.jpg"
+    },
+    {
+     "foco": [
+      0.4,
+      0.48,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "papá",
+     "usar": "mesera-p1/06.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/03.jpg",
+   "lineas": [
+    [
+     "Cocinero",
+     "¿Y por qué no se lo dices?"
+    ],
+    [
+     "Yuna",
+     "Porque se fue cuando yo tenía seis. Sin despedirse."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.4,
+      0.307,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.72,
+      0.357,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "porque#1"
+    },
+    {
+     "foco": [
+      0.72,
+      0.348,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "sin"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/06.jpg",
+   "lineas": [
+    [
+     "Yuna",
+     "Otra noche lo escuché hablarle a la silla."
+    ],
+    [
+     "Papá",
+     "Hoy tampoco viniste. No importa. Mañana vengo otra vez."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.32,
+      0.725,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "silla",
+     "usar": "chofer-p2/08.jpg"
+    },
+    {
+     "foco": [
+      0.18,
+      0.3,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "importa",
+     "usar": "mesera-p2/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/02.jpg",
+   "lineas": [
+    [
+     "Yuna",
+     "Le llevé la cuenta con rabia. ¿Y si ella no quiere verlo?"
+    ],
+    [
+     "Papá",
+     "Entonces que sepa que aquí había comida."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.397,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.72,
+      0.352,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "ella",
+     "usar": "mesera-p2/03.jpg"
+    },
+    {
+     "foco": [
+      0.73,
+      0.357,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "entonces"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/09.jpg",
+   "lineas": [
+    [
+     "Papá",
+     "Su abuela se la llevó lejos. La busqué en cada ciudad. Solo me acuerdo de una cosa."
+    ],
+    [
+     "Yuna",
+     "¿De cuál?"
+    ],
+    [
+     "Papá",
+     "Le gustaba la sopa sin cebolla."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.18,
+      0.303,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.73,
+      0.35,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "busqué",
+     "usar": "mesera-p1/02.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.7,
+      1.9
+     ],
+     "camara": "derecha",
+     "en": "solo"
+    },
+    {
+     "foco": [
+      0.72,
+      0.357,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "cuál",
+     "usar": "mesera-p2/03.jpg"
+    },
+    {
+     "foco": [
+      0.18,
+      0.292,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "gustaba"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/12.jpg",
+   "lineas": [
+    [
+     "Yuna",
+     "Entonces entendí. El segundo plato… siempre lo pedía sin cebolla. Y yo no como cebolla."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.337,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.47,
+      0.77,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "plato"
+    },
+    {
+     "foco": [
+      0.7,
+      0.33,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "como"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/03.jpg",
+   "lineas": [
+    [
+     "Yuna",
+     "Hoy me quité el delantal, y me paré frente a la silla vacía."
+    ],
+    [
+     "Papá",
+     "¿Yuna?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.72,
+      0.357,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.6,
+      0.7,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "paré",
+     "usar": "mesera-p2/09.jpg"
+    },
+    {
+     "foco": [
+      0.87,
+      0.333,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "silla",
+     "usar": "mesera-p2/09.jpg"
+    },
+    {
+     "foco": [
+      0.18,
+      0.292,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "yuna",
+     "usar": "mesera-p2/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/09.jpg",
+   "lineas": [
+    [
+     "Yuna",
+     "¿Tú te sentabas con él? Comenta SÍ o NO, y sígueme para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.1
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.87,
+      0.341,
+      1.7
+     ],
+     "camara": "golpe",
+     "en": "comenta"
+    },
+    {
+     "foco": [
+      0.32,
+      0.727,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "sígueme",
+     "usar": "chofer-p2/08.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "mesera-p2/09.jpg",
+  "foco": [
+   0.5,
+   0.44,
+   1.12
+  ],
+  "texto": [
+   "EL OTRO PLATO",
+   "ES PARA MÍ"
+  ],
+  "amarillo": 1
+ }
+}

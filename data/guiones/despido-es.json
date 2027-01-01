@@ -1,0 +1,749 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Le ordenan despedir a su papá",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para más historias"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "limpiadora-p6/12.jpg": [
+   [
+    0.03,
+    0.26,
+    0.36,
+    0.31
+   ]
+  ],
+  "chofer-p4/02.jpg": [
+   [
+    0.73,
+    0.598,
+    0.93,
+    0.643
+   ]
+  ],
+  "chofer-p4/07.jpg": [
+   [
+    0.275,
+    0.812,
+    0.765,
+    0.905
+   ]
+  ],
+  "limpiadora-p1/06.jpg": [
+   [
+    0.02,
+    0.14,
+    0.32,
+    0.26
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "Me ordenaron despedir a mi papá",
+ "titulo": "En mi primer día como jefa me ordenaron despedir a un empleado. Era mi papá.",
+ "texto_final": "¿FIRMAS o RENUNCIAS?",
+ "voces": {
+  "Seo-yeon": [
+   "es-PE-CamilaNeural",
+   "+0Hz"
+  ],
+  "Señor Han": [
+   "es-AR-TomasNeural",
+   "-6Hz"
+  ],
+  "Directora": [
+   "es-AR-ElenaNeural",
+   "-3Hz"
+  ],
+  "Presidente": [
+   "es-CL-LorenzoNeural",
+   "-5Hz"
+  ],
+  "Asistente": [
+   "es-GT-AndresNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "heredera-p8/08.jpg": [
+   [
+    0.08,
+    0.2,
+    0.42,
+    0.95
+   ],
+   [
+    0.48,
+    0.36,
+    0.95,
+    0.95
+   ]
+  ],
+  "limpiadora-p6/12.jpg": [
+   [
+    0.05,
+    0.3,
+    0.5,
+    0.68
+   ],
+   [
+    0.45,
+    0.33,
+    0.85,
+    0.68
+   ]
+  ],
+  "chofer-p4/02.jpg": [
+   [
+    0,
+    0.2,
+    0.5,
+    1
+   ],
+   [
+    0.55,
+    0.23,
+    1,
+    1
+   ]
+  ],
+  "heredera-p8/04.jpg": [
+   [
+    0.12,
+    0.26,
+    0.4,
+    1
+   ],
+   [
+    0.62,
+    0.24,
+    0.92,
+    1
+   ]
+  ],
+  "chofer-p4/07.jpg": [
+   [
+    0.02,
+    0.14,
+    0.48,
+    0.7
+   ],
+   [
+    0.45,
+    0.36,
+    1,
+    0.76
+   ]
+  ],
+  "limpiadora-p3/04.jpg": [
+   [
+    0.08,
+    0.29,
+    0.52,
+    1
+   ],
+   [
+    0.6,
+    0.31,
+    0.95,
+    1
+   ]
+  ],
+  "papa-p1/02.jpg": [
+   [
+    0.1,
+    0.24,
+    0.7,
+    1
+   ],
+   [
+    0.66,
+    0.43,
+    1,
+    0.68
+   ]
+  ],
+  "limpiadora-p1/06.jpg": [
+   [
+    0.55,
+    0.24,
+    0.97,
+    1
+   ],
+   [
+    0.25,
+    0.28,
+    0.5,
+    0.85
+   ],
+   [
+    0,
+    0.42,
+    0.27,
+    0.75
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "limpiadora-p1/06.jpg",
+   "lineas": [
+    [
+     "Seo-yeon",
+     "En mi primer día como jefa, me ordenaron despedir a un empleado. Era… mi papá."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.77,
+      0.387,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.25,
+      0.397,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "ordenaron",
+     "usar": "chofer-p4/02.jpg"
+    },
+    {
+     "foco": [
+      0.7,
+      0.525,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "era",
+     "usar": "chofer-p4/07.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p4/02.jpg",
+   "lineas": [
+    [
+     "Directora",
+     "Son treinta nombres. Empieza por el más viejo."
+    ],
+    [
+     "Seo-yeon",
+     "Nadie sabía que era mi papá. Él me lo pidió."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.25,
+      0.397,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.25,
+      0.388,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "empieza"
+    },
+    {
+     "foco": [
+      0.77,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "sabía"
+    },
+    {
+     "foco": [
+      0.7,
+      0.527,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "él",
+     "usar": "chofer-p4/07.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p4/07.jpg",
+   "lineas": [
+    [
+     "Señor Han",
+     "Aquí no me digas papá. Que te respeten por ti."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.533,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "respeten"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p4/07.jpg",
+   "lineas": [
+    [
+     "Seo-yeon",
+     "Veintiséis años en ese escritorio. Con ese sueldo… me pagó la carrera."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.45,
+      0.82,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.25,
+      0.337,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "sueldo"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p4/07.jpg",
+   "lineas": [
+    [
+     "Señor Han",
+     "Ya sé a qué viene, licenciada. Deme la hoja."
+    ],
+    [
+     "Seo-yeon",
+     "No puedo."
+    ],
+    [
+     "Señor Han",
+     "Sí puede. Firme. Y no llore aquí."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.525,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "licenciada"
+    },
+    {
+     "foco": [
+      0.25,
+      0.332,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "puedo"
+    },
+    {
+     "foco": [
+      0.7,
+      0.516,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "firme"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p1/06.jpg",
+   "lineas": [
+    [
+     "Seo-yeon",
+     "No firmé. Me llevé la lista, y busqué qué tenían en común los treinta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.77,
+      0.382,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.57,
+      0.52,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "lista",
+     "usar": "limpiadora-p6/12.jpg"
+    },
+    {
+     "foco": [
+      0.77,
+      0.4,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "común",
+     "usar": "chofer-p4/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p3/04.jpg",
+   "lineas": [
+    [
+     "Asistente",
+     "Todos firmaron la misma queja. Faltaba dinero en la caja de retiro."
+    ],
+    [
+     "Seo-yeon",
+     "¿Y quién manejaba esa caja?"
+    ],
+    [
+     "Asistente",
+     "La directora Cho."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.33,
+      0.427,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.33,
+      0.42,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "dinero"
+    },
+    {
+     "foco": [
+      0.77,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "manejaba",
+     "usar": "chofer-p4/02.jpg"
+    },
+    {
+     "foco": [
+      0.33,
+      0.397,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "directora",
+     "usar": "limpiadora-p1/06.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p6/12.jpg",
+   "lineas": [
+    [
+     "Seo-yeon",
+     "Entré a la junta. Traje la lista. Pero le falta un nombre."
+    ],
+    [
+     "Presidente",
+     "¿Cuál?"
+    ],
+    [
+     "Seo-yeon",
+     "El de ella."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.57,
+      0.52,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "lista"
+    },
+    {
+     "foco": [
+      0.2,
+      0.432,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "cuál"
+    },
+    {
+     "foco": [
+      0.6,
+      0.432,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "ella"
+    }
+   ]
+  },
+  {
+   "usar": "papa-p1/02.jpg",
+   "lineas": [
+    [
+     "Directora",
+     "Es su primer día, señor. Está confundida."
+    ],
+    [
+     "Presidente",
+     "Yo no. Llevo un año buscando ese dinero."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.88,
+      0.545,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.3,
+      0.367,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "yo"
+    },
+    {
+     "foco": [
+      0.3,
+      0.358,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "buscando"
+    }
+   ]
+  },
+  {
+   "usar": "heredera-p8/04.jpg",
+   "lineas": [
+    [
+     "Directora",
+     "¡Yo lo puedo explicar!"
+    ],
+    [
+     "Seo-yeon",
+     "Explíqueselo a los treinta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.77,
+      0.385,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "treinta"
+    }
+   ]
+  },
+  {
+   "usar": "heredera-p8/08.jpg",
+   "lineas": [
+    [
+     "Seo-yeon",
+     "Esa tarde, los treinta volvieron a su escritorio."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.83,
+      0.507,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "volvieron"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p4/07.jpg",
+   "lineas": [
+    [
+     "Seo-yeon",
+     "Puede quedarse, señor Han."
+    ],
+    [
+     "Señor Han",
+     "Gracias, jefa. Hoy hay sopa. No llegue tarde."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.25,
+      0.34,
+      2.0
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.7,
+      0.522,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "gracias"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "sopa"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p4/02.jpg",
+   "lineas": [
+    [
+     "Seo-yeon",
+     "¿Tú firmabas, o renunciabas? Comenta FIRMO o RENUNCIO, y sígueme para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "comenta",
+     "usar": "limpiadora-p1/06.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "sígueme",
+     "usar": "heredera-p8/08.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "chofer-p4/07.jpg",
+  "foco": [
+   0.39,
+   0.38,
+   2.1
+  ],
+  "texto": [
+   "DEBO DESPEDIR",
+   "A MI PAPÁ"
+  ],
+  "amarillo": 1,
+  "junto": {
+   "usar": "chofer-p4/07.jpg",
+   "foco": [
+    0.6,
+    0.57,
+    2.1
+   ],
+   "espejo": false
+  }
+ }
+}

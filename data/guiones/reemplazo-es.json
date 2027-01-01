@@ -1,0 +1,710 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Entrena al que le va a quitar el trabajo",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para más historias"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "Entrené a mi reemplazo",
+ "titulo": "Me pidieron entrenar a un muchacho nuevo. No me dijeron que era mi reemplazo.",
+ "texto_final": "¿Le ENSEÑABAS? SÍ o NO",
+ "voces": {
+  "Señor Park": [
+   "es-AR-TomasNeural",
+   "-3Hz"
+  ],
+  "Woo-jin": [
+   "es-PE-AlexNeural",
+   "+0Hz"
+  ],
+  "Jefe Oh": [
+   "es-CL-LorenzoNeural",
+   "-3Hz"
+  ]
+ },
+ "figuras": {
+  "oficina-p5/02.jpg": [
+   [
+    0.03,
+    0.25,
+    0.55,
+    1
+   ],
+   [
+    0.62,
+    0.25,
+    1,
+    1
+   ]
+  ],
+  "oficina-p2/05.jpg": [
+   [
+    0.02,
+    0.26,
+    0.4,
+    0.95
+   ],
+   [
+    0.6,
+    0.42,
+    1,
+    0.9
+   ]
+  ],
+  "oficina-p4/06.jpg": [
+   [
+    0.05,
+    0.27,
+    0.48,
+    1
+   ],
+   [
+    0.6,
+    0.26,
+    1,
+    1
+   ]
+  ],
+  "oficina-p8/03.jpg": [
+   [
+    0,
+    0.23,
+    0.65,
+    1
+   ],
+   [
+    0.66,
+    0.21,
+    1,
+    1
+   ]
+  ],
+  "oficina-p4/10.jpg": [
+   [
+    0,
+    0.3,
+    0.58,
+    1
+   ],
+   [
+    0.62,
+    0.23,
+    1,
+    0.75
+   ]
+  ],
+  "oficina-p2/08.jpg": [
+   [
+    0.05,
+    0.33,
+    0.6,
+    1
+   ],
+   [
+    0.55,
+    0.33,
+    1,
+    1
+   ]
+  ],
+  "oficina-p1/09.jpg": [
+   [
+    0,
+    0.23,
+    0.55,
+    0.65
+   ],
+   [
+    0.62,
+    0.18,
+    0.97,
+    0.92
+   ]
+  ],
+  "oficina-p6/06.jpg": [
+   [
+    0,
+    0.35,
+    0.5,
+    0.7
+   ],
+   [
+    0.62,
+    0.12,
+    1,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "oficina-p5/02.jpg",
+   "lineas": [
+    [
+     "Señor Park",
+     "Me pidieron entrenar a un muchacho nuevo. No me dijeron que era… mi reemplazo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.23,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.83,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "muchacho"
+    },
+    {
+     "foco": [
+      0.23,
+      0.398,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "reemplazo"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p4/10.jpg",
+   "lineas": [
+    [
+     "Señor Park",
+     "Lo escuché detrás de la puerta."
+    ],
+    [
+     "Jefe Oh",
+     "En un mes te enseña todo. Y después, él se va."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.2,
+      0.437,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.35,
+      0.357,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "mes",
+     "usar": "oficina-p1/09.jpg"
+    },
+    {
+     "foco": [
+      0.77,
+      0.307,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "después",
+     "usar": "oficina-p1/09.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p6/06.jpg",
+   "lineas": [
+    [
+     "Señor Park",
+     "Yo tenía cincuenta y cuatro años, y dos hijos estudiando. Podía enseñarle mal."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.27,
+      0.477,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.2,
+      0.432,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "hijos",
+     "usar": "oficina-p4/10.jpg"
+    },
+    {
+     "foco": [
+      0.27,
+      0.468,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "podía"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/05.jpg",
+   "lineas": [
+    [
+     "Señor Park",
+     "Pero le enseñé bien. Como me enseñaron a mí."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.83,
+      0.557,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "como"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p8/03.jpg",
+   "lineas": [
+    [
+     "Jefe Oh",
+     "¡Tercera prueba, y otra vez fallaste! ¿Qué te enseña ese viejo?"
+    ],
+    [
+     "Woo-jin",
+     "Todo, señor. Soy yo el que no aprende."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.387,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "fallaste"
+    },
+    {
+     "foco": [
+      0.3,
+      0.378,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "viejo"
+    },
+    {
+     "foco": [
+      0.83,
+      0.337,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "todo"
+    },
+    {
+     "foco": [
+      0.83,
+      0.328,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "aprende"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p1/09.jpg",
+   "lineas": [
+    [
+     "Señor Park",
+     "Cada semana, un error nuevo. Y el mes… se hizo tres."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.35,
+      0.75,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.78,
+      0.367,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "mes",
+     "usar": "oficina-p4/10.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p4/06.jpg",
+   "lineas": [
+    [
+     "Señor Park",
+     "En la oficina se reían. Decían que era el más tonto que había entrado."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.78,
+      0.457,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "decían"
+    },
+    {
+     "foco": [
+      0.78,
+      0.45,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "tonto"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/08.jpg",
+   "lineas": [
+    [
+     "Señor Park",
+     "Una noche volví por mi abrigo. Él seguía ahí. Y en su pantalla estaba mi trabajo. Hecho. Perfecto."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.35,
+      0.467,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "seguía"
+    },
+    {
+     "foco": [
+      0.5,
+      0.63,
+      2.1
+     ],
+     "camara": "derecha",
+     "en": "pantalla"
+    },
+    {
+     "foco": [
+      0.83,
+      0.55,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "perfecto",
+     "usar": "oficina-p2/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/08.jpg",
+   "lineas": [
+    [
+     "Señor Park",
+     "¿Tú ya sabías hacerlo?"
+    ],
+    [
+     "Woo-jin",
+     "Desde la primera semana."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.457,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.35,
+      0.462,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "primera"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/08.jpg",
+   "lineas": [
+    [
+     "Señor Park",
+     "¿Y por qué fallas las pruebas?"
+    ],
+    [
+     "Woo-jin",
+     "Porque si las paso… lo despiden a usted."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.448,
+      2.5
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.83,
+      0.557,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "si",
+     "usar": "oficina-p2/05.jpg"
+    },
+    {
+     "foco": [
+      0.76,
+      0.257,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "despiden",
+     "usar": "oficina-p6/06.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p6/06.jpg",
+   "lineas": [
+    [
+     "Woo-jin",
+     "A mi papá también lo hicieron entrenar a su reemplazo. Nunca volvió a encontrar trabajo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.76,
+      0.252,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "reemplazo"
+    },
+    {
+     "foco": [
+      0.27,
+      0.472,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "encontrar"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p4/10.jpg",
+   "lineas": [
+    [
+     "Señor Park",
+     "Al otro día entramos juntos. Jefe, el muchacho ya aprendió. Y nos quedamos los dos, o nos vamos los dos."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.2,
+      0.432,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "jefe"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "quedamos",
+     "usar": "oficina-p5/02.jpg"
+    },
+    {
+     "foco": [
+      0.78,
+      0.362,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "vamos"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p8/03.jpg",
+   "lineas": [
+    [
+     "Jefe Oh",
+     "¿Me estás amenazando?"
+    ],
+    [
+     "Woo-jin",
+     "No, señor. Le estamos enseñando."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.382,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.83,
+      0.332,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "enseñando"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p2/05.jpg",
+   "lineas": [
+    [
+     "Señor Park",
+     "¿Tú le enseñabas? Comenta SÍ o NO, y sígueme para la próxima historia."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "sígueme",
+     "usar": "oficina-p5/02.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "oficina-p5/02.jpg",
+  "foco": [
+   0.37,
+   0.45,
+   2.1
+  ],
+  "texto": [
+   "ENTRENÉ A",
+   "MI REEMPLAZO"
+  ],
+  "amarillo": 1,
+  "junto": {
+   "usar": "oficina-p5/02.jpg",
+   "foco": [
+    0.73,
+    0.46,
+    2.1
+   ],
+   "espejo": false
+  }
+ }
+}
