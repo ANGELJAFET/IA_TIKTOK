@@ -1,0 +1,38 @@
+name: Poor Mateo - dibujo de las manos
+# Solo en su rama. Gratis (repo publico), sin claves.
+on:
+  push:
+    branches: [poor-mateo-manos-dibujo]
+permissions: {contents: write, actions: read}
+jobs:
+  cuadros:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix: {i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: sudo apt-get update -q >/dev/null; sudo apt-get install -y -q libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 >/dev/null; pip install -q -r manos3d/requisitos.txt
+      - run: |
+          cd manos3d; read T W H N < ORDEN; for p in 0 1 2 3; do python tomas_m.py $T ../c $W $H $N lote:$(( ${{ matrix.i }}*4+p ))/72 2>&1 | grep -v "render  \|CUEW\|^$" & done; wait; ls ../c | wc -l
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "c${{ matrix.i }}", path: c, retention-days: 5, compression-level: 0}
+  unir:
+    needs: cuadros
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "c*", path: c, merge-multiple: true}
+      - run: which ffmpeg || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null; }
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          rm -f c/*.tmp.jpg; mkdir out; ls c | sort > out/lista.txt; for k in $(ls c | cut -d_ -f1 | sort -u); do ffmpeg -v error -y -r 24 -pattern_type glob -i "c/${k}_*.jpg" -c:v libx264 -preset slow -crf 13 -pix_fmt yuv420p out/$k.mp4 </dev/null; done; wc -l out/lista.txt; du -sh out
+          cd out && git init -q && git checkout -q -b $(cat ../manos3d/RAMA) && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Clips de las manos" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" $(cat ../manos3d/RAMA)
