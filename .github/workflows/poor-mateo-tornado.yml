@@ -1,0 +1,28 @@
+name: Poor Mateo - voces del tornado
+# Solo en su rama. Clave GRATUITA; la de pago no se pasa.
+on:
+  push:
+    branches: [poor-mateo-tornado]
+permissions: {contents: write}
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q edge-tts
+      - env: {GEMINI_API_KEY_FREE: "${{ secrets.GEMINI_API_KEY_FREE }}"}
+        run: |
+          mkdir -p out; cp tornado-voz-en/*.wav tornado-voz-en/*.mp3 out/ 2>/dev/null || true; for o in $(cat tornado-voz-en/ORDEN); do if [ $o = oir ]; then :; elif [ $o = edge ]; then python tornado-voz-en/voz_f.py edge out; else python tornado-voz-en/voz_f.py grabar out $o; fi; done 2>&1 | tee out/registro.txt
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cat > subir.sh <<'S'
+          cd out && rm -rf .git && git init -q && git checkout -q -b $(cat ../tornado-voz-en/RAMA) && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Voces del tornado en ingles" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" $(cat ../tornado-voz-en/RAMA)
+          S
+          bash subir.sh
+          [ -n "$(ls out | grep -E 'wav|mp3')" ] || exit 0
+          pip install -q faster-whisper numpy; which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          timeout 900 python tornado-voz-en/voz_f.py oir out 2>&1 | tee -a out/registro.txt; bash subir.sh

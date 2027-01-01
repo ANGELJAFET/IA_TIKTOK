@@ -1,0 +1,235 @@
+{
+ "mateo": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, very excited, speaking fast and breathless, almost no pauses between sentences, telling a friend a wild story; only the last two lines drop to a quiet, amazed voice",
+  "junta": "\n",
+  "lineas": [
+   [
+    "A1",
+    "A tornado just threw COFFEE at me!"
+   ],
+   [
+    "A2",
+    "And it's still HOT!"
+   ],
+   [
+    "A3",
+    "I'm Mateo. Poor Mateo."
+   ],
+   [
+    "B1",
+    "That's my dad's cup!"
+   ],
+   [
+    "B2",
+    "Three years ago, it took him."
+   ],
+   [
+    "B3",
+    "House and all!"
+   ],
+   [
+    "C1",
+    "Every year, it throws me something."
+   ],
+   [
+    "C2",
+    "A boot!"
+   ],
+   [
+    "C3",
+    "A radio!"
+   ],
+   [
+    "C4",
+    "A pot! On my head!"
+   ],
+   [
+    "D1",
+    "But nobody makes hot coffee… INSIDE a tornado!"
+   ],
+   [
+    "D2",
+    "Everybody drives away."
+   ],
+   [
+    "D3",
+    "I drive IN!"
+   ],
+   [
+    "E2",
+    "A cow!"
+   ],
+   [
+    "E4",
+    "A circus tent!"
+   ],
+   [
+    "E5",
+    "With the clown inside!"
+   ],
+   [
+    "F1",
+    "My bike takes off!"
+   ],
+   [
+    "F2",
+    "I'm riding the wind!"
+   ],
+   [
+    "F3",
+    "Here comes the bus!"
+   ],
+   [
+    "F4",
+    "I land on the roof!"
+   ],
+   [
+    "F5",
+    "Lightning! It splits in half!"
+   ],
+   [
+    "F6",
+    "JUMP!"
+   ],
+   [
+    "G1",
+    "And then…"
+   ],
+   [
+    "G3",
+    "My house. With the lights on."
+   ]
+  ]
+ },
+ "mateo2": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, very excited, speaking fast and breathless, almost no pauses between sentences, telling a friend a wild story; the lines \"We float down…\", \"Right back on our lot\" and everything after them are calm and amazed",
+  "junta": "\n",
+  "lineas": [
+   [
+    "H1",
+    "I knock. My dad opens!"
+   ],
+   [
+    "H2",
+    "In SLIPPERS!"
+   ],
+   [
+    "H4",
+    "Three YEARS, Dad!"
+   ],
+   [
+    "I1",
+    "So why coffee TODAY?"
+   ],
+   [
+    "I3",
+    "Isn't that GOOD?"
+   ],
+   [
+    "I6",
+    "We're FALLING!"
+   ],
+   [
+    "J1",
+    "The cow's falling!"
+   ],
+   [
+    "J2",
+    "The bus is falling!"
+   ],
+   [
+    "J3",
+    "The HOUSE is falling!"
+   ],
+   [
+    "J4",
+    "The circus tent!"
+   ],
+   [
+    "J5",
+    "I grab Dad's clothesline!"
+   ],
+   [
+    "J6",
+    "I start my bike in the LIVING ROOM!"
+   ],
+   [
+    "J7",
+    "And I JUMP!"
+   ],
+   [
+    "K1",
+    "GOT IT!"
+   ],
+   [
+    "K2",
+    "Open! Come on, OPEN!"
+   ],
+   [
+    "K3",
+    "It won't open."
+   ],
+   [
+    "K4",
+    "The clown pulls a string…"
+   ],
+   [
+    "K5",
+    "BOOM!"
+   ],
+   [
+    "M1",
+    "We float down, nice and slow."
+   ],
+   [
+    "M2",
+    "My dad, me, the clown…"
+   ],
+   [
+    "M3",
+    "…and the cow. She was on the roof."
+   ],
+   [
+    "M4",
+    "Right back on our lot. Like nothing happened."
+   ],
+   [
+    "N1",
+    "My dad grabs his cup…"
+   ],
+   [
+    "N2",
+    "Takes one sip…"
+   ]
+  ]
+ },
+ "papa": {
+  "voz": "Algenib",
+  "estilo": "grumpy Latino father in his fifties, natural American accent, deep dry deadpan voice, completely unimpressed, quick, no pauses inside a sentence",
+  "junta": "\n",
+  "lineas": [
+   [
+    "H3",
+    "Wipe your feet."
+   ],
+   [
+    "H5",
+    "Three years I've been throwing you stuff. Didn't you get the pot?"
+   ],
+   [
+    "I2",
+    "To get you here fast. The tornado's dying."
+   ],
+   [
+    "I4",
+    "And who do you think is holding us up here?"
+   ],
+   [
+    "N3",
+    "It's cold."
+   ]
+  ]
+ }
+}
