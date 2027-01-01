@@ -1,0 +1,398 @@
+{
+ "mateo": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, tense and wide-eyed, telling a scary true story close to the microphone, suspense building line by line",
+  "junta": "\n",
+  "lineas": [
+   [
+    "S01",
+    "I guard the most feared man in the city."
+   ],
+   [
+    "S02",
+    "Tonight, he's asleep behind me."
+   ],
+   [
+    "S03",
+    "And I'm the one driving his car."
+   ],
+   [
+    "S04",
+    "The job is easy. Drive."
+   ],
+   [
+    "S05",
+    "And keep my mouth shut."
+   ],
+   [
+    "S06",
+    "I've worked for him a whole year."
+   ],
+   [
+    "S07",
+    "Not once has he said my name."
+   ],
+   [
+    "S08",
+    "Two a.m. My phone lights up."
+   ],
+   [
+    "S09",
+    "It's from him."
+   ],
+   [
+    "S10",
+    "“New route.”"
+   ],
+   [
+    "S11",
+    "I look up at the mirror."
+   ],
+   [
+    "S12",
+    "He's out cold."
+   ],
+   [
+    "S13",
+    "And his phone is switched off."
+   ],
+   [
+    "S14",
+    "Mine buzzes again."
+   ],
+   [
+    "S15",
+    "“Take the dirt road.”"
+   ],
+   [
+    "S16",
+    "“Kill the lights.”"
+   ],
+   [
+    "S17",
+    "Two of our cars were behind us."
+   ],
+   [
+    "S18",
+    "Now there are none."
+   ],
+   [
+    "S19",
+    "Up ahead, somebody has a flashlight."
+   ],
+   [
+    "S20",
+    "One. Two. Three flashes."
+   ],
+   [
+    "S21",
+    "Then he sends a photo."
+   ],
+   [
+    "S22",
+    "That's my front door."
+   ],
+   [
+    "S23",
+    "It's open."
+   ],
+   [
+    "S24",
+    "“Get out. Walk.”"
+   ],
+   [
+    "S25",
+    "“And don't turn around.”"
+   ],
+   [
+    "S26",
+    "My fingers find the door handle."
+   ],
+   [
+    "S27",
+    "Then the boss speaks."
+   ],
+   [
+    "S28",
+    "His eyes are still closed."
+   ],
+   [
+    "S31",
+    "Do I open the door…"
+   ],
+   [
+    "S32",
+    "or do I tell him everything?"
+   ]
+  ]
+ },
+ "jefe": {
+  "voz": "Algenib",
+  "estilo": "feared old crime boss in his sixties, American accent, very deep gravelly voice, half asleep, slow, calm, quietly menacing",
+  "junta": "\n",
+  "lineas": [
+   [
+    "S29",
+    "Mateo…"
+   ],
+   [
+    "S30",
+    "Why aren't we moving?"
+   ]
+  ]
+ },
+ "mateo2": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, scared but excited, speaking rapidly, telling a friend a wild story that just happened, high energy, suspense building",
+  "junta": "\n",
+  "lineas": [
+   [
+    "S01",
+    "I guard the most feared man in the city."
+   ],
+   [
+    "S02",
+    "Tonight, he's asleep behind me."
+   ],
+   [
+    "S03",
+    "And I'm the one driving his car."
+   ],
+   [
+    "S04",
+    "The job is easy. Drive."
+   ],
+   [
+    "S05",
+    "And keep my mouth shut."
+   ],
+   [
+    "S06",
+    "I've worked for him a whole year."
+   ],
+   [
+    "S07",
+    "Not once has he said my name."
+   ],
+   [
+    "S08",
+    "Two a.m. My phone lights up."
+   ],
+   [
+    "S09",
+    "It's from him."
+   ],
+   [
+    "S10",
+    "“New route.”"
+   ],
+   [
+    "S11",
+    "I look up at the mirror."
+   ],
+   [
+    "S12",
+    "He's out cold."
+   ],
+   [
+    "S13",
+    "And his phone is switched off."
+   ],
+   [
+    "S14",
+    "Mine buzzes again."
+   ],
+   [
+    "S15",
+    "“Take the dirt road.”"
+   ],
+   [
+    "S16",
+    "“Kill the lights.”"
+   ],
+   [
+    "S17",
+    "Two of our cars were behind us."
+   ],
+   [
+    "S18",
+    "Now there are none."
+   ],
+   [
+    "S19",
+    "Up ahead, somebody has a flashlight."
+   ],
+   [
+    "S20",
+    "One. Two. Three flashes."
+   ],
+   [
+    "S21",
+    "Then he sends a photo."
+   ],
+   [
+    "S22",
+    "That's my front door."
+   ],
+   [
+    "S23",
+    "It's open."
+   ],
+   [
+    "S24",
+    "“Get out. Walk.”"
+   ],
+   [
+    "S25",
+    "“And don't turn around.”"
+   ],
+   [
+    "S26",
+    "My fingers find the door handle."
+   ],
+   [
+    "S27",
+    "Then the boss speaks."
+   ],
+   [
+    "S28",
+    "His eyes are still closed."
+   ],
+   [
+    "S31",
+    "Do I open the door…"
+   ],
+   [
+    "S32",
+    "or do I tell him everything?"
+   ]
+  ]
+ },
+ "mateo3": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, nervous, wide-eyed, speaking quickly with a bright youthful voice, telling a friend the scariest night of his life",
+  "junta": "\n",
+  "lineas": [
+   [
+    "S01",
+    "I guard the most feared man in the city."
+   ],
+   [
+    "S02",
+    "Tonight, he's asleep behind me."
+   ],
+   [
+    "S03",
+    "And I'm the one driving his car."
+   ],
+   [
+    "S04",
+    "The job is easy. Drive."
+   ],
+   [
+    "S05",
+    "And keep my mouth shut."
+   ],
+   [
+    "S06",
+    "I've worked for him a whole year."
+   ],
+   [
+    "S07",
+    "Not once has he said my name."
+   ],
+   [
+    "S08",
+    "Two a.m. My phone lights up."
+   ],
+   [
+    "S09",
+    "It's from him."
+   ],
+   [
+    "S10",
+    "“New route.”"
+   ],
+   [
+    "S11",
+    "I look up at the mirror."
+   ],
+   [
+    "S12",
+    "He's out cold."
+   ],
+   [
+    "S13",
+    "And his phone is switched off."
+   ],
+   [
+    "S14",
+    "Mine buzzes again."
+   ],
+   [
+    "S15",
+    "“Take the dirt road.”"
+   ],
+   [
+    "S16",
+    "“Kill the lights.”"
+   ],
+   [
+    "S17",
+    "Two of our cars were behind us."
+   ],
+   [
+    "S18",
+    "Now there are none."
+   ],
+   [
+    "S19",
+    "Up ahead, somebody has a flashlight."
+   ],
+   [
+    "S20",
+    "One. Two. Three flashes."
+   ],
+   [
+    "S21",
+    "Then he sends a photo."
+   ],
+   [
+    "S22",
+    "That's my front door."
+   ],
+   [
+    "S23",
+    "It's open."
+   ],
+   [
+    "S24",
+    "“Get out. Walk.”"
+   ],
+   [
+    "S25",
+    "“And don't turn around.”"
+   ],
+   [
+    "S26",
+    "My fingers find the door handle."
+   ],
+   [
+    "S27",
+    "Then the boss speaks."
+   ],
+   [
+    "S28",
+    "His eyes are still closed."
+   ],
+   [
+    "S31",
+    "Do I open the door…"
+   ],
+   [
+    "S32",
+    "or do I tell him everything?"
+   ]
+  ]
+ }
+}
