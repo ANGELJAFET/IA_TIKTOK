@@ -1,0 +1,44 @@
+mateo_en OK {'total_tokens': 1871, 'total_input_tokens': 293, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 293}], 'total_cached_tokens': 0, 'total_output_tokens': 1578, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 1578}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 293}
+mateo_es OK {'total_tokens': 2076, 'total_input_tokens': 410, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 410}], 'total_cached_tokens': 0, 'total_output_tokens': 1666, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 1666}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 410}
+mama_en OK {'total_tokens': 183, 'total_input_tokens': 19, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 19}], 'total_cached_tokens': 0, 'total_output_tokens': 164, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 164}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 19}
+mama_es OK {'total_tokens': 185, 'total_input_tokens': 28, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 28}], 'total_cached_tokens': 0, 'total_output_tokens': 157, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 157}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 28}
+ninos_en OK {'total_tokens': 323, 'total_input_tokens': 39, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 39}], 'total_cached_tokens': 0, 'total_output_tokens': 284, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 284}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 39}
+ninos_es 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 3 requests per minute on Free Tier). Please retry in 59s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
+abuela_en OK {'total_tokens': 103, 'total_input_tokens': 15, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 15}], 'total_cached_tokens': 0, 'total_output_tokens': 88, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 88}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 15}
+abuela_es OK {'total_tokens': 82, 'total_input_tokens': 18, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 18}], 'total_cached_tokens': 0, 'total_output_tokens': 64, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 64}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 18}
+edge_novia_en_21
+edge_novio_en_39
+edge_nino_en_34
+edge_nino_en_35
+edge_nino_en_40
+edge_nino_en_49
+edge_nino_en_50
+edge_novia_es_21
+edge_novio_es_39
+edge_nino_es_34
+edge_nino_es_35
+edge_nino_es_40
+edge_nino_es_49
+edge_nino_es_50
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+abuela_en You couldn't use your face? Now use your face!
+abuela_es ¿No podía usar la cara, ahora sí use la cara?
+mama_en Dinner. Don't wash your hands. Dinner. Wash your hands.
+mama_es A comer, se laven las manos. A comer, lávese las manos.
+mateo_en The last guy who clapped here got taken, so nobody uses their hands. Ever. We carry groceries in our teeth, the cop directs traffic with his eyebrows. At weddings, the ring goes on your toe. We have big statues, none of them have arms. Sometimes they spin, we don't ask. Then came my cousin's wedding. The cake slipped, five floors, straight at grandma. I caught it with my hands. Nothing happened, so the groom high -fived me. No more groom. They chased me, without hands. It was mostly headbutts. Then something else chased me, a hand running on its fingers. It jumped the church. It flicked a bus. So I climbed, hands free, with my teeth. From the top, I saw everything. Green floor, white lines, two goals. We live in a foosball table? He dropped me in a shoebox. Everyone they took was in there, clapping, eating nachos. My whole town was next. I still had Mom's cone. They froze. Then they ran. That works on any size. our first high five in 100 years. Everybody missed. Nobody touched the floor.
+mateo_es Si parpadeo, esta ola nos cae encima. Pum, diez metros más cerca. El espejo de la moto, lo arranco, corro. El último que aplaudió aquí, se lo llevaron. Por eso nadie usa las manos. Nunca. Cargamos las compras con los dientes. El policía dirige en tráfico con las cejas. En las bodas el anillo va en el dedo del pie. Hay estatuas enormes. Ninguna tiene brazos. A veces giran. Nadie pregunta. Entonces llegó la boda de mi prima. Se resbaló el pastel. Cinco pisos, directo a la abuela. Lo atrapé. Con las manos. No pasó nada. Y el novio me manos. Fueron puros cabezazos. Después me persiguió otra cosa. Una mano, corriendo con los dedos. Saltó la iglesia. Mandó a volar un bus. Así que trepé, sin manos, con los dientes. Desde arriba lo vi todo. Piso verde, rayas blancas, dos porterías. ¿Vivimos en un futbolito? Me tiró en una caja de zapatos. Ahí estaban todos los que se llevaron, aplaudiendo, comiendo nachos. Seguía todo mi pueblo. Yo todavía tenía el cono de mi mamá. Se congelaron y salieron corriendo. Eso funciona en cualquier tamaño. Los primeros cinco en cien años nadie la tinó. Nadie toque el piso.
+ninos_en Hey, this one has hands. That's cheating. Wait, they all have hands? We're back! New game! The floor is lava!
+edge_nino_en_34 Hey! This one has hands!
+edge_nino_en_35 That's cheating!
+edge_nino_en_40 Wait, they all have hands?
+edge_nino_en_49 We're back. New game.
+edge_nino_en_50 The floor is lava.
+edge_nino_es_34 Ey, este tiene manos.
+edge_nino_es_35 Eso es trampa.
+edge_nino_es_40 Un momento. Todos tienen manos.
+edge_nino_es_49 Ya volvimos, juego nuevo.
+edge_nino_es_50 El piso es lava.
+edge_novia_en_21 Get him!
+edge_novia_es_21 Agárrenlo.
+edge_novio_en_39 Dude! Hands are amazing!
+edge_novio_es_39 Primo. Las manos son lo máximo.
