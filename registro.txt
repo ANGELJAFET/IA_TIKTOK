@@ -1,0 +1,21 @@
+edge_47_E1.mp3
+edge_52_E1.mp3
+edge_47_E2.mp3
+edge_52_E2.mp3
+edge_47_E3.mp3
+edge_52_E3.mp3
+edge_47_E4.mp3
+edge_52_E4.mp3
+edge_47_E5.mp3
+edge_52_E5.mp3
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+edge_47_E1 Is it dry yet?
+edge_47_E2 Is it dry yet?
+edge_47_E3 Is it dry yet?
+edge_47_E4 Is it dry yet?
+edge_47_E5 Is it dry yet?
+edge_52_E1 Oh, then I'm going home.
+edge_52_E2 Oh. Then I'm going home.
+edge_52_E3 Oh. Then I'm going home.
+edge_52_E4 Oh. Then I'm going home.
+edge_52_E5 Oh, then I'm going home.
