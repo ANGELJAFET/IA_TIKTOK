@@ -12,7 +12,8 @@ Escena: {"usar": "mesera-p2/11.jpg" | "nueva": "pasillo", "prompt": "...", "ref"
       "camara": "empuje|golpe|alejar|izquierda|derecha|subir|orbita" (movimiento con profundidad, pipeline/camara.py)
       "tomas": [{"foco": [...], "camara": "...", "usar": "otra.jpg", "en": "palabra"}, ...] varios encuadres en la misma escena;
       cada corte cae al empezar una palabra ("en" = la palabra, "en": "carta#2" = la segunda vez; sin "en" se reparten parejo).
-Opcional en el guion: "borrar": {"imagen": [[x0, y0, x1, y1], ...]} difumina letreros con letras; "tapar": {igual} rellena
+Opcional en el guion: "miniatura": {"usar": "foto.jpg", "foco": [...], "texto": ["LINEA 1", "LINEA 2"], "amarillo": 1, "junto": {"usar", "foco", "espejo"}}
+abre el video a pantalla completa 0.75 s. "borrar": {"imagen": [[x0, y0, x1, y1], ...]} difumina letreros con letras; "tapar": {igual} rellena
 restos blancos dentro del rectángulo; "figuras": {igual} dónde hay personas (para dar profundidad al movimiento).
 """
 import argparse
@@ -197,8 +198,17 @@ def fase_video(g: dict, cfg: dict, banco: Path, salida: Path):
         if e.get("avance"):
             esc["avance"] = e["avance"]
         escenas.append(esc)
+    mini = None
+    if g.get("miniatura"):
+        from miniatura import hacer
+        m = g["miniatura"]; c = m["usar"]
+        fondo = encuadrar(banco / c, m.get("foco"), t / "mini_fondo.jpg", g.get("borrar", {}).get(c), g.get("tapar", {}).get(c))
+        j = m.get("junto"); otra = None
+        if j:
+            otra = encuadrar(banco / j["usar"], j.get("foco"), t / "mini_junto.jpg", g.get("borrar", {}).get(j["usar"]), g.get("tapar", {}).get(j["usar"]))
+        mini = hacer(fondo, m["texto"], t / "miniatura.png", m.get("amarillo", -1), junto=otra, espejo=bool(j and j.get("espejo")))
     final = montaje.montar(t, escenas, cfg, RAIZ / "assets" / "musica", texto_inicio=g.get("texto_inicio", ""),
-                           texto_final=g.get("texto_final", ""))
+                           texto_final=g.get("texto_final", ""), miniatura=mini)
     if tiempos:
         print("▶ Segundos por toma:", tiempos)
     destino = salida / f"{g['id']}.mp4"

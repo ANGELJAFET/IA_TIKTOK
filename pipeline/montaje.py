@@ -155,7 +155,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 def montar(trabajo: Path, escenas: list[dict], cfg: dict, carpeta_musica: Path,
-           texto_inicio: str = "", texto_final: str = "") -> Path:
+           texto_inicio: str = "", texto_final: str = "", miniatura: Path | None = None) -> Path:
     """escenas: [{'imagen': Path, 'audio': Path, 'palabras': [...]}, ...]"""
     v = cfg["video"]
     segmentos, palabras, t = [], [], 0.0
@@ -230,6 +230,12 @@ def montar(trabajo: Path, escenas: list[dict], cfg: dict, carpeta_musica: Path,
               f"[1:a]lowpass=f=900,volume={v.get('volumen_fondo', 0.05)}[m];"
               f"[vz][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]")
         cmd += ["-filter_complex", fc, "-map", "[v]", "-map", "[a]"]
+    if miniatura:  # imagen con letras a pantalla completa en los primeros 0.75 s; la voz empieza igual desde el segundo 0
+        cmd += ["-i", str(Path(miniatura).resolve())]
+        k = cmd.index("-filter_complex")
+        opciones = cmd[k:k + 6]; del cmd[k:k + 6]
+        opciones[1] = opciones[1].replace("ass=subs.ass[v]", "ass=subs.ass[v0];[v0][2:v]overlay=0:0:enable='lt(t,0.75)'[v]")
+        cmd += opciones
     cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "final.mp4"]
     _run(cmd, cwd=trabajo)
