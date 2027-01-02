@@ -1,0 +1,17 @@
+mateo_en OK {'total_tokens': 1982, 'total_input_tokens': 313, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 313}], 'total_cached_tokens': 0, 'total_output_tokens': 1669, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 1669}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 313}
+abuela_en OK {'total_tokens': 302, 'total_input_tokens': 43, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 43}], 'total_cached_tokens': 0, 'total_output_tokens': 259, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 259}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 43}
+edge_calvo_en_13_0
+edge_calvo_en_13_1
+edge_calvo_en_13_2
+edge_calvo_en_28_0
+edge_calvo_en_28_1
+edge_calvo_en_28_2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+abuela_en This one got away from me. Nothing on your head? Oh, you look like grandpa. Take the big one. It's cold. What's that on your head?
+mateo_en The last guy in a hat went bald in one second. So now everybody's bald, the dog is bald, even the brooms are bald. At night, they're the street lights. My grandma still knits hats, 30 years, zero customers. I came for a birthday with hair, easy. Then my cousin went, surprise, party hat with elastic. Nobody breathed, I yanked it, it came back. Then the wind, buy hat, buy hair. But he was still hungry, it came back for the mustaches. Then the eyebrows, they were furious, I think. They threw me out mid storm. Then I saw its feet. Wind doesn't have feet. It grabbed me. It's a bird? It dropped me in its nest, made of hair, wearing everybody's hats, eggs. It hatched, bald. She wasn't mean, they were cold. Then he walked off the edge. So I jumped. Why did I jump? Then grandma's hat opened right over the whole town. We landed on the cake! The hat fit him, so she gave the hair back. 30 years out of style. Grandma finally has customers! It's not a hat.
+edge_calvo_en_13_0 Can I, smell it?
+edge_calvo_en_13_1 Can I smell it?
+edge_calvo_en_13_2 Can I smell it?
+edge_calvo_en_28_0 You gave it a taste.
+edge_calvo_en_28_1 You gave it a taste.
+edge_calvo_en_28_2 You gave it a taste.
