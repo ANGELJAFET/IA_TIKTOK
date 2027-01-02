@@ -1,0 +1,53 @@
+edge_en_17
+edge_en_25
+edge_en_32a
+edge_en_32b
+edge_en_32c
+edge_en_32d
+edge_en_32e
+edge_en_R20
+edge_en_R29
+edge_en_R36
+edge_en_R41
+edge_es_17
+edge_es_25
+edge_es_32a
+edge_es_32b
+edge_es_32c
+edge_es_32d
+edge_es_32e
+edge_es_R20
+edge_es_R29
+edge_es_R36
+edge_es_R41
+mateo_en OK {'total_tokens': 1783, 'total_input_tokens': 269, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 269}], 'total_cached_tokens': 0, 'total_output_tokens': 1514, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 1514}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 269}
+rey_en OK {'total_tokens': 247, 'total_input_tokens': 26, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 26}], 'total_cached_tokens': 0, 'total_output_tokens': 221, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 221}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 26}
+mateo_es OK {'total_tokens': 1953, 'total_input_tokens': 378, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 378}], 'total_cached_tokens': 0, 'total_output_tokens': 1575, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 1575}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 378}
+rey_es OK {'total_tokens': 267, 'total_input_tokens': 33, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 33}], 'total_cached_tokens': 0, 'total_output_tokens': 234, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 234}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 33}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+mateo_en I bought a taco and lost my legs. Here, you're born with a number. Spend it all and you're gone. My neighbor got nine million. I got 11. The taco was three. Mom's birthday card, two? So I stopped spending. Free food, free wifi, free trial. I forgot to cancel the trial. That's all I had. I was ready to die. Tell my mom I love her. But I wasn't dead. I was broke. My legs got here first. There's only one way out And it has a king. Nobody had 99 cents. Everybody had one. So split it? They'd been splitting it for 40 years. Everybody. One penny. And they all gave it to me. A hundred pennies. Count them. Where's my change? He owed me one cent. His crown slipped. Your number is one cent? He'd never spent anything. So we unplugged his machine. And everybody went home. Now I buy tacos with both legs. Keep the change.
+mateo_es Si parpadeo, esta ola nos cae encima. ¡Pum! ¡Diez metros más cerca! El espejo de la moto. ¡Lo arranco! ¡Corro! Compré un taco y perdí las piernas. Aquí uno nace con un número. Si lo gasta todo, desaparece. A mi vecino le tocaron nueve millones. A mí me tocaron once. El taco costó tres. La tarjeta para mi mamá, dos. Así que dejé de gastar. ¿Comida gratis? ¿Internet gratis? ¡Prueba gratis! Se me olvidó cancelar la prueba. Era todo lo que tenía. Yo ya estaba listo para morirme. Díganla a mi mamá que la amo. Pero no estaba muerto. Estaba quebrado. Mis piernas llegaron primero. Solo hay una salida. Y tiene un rey. Nadie tenía 99 centavos. Todos tenían uno. Y si lo dividen, llevaban 40 años dividiéndolo. Todos. Un centavo. Y todos me lo dieron. 100 centavos. Cuéntenlos. Y mi vuelto. Me debía un centavo. Se le resbaló la corona. Su número es un centavo. Nunca había gastado nada. Entonces desconectamos su máquina y todos volvimos a casa. Ahora con protacos con las dos piernas. Quédese con el vuelto.
+rey_en 99 cents. Fine. Leave. Here. 99 cents.
+rey_es ¿99 centavos? Está bien. Váyase. Tenga 99 centavos.
+edge_en_17 I bought a moon.
+edge_en_25 I only had a salad.
+edge_en_32a Change.
+edge_en_32b Change
+edge_en_32c Change
+edge_en_32d Change
+edge_en_32e Change
+edge_en_R20 99 cents
+edge_en_R29 Fine. Leave.
+edge_en_R36 Here.
+edge_en_R41 99 cents.
+edge_es_17 Me compré una luna.
+edge_es_25 Yo solo pedí ensalada.
+edge_es_32a Vuelto.
+edge_es_32b Vuelto.
+edge_es_32c Vuelto
+edge_es_32d Vuelto
+edge_es_32e Vuelto.
+edge_es_R20 99 centavos
+edge_es_R29 Está bien. Váyase.
+edge_es_R36 ¡Venga!
+edge_es_R41 99 centavos
