@@ -1,0 +1,8 @@
+15:28:39 PRUEBA BIEN: OPTIX NVIDIA GeForce RTX 3050 Laptop GPU, Blender 5.3.1, Python 3.13.13, numpy 2.3.4, shapely 2.2.0, 42 tomas por idioma
+15:29:00 en29: van 3 de 39, 2.9 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+15:29:50 en29: van 30 de 39, 1.9 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+15:30:04 en29: 39 cuadros, 1.9 s cada uno, memoria 1285 MB, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+15:30:04 MEDIDA LISTA: 39 de 39 cuadros de en29; faltan 3117 en total. Cálculo para todo: 101 minutos de dibujo, sin contar descansos
+15:30:16 Empieza la parte 2: El vuelto del rey, inglés y español, 84 tomas, quedan 3064 cuadros, 1080x1920, 8 muestras, tandas de 55 min con 30 de descanso. Tarjeta (MB usados, total): [0, 4096]
+15:30:24 en01: van 3 de 66, 1.8 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
+15:31:06 en01: van 30 de 66, 1.6 s cada uno, OPTIX NVIDIA GeForce RTX 3050 Laptop GPU
