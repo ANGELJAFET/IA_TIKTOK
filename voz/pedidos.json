@@ -1,0 +1,259 @@
+{
+ "mateo_es": {
+  "voz": "es-419-commercial-12",
+  "estilo": "excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   [
+    "o00",
+    "Si parpadeo, esta ola nos cae encima."
+   ],
+   [
+    "o05",
+    "¡PUM! Diez metros más cerca."
+   ],
+   [
+    "o08",
+    "¡El espejo de la moto! Lo arranco. ¡Corro!"
+   ],
+   [
+    "L01",
+    "¡Les dije a cuatro piratas que aquí no hay ORO!"
+   ],
+   [
+    "L02",
+    "Esta mañana… ¡yo era tamaño NORMAL!"
+   ],
+   [
+    "L03",
+    "En mi isla, el que miente… ¡CRECE!"
+   ],
+   [
+    "L04",
+    "¡El alcalde dijo que AMA la sopa de su esposa!"
+   ],
+   [
+    "L05",
+    "Eso fue el martes."
+   ],
+   [
+    "L06",
+    "Por eso aquí nadie miente. ¡Es un pueblo muy GROSERO!"
+   ],
+   [
+    "L07",
+    "¡Y entonces llegaron ELLOS!"
+   ],
+   [
+    "L09",
+    "¡No!"
+   ],
+   [
+    "L11",
+    "¡Nadie!"
+   ],
+   [
+    "L13",
+    "Una… palmera."
+   ],
+   [
+    "L14",
+    "¡Me creyó! ¡Y me REGÓ!"
+   ],
+   [
+    "L15",
+    "¡Pero ya estaba demasiado GRANDE!"
+   ],
+   [
+    "L16",
+    "¡Una mentira más, y aplasto la panadería!"
+   ],
+   [
+    "L17",
+    "¿Y si digo la verdad? ¡Se llevan TODO!"
+   ],
+   [
+    "L18",
+    "¡Entonces el capitán se asustó, y dijo…!"
+   ],
+   [
+    "L20",
+    "Ay, no."
+   ],
+   [
+    "L21",
+    "¡Era MENTIRA!"
+   ],
+   [
+    "L22",
+    "¡En su propio BARCO!"
+   ],
+   [
+    "L24",
+    "Así que dije la verdad."
+   ],
+   [
+    "L25",
+    "¡Está bien! ¡Sí hay oro! ¡Está ALLÍ!"
+   ],
+   [
+    "L26",
+    "Miraron el oro. Miraron el mar."
+   ],
+   [
+    "L27",
+    "No hay barco."
+   ],
+   [
+    "L28",
+    "¿El capitán? ¡Ahora es nuestro FARO!"
+   ],
+   [
+    "L30",
+    "¡Qué pena! ¡Aquí no tenemos LANCHAS!"
+   ]
+  ],
+  "junta": "\n"
+ },
+ "capitan_es": {
+  "voz": "Algenib",
+  "estilo": "capitán pirata viejo, grandote, voz ronca y muy grave, grita, dramático, caricatura cómica, español latino, rápido; la última línea es chiquita, tímida y apenada",
+  "lineas": [
+   [
+    "L08",
+    "¡¿Hay ORO en esta isla?!"
+   ],
+   [
+    "L10",
+    "¡¿Quién vive aquí?!"
+   ],
+   [
+    "L12",
+    "¡¿Y tú QUÉ eres?!"
+   ],
+   [
+    "L19",
+    "¡Nos vamos! ¡Y no volvemos NUNCA!"
+   ],
+   [
+    "L29",
+    "¿Nos… presta una lancha?"
+   ]
+  ],
+  "junta": "\n"
+ },
+ "mateob_es": {
+  "voz": "es-419-commercial-12",
+  "estilo": "excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   [
+    "o00",
+    "Si parpadeo, esta ola nos cae encima."
+   ],
+   [
+    "o05",
+    "¡PUM! Diez metros más cerca."
+   ],
+   [
+    "o08",
+    "¡El espejo de la moto! Lo arranco. ¡Corro!"
+   ],
+   [
+    "L01",
+    "¡Les dije a cuatro piratas que aquí no hay ORO!"
+   ],
+   [
+    "L02",
+    "¡Esta mañana yo era tamaño NORMAL!"
+   ],
+   [
+    "L03",
+    "En mi isla, el que miente… ¡CRECE!"
+   ],
+   [
+    "L04",
+    "¡El alcalde dijo que AMA la sopa de su esposa!"
+   ],
+   [
+    "L05",
+    "¡Eso fue el MARTES!"
+   ],
+   [
+    "L06",
+    "¡Por eso aquí nadie miente! ¡Es un pueblo muy GROSERO!"
+   ],
+   [
+    "L07",
+    "¡Y entonces llegaron ELLOS!"
+   ],
+   [
+    "L09",
+    "¡No!"
+   ],
+   [
+    "L11",
+    "¡Nadie!"
+   ],
+   [
+    "L13",
+    "Una… ¡palmera!"
+   ],
+   [
+    "L14",
+    "¡Me creyó! ¡Y me REGÓ!"
+   ],
+   [
+    "L15",
+    "¡Pero ya estaba demasiado GRANDE!"
+   ],
+   [
+    "L16",
+    "¡Una mentira más, y aplasto la panadería!"
+   ],
+   [
+    "L17",
+    "¿Y si digo la verdad? ¡Se llevan TODO!"
+   ],
+   [
+    "L18",
+    "¡Entonces el capitán se asustó, y dijo…!"
+   ],
+   [
+    "L20",
+    "¡Ay, NO!"
+   ],
+   [
+    "L21",
+    "¡Era MENTIRA!"
+   ],
+   [
+    "L22",
+    "¡En su propio BARCO!"
+   ],
+   [
+    "L24",
+    "¡Así que dije la VERDAD!"
+   ],
+   [
+    "L25",
+    "¡Está bien! ¡Sí hay oro! ¡Está ALLÍ!"
+   ],
+   [
+    "L26",
+    "¡Miraron el oro! ¡Miraron el MAR!"
+   ],
+   [
+    "L27",
+    "¡No hay barco!"
+   ],
+   [
+    "L28",
+    "¿El capitán? ¡Ahora es nuestro FARO!"
+   ],
+   [
+    "L30",
+    "¡Qué pena! ¡Aquí no tenemos LANCHAS!"
+   ]
+  ],
+  "junta": "\n"
+ }
+}

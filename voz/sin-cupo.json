@@ -1,0 +1,72 @@
+[
+[
+"edge_L08_es_0",
+"¡¿Hay ORO en esta isla?!",
+"es-MX-JorgeNeural",
+"+4%",
+"-18Hz"
+],
+[
+"edge_L08_es_1",
+"¡¿Hay ORO en esta isla?!",
+"es-HN-CarlosNeural",
+"+4%",
+"-16Hz"
+],
+[
+"edge_L10_es_0",
+"¡¿Quién vive aquí?!",
+"es-MX-JorgeNeural",
+"+4%",
+"-18Hz"
+],
+[
+"edge_L10_es_1",
+"¡¿Quién vive aquí?!",
+"es-HN-CarlosNeural",
+"+4%",
+"-16Hz"
+],
+[
+"edge_L12_es_0",
+"¡¿Y tú QUÉ eres?!",
+"es-MX-JorgeNeural",
+"+4%",
+"-18Hz"
+],
+[
+"edge_L12_es_1",
+"¡¿Y tú QUÉ eres?!",
+"es-HN-CarlosNeural",
+"+4%",
+"-16Hz"
+],
+[
+"edge_L19_es_0",
+"¡Nos vamos! ¡Y no volvemos NUNCA!",
+"es-MX-JorgeNeural",
+"+4%",
+"-18Hz"
+],
+[
+"edge_L19_es_1",
+"¡Nos vamos! ¡Y no volvemos NUNCA!",
+"es-HN-CarlosNeural",
+"+4%",
+"-16Hz"
+],
+[
+"edge_L29_es_0",
+"¿Nos… presta una lancha?",
+"es-MX-JorgeNeural",
+"+4%",
+"-18Hz"
+],
+[
+"edge_L29_es_1",
+"¿Nos… presta una lancha?",
+"es-HN-CarlosNeural",
+"+4%",
+"-16Hz"
+]
+]
