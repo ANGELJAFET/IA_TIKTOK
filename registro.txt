@@ -1,0 +1,81 @@
+edge_en_01
+edge_es_01
+edge_en_05
+edge_es_05
+edge_en_06
+edge_es_06
+edge_en_07
+edge_es_07
+edge_en_11
+edge_es_11
+edge_en_15
+edge_es_15
+edge_en_23
+edge_es_23
+edge_en_35
+edge_es_35
+edge_en_49
+edge_es_49
+edge_en_50a
+edge_en_50b
+edge_en_50c
+edge_en_50d
+edge_en_50e
+edge_en_50f
+edge_en_50g
+edge_es_50a
+edge_es_50b
+edge_es_50c
+edge_es_50d
+edge_es_50e
+edge_es_50f
+edge_es_50g
+edge_en_48a
+edge_en_48b
+edge_en_48c
+edge_es_48a
+edge_es_48b
+edge_es_48c
+mateo_en OK {'total_tokens': 1858, 'total_input_tokens': 298, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 298}], 'total_cached_tokens': 0, 'total_output_tokens': 1560, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 1560}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 298}
+mateo_es OK {'total_tokens': 2119, 'total_input_tokens': 385, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 385}], 'total_cached_tokens': 0, 'total_output_tokens': 1734, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 1734}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 385}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+mateo_en He never finished his name, so nobody says their name. There's a sign, very clear. My mom labels my underwear. In the plaza, an iron ball. Nobody knows what it's for. Mattress, close one. Then I won the taco contest. Don't say it, don't say it, Matteo on 12 speakers and something hard it. It took the speakers, it took the host, it took my trophy. Thank you. They tied me to the ball. Then I felt breathing. Two eyes, like moons, it opened its mouth, and it licked me. It's a dog? Every time we said a name, he thought we were calling him. He carried me to his bed, they were all there, petting him. They tried four thousand names, none of them was his. Then the town lit fireworks, dogs hate fireworks, he ran, straight at the town, me still tied up. It hit the sign, clang, it was never a ball, it was a period. Nobody. Sit. And nobody sat. Now we can see our names. Everyone is named Kevin. Oh no.
+mateo_es Si parpadeo, esta ola nos cae encima. 10 metros más cerca. El espejo de la moto, lo arranco, corro. Nunca terminó su nombre, por eso nadie dice su nombre. Hay un letrero, bien claro. Mi mamá marca mis calzones. En la plaza una bola de hierro. Nadie sabe para qué es. Matemáticas por poquito, pero gana el concurso de tacos. No lo digas, no lo digas. Mateo en 12 bocinas. Y algo lo se llevó las bocinas, se llevó al animador, se llevó mi trofeo. Muchas gracias. Me amarraron a la bola. Entonces sentí una respiración, dos ojos como lunas. Abrió la boca y me lamió. Es un perro. Cada vez que oía un nombre, creía que lo llamaban a él. Me llevó a su cama. Ahí estaban todos, sobándolo. Ya probaron cuatro mil nombres. Ninguno era el suyo. Y el pueblo tiró cohetes. Los perros odian los cohetes. Corrió directo al pueblo. Yo seguía amarrado a la bola. Pegó en el letrero. Clang. Nunca fue una bola. Era un punto. Nadie. Siéntese. Y nadie se sentó. Ya podemos decir el nombre. Todos se llaman Kevin. ¡Ay no!
+edge_en_01 Hi, I'm Robert.
+edge_en_05 coffee for nose guy
+edge_en_06 Do you take that one?
+edge_en_07 Ears, teeth, other teeth.
+edge_en_11 Name for the order?
+edge_en_15 And the champion is
+edge_en_23 He's Matteo. Take Matteo.
+edge_en_35 Oh! Nice to meet you.
+edge_en_48a Kevin
+edge_en_48b Kevin
+edge_en_48c Kevin
+edge_en_49 Who broke the fountain?
+edge_en_50a Nobody.
+edge_en_50b Nobody.
+edge_en_50c Nobody.
+edge_en_50d NOBODY
+edge_en_50e Nobody.
+edge_en_50f Nobody.
+edge_en_50g Nobody.
+edge_es_01 Hola, soy Robert.
+edge_es_05 Café para el narizón
+edge_es_06 Acepta A, esa de ahí.
+edge_es_07 orejas dientes ¿más dientes?
+edge_es_11 ¿A nombre quién?
+edge_es_15 Y el campeón se llama
+edge_es_23 Él es Mateo. Mateo.
+edge_es_35 To. Mucho gusto.
+edge_es_48a Kevin
+edge_es_48b Kevin
+edge_es_48c Kevin
+edge_es_49 ¿Quién rompió la fuente?
+edge_es_50a Navi
+edge_es_50b Nadie
+edge_es_50c Nadie.
+edge_es_50d Nadie.
+edge_es_50e Nadie?
+edge_es_50f ¡Mavie!
+edge_es_50g ¿Nadie?
