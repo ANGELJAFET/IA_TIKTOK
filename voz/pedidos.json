@@ -1,0 +1,356 @@
+{
+ "mateo_en": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   [
+    "S02",
+    "He never finished his name!"
+   ],
+   [
+    "S03",
+    "So NOBODY says their name!"
+   ],
+   [
+    "S04",
+    "There's a sign. Very clear."
+   ],
+   [
+    "S08",
+    "My mom labels my UNDERWEAR!"
+   ],
+   [
+    "S09",
+    "In the plaza: an iron ball!"
+   ],
+   [
+    "S10",
+    "Nobody knows what it's for."
+   ],
+   [
+    "S12",
+    "Mat… TRESS!"
+   ],
+   [
+    "S13",
+    "Close one."
+   ],
+   [
+    "S14",
+    "Then I WON the taco contest!"
+   ],
+   [
+    "S16",
+    "Don't say it. Don't say it."
+   ],
+   [
+    "S17",
+    "MATEOOO!"
+   ],
+   [
+    "S18",
+    "On TWELVE speakers!"
+   ],
+   [
+    "S19",
+    "And something heard it."
+   ],
+   [
+    "S20",
+    "It took the speakers!"
+   ],
+   [
+    "S21",
+    "It took the host!"
+   ],
+   [
+    "S22",
+    "It took my TROPHY!"
+   ],
+   [
+    "S24",
+    "Thank you."
+   ],
+   [
+    "S25",
+    "They tied me to the ball!"
+   ],
+   [
+    "S26",
+    "Then, I felt breathing."
+   ],
+   [
+    "S27",
+    "Two eyes. Like moons."
+   ],
+   [
+    "S28",
+    "It opened its mouth…"
+   ],
+   [
+    "S29",
+    "and it LICKED me!"
+   ],
+   [
+    "S30",
+    "It's a DOG?!"
+   ],
+   [
+    "S31",
+    "Every time we said a name…"
+   ],
+   [
+    "S32",
+    "he thought we were calling HIM."
+   ],
+   [
+    "S33",
+    "He carried me to his bed!"
+   ],
+   [
+    "S34",
+    "They were ALL there! Petting him!"
+   ],
+   [
+    "S36",
+    "They tried four THOUSAND names!"
+   ],
+   [
+    "S37",
+    "None of them was his."
+   ],
+   [
+    "S38",
+    "Then the town lit fireworks!"
+   ],
+   [
+    "S39",
+    "Dogs HATE fireworks!"
+   ],
+   [
+    "S40",
+    "He RAN! Straight at the town!"
+   ],
+   [
+    "S41",
+    "Me? Still tied up."
+   ],
+   [
+    "S42",
+    "It hit the sign. CLANG!"
+   ],
+   [
+    "S43",
+    "It was never a ball."
+   ],
+   [
+    "S44",
+    "It was a PERIOD!"
+   ],
+   [
+    "S45",
+    "NOBODY! SIT!"
+   ],
+   [
+    "S46",
+    "And Nobody sat."
+   ],
+   [
+    "S47",
+    "Now we can say our names!"
+   ],
+   [
+    "S48",
+    "Everyone is named Kevin."
+   ],
+   [
+    "S51",
+    "Oh no."
+   ]
+  ],
+  "junta": "\n"
+ },
+ "mateo_es": {
+  "voz": "es-419-commercial-12",
+  "estilo": "excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   [
+    "o00",
+    "Si parpadeo, esta ola nos cae encima."
+   ],
+   [
+    "o05",
+    "¡PUM! Diez metros más cerca."
+   ],
+   [
+    "o08",
+    "¡El espejo de la moto! Lo arranco. ¡Corro!"
+   ],
+   [
+    "S02",
+    "Nunca terminó su nombre."
+   ],
+   [
+    "S03",
+    "¡Por eso nadie dice su nombre!"
+   ],
+   [
+    "S04",
+    "Hay un letrero. Bien claro."
+   ],
+   [
+    "S08",
+    "¡Mi mamá marca mis calzones!"
+   ],
+   [
+    "S09",
+    "En la plaza, una bola de hierro."
+   ],
+   [
+    "S10",
+    "Nadie sabe para qué es."
+   ],
+   [
+    "S12",
+    "Mate… ¡MÁTICAS!"
+   ],
+   [
+    "S13",
+    "Por poquito."
+   ],
+   [
+    "S14",
+    "¡Pero gané el concurso de tacos!"
+   ],
+   [
+    "S16",
+    "No lo digas. No lo digas."
+   ],
+   [
+    "S17",
+    "¡MATEOOO!"
+   ],
+   [
+    "S18",
+    "¡En doce bocinas!"
+   ],
+   [
+    "S19",
+    "Y algo lo oyó."
+   ],
+   [
+    "S20",
+    "¡Se llevó las bocinas!"
+   ],
+   [
+    "S21",
+    "¡Se llevó al animador!"
+   ],
+   [
+    "S22",
+    "¡Se llevó mi TROFEO!"
+   ],
+   [
+    "S24",
+    "Muchas gracias."
+   ],
+   [
+    "S25",
+    "¡Me amarraron a la bola!"
+   ],
+   [
+    "S26",
+    "Entonces sentí una respiración."
+   ],
+   [
+    "S27",
+    "Dos ojos. Como lunas."
+   ],
+   [
+    "S28",
+    "Abrió la boca…"
+   ],
+   [
+    "S29",
+    "¡y me LAMIÓ!"
+   ],
+   [
+    "S30",
+    "¿¡Es un PERRO!?"
+   ],
+   [
+    "S31",
+    "Cada vez que oía un nombre…"
+   ],
+   [
+    "S32",
+    "creía que lo llamaban a ÉL."
+   ],
+   [
+    "S33",
+    "¡Me llevó a su cama!"
+   ],
+   [
+    "S34",
+    "¡Ahí estaban TODOS! ¡Sobándolo!"
+   ],
+   [
+    "S36",
+    "¡Ya probaron cuatro mil nombres!"
+   ],
+   [
+    "S37",
+    "Ninguno era el suyo."
+   ],
+   [
+    "S38",
+    "¡Y el pueblo tiró cohetes!"
+   ],
+   [
+    "S39",
+    "¡Los perros ODIAN los cohetes!"
+   ],
+   [
+    "S40",
+    "¡Corrió! ¡Directo al pueblo!"
+   ],
+   [
+    "S41",
+    "¡Yo seguía amarrado a la bola!"
+   ],
+   [
+    "S42",
+    "Pegó en el letrero. ¡CLANG!"
+   ],
+   [
+    "S43",
+    "Nunca fue una bola."
+   ],
+   [
+    "S44",
+    "¡Era un PUNTO!"
+   ],
+   [
+    "S45",
+    "¡NADIE! ¡SIÉNTESE!"
+   ],
+   [
+    "S46",
+    "Y Nadie se sentó."
+   ],
+   [
+    "S47",
+    "¡Ya podemos decir el nombre!"
+   ],
+   [
+    "S48",
+    "Todos se llaman Kevin."
+   ],
+   [
+    "S51",
+    "Ay, no."
+   ]
+  ],
+  "junta": "\n"
+ }
+}

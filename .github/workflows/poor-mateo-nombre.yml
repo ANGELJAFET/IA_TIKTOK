@@ -1,0 +1,28 @@
+name: Poor Mateo - voz de El nombre
+# Solo en su rama. Voz en español SOLO con la clave gratuita.
+on:
+  push:
+    branches: [poor-mateo-nombre]
+permissions: {contents: write}
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q edge-tts
+      - env: {CLAVE_VOZ: "${{ secrets.GEMINI_API_KEY_FREE }}"}
+        run: |
+          mkdir -p out; cp voz/*.wav out/ 2>/dev/null || true; for o in $(cat voz/ORDEN); do if [ $o = oir ]; then :; elif [ $o = edge ]; then python voz/voz_f.py edge out; else python voz/voz_f.py grabar out $o; fi; done 2>&1 | tee out/registro.txt
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cat > subir.sh <<'S'
+          cd out && rm -rf .git && git init -q && git checkout -q -b $(cat ../voz/RAMA) && git config user.name tiktok-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "Voz de El nombre" && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" $(cat ../voz/RAMA)
+          S
+          bash subir.sh
+          [ -n "$(ls out | grep -E 'wav|mp3')" ] || exit 0
+          pip install -q faster-whisper numpy; which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          timeout 900 python voz/voz_f.py oir out 2>&1 | tee -a out/registro.txt; bash subir.sh
