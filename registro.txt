@@ -1,0 +1,17 @@
+mateo_es OK {'total_tokens': 2506, 'total_input_tokens': 414, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 414}], 'total_cached_tokens': 0, 'total_output_tokens': 2092, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 2092}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 414}
+abuela_es OK {'total_tokens': 293, 'total_input_tokens': 49, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 49}], 'total_cached_tokens': 0, 'total_output_tokens': 244, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 244}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 49}
+edge_calvo_es_13_0
+edge_calvo_es_13_1
+edge_calvo_es_13_2
+edge_calvo_es_28_0
+edge_calvo_es_28_1
+edge_calvo_es_28_2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+abuela_es Este se me fue de las manos. Naza en la cabeza. Ay, igualito a su abuelo. Llévese el gabán, hace frío. ¿Qué tiene en la cabeza?
+mateo_es Si parpadeo, esta ola nos cae encima. Pum, 10 metros más cerca. El espejo de la moto. Lo arranco, corro. El último que usó sombrero aquí quedó calvo. En un segundo. Y ahora todos son calvos. El perro es calvo. Hasta las escobas son calvas. De noche alumbran la calle. Mi abuela todavía tejé gorros. 30 años, cero clientes. Yo vine a su cumpleaños con pelo. Fácil. Y mi primito, sorpresa, gorrito de fiesta. con elástico. Nadie respiró. Me lo quité y regresó. Entonces el viento. Adiós gorrito, adiós pelo. Pero se quedó con hambre. Volvió por los bigotes, luego por las cejas. Estaban furiosos, creo. Me echaron en plena tormenta. Entonces le vi las patas. El viento no tiene patas. Me agarró. Es un pájaro. Me soltó en su nido. Echó de pelo con los sombreros de huevos. Nació calvo. No era mala, tenían frío y el pollito se salió del nido. Así que salté. ¿Por qué salté? Y se abrió el gorro de la abuela encima de todo el pueblo. Caímos en el pastel. El gorro le quedó y ella devolvió el pelo. 30 años pasado de moda. Mi abuela por fin tiene lentes, no es un sombrero.
+edge_calvo_es_13_0 ¿Lo puedo oler?
+edge_calvo_es_13_1 ¿Lo puedo oler?
+edge_calvo_es_13_2 Lo puedo, oler.
+edge_calvo_es_28_0 Usted le dio a aprobar.
+edge_calvo_es_28_1 Usted le dio a probar.
+edge_calvo_es_28_2 Usted le dio a probar.
