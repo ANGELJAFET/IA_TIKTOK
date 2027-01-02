@@ -1,0 +1,346 @@
+{
+ "mateo_en": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   [
+    "G01",
+    "I bought a TACO, and lost my LEGS!"
+   ],
+   [
+    "G02",
+    "Here, you're born with a number."
+   ],
+   [
+    "G03",
+    "Spend it ALL… and you're GONE!"
+   ],
+   [
+    "G04",
+    "My neighbor got nine MILLION!"
+   ],
+   [
+    "G05",
+    "I got ELEVEN."
+   ],
+   [
+    "G06",
+    "The taco was three!"
+   ],
+   [
+    "G07",
+    "Mom's birthday card? Two!"
+   ],
+   [
+    "G08",
+    "So I STOPPED spending!"
+   ],
+   [
+    "G09",
+    "Free food! Free wifi! Free TRIAL!"
+   ],
+   [
+    "G10",
+    "I forgot to CANCEL the trial!"
+   ],
+   [
+    "G11",
+    "That's ALL I had!"
+   ],
+   [
+    "G12",
+    "I was ready to die."
+   ],
+   [
+    "G13",
+    "Tell my mom I love her!"
+   ],
+   [
+    "G14",
+    "But I wasn't DEAD!"
+   ],
+   [
+    "G15",
+    "I was BROKE!"
+   ],
+   [
+    "G16",
+    "My legs got here FIRST!"
+   ],
+   [
+    "G18",
+    "There's only ONE way out!"
+   ],
+   [
+    "G19",
+    "And it has a KING!"
+   ],
+   [
+    "G21",
+    "Nobody had ninety-nine cents."
+   ],
+   [
+    "G22",
+    "Everybody had ONE!"
+   ],
+   [
+    "G23",
+    "So… split it?"
+   ],
+   [
+    "G24",
+    "They'd been splitting it for forty YEARS!"
+   ],
+   [
+    "G26",
+    "EVERYBODY! ONE PENNY!"
+   ],
+   [
+    "G27",
+    "And they ALL gave it to me!"
+   ],
+   [
+    "G28",
+    "A hundred pennies! Count them!"
+   ],
+   [
+    "G30",
+    "Where's my CHANGE?"
+   ],
+   [
+    "G31",
+    "He owed me ONE cent!"
+   ],
+   [
+    "G33",
+    "His crown slipped!"
+   ],
+   [
+    "G34",
+    "Your number is ONE CENT?!"
+   ],
+   [
+    "G35",
+    "He'd never spent ANYTHING!"
+   ],
+   [
+    "G38",
+    "So we unplugged his machine!"
+   ],
+   [
+    "G39",
+    "And EVERYBODY went home!"
+   ],
+   [
+    "G40",
+    "Now I buy tacos with BOTH legs!"
+   ],
+   [
+    "G42",
+    "Keep the change!"
+   ]
+  ],
+  "junta": "\n"
+ },
+ "rey_en": {
+  "voz": "Algenib",
+  "estilo": "huge greedy old king, deep gravelly booming voice, comedic cartoon; first line roared, second line grumpy, third line tiny and trembling, last line tired and sad like a cashier",
+  "lineas": [
+   [
+    "G20",
+    "NINETY-NINE CENTS!"
+   ],
+   [
+    "G29",
+    "Fine. Leave."
+   ],
+   [
+    "G36",
+    "…Here."
+   ],
+   [
+    "G41",
+    "Ninety-nine cents."
+   ]
+  ],
+  "junta": "\n"
+ },
+ "mateo_es": {
+  "voz": "es-419-commercial-12",
+  "estilo": "excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   [
+    "o00",
+    "Si parpadeo, esta ola nos cae encima."
+   ],
+   [
+    "o05",
+    "¡PUM! Diez metros más cerca."
+   ],
+   [
+    "o08",
+    "¡El espejo de la moto! Lo arranco. ¡Corro!"
+   ],
+   [
+    "G01",
+    "¡Compré un TACO, y perdí las PIERNAS!"
+   ],
+   [
+    "G02",
+    "¡Aquí uno nace con un número!"
+   ],
+   [
+    "G03",
+    "Si lo gasta TODO… ¡DESAPARECE!"
+   ],
+   [
+    "G04",
+    "¡A mi vecino le tocaron nueve MILLONES!"
+   ],
+   [
+    "G05",
+    "A mí me tocaron ONCE."
+   ],
+   [
+    "G06",
+    "¡El taco costó tres!"
+   ],
+   [
+    "G07",
+    "¿La tarjeta para mi mamá? ¡Dos!"
+   ],
+   [
+    "G08",
+    "¡Así que DEJÉ de gastar!"
+   ],
+   [
+    "G09",
+    "¡Comida gratis! ¡Internet gratis! ¡PRUEBA gratis!"
+   ],
+   [
+    "G10",
+    "¡Se me olvidó CANCELAR la prueba!"
+   ],
+   [
+    "G11",
+    "¡Era TODO lo que tenía!"
+   ],
+   [
+    "G12",
+    "Yo ya estaba listo para morirme."
+   ],
+   [
+    "G13",
+    "¡Díganle a mi mamá que la amo!"
+   ],
+   [
+    "G14",
+    "¡Pero no estaba MUERTO!"
+   ],
+   [
+    "G15",
+    "¡Estaba QUEBRADO!"
+   ],
+   [
+    "G16",
+    "¡Mis piernas llegaron PRIMERO!"
+   ],
+   [
+    "G18",
+    "¡Solo hay UNA salida!"
+   ],
+   [
+    "G19",
+    "¡Y tiene un REY!"
+   ],
+   [
+    "G21",
+    "Nadie tenía noventa y nueve centavos."
+   ],
+   [
+    "G22",
+    "¡Todos tenían UNO!"
+   ],
+   [
+    "G23",
+    "¿Y si lo dividen?"
+   ],
+   [
+    "G24",
+    "¡Llevaban cuarenta AÑOS dividiéndolo!"
+   ],
+   [
+    "G26",
+    "¡TODOS! ¡UN CENTAVO!"
+   ],
+   [
+    "G27",
+    "¡Y TODOS me lo dieron!"
+   ],
+   [
+    "G28",
+    "¡Cien centavos! ¡Cuéntelos!"
+   ],
+   [
+    "G30",
+    "¿Y mi VUELTO?"
+   ],
+   [
+    "G31",
+    "¡Me debía UN centavo!"
+   ],
+   [
+    "G33",
+    "¡Se le resbaló la corona!"
+   ],
+   [
+    "G34",
+    "¿¡Su número es UN CENTAVO!?"
+   ],
+   [
+    "G35",
+    "¡Nunca había gastado NADA!"
+   ],
+   [
+    "G38",
+    "¡Entonces desconectamos su máquina!"
+   ],
+   [
+    "G39",
+    "¡Y TODOS volvimos a casa!"
+   ],
+   [
+    "G40",
+    "¡Ahora compro tacos con las DOS piernas!"
+   ],
+   [
+    "G42",
+    "¡Quédese con el vuelto!"
+   ]
+  ],
+  "junta": "\n"
+ },
+ "rey_es": {
+  "voz": "Algenib",
+  "estilo": "rey viejo, enorme y tacaño, voz grave y ronca, caricatura cómica, español latino; la primera línea la ruge, la segunda de mal humor, la tercera chiquita y temblando, la última cansado y triste como cajero",
+  "lineas": [
+   [
+    "G20",
+    "¡NOVENTA Y NUEVE CENTAVOS!"
+   ],
+   [
+    "G29",
+    "Está bien. Váyase."
+   ],
+   [
+    "G36",
+    "…Tenga."
+   ],
+   [
+    "G41",
+    "Noventa y nueve centavos."
+   ]
+  ],
+  "junta": "\n"
+ }
+}
