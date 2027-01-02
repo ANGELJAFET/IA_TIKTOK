@@ -1,0 +1,1166 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Capítulo 9: Sí, acepto",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para el capítulo 10"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "ecos-p2/04.jpg": [
+   [
+    0.3,
+    0.66,
+    0.7,
+    0.685
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "Desperté casada con un extraño",
+ "titulo": "Desperté casada con un extraño, capítulo 9",
+ "texto_final": "¿Quién FIRMA primero?",
+ "voces": {
+  "Ha-rin": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Tae-jun": [
+   "es-MX-JorgeNeural",
+   "-2Hz"
+  ],
+  "Soo-ah": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ],
+  "Mi-rae": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ],
+  "Abogado": [
+   "es-CL-LorenzoNeural",
+   "-5Hz"
+  ]
+ },
+ "figuras": {
+  "ecos-p6/03.jpg": [
+   [
+    0.28,
+    0.27,
+    0.82,
+    1
+   ]
+  ],
+  "ecos-p7/04.jpg": [
+   [
+    0.12,
+    0.3,
+    0.6,
+    1
+   ],
+   [
+    0.45,
+    0.2,
+    0.95,
+    1
+   ]
+  ],
+  "ecos-p4/05.jpg": [
+   [
+    0.05,
+    0.48,
+    0.75,
+    0.95
+   ],
+   [
+    0.55,
+    0.14,
+    1,
+    1
+   ]
+  ],
+  "mesera-p2/06.jpg": [
+   [
+    0.02,
+    0.19,
+    0.45,
+    0.85
+   ],
+   [
+    0.66,
+    0.25,
+    1,
+    0.95
+   ]
+  ],
+  "ecos-p7/03.jpg": [
+   [
+    0.03,
+    0.21,
+    0.72,
+    1
+   ],
+   [
+    0.5,
+    0.3,
+    1,
+    1
+   ]
+  ],
+  "mesera-p1/04.jpg": [
+   [
+    0,
+    0.3,
+    0.5,
+    0.98
+   ],
+   [
+    0.58,
+    0.34,
+    1,
+    0.66
+   ]
+  ],
+  "limpiadora-p2/03.jpg": [
+   [
+    0,
+    0.45,
+    0.95,
+    0.95
+   ]
+  ],
+  "mesera-p2/04.jpg": [
+   [
+    0,
+    0.2,
+    0.42,
+    1
+   ],
+   [
+    0.55,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "ecos-p8/04.jpg": [
+   [
+    0.1,
+    0.18,
+    0.5,
+    0.9
+   ],
+   [
+    0.48,
+    0.25,
+    0.9,
+    0.95
+   ]
+  ],
+  "ecos-p8/05.jpg": [
+   [
+    0.08,
+    0.26,
+    0.5,
+    1
+   ],
+   [
+    0.58,
+    0.19,
+    1,
+    1
+   ]
+  ],
+  "mesera-p1/03.jpg": [
+   [
+    0,
+    0.1,
+    1,
+    0.85
+   ]
+  ],
+  "oficina-p7/02.jpg": [
+   [
+    0.15,
+    0.25,
+    0.45,
+    0.9
+   ],
+   [
+    0.42,
+    0.41,
+    1,
+    0.95
+   ]
+  ],
+  "ecos-p8/00.jpg": [
+   [
+    0.28,
+    0.3,
+    0.75,
+    1
+   ]
+  ],
+  "chofer-p1/02.jpg": [
+   [
+    0.12,
+    0.22,
+    0.5,
+    0.95
+   ],
+   [
+    0.55,
+    0.2,
+    0.92,
+    0.93
+   ]
+  ],
+  "ecos-p6/00.jpg": [
+   [
+    0.03,
+    0.26,
+    0.55,
+    1
+   ],
+   [
+    0.6,
+    0.15,
+    1,
+    1
+   ]
+  ],
+  "ecos-p2/04.jpg": [
+   [
+    0.08,
+    0.16,
+    0.32,
+    0.6
+   ],
+   [
+    0.5,
+    0.32,
+    0.88,
+    0.7
+   ]
+  ],
+  "ecos-p2/00.jpg": [
+   [
+    0.2,
+    0.15,
+    0.75,
+    0.66
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "ecos-p8/00.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "En el altar, me preguntaron si aceptaba. Y contestó otra mujer. Desde la puerta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      2.0
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "contestó",
+     "usar": "ecos-p8/05.jpg"
+    },
+    {
+     "foco": [
+      0.52,
+      0.32,
+      2.4
+     ],
+     "camara": "derecha",
+     "en": "puerta",
+     "usar": "ecos-p8/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/04.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Me llamo Ha-rin. Me obligan a casarme con el nombre de otra. Si no firmo, mi novio no vuelve a su casa. Y la verdadera esposa… me dijo que camine despacio."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.73,
+      0.457,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.78,
+      0.357,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "nombre",
+     "usar": "ecos-p6/00.jpg"
+    },
+    {
+     "foco": [
+      0.72,
+      0.475,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "novio",
+     "usar": "ecos-p7/03.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.39,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "verdadera",
+     "usar": "mesera-p1/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p7/02.jpg",
+   "lineas": [
+    [
+     "Mi-rae",
+     "Te queda perfecto."
+    ],
+    [
+     "Ha-rin",
+     "Era Mi-rae, la muchacha de la tienda. Me cerró el vestido. Le temblaban los dedos."
+    ],
+    [
+     "Mi-rae",
+     "Le dejé el ruedo como a ti te gusta. Por si tienes que correr."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.27,
+      0.397,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.27,
+      0.388,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "muchacha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.25
+     ],
+     "camara": "alejar",
+     "en": "vestido",
+     "usar": "ecos-p6/03.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.427,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "temblaban",
+     "usar": "ecos-p6/03.jpg"
+    },
+    {
+     "foco": [
+      0.27,
+      0.392,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "ruedo"
+    },
+    {
+     "foco": [
+      0.27,
+      0.386,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "gusta"
+    },
+    {
+     "foco": [
+      0.5,
+      0.422,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "correr",
+     "usar": "ecos-p6/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/00.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Había doscientas personas. Familia que yo no conocía. Todos me besaban, y me decían Soo-ah. Nadie notó nada."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.05
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "familia",
+     "usar": "ecos-p8/04.jpg"
+    },
+    {
+     "foco": [
+      0.7,
+      0.437,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "besaban",
+     "usar": "ecos-p8/04.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.41,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "nadie"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/00.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Ella tenía doscientos familiares. Y a ninguno… se le hizo raro."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.55,
+      0.27,
+      2.4
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.83,
+      3.0
+     ],
+     "camara": "golpe",
+     "en": "familiares"
+    },
+    {
+     "foco": [
+      0.5,
+      0.418,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "raro",
+     "usar": "ecos-p6/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/04.jpg",
+   "lineas": [
+    [
+     "Tae-jun",
+     "Estás preciosa, Soo-ah."
+    ],
+    [
+     "Ha-rin",
+     "¿Dónde está él?"
+    ],
+    [
+     "Tae-jun",
+     "Primero la firma."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.32,
+      0.387,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.35,
+      0.452,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "dónde",
+     "usar": "ecos-p6/00.jpg"
+    },
+    {
+     "foco": [
+      0.78,
+      0.35,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "firma",
+     "usar": "ecos-p6/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/00.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Caminé despacio. Tan despacio que la música se acabó, y la tuvieron que poner otra vez."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.427,
+      1.8
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.48,
+      0.62,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "música"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "poner"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/06.jpg",
+   "lineas": [
+    [
+     "Abogado",
+     "Con esta firma, la señorita Soo-ah recibe los hoteles de su padre. Y se los entrega a su esposo."
+    ],
+    [
+     "Ha-rin",
+     "Era el abogado. No me quitaba los ojos de encima."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.28,
+      0.36,
+      2.0
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.45,
+      0.65,
+      1.6
+     ],
+     "camara": "golpe",
+     "en": "hoteles",
+     "usar": "limpiadora-p2/03.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "entrega",
+     "usar": "ecos-p6/00.jpg"
+    },
+    {
+     "foco": [
+      0.78,
+      0.352,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "esposo",
+     "usar": "ecos-p6/00.jpg"
+    },
+    {
+     "foco": [
+      0.28,
+      0.348,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "ojos"
+    }
+   ]
+  },
+  {
+   "usar": "limpiadora-p2/03.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Agarré la pluma con la izquierda. Como me enseñó. La puse en el papel. Y me la cambié… a la derecha."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.76,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.35,
+      0.455,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "enseñó",
+     "usar": "ecos-p6/00.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.76,
+      2.4
+     ],
+     "camara": "derecha",
+     "en": "papel"
+    },
+    {
+     "foco": [
+      0.35,
+      0.446,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "derecha",
+     "usar": "ecos-p6/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/04.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Perdón. Es que yo no soy zurda."
+    ],
+    [
+     "Tae-jun",
+     "Es el golpe. Pobrecita. Todavía se confunde."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.38,
+      0.472,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.35,
+      0.448,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "zurda",
+     "usar": "ecos-p6/00.jpg"
+    },
+    {
+     "foco": [
+      0.67,
+      0.382,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "golpe"
+    },
+    {
+     "foco": [
+      0.67,
+      0.376,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "confunde"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/04.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "El padre tosió, y siguió. Soo-ah, ¿acepta usted a este hombre?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.3,
+      0.395,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "acepta",
+     "usar": "ecos-p8/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/05.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Yo no puedo contestar por ella. Que conteste ella."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.392,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.3,
+      0.384,
+      2.7
+     ],
+     "camara": "golpe",
+     "en": "conteste"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/05.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Y se abrió la puerta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.52,
+      0.32,
+      2.2
+     ],
+     "camara": "derecha"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/05.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "No. No acepto."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.52,
+      0.32,
+      2.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.6,
+      0.382,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "acepto",
+     "usar": "mesera-p1/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p1/02.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Entró con mi abrigo. El mío, el barato. Con la cara en alto. Tenía mi cara. O yo la suya. Y la gente empezó a gritar."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.363,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "barato"
+    },
+    {
+     "foco": [
+      0.6,
+      0.385,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "cara",
+     "usar": "mesera-p1/03.jpg"
+    },
+    {
+     "foco": [
+      0.55,
+      0.27,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "cara#2",
+     "usar": "ecos-p2/00.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "gente",
+     "usar": "ecos-p8/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/05.jpg",
+   "lineas": [
+    [
+     "Tae-jun",
+     "Tú… tú estás…"
+    ],
+    [
+     "Soo-ah",
+     "¿Muerta? No, mi amor. Tú atropellaste mi abrigo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.322,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.77,
+      0.427,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "muerta",
+     "usar": "mesera-p2/04.jpg"
+    },
+    {
+     "foco": [
+      0.77,
+      0.416,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "abrigo",
+     "usar": "mesera-p2/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/05.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Pensé que ya. Que se acababa. Pero él es rápido para mentir."
+    ],
+    [
+     "Tae-jun",
+     "¡Esa mujer es una impostora! ¡Mi esposa es esta! ¡Dígalo, mi amor!"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.7,
+      0.33,
+      2.0
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "acababa"
+    },
+    {
+     "foco": [
+      0.7,
+      0.316,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "mentir"
+    },
+    {
+     "foco": [
+      0.77,
+      0.327,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "impostora",
+     "usar": "ecos-p4/05.jpg"
+    },
+    {
+     "foco": [
+      0.35,
+      0.45,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "dígalo",
+     "usar": "ecos-p6/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p8/00.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Dos mujeres. La misma cara. Y doscientas personas que no sabían cuál era cuál."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.415,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.3,
+      0.348,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "cara",
+     "usar": "chofer-p1/02.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "doscientas",
+     "usar": "ecos-p8/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/06.jpg",
+   "lineas": [
+    [
+     "Abogado",
+     "Hay una forma muy sencilla de saberlo."
+    ],
+    [
+     "Ha-rin",
+     "Y puso dos hojas en blanco sobre la mesa."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.28,
+      0.35,
+      2.4
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.28,
+      0.343,
+      2.8
+     ],
+     "camara": "golpe",
+     "en": "saberlo"
+    },
+    {
+     "foco": [
+      0.6,
+      0.75,
+      1.8
+     ],
+     "camara": "derecha",
+     "en": "hojas",
+     "usar": "mesera-p1/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/04.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "¿Quién firma primero? Comenta SOO-AH o HA-RIN, y sígueme para el final."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.75,
+      1.5
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.1
+     ],
+     "camara": "alejar",
+     "en": "comenta",
+     "usar": "ecos-p8/05.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.1
+     ],
+     "camara": "alejar",
+     "en": "sígueme",
+     "usar": "ecos-p8/00.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "ecos-p8/05.jpg",
+  "foco": [
+   0.5,
+   0.36,
+   1.35
+  ],
+  "texto": [
+   "LLEGÓ LA",
+   "OTRA ESPOSA"
+  ],
+  "amarillo": 1
+ }
+}

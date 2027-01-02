@@ -1,0 +1,1031 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Capítulo 5: La mujer de la foto",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para el capítulo 6"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {},
+ "tapar": {},
+ "serie": "Desperté casada con un extraño",
+ "titulo": "Desperté casada con un extraño, capítulo 5",
+ "texto_final": "¿Quién es la costurera?",
+ "voces": {
+  "Ha-rin": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Tae-jun": [
+   "es-MX-JorgeNeural",
+   "-2Hz"
+  ],
+  "Soo-ah": [
+   "es-AR-ElenaNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "ecos-p1/04.jpg": [
+   [
+    0.15,
+    0.27,
+    0.55,
+    1
+   ],
+   [
+    0.5,
+    0.32,
+    0.9,
+    1
+   ]
+  ],
+  "ecos-p5/02.jpg": [
+   [
+    0.2,
+    0.52,
+    0.95,
+    1
+   ]
+  ],
+  "mesera-p2/11.jpg": [
+   [
+    0.1,
+    0.2,
+    0.95,
+    1
+   ]
+  ],
+  "ecos-p7/01.jpg": [
+   [
+    0.13,
+    0.33,
+    0.6,
+    1
+   ],
+   [
+    0.52,
+    0.19,
+    0.95,
+    1
+   ]
+  ],
+  "ecos-p3/04.jpg": [
+   [
+    0.1,
+    0.14,
+    0.42,
+    1
+   ],
+   [
+    0.5,
+    0.44,
+    1,
+    0.82
+   ]
+  ],
+  "ecos-p2/02.jpg": [
+   [
+    0,
+    0.34,
+    0.58,
+    1
+   ],
+   [
+    0.55,
+    0.17,
+    1,
+    1
+   ]
+  ],
+  "limpiadora-p2/03.jpg": [
+   [
+    0,
+    0.45,
+    0.95,
+    0.95
+   ]
+  ],
+  "ecos-p6/05.jpg": [
+   [
+    0.05,
+    0.26,
+    0.52,
+    1
+   ],
+   [
+    0.6,
+    0.25,
+    0.9,
+    0.78
+   ]
+  ],
+  "mesera-p1/04.jpg": [
+   [
+    0,
+    0.3,
+    0.5,
+    0.98
+   ],
+   [
+    0.58,
+    0.34,
+    1,
+    0.66
+   ]
+  ],
+  "chofer-p1/02.jpg": [
+   [
+    0.12,
+    0.22,
+    0.5,
+    0.95
+   ],
+   [
+    0.55,
+    0.2,
+    0.92,
+    0.93
+   ]
+  ],
+  "ecos-p5/00.jpg": [
+   [
+    0.12,
+    0.17,
+    0.98,
+    1
+   ]
+  ],
+  "chofer-p4/08.jpg": [
+   [
+    0.05,
+    0.22,
+    0.42,
+    0.82
+   ],
+   [
+    0.43,
+    0.3,
+    0.97,
+    1
+   ]
+  ],
+  "ecos-p2/00.jpg": [
+   [
+    0.2,
+    0.15,
+    0.75,
+    0.66
+   ]
+  ],
+  "ecos-p4/05.jpg": [
+   [
+    0.05,
+    0.48,
+    0.75,
+    0.95
+   ],
+   [
+    0.55,
+    0.14,
+    1,
+    1
+   ]
+  ],
+  "ecos-p6/04.jpg": [
+   [
+    0.4,
+    0.38,
+    0.75,
+    0.72
+   ]
+  ],
+  "ecos-p1/03.jpg": [
+   [
+    0.13,
+    0.26,
+    0.62,
+    1
+   ],
+   [
+    0.52,
+    0.18,
+    0.92,
+    1
+   ]
+  ],
+  "mesera-p1/03.jpg": [
+   [
+    0,
+    0.1,
+    1,
+    0.85
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "ecos-p2/00.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "En la foto, esa mujer tiene mi cara. Lo que no tiene… es mi mano."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.55,
+      0.272,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.6,
+      0.52,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "cara",
+     "usar": "ecos-p6/04.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "mano",
+     "usar": "ecos-p1/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/01.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Me llamo Ha-rin. Soy costurera. Un hombre me sacó de un hospital, y me puso el nombre de su esposa. Ella desapareció."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.37,
+      0.497,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.22,
+      0.6,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "costurera"
+    },
+    {
+     "foco": [
+      0.72,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "hospital",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.42,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "esposa",
+     "usar": "ecos-p1/03.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.397,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "desapareció",
+     "usar": "mesera-p1/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p4/08.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Volví antes de que amaneciera. Me metí en la cama con los zapatos puestos. Y a los dos minutos… se abrió la puerta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.6,
+      0.525,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "cama",
+     "usar": "ecos-p6/04.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "minutos",
+     "usar": "ecos-p6/05.jpg"
+    },
+    {
+     "foco": [
+      0.22,
+      0.31,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "abrió",
+     "usar": "ecos-p3/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p3/04.jpg",
+   "lineas": [
+    [
+     "Tae-jun",
+     "¿Dormiste bien?"
+    ],
+    [
+     "Ha-rin",
+     "Como un tronco."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.22,
+      0.3,
+      2.4
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.6,
+      0.518,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "tronco",
+     "usar": "ecos-p6/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p6/05.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Tenía tres días para encontrarla. Empecé por las fotos. Y ahí lo vi. En todas, ella agarra el ramo con la izquierda. Firma con la izquierda."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.35,
+      0.457,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "fotos",
+     "usar": "ecos-p1/03.jpg"
+    },
+    {
+     "foco": [
+      0.42,
+      0.4,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "todas",
+     "usar": "ecos-p1/03.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.76,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "firma",
+     "usar": "limpiadora-p2/03.jpg"
+    },
+    {
+     "foco": [
+      0.71,
+      0.432,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "izquierda#2",
+     "usar": "ecos-p1/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/01.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Yo coso con la derecha. Y él… ya se había dado cuenta."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.22,
+      0.6,
+      2.1
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.72,
+      0.402,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "él",
+     "usar": "ecos-p2/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/02.jpg",
+   "lineas": [
+    [
+     "Tae-jun",
+     "Practica la firma. Aquí tienes cien hojas. Con la izquierda."
+    ],
+    [
+     "Ha-rin",
+     "¿No se supone que es mi firma?"
+    ],
+    [
+     "Tae-jun",
+     "Por el golpe, mi amor."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.72,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.45,
+      0.65,
+      1.6
+     ],
+     "camara": "golpe",
+     "en": "hojas",
+     "usar": "limpiadora-p2/03.jpg"
+    },
+    {
+     "foco": [
+      0.33,
+      0.54,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "supone"
+    },
+    {
+     "foco": [
+      0.72,
+      0.396,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "golpe"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/02.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "El golpe. El golpe explicaba todo en esa casa."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.33,
+      0.538,
+      2.5
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.72,
+      0.398,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "explicaba"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/11.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Cuando salió, busqué donde nadie busca. Arriba. En el ático. Detrás de los adornos de Navidad."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.43,
+      2.0
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "nadie"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.25
+     ],
+     "camara": "alejar",
+     "en": "ático",
+     "usar": "ecos-p5/00.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.417,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "navidad",
+     "usar": "ecos-p5/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/00.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Había una caja de madera. Con candado. Lo abrí con una aguja. No me pregunten cómo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.33,
+      0.68,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.33,
+      0.68,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "candado"
+    },
+    {
+     "foco": [
+      0.6,
+      0.412,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "aguja"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/00.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Adentro estaba ella. Su pasaporte. Su reloj. Fotos sin él."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.33,
+      0.68,
+      2.4
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.55,
+      0.63,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "reloj",
+     "usar": "mesera-p1/03.jpg"
+    },
+    {
+     "foco": [
+      0.55,
+      0.272,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "fotos",
+     "usar": "ecos-p2/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/00.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Si se hubiera ido de viaje, se lleva el pasaporte. Si se hubiera ido con otro… también."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.41,
+      2.4
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.33,
+      0.68,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "lleva"
+    },
+    {
+     "foco": [
+      0.6,
+      0.393,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "otro",
+     "usar": "mesera-p1/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/02.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Y una carta. Sin terminar."
+    ],
+    [
+     "Soo-ah",
+     "Si alguien lee esto, es que no me dejó salir. Mi esposo lleva dos años robándole a mi papá. Tengo la prueba."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.43,
+      0.28,
+      2.6
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.24,
+      0.477,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "alguien",
+     "usar": "mesera-p1/04.jpg"
+    },
+    {
+     "foco": [
+      0.24,
+      0.468,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "salir",
+     "usar": "mesera-p1/04.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.75,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "robándole",
+     "usar": "mesera-p1/04.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.39,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "prueba",
+     "usar": "mesera-p1/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p1/03.jpg",
+   "lineas": [
+    [
+     "Soo-ah",
+     "No la busquen en mi casa. Se la voy a dar a la única persona que no le tiene miedo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.385,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.55,
+      0.63,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "casa"
+    },
+    {
+     "foco": [
+      0.6,
+      0.376,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "dar"
+    },
+    {
+     "foco": [
+      0.3,
+      0.355,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "única",
+     "usar": "chofer-p1/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/02.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Le di vuelta a la hoja. Solo había una línea más."
+    ],
+    [
+     "Soo-ah",
+     "La tiene la costurera."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.42,
+      0.86,
+      2.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.57,
+      0.702,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "línea"
+    },
+    {
+     "foco": [
+      0.6,
+      0.38,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "costurera",
+     "usar": "mesera-p1/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/02.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "La costurera… soy yo. Y no me acuerdo dónde la puse."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.57,
+      0.696,
+      2.6
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.6,
+      0.514,
+      2.7
+     ],
+     "camara": "golpe",
+     "en": "acuerdo",
+     "usar": "ecos-p6/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/00.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "En eso crujió la escalera."
+    ],
+    [
+     "Tae-jun",
+     "Mi amor. ¿Qué tienes ahí?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.41,
+      2.4
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.77,
+      0.33,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "qué",
+     "usar": "ecos-p4/05.jpg"
+    },
+    {
+     "foco": [
+      0.77,
+      0.318,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "ahí",
+     "usar": "ecos-p4/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p4/05.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "¿Qué le contestabas tú? Escríbelo aquí abajo, y sígueme para el capítulo seis."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.77,
+      0.345,
+      1.6
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "escríbelo",
+     "usar": "ecos-p5/00.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "sígueme",
+     "usar": "ecos-p6/05.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "ecos-p2/00.jpg",
+  "foco": [
+   0.67,
+   0.3,
+   2.2
+  ],
+  "texto": [
+   "ELLA TIENE",
+   "MI CARA"
+  ],
+  "amarillo": 1,
+  "junto": {
+   "usar": "ecos-p5/00.jpg",
+   "foco": [
+    0.51,
+    0.46,
+    2
+   ],
+   "espejo": false
+  }
+ }
+}

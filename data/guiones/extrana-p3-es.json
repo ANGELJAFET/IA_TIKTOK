@@ -1,0 +1,1106 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Capítulo 3: Mis manos se acuerdan",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para el capítulo 4"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "ecos-p2/04.jpg": [
+   [
+    0.3,
+    0.66,
+    0.7,
+    0.685
+   ]
+  ],
+  "ecos-p2/01.jpg": [
+   [
+    0.27,
+    0.65,
+    0.4,
+    0.7
+   ]
+  ],
+  "repa-p5/05.jpg": [
+   [
+    0.25,
+    0.655,
+    0.75,
+    0.695
+   ]
+  ],
+  "ecos-p4/01.jpg": [
+   [
+    0.38,
+    0.65,
+    0.8,
+    0.7
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "Desperté casada con un extraño",
+ "titulo": "Desperté casada con un extraño, capítulo 3",
+ "texto_final": "¿Cómo me llamo?",
+ "voces": {
+  "Ha-rin": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Tae-jun": [
+   "es-MX-JorgeNeural",
+   "-2Hz"
+  ],
+  "Mi-rae": [
+   "es-VE-PaolaNeural",
+   "+0Hz"
+  ]
+ },
+ "figuras": {
+  "ecos-p5/04.jpg": [
+   [
+    0.26,
+    0.24,
+    0.78,
+    1
+   ]
+  ],
+  "ecos-p1/05.jpg": [
+   [
+    0.42,
+    0.33,
+    0.62,
+    0.94
+   ]
+  ],
+  "ecos-p1/04.jpg": [
+   [
+    0.15,
+    0.27,
+    0.55,
+    1
+   ],
+   [
+    0.5,
+    0.32,
+    0.9,
+    1
+   ]
+  ],
+  "ecos-p2/04.jpg": [
+   [
+    0.08,
+    0.16,
+    0.32,
+    0.6
+   ],
+   [
+    0.5,
+    0.32,
+    0.88,
+    0.7
+   ]
+  ],
+  "ecos-p7/05.jpg": [
+   [
+    0.05,
+    0.27,
+    0.5,
+    1
+   ],
+   [
+    0.66,
+    0.29,
+    0.95,
+    0.95
+   ]
+  ],
+  "ecos-p4/00.jpg": [
+   [
+    0.08,
+    0.25,
+    0.48,
+    1
+   ],
+   [
+    0.67,
+    0.21,
+    1,
+    1
+   ]
+  ],
+  "ecos-p6/02.jpg": [
+   [
+    0.2,
+    0.08,
+    1,
+    1
+   ]
+  ],
+  "ecos-p4/04.jpg": [
+   [
+    0.3,
+    0.33,
+    1,
+    0.67
+   ]
+  ],
+  "mesera-p2/11.jpg": [
+   [
+    0.1,
+    0.2,
+    0.95,
+    1
+   ]
+  ],
+  "ecos-p6/03.jpg": [
+   [
+    0.28,
+    0.27,
+    0.82,
+    1
+   ]
+  ],
+  "ecos-p2/01.jpg": [
+   [
+    0.32,
+    0.29,
+    0.65,
+    0.96
+   ],
+   [
+    0.84,
+    0.2,
+    1,
+    1
+   ]
+  ],
+  "ecos-p7/01.jpg": [
+   [
+    0.13,
+    0.33,
+    0.6,
+    1
+   ],
+   [
+    0.52,
+    0.19,
+    0.95,
+    1
+   ]
+  ],
+  "repa-p5/05.jpg": [
+   [
+    0,
+    0,
+    0.35,
+    1
+   ],
+   [
+    0.52,
+    0.42,
+    1,
+    1
+   ]
+  ],
+  "ecos-p2/02.jpg": [
+   [
+    0,
+    0.34,
+    0.58,
+    1
+   ],
+   [
+    0.55,
+    0.17,
+    1,
+    1
+   ]
+  ],
+  "ecos-p7/04.jpg": [
+   [
+    0.12,
+    0.3,
+    0.6,
+    1
+   ],
+   [
+    0.45,
+    0.2,
+    0.95,
+    1
+   ]
+  ],
+  "oficina-p7/02.jpg": [
+   [
+    0.15,
+    0.25,
+    0.45,
+    0.9
+   ],
+   [
+    0.42,
+    0.41,
+    1,
+    0.95
+   ]
+  ],
+  "mesera-p2/07.jpg": [
+   [
+    0,
+    0.3,
+    0.6,
+    1
+   ],
+   [
+    0.48,
+    0.17,
+    1,
+    1
+   ]
+  ],
+  "ecos-p6/04.jpg": [
+   [
+    0.4,
+    0.38,
+    0.75,
+    0.72
+   ]
+  ],
+  "ecos-p1/03.jpg": [
+   [
+    0.13,
+    0.26,
+    0.62,
+    1
+   ],
+   [
+    0.52,
+    0.18,
+    0.92,
+    1
+   ]
+  ],
+  "ecos-p4/01.jpg": [
+   [
+    0,
+    0,
+    0.78,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "ecos-p6/04.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "No me acuerdo de mi nombre. Pero hoy agarré una aguja… y mis manos supieron qué hacer."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.6,
+      0.525,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.6,
+      0.516,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "pero"
+    },
+    {
+     "foco": [
+      0.15,
+      0.367,
+      1.8
+     ],
+     "camara": "golpe",
+     "en": "agarré",
+     "usar": "ecos-p4/01.jpg"
+    },
+    {
+     "foco": [
+      0.22,
+      0.6,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "manos",
+     "usar": "ecos-p7/01.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p1/03.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Dicen que soy Soo-ah. Que tengo un esposo rico y once hoteles. Y hay un hombre en la lluvia que tiene la mitad de mi medallón."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.42,
+      0.407,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.72,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "rico",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "hoteles",
+     "usar": "ecos-p1/04.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.365,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "lluvia",
+     "usar": "ecos-p5/04.jpg"
+    },
+    {
+     "foco": [
+      0.4,
+      0.5,
+      3.0
+     ],
+     "camara": "derecha",
+     "en": "medallón",
+     "usar": "ecos-p4/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/05.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Esa noche, cuando abrí la ventana, ya no estaba. Solo quedó un charco."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.34,
+      0.405,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "ventana"
+    },
+    {
+     "foco": [
+      0.34,
+      0.398,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "solo"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p4/00.jpg",
+   "lineas": [
+    [
+     "Tae-jun",
+     "Hoy vamos por tu vestido. Es el mismo de la otra vez. Solo hay que ajustarlo."
+    ],
+    [
+     "Ha-rin",
+     "¿Ajustarlo? ¿Ya no me queda?"
+    ],
+    [
+     "Tae-jun",
+     "Adelgazaste, mi amor."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.84,
+      0.34,
+      2.0
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.42,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "mismo",
+     "usar": "ecos-p1/03.jpg"
+    },
+    {
+     "foco": [
+      0.84,
+      0.33,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "solo"
+    },
+    {
+     "foco": [
+      0.38,
+      0.472,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "queda",
+     "usar": "ecos-p7/04.jpg"
+    },
+    {
+     "foco": [
+      0.67,
+      0.38,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "adelgazaste",
+     "usar": "ecos-p7/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/01.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Fuimos a una tienda de novias. Y antes de entrar, yo ya sabía que la puerta se atoraba. Le di un empujoncito con la cadera."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.41,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "entrar"
+    },
+    {
+     "foco": [
+      0.3,
+      0.54,
+      2.0
+     ],
+     "camara": "derecha",
+     "en": "puerta",
+     "usar": "mesera-p2/11.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "cadera",
+     "usar": "ecos-p7/01.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/01.jpg",
+   "lineas": [
+    [
+     "Tae-jun",
+     "¿Cómo supiste eso?"
+    ],
+    [
+     "Ha-rin",
+     "No sé. Suerte."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.4,
+      2.4
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.38,
+      0.47,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "suerte",
+     "usar": "ecos-p7/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/04.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Me puse el vestido de mis fotos. Precioso. Y me quedaba mal. De los hombros, de la cintura, del largo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.3
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.73,
+      0.455,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "precioso"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.25
+     ],
+     "camara": "alejar",
+     "en": "hombros",
+     "usar": "ecos-p6/03.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.422,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "largo",
+     "usar": "ecos-p6/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/04.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Una cosa es adelgazar. Otra cosa… es encoger."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.73,
+      0.446,
+      2.6
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.416,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "encoger",
+     "usar": "ecos-p6/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/01.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Había un alfilero en la mesa. No lo pensé. Agarré tres alfileres con la boca, y recogí el ruedo yo sola."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.25
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.37,
+      0.497,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "pensé"
+    },
+    {
+     "foco": [
+      0.22,
+      0.6,
+      2.1
+     ],
+     "camara": "derecha",
+     "en": "tres"
+    },
+    {
+     "foco": [
+      0.15,
+      0.363,
+      1.9
+     ],
+     "camara": "golpe",
+     "en": "boca",
+     "usar": "ecos-p4/01.jpg"
+    },
+    {
+     "foco": [
+      0.37,
+      0.492,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "ruedo"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/01.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "En cuarenta segundos. Puntada escondida. Nudo doble. Eso no se aprende… casada con un millonario."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.22,
+      0.6,
+      2.3
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.15,
+      0.36,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "puntada",
+     "usar": "ecos-p4/01.jpg"
+    },
+    {
+     "foco": [
+      0.37,
+      0.492,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "doble"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "casada",
+     "usar": "ecos-p6/03.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/01.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Y entonces se cayó una bandeja. Era una muchacha de la tienda. Estaba blanca."
+    ],
+    [
+     "Mi-rae",
+     "¿Ha-rin?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.3
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.27,
+      0.397,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "muchacha",
+     "usar": "oficina-p7/02.jpg"
+    },
+    {
+     "foco": [
+      0.27,
+      0.386,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "ha-rin",
+     "usar": "oficina-p7/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p6/03.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Sentí un golpe en el pecho. Como cuando a uno lo llaman en la calle."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.422,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.4
+     ],
+     "camara": "alejar",
+     "en": "pecho"
+    },
+    {
+     "foco": [
+      0.38,
+      0.468,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "llaman",
+     "usar": "ecos-p7/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p4/00.jpg",
+   "lineas": [
+    [
+     "Tae-jun",
+     "Se equivoca, señorita. Mi esposa se llama Soo-ah."
+    ],
+    [
+     "Mi-rae",
+     "Perdón, señor. Es que se parece mucho… a una costurera que trabajaba aquí."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.84,
+      0.332,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.27,
+      0.395,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "perdón",
+     "usar": "oficina-p7/02.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "parece",
+     "usar": "ecos-p6/03.jpg"
+    },
+    {
+     "foco": [
+      0.27,
+      0.388,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "costurera",
+     "usar": "oficina-p7/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p6/03.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "¿Trabajaba? ¿Y qué le pasó?"
+    ],
+    [
+     "Mi-rae",
+     "Salió una noche, hace un mes. Y nunca volvió."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.418,
+      2.5
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.27,
+      0.39,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "noche",
+     "usar": "oficina-p7/02.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "nunca",
+     "usar": "ecos-p1/05.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p4/00.jpg",
+   "lineas": [
+    [
+     "Tae-jun",
+     "Nos vamos."
+    ],
+    [
+     "Ha-rin",
+     "Me agarró del brazo. Fuerte. Por primera vez, no dijo mi amor."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.84,
+      0.328,
+      2.5
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "agarró",
+     "usar": "mesera-p2/07.jpg"
+    },
+    {
+     "foco": [
+      0.33,
+      0.472,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "primera",
+     "usar": "mesera-p2/07.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "oficina-p7/02.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Pero la muchacha alcanzó a meterme algo en la mano. Una tarjeta. Con una dirección, una hora… y un nombre. Min-jae."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.27,
+      0.395,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.425,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "algo",
+     "usar": "ecos-p6/03.jpg"
+    },
+    {
+     "foco": [
+      0.48,
+      0.55,
+      1.7
+     ],
+     "camara": "derecha",
+     "en": "tarjeta",
+     "usar": "repa-p5/05.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "hora",
+     "usar": "ecos-p6/03.jpg"
+    },
+    {
+     "foco": [
+      0.48,
+      0.39,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "min-jae",
+     "usar": "ecos-p6/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p1/03.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "¿Tú crees que soy Soo-ah, o soy Ha-rin? Comenta el nombre, y sígueme para el capítulo cuatro."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "ha-rin",
+     "usar": "ecos-p7/01.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "sígueme",
+     "usar": "ecos-p2/02.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "ecos-p7/01.jpg",
+  "foco": [
+   0.36,
+   0.5,
+   1.9
+  ],
+  "texto": [
+   "MIS MANOS",
+   "SÍ SE ACUERDAN"
+  ],
+  "amarillo": 1
+ }
+}

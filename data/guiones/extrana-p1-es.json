@@ -1,0 +1,967 @@
+{
+ "perfil": "reuso",
+ "parte": 1,
+ "total": 1,
+ "max_nuevas": 0,
+ "texto_inicio": "Capítulo 1: Mi esposo, el extraño",
+ "estilo": "",
+ "cta": {
+  "mitad": "Comenta qué harías tú",
+  "final": "Sígueme para el capítulo 2"
+ },
+ "video": {
+  "duracion_minima": 63
+ },
+ "borrar": {
+  "repa-p5/05.jpg": [
+   [
+    0.25,
+    0.655,
+    0.75,
+    0.695
+   ]
+  ]
+ },
+ "tapar": {},
+ "serie": "Desperté casada con un extraño",
+ "titulo": "Desperté casada con un extraño, capítulo 1",
+ "texto_final": "¿Te QUEDAS o HUYES?",
+ "voces": {
+  "Ha-rin": [
+   "es-CO-SalomeNeural",
+   "+0Hz"
+  ],
+  "Tae-jun": [
+   "es-MX-JorgeNeural",
+   "-2Hz"
+  ],
+  "Doctora Bae": [
+   "es-CL-CatalinaNeural",
+   "-3Hz"
+  ]
+ },
+ "figuras": {
+  "repa-p5/05.jpg": [
+   [
+    0,
+    0,
+    0.35,
+    1
+   ],
+   [
+    0.52,
+    0.42,
+    1,
+    1
+   ]
+  ],
+  "ecos-p2/02.jpg": [
+   [
+    0,
+    0.34,
+    0.58,
+    1
+   ],
+   [
+    0.55,
+    0.17,
+    1,
+    1
+   ]
+  ],
+  "ecos-p1/02.jpg": [
+   [
+    0.05,
+    0.19,
+    1,
+    0.85
+   ]
+  ],
+  "ecos-p6/05.jpg": [
+   [
+    0.05,
+    0.26,
+    0.52,
+    1
+   ],
+   [
+    0.6,
+    0.25,
+    0.9,
+    0.78
+   ]
+  ],
+  "ecos-p5/02.jpg": [
+   [
+    0.2,
+    0.52,
+    0.95,
+    1
+   ]
+  ],
+  "ecos-p5/00.jpg": [
+   [
+    0.12,
+    0.17,
+    0.98,
+    1
+   ]
+  ],
+  "chofer-p1/09.jpg": [
+   [
+    0.03,
+    0.36,
+    0.6,
+    1
+   ],
+   [
+    0.5,
+    0.28,
+    1,
+    1
+   ]
+  ],
+  "mesera-p2/11.jpg": [
+   [
+    0.1,
+    0.2,
+    0.95,
+    1
+   ]
+  ],
+  "ecos-p5/03.jpg": [
+   [
+    0,
+    0.35,
+    0.75,
+    0.95
+   ],
+   [
+    0.55,
+    0.38,
+    1,
+    0.75
+   ]
+  ],
+  "ecos-p7/04.jpg": [
+   [
+    0.12,
+    0.3,
+    0.6,
+    1
+   ],
+   [
+    0.45,
+    0.2,
+    0.95,
+    1
+   ]
+  ],
+  "ecos-p2/00.jpg": [
+   [
+    0.2,
+    0.15,
+    0.75,
+    0.66
+   ]
+  ],
+  "ecos-p6/04.jpg": [
+   [
+    0.4,
+    0.38,
+    0.75,
+    0.72
+   ]
+  ],
+  "ecos-p1/03.jpg": [
+   [
+    0.13,
+    0.26,
+    0.62,
+    1
+   ],
+   [
+    0.52,
+    0.18,
+    0.92,
+    1
+   ]
+  ],
+  "ecos-p3/00.jpg": [
+   [
+    0.25,
+    0.27,
+    0.62,
+    1
+   ],
+   [
+    0.5,
+    0.18,
+    0.85,
+    1
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "usar": "ecos-p1/02.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Desperté en un hospital. Y un hombre que no conozco me agarró la mano, y me dijo: buenos días, mi amor."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.52,
+      0.463,
+      1.9
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.72,
+      0.41,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "hombre",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.27,
+      0.72,
+      1.9
+     ],
+     "camara": "derecha",
+     "en": "agarró"
+    },
+    {
+     "foco": [
+      0.33,
+      0.545,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "buenos",
+     "usar": "ecos-p2/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/02.jpg",
+   "lineas": [
+    [
+     "Tae-jun",
+     "Soy Tae-jun. Tu esposo."
+    ],
+    [
+     "Ha-rin",
+     "Yo no le dije nada. Porque tampoco sabía… cómo me llamo yo."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.72,
+      0.405,
+      2.2
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.72,
+      0.396,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "esposo"
+    },
+    {
+     "foco": [
+      0.6,
+      0.525,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "tampoco",
+     "usar": "ecos-p6/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "chofer-p1/09.jpg",
+   "lineas": [
+    [
+     "Doctora Bae",
+     "Dormiste veintidós días. Un golpe en la cabeza. La memoria puede volver… o no."
+    ],
+    [
+     "Ha-rin",
+     "¿Y quién me golpeó?"
+    ],
+    [
+     "Tae-jun",
+     "Un carro. Se dio a la fuga."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.2,
+      0.487,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.2,
+      0.478,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "golpe"
+    },
+    {
+     "foco": [
+      0.52,
+      0.46,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "memoria",
+     "usar": "ecos-p1/02.jpg"
+    },
+    {
+     "foco": [
+      0.33,
+      0.54,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "golpeó",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.72,
+      0.425,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "carro"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p7/04.jpg",
+   "lineas": [
+    [
+     "Tae-jun",
+     "Te llamas Soo-ah. Tienes veintinueve años. Te gusta el café sin azúcar. Y me amas."
+    ],
+    [
+     "Ha-rin",
+     "Lo dijo así. Como quien lee una lista."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.67,
+      0.387,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.72,
+      0.4,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "gusta",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.67,
+      0.378,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "amas"
+    },
+    {
+     "foco": [
+      0.38,
+      0.472,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "lista"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p6/05.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "La casa era enorme. Y estaba llena de mí. Mi foto en la sala. Mi foto en la escalera. Yo, de novia, riéndome."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "llena",
+     "usar": "ecos-p3/00.jpg"
+    },
+    {
+     "foco": [
+      0.42,
+      0.385,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "sala",
+     "usar": "ecos-p3/00.jpg"
+    },
+    {
+     "foco": [
+      0.42,
+      0.407,
+      2.1
+     ],
+     "camara": "golpe",
+     "en": "escalera",
+     "usar": "ecos-p1/03.jpg"
+    },
+    {
+     "foco": [
+      0.55,
+      0.27,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "novia",
+     "usar": "ecos-p2/00.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/00.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Era mi cara. Mis ojos. Mi boca. No había duda."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.55,
+      0.264,
+      2.7
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.6,
+      0.516,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "ojos",
+     "usar": "ecos-p6/04.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.83,
+      3.0
+     ],
+     "camara": "golpe",
+     "en": "boca"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/03.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Entonces me puse a ver los detalles. Me dio el café sin azúcar. Lo escupí."
+    ],
+    [
+     "Tae-jun",
+     "Siempre te gustó así."
+    ],
+    [
+     "Ha-rin",
+     "Pues hoy no."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.82,
+      0.56,
+      2.0
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.6,
+      0.52,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "detalles",
+     "usar": "ecos-p6/04.jpg"
+    },
+    {
+     "foco": [
+      0.82,
+      0.55,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "café"
+    },
+    {
+     "foco": [
+      0.33,
+      0.542,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "escupí",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.72,
+      0.402,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "siempre",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.33,
+      0.536,
+      2.6
+     ],
+     "camara": "golpe",
+     "en": "hoy",
+     "usar": "ecos-p2/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/11.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Me dio mi anillo. Azul. Carísimo. Se me salía del dedo."
+    ],
+    [
+     "Tae-jun",
+     "Es que adelgazaste, mi amor."
+    ],
+    [
+     "Ha-rin",
+     "Del dedo. ¿Uno adelgaza del dedo?"
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.3,
+      0.54,
+      1.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.3,
+      0.54,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "salía"
+    },
+    {
+     "foco": [
+      0.72,
+      0.4,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "adelgazaste",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.422,
+      2.3
+     ],
+     "camara": "golpe",
+     "en": "uno"
+    }
+   ]
+  },
+  {
+   "usar": "mesera-p2/11.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Abrí el clóset. Zapatos de mi talla, no. Medio número más. Cuarenta pares. Y ninguno me quedaba."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.6,
+      0.425,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "talla"
+    },
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.3
+     ],
+     "camara": "alejar",
+     "en": "cuarenta",
+     "usar": "ecos-p6/04.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.52,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "ninguno",
+     "usar": "ecos-p6/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p6/05.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Esa noche él se acostó en el otro cuarto. Muy educado."
+    ],
+    [
+     "Tae-jun",
+     "Descansa. Mañana te explico lo del sábado."
+    ],
+    [
+     "Ha-rin",
+     "¿Qué hay el sábado?"
+    ],
+    [
+     "Tae-jun",
+     "Nuestra boda."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.35,
+      0.457,
+      2.1
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.15
+     ],
+     "camara": "alejar",
+     "en": "acostó"
+    },
+    {
+     "foco": [
+      0.73,
+      0.4,
+      1.9
+     ],
+     "camara": "derecha",
+     "en": "educado"
+    },
+    {
+     "foco": [
+      0.72,
+      0.405,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "mañana",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.33,
+      0.54,
+      2.4
+     ],
+     "camara": "golpe",
+     "en": "qué",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.72,
+      0.398,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "nuestra",
+     "usar": "ecos-p2/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/02.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "¿No que ya estábamos casados?"
+    ],
+    [
+     "Tae-jun",
+     "Lo estamos. Duérmete."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.33,
+      0.536,
+      2.6
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.72,
+      0.394,
+      2.7
+     ],
+     "camara": "golpe",
+     "en": "duérmete"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p6/04.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "No dormí. Busqué algo mío en esa casa. Una carta. Un cepillo. Lo que fuera."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.4,
+      1.35
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.6,
+      0.525,
+      2.2
+     ],
+     "camara": "golpe",
+     "en": "algo"
+    },
+    {
+     "foco": [
+      0.6,
+      0.42,
+      2.0
+     ],
+     "camara": "golpe",
+     "en": "carta",
+     "usar": "ecos-p5/00.jpg"
+    },
+    {
+     "foco": [
+      0.6,
+      0.518,
+      2.5
+     ],
+     "camara": "golpe",
+     "en": "fuera"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p2/00.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Y detrás de mi foto de novia, pegado con cinta, había un papel doblado. Con letra de mujer."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.55,
+      0.272,
+      2.3
+     ],
+     "camara": "empuje"
+    },
+    {
+     "foco": [
+      0.48,
+      0.55,
+      1.7
+     ],
+     "camara": "golpe",
+     "en": "pegado",
+     "usar": "repa-p5/05.jpg"
+    },
+    {
+     "foco": [
+      0.43,
+      0.28,
+      2.6
+     ],
+     "camara": "derecha",
+     "en": "letra",
+     "usar": "ecos-p5/02.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p5/02.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "Decía tres palabras. No firmes nada."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.43,
+      0.28,
+      2.9
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.6,
+      0.514,
+      2.7
+     ],
+     "camara": "golpe",
+     "en": "nada",
+     "usar": "ecos-p6/04.jpg"
+    }
+   ]
+  },
+  {
+   "usar": "ecos-p6/05.jpg",
+   "lineas": [
+    [
+     "Ha-rin",
+     "¿Tú te quedabas en esa casa, o huías? Comenta ME QUEDO o ME VOY, y sígueme para el capítulo dos."
+    ]
+   ],
+   "tomas": [
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.1
+     ],
+     "camara": "derecha"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "comenta",
+     "usar": "ecos-p2/02.jpg"
+    },
+    {
+     "foco": [
+      0.5,
+      0.42,
+      1.2
+     ],
+     "camara": "alejar",
+     "en": "sígueme",
+     "usar": "ecos-p1/03.jpg"
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "usar": "ecos-p2/02.jpg",
+  "foco": [
+   0.52,
+   0.54,
+   1.25
+  ],
+  "texto": [
+   "DESPERTÉ CASADA",
+   "CON UN EXTRAÑO"
+  ],
+  "amarillo": 1
+ }
+}
