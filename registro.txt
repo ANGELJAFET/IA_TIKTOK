@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+clip_S08_es Mi abuela todavía teje gorros.
+clip_S09_es 30 años, 0 clientes.
+clip_S14_es ¡Naza en la cabeza!
+clip_S23_es ¡Ay, igualito a su abuelo!
+clip_S30_es ¡Llévese el gaván, hace frío!
+clip_S32_es El viento no tiene patas.
+clip_S36_es hecho de pelo.
+clip_S37_es con los sombreros de todos. Huevos.
+clip_S39_es nació Calvo.
+clip_S49_es 30 años pasado de moda.
+clip_S50_es Mi abuela por fin tiene clientes.
+clip_S51_es ¿Qué tiene en la cabeza?
+clip_S52_es no es un sombrero.
