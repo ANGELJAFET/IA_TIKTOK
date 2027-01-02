@@ -1,0 +1,25 @@
+mateo_es OK {'total_tokens': 1541, 'total_input_tokens': 282, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 282}], 'total_cached_tokens': 0, 'total_output_tokens': 1259, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 1259}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 282}
+capitan_es OK {'total_tokens': 320, 'total_input_tokens': 50, 'input_tokens_by_modality': [{'modality': 'text', 'tokens': 50}], 'total_cached_tokens': 0, 'total_output_tokens': 270, 'output_tokens_by_modality': [{'modality': 'audio', 'tokens': 270}], 'total_tool_use_tokens': 0, 'total_thought_tokens': 0, 'initial_input_tokens': 50}
+edge_L08_es_0
+edge_L08_es_1
+edge_L10_es_0
+edge_L10_es_1
+edge_L12_es_0
+edge_L12_es_1
+edge_L19_es_0
+edge_L19_es_1
+edge_L29_es_0
+edge_L29_es_1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+capitan_es ¿Hay oro en esta isla? ¿Quién vive aquí? ¿Y tú qué eres? ¡Nos vamos y no volvemos nunca! ¿Nos presta una lancha?
+mateo_es Si parpadeo, esta ola nos cae encima. ¡Pum! ¡Diez metros más cerca! El espejo de la moto. Lo arranco. Corro. Les dije a cuatro piratas que aquí no hay oro. Esta mañana yo era tamaño normal. En mi isla el que miente crece. El alcalde dijo que ama la sopa de su esposa. Eso fue el martes. Por eso aquí nadie miente. Es un pueblo muy grosero. Y entonces llegaron ellos. No. Nadie. Una palmera. Me creyó y me regó. Pero ya estaba demasiado grande. Una mentira más y aplasto la panadería. Y si digo la verdad, se llevan todo. Entonces el capitán se asustó y dijo no era mentira, en su propio barco. Así que dije la verdad. Está bien, sí hay oro, está allí. Miraron el oro, miraron el mar. No hay barco. El capitán ahora es nuestro faro. Qué pena, aquí no tenemos lanchas.
+edge_L08_es_0 Hay oro en esta isla.
+edge_L08_es_1 ¿Hay oro en esta isla?
+edge_L10_es_0 ¿Quién vive aquí?
+edge_L10_es_1 ¿Quién vive aquí?
+edge_L12_es_0 ¿Y tú qué eres?
+edge_L12_es_1 ¿Y tú qué eres?
+edge_L19_es_0 ¡Nos vamos, y no volvemos nunca!
+edge_L19_es_1 ¡Nos vamos, y no volvemos nunca!
+edge_L29_es_0 ¿Nos, presta una lancha?
+edge_L29_es_1 ¿Nos, presta una lancha?
