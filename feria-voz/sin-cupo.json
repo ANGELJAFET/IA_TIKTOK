@@ -1,0 +1,51 @@
+[
+[
+"edge_claude_en_017",
+"I have measured one.",
+"en-US-AndrewNeural",
+"-6%",
+"+0Hz"
+],
+[
+"edge_earl_en_044",
+"Is it dry yet?",
+"en-US-RogerNeural",
+"-4%",
+"+18Hz"
+],
+[
+"edge_earl_en_071",
+"I waited eighty years for cement.",
+"en-US-RogerNeural",
+"-4%",
+"+18Hz"
+],
+[
+"edge_gary_en_077",
+"Who's Carrie?",
+"en-US-GuyNeural",
+"+4%",
+"+0Hz"
+],
+[
+"edge_claude_en_105",
+"Very slowly.",
+"en-US-AndrewNeural",
+"-6%",
+"+0Hz"
+],
+[
+"edge_claude_en_135",
+"I measured it. It is loud.",
+"en-US-AndrewNeural",
+"-6%",
+"+0Hz"
+],
+[
+"edge_earl_en_160",
+"Is it lunch yet?",
+"en-US-RogerNeural",
+"-4%",
+"+18Hz"
+]
+]

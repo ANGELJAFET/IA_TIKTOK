@@ -1,0 +1,627 @@
+{
+ "mateo_1_en": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story",
+  "junta": "\n",
+  "lineas": [
+   [
+    "S001",
+    "I'm not real."
+   ],
+   [
+    "S002",
+    "And somebody STILL complained about my hair."
+   ],
+   [
+    "S003",
+    "That's a real message."
+   ],
+   [
+    "S004",
+    "This chase lasts eight seconds."
+   ],
+   [
+    "S005",
+    "It took nine steps."
+   ],
+   [
+    "S006",
+    "I messed up all nine."
+   ],
+   [
+    "S007",
+    "I'm Mateo."
+   ],
+   [
+    "S008",
+    "This is how they make me."
+   ],
+   [
+    "S009",
+    "And all I wanted was one bite."
+   ],
+   [
+    "S010",
+    "Here's the whole team. One human."
+   ],
+   [
+    "S011",
+    "The human picks, approves, and says no."
+   ],
+   [
+    "S012",
+    "Mostly no."
+   ],
+   [
+    "S013",
+    "And one AI, called Claude."
+   ],
+   [
+    "S014",
+    "It helps write me, build me…"
+   ],
+   [
+    "S015",
+    "…and check me."
+   ],
+   [
+    "S016",
+    "It has never tasted a burrito."
+   ],
+   [
+    "S018",
+    "Step one. The idea."
+   ],
+   [
+    "S019",
+    "We pitched three."
+   ],
+   [
+    "S020",
+    "A grandma who grows…"
+   ],
+   [
+    "S021",
+    "…when you say no to food."
+   ],
+   [
+    "S022",
+    "A guy who swaps bodies…"
+   ],
+   [
+    "S023",
+    "…with his phone."
+   ],
+   [
+    "S024",
+    "A pizza guy…"
+   ],
+   [
+    "S025",
+    "…in a town that won't open the door."
+   ],
+   [
+    "S026",
+    "No. No. And no."
+   ],
+   [
+    "S027",
+    "So we studied what people already love."
+   ],
+   [
+    "S028",
+    "A short by SoyGelo."
+   ],
+   [
+    "S029",
+    "Nobody touches the ground."
+   ],
+   [
+    "S030",
+    "Fifty-one million views."
+   ],
+   [
+    "S031",
+    "We timed it."
+   ],
+   [
+    "S032",
+    "A new shot every second and a half."
+   ],
+   [
+    "S033",
+    "We kept the rule."
+   ],
+   [
+    "S034",
+    "Not the story."
+   ],
+   [
+    "S035",
+    "His story is his."
+   ],
+   [
+    "S036",
+    "Ours needed furniture."
+   ],
+   [
+    "S037",
+    "Step two. The script."
+   ],
+   [
+    "S038",
+    "We start with the ending."
+   ],
+   [
+    "S039",
+    "Because if you don't know…"
+   ],
+   [
+    "S040",
+    "…where it goes…"
+   ],
+   [
+    "S041",
+    "…this happens."
+   ],
+   [
+    "S042",
+    "Our ending: the monster…"
+   ],
+   [
+    "S043",
+    "…is a tiny old man."
+   ],
+   [
+    "S045",
+    "Then every shot goes in a table."
+   ],
+   [
+    "S046",
+    "Seconds. Words. Picture. Camera. Sound."
+   ],
+   [
+    "S047",
+    "Fifty-nine shots. Eighty-one seconds."
+   ],
+   [
+    "S048",
+    "Shot eighteen: Mateo drops his burrito."
+   ],
+   [
+    "S049",
+    "Wait, what?"
+   ],
+   [
+    "S050",
+    "You can't argue with the table."
+   ]
+  ]
+ },
+ "mateo_2_en": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story",
+  "junta": "\n",
+  "lineas": [
+   [
+    "S051",
+    "Step three. Three pictures. Just three."
+   ],
+   [
+    "S052",
+    "Before anything moves, the human looks."
+   ],
+   [
+    "S053",
+    "Fixing three pictures is easy."
+   ],
+   [
+    "S054",
+    "Fixing two thousand is not."
+   ],
+   [
+    "S055",
+    "And that's when the hair thing happened."
+   ],
+   [
+    "S056",
+    "I had hedgehog hair."
+   ],
+   [
+    "S057",
+    "Now I have this."
+   ],
+   [
+    "S058",
+    "The human said: Yes. Do it."
+   ],
+   [
+    "S059",
+    "Without that, nothing moves."
+   ],
+   [
+    "S060",
+    "Step four. My voice."
+   ],
+   [
+    "S061",
+    "It's a computer voice. Google's Gemini."
+   ],
+   [
+    "S062",
+    "This is what we typed."
+   ],
+   [
+    "S063",
+    "Young man. Excited. Talks fast."
+   ],
+   [
+    "S064",
+    "Telling a friend a wild story."
+   ],
+   [
+    "S065",
+    "We never speed it up."
+   ],
+   [
+    "S066",
+    "We just cut the silence."
+   ],
+   [
+    "S067",
+    "Free recordings: ten a day."
+   ],
+   [
+    "S068",
+    "I got in."
+   ],
+   [
+    "S069",
+    "Mrs. Pickett got in."
+   ],
+   [
+    "S070",
+    "Then Earl showed up."
+   ],
+   [
+    "S072",
+    "So Earl got a different free voice."
+   ],
+   [
+    "S073",
+    "Then a computer listens…"
+   ],
+   [
+    "S074",
+    "…and writes what it hears."
+   ],
+   [
+    "S075",
+    "We said: It got Gary."
+   ],
+   [
+    "S076",
+    "It heard: It got CARRIE."
+   ],
+   [
+    "S078",
+    "But now it knows…"
+   ],
+   [
+    "S079",
+    "…when every word starts."
+   ],
+   [
+    "S080",
+    "That's how my mouth keeps up."
+   ],
+   [
+    "S081",
+    "Step five."
+   ],
+   [
+    "S082",
+    "Nobody draws me by hand."
+   ],
+   [
+    "S083",
+    "I'm code."
+   ],
+   [
+    "S084",
+    "My head is a ball."
+   ],
+   [
+    "S085",
+    "My arms are tubes."
+   ],
+   [
+    "S086",
+    "Sad is a number."
+   ],
+   [
+    "S087",
+    "Panic is a bigger number."
+   ],
+   [
+    "S088",
+    "Turn it back! TURN IT BACK!"
+   ],
+   [
+    "S089",
+    "It all happens in Blender. It's free."
+   ],
+   [
+    "S090",
+    "Every place is a set."
+   ],
+   [
+    "S091",
+    "Houses. Sky. Chairs."
+   ],
+   [
+    "S092",
+    "So many chairs."
+   ],
+   [
+    "S093",
+    "First we make the whole thing…"
+   ],
+   [
+    "S094",
+    "…tiny and ugly."
+   ],
+   [
+    "S095",
+    "Ugly is fast."
+   ],
+   [
+    "S096",
+    "Tastes like a rough draft."
+   ]
+  ]
+ },
+ "mateo_3_en": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story",
+  "junta": "\n",
+  "lineas": [
+   [
+    "S097",
+    "Step six. The part nobody shows."
+   ],
+   [
+    "S098",
+    "We check every shot. All fifty-nine."
+   ],
+   [
+    "S099",
+    "About twenty-five were wrong."
+   ],
+   [
+    "S100",
+    "We fixed them. Checked again."
+   ],
+   [
+    "S101",
+    "The monster's trowel went through things."
+   ],
+   [
+    "S102",
+    "So did the ropes."
+   ],
+   [
+    "S103",
+    "So did the DUST."
+   ],
+   [
+    "S104",
+    "How does DUST go through things?!"
+   ],
+   [
+    "S106",
+    "Plus fifteen more shots."
+   ],
+   [
+    "S107",
+    "Once, I ran sideways."
+   ],
+   [
+    "S108",
+    "The human wrote this."
+   ],
+   [
+    "S109",
+    "He looks like running cardboard."
+   ],
+   [
+    "S110",
+    "That one hurt."
+   ],
+   [
+    "S111",
+    "Now I always run at you."
+   ],
+   [
+    "S112",
+    "Step seven."
+   ],
+   [
+    "S113",
+    "Now we draw it big."
+   ],
+   [
+    "S114",
+    "One second is twenty-four pictures."
+   ],
+   [
+    "S115",
+    "Our short has one thousand…"
+   ],
+   [
+    "S116",
+    "…nine hundred forty-one."
+   ],
+   [
+    "S117",
+    "The computer lights and paints every one."
+   ],
+   [
+    "S118",
+    "My job is to hold still."
+   ],
+   [
+    "S119",
+    "Then we check again. Full size."
+   ],
+   [
+    "S120",
+    "Grandpa's slippers were wrong."
+   ],
+   [
+    "S121",
+    "And a chair was blocking the dog."
+   ],
+   [
+    "S122",
+    "Redo."
+   ],
+   [
+    "S123",
+    "Step eight. Sound."
+   ],
+   [
+    "S124",
+    "We make our own."
+   ],
+   [
+    "S125",
+    "This is static."
+   ],
+   [
+    "S126",
+    "This is static, angry."
+   ],
+   [
+    "S127",
+    "This trumpet is out of tune…"
+   ],
+   [
+    "S128",
+    "…on purpose."
+   ],
+   [
+    "S129",
+    "That was the good take."
+   ],
+   [
+    "S130",
+    "When I talk, the music ducks."
+   ],
+   [
+    "S131",
+    "Words: three at a time."
+   ],
+   [
+    "S132",
+    "The big one gets color."
+   ],
+   [
+    "S133",
+    "Here's the weird part."
+   ],
+   [
+    "S134",
+    "The AI can't hear."
+   ],
+   [
+    "S136",
+    "So the human listens."
+   ],
+   [
+    "S137",
+    "Wait. Did you hear that?"
+   ],
+   [
+    "S138",
+    "Step nine. The cover."
+   ],
+   [
+    "S139",
+    "One face. One problem. Four words."
+   ],
+   [
+    "S140",
+    "It also opens the video."
+   ],
+   [
+    "S141",
+    "Blink and it's gone."
+   ],
+   [
+    "S142",
+    "Then we label it:"
+   ],
+   [
+    "S143",
+    "made with the help of AI."
+   ],
+   [
+    "S144",
+    "Because it is."
+   ],
+   [
+    "S145",
+    "And the human presses the button."
+   ],
+   [
+    "S146",
+    "Not the AI. Not me."
+   ],
+   [
+    "S147",
+    "I tried."
+   ],
+   [
+    "S148",
+    "From picking the rule to finished video…"
+   ],
+   [
+    "S149",
+    "one hour and forty-eight minutes."
+   ],
+   [
+    "S150",
+    "Extra money spent: zero."
+   ],
+   [
+    "S151",
+    "But building ME took days."
+   ],
+   [
+    "S152",
+    "This was me. And me."
+   ],
+   [
+    "S153",
+    "And… me."
+   ],
+   [
+    "S154",
+    "Nine steps later…"
+   ],
+   [
+    "S155",
+    "my burrito is finally done."
+   ],
+   [
+    "S156",
+    "I open my mouth…"
+   ],
+   [
+    "S159",
+    "I was THIS close."
+   ]
+  ]
+ }
+}
