@@ -1,0 +1,453 @@
+{
+ "mateo_en": {
+  "voz": "Fenrir",
+  "estilo": "young man in his twenties, natural American accent, excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   [
+    "S01",
+    "The last guy in a hat… went BALD!"
+   ],
+   [
+    "S03",
+    "In one second."
+   ],
+   [
+    "S04",
+    "So now everybody's bald."
+   ],
+   [
+    "S05",
+    "The dog is bald!"
+   ],
+   [
+    "S06",
+    "Even the BROOMS are bald!"
+   ],
+   [
+    "S07",
+    "At night, they're the streetlights."
+   ],
+   [
+    "S08",
+    "My grandma still knits hats."
+   ],
+   [
+    "S09",
+    "Thirty years. Zero customers."
+   ],
+   [
+    "S11",
+    "I came for her birthday."
+   ],
+   [
+    "S12",
+    "With hair."
+   ],
+   [
+    "S15",
+    "Easy."
+   ],
+   [
+    "S16",
+    "Then my cousin went: surprise!"
+   ],
+   [
+    "S17",
+    "Party hat! With ELASTIC!"
+   ],
+   [
+    "S18",
+    "Nobody breathed."
+   ],
+   [
+    "S19",
+    "I yanked it. It came back!"
+   ],
+   [
+    "S20",
+    "Then, the wind."
+   ],
+   [
+    "S21",
+    "Bye, hat!"
+   ],
+   [
+    "S22",
+    "Bye, HAIR!"
+   ],
+   [
+    "S24",
+    "But it was still hungry."
+   ],
+   [
+    "S25",
+    "It came back for the mustaches!"
+   ],
+   [
+    "S26",
+    "Then the EYEBROWS!"
+   ],
+   [
+    "S27",
+    "They were furious. I think."
+   ],
+   [
+    "S29",
+    "They threw me out! Mid-storm!"
+   ],
+   [
+    "S31",
+    "Then I saw its feet."
+   ],
+   [
+    "S32",
+    "Wind doesn't have feet."
+   ],
+   [
+    "S33",
+    "It grabbed me!"
+   ],
+   [
+    "S34",
+    "It's a BIRD?!"
+   ],
+   [
+    "S35",
+    "It dropped me in its nest."
+   ],
+   [
+    "S36",
+    "Made of hair."
+   ],
+   [
+    "S37",
+    "Wearing everybody's hats… eggs."
+   ],
+   [
+    "S39",
+    "It hatched. BALD!"
+   ],
+   [
+    "S40",
+    "She wasn't mean. They were cold."
+   ],
+   [
+    "S41",
+    "Then he walked off the edge!"
+   ],
+   [
+    "S42",
+    "So I jumped!"
+   ],
+   [
+    "S43",
+    "WHY DID I JUMP?!"
+   ],
+   [
+    "S44",
+    "Then Grandma's hat opened."
+   ],
+   [
+    "S45",
+    "Right over the whole town!"
+   ],
+   [
+    "S46",
+    "We landed on the cake!"
+   ],
+   [
+    "S47",
+    "The hat fit him."
+   ],
+   [
+    "S48",
+    "So she gave the hair back."
+   ],
+   [
+    "S49",
+    "Thirty years out of style."
+   ],
+   [
+    "S50",
+    "Grandma finally has customers."
+   ],
+   [
+    "S52",
+    "It's NOT a hat."
+   ]
+  ],
+  "junta": "\n"
+ },
+ "abuela_en": {
+  "voz": "Gacrux",
+  "estilo": "tiny sweet loud old American grandma, cheerful and bossy, comedic cartoon, fast",
+  "lineas": [
+   [
+    "S10",
+    "This one got away from me."
+   ],
+   [
+    "S14",
+    "NOTHING on your head!"
+   ],
+   [
+    "S23",
+    "Aw! You look like Grandpa."
+   ],
+   [
+    "S30",
+    "Take the big one. It's cold!"
+   ],
+   [
+    "S51",
+    "What's that on your head?"
+   ]
+  ],
+  "junta": "\n"
+ },
+ "mateo_es": {
+  "voz": "es-419-commercial-12",
+  "estilo": "excited, speaking rapidly, telling a friend a wild story",
+  "lineas": [
+   [
+    "o00",
+    "Si parpadeo, esta ola nos cae encima."
+   ],
+   [
+    "o05",
+    "¡PUM! Diez metros más cerca."
+   ],
+   [
+    "o08",
+    "¡El espejo de la moto! Lo arranco. ¡Corro!"
+   ],
+   [
+    "S01",
+    "¡El último que usó sombrero aquí… quedó CALVO!"
+   ],
+   [
+    "S03",
+    "En un segundo."
+   ],
+   [
+    "S04",
+    "¡Y ahora todos son calvos!"
+   ],
+   [
+    "S05",
+    "¡El perro es calvo!"
+   ],
+   [
+    "S06",
+    "¡Hasta las ESCOBAS son calvas!"
+   ],
+   [
+    "S07",
+    "De noche alumbran la calle."
+   ],
+   [
+    "S08",
+    "¡Mi abuela todavía teje gorros!"
+   ],
+   [
+    "S09",
+    "Treinta años. Cero clientes."
+   ],
+   [
+    "S11",
+    "¡Yo vine a su cumpleaños!"
+   ],
+   [
+    "S12",
+    "Con pelo."
+   ],
+   [
+    "S15",
+    "Fácil."
+   ],
+   [
+    "S16",
+    "Y mi primito: ¡sorpresa!"
+   ],
+   [
+    "S17",
+    "¡Gorrito de fiesta! ¡Con ELÁSTICO!"
+   ],
+   [
+    "S18",
+    "Nadie respiró."
+   ],
+   [
+    "S19",
+    "¡Me lo quité! ¡Y regresó!"
+   ],
+   [
+    "S20",
+    "Entonces, el viento."
+   ],
+   [
+    "S21",
+    "¡Adiós, gorrito!"
+   ],
+   [
+    "S22",
+    "¡Adiós, PELO!"
+   ],
+   [
+    "S24",
+    "¡Pero se quedó con hambre!"
+   ],
+   [
+    "S25",
+    "¡Volvió por los bigotes!"
+   ],
+   [
+    "S26",
+    "¡Luego por las CEJAS!"
+   ],
+   [
+    "S27",
+    "Estaban furiosos. Creo."
+   ],
+   [
+    "S29",
+    "¡Me echaron! ¡En plena tormenta!"
+   ],
+   [
+    "S31",
+    "¡Entonces le vi las patas!"
+   ],
+   [
+    "S32",
+    "El viento no tiene patas."
+   ],
+   [
+    "S33",
+    "¡Me agarró!"
+   ],
+   [
+    "S34",
+    "¿¡Es un PÁJARO!?"
+   ],
+   [
+    "S35",
+    "¡Me soltó en su nido!"
+   ],
+   [
+    "S36",
+    "Hecho de pelo."
+   ],
+   [
+    "S37",
+    "Con los sombreros de todos… huevos."
+   ],
+   [
+    "S39",
+    "Nació. ¡CALVO!"
+   ],
+   [
+    "S40",
+    "No era mala. Tenían frío."
+   ],
+   [
+    "S41",
+    "¡Y el pollito se salió del nido!"
+   ],
+   [
+    "S42",
+    "¡Así que salté!"
+   ],
+   [
+    "S43",
+    "¿¡POR QUÉ SALTÉ!?"
+   ],
+   [
+    "S44",
+    "¡Y se abrió el gorro de la abuela!"
+   ],
+   [
+    "S45",
+    "¡Encima de todo el pueblo!"
+   ],
+   [
+    "S46",
+    "¡Caímos en el pastel!"
+   ],
+   [
+    "S47",
+    "El gorro le quedó."
+   ],
+   [
+    "S48",
+    "¡Y ella devolvió el pelo!"
+   ],
+   [
+    "S49",
+    "Treinta años pasado de moda."
+   ],
+   [
+    "S50",
+    "Mi abuela por fin tiene clientes."
+   ],
+   [
+    "S52",
+    "¡NO es un sombrero!"
+   ]
+  ],
+  "junta": "\n"
+ },
+ "abuela_es": {
+  "voz": "Gacrux",
+  "estilo": "abuelita centroamericana chiquita, dulce, gritona y mandona, alegre, caricatura cómica, rápido",
+  "lineas": [
+   [
+    "S10",
+    "Este se me fue de las manos."
+   ],
+   [
+    "S14",
+    "¡NADA en la cabeza!"
+   ],
+   [
+    "S23",
+    "¡Ay! Igualito a su abuelo."
+   ],
+   [
+    "S30",
+    "¡Llévese el grande! ¡Hace frío!"
+   ],
+   [
+    "S51",
+    "¿Qué tiene en la cabeza?"
+   ]
+  ],
+  "junta": "\n"
+ },
+ "abuelb_es": {
+  "voz": "Gacrux",
+  "estilo": "abuelita centroamericana dulce y mandona, alegre, pronuncia muy claro cada palabra, caricatura cómica",
+  "lineas": [
+   [
+    "S10",
+    "Este se me fue de las manos."
+   ],
+   [
+    "S14",
+    "¡Nada en la cabeza!"
+   ],
+   [
+    "S23",
+    "¡Ay! Igualito a su abuelo."
+   ],
+   [
+    "S30",
+    "¡Llévese el grande! ¡Hace frío!"
+   ],
+   [
+    "S51",
+    "¿Qué tiene en la cabeza?"
+   ]
+  ],
+  "junta": "\n"
+ }
+}
